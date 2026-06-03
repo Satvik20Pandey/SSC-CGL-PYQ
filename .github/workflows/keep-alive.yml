@@ -1,48 +1,52 @@
-# Pings the Render app every 10 minutes so the free-tier service stays awake.
+# Backup external pings for Render free tier (GitHub cron is often delayed hours on free repos).
 #
-# Setup (one time):
-#   GitHub repo → Settings → Secrets and variables → Actions → New repository secret
-#   Name:  RENDER_APP_URL
-#   Value: https://your-app-name.onrender.com   (no trailing slash)
+# This workflow pings 3 times per run (every 4 min) so each trigger covers ~12 min.
+# The app ALSO self-pings every 5 min via app/keepalive.py once running.
+#
+# Setup: GitHub → Settings → Secrets → RENDER_APP_URL = https://your-app.onrender.com
+#
+# Also set up UptimeRobot (free, 5 min): https://uptimerobot.com
+#   Monitor URL: https://your-app.onrender.com/health
 
-name: Keep Render Awake
+name: Keep Render Service Warm
 
 on:
   schedule:
-    # Every 10 minutes (UTC)
-    - cron: "*/10 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 jobs:
   ping:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
-      - name: Check secret is configured
+      - name: Ping service (3x, 4 min apart)
+        env:
+          URL: ${{ secrets.RENDER_APP_URL }}
         run: |
-          if [ -z "${{ secrets.RENDER_APP_URL }}" ]; then
-            echo "::error::Add repository secret RENDER_APP_URL (your Render URL, e.g. https://ssc-cgl-pyq.onrender.com)"
+          if [ -z "$URL" ]; then
+            echo "::error::Set repository secret RENDER_APP_URL"
             exit 1
           fi
-
-      - name: Ping health endpoint
-        run: |
-          URL="${{ secrets.RENDER_APP_URL }}"
           URL="${URL%/}"
-          echo "Pinging ${URL}/health ..."
-          code=$(curl -s -o /tmp/ping_body.txt -w "%{http_code}" \
-            --max-time 90 \
-            --retry 2 \
-            --retry-delay 5 \
-            "${URL}/health")
-          echo "HTTP ${code}"
-          cat /tmp/ping_body.txt
-          if [ "$code" != "200" ]; then
-            echo "::warning::Health check returned ${code} (cold start may need retry)"
+          ping_once() {
+            echo "--- Ping $(date -u +%H:%M:%S) UTC ---"
+            code=$(curl -s -o /tmp/body.txt -w "%{http_code}" \
+              --max-time 120 --retry 3 --retry-delay 10 \
+              "${URL}/health") || code=000
+            echo "HTTP $code"
+            cat /tmp/body.txt 2>/dev/null || true
+            curl -s -o /dev/null --max-time 60 "${URL}/" || true
+            [ "$code" = "200" ] && return 0
+            echo "Retry after 30s..."
             sleep 30
-            code2=$(curl -s -o /tmp/ping2.txt -w "%{http_code}" --max-time 90 "${URL}/health")
-            echo "Retry HTTP ${code2}"
-            cat /tmp/ping2.txt
-            [ "$code2" = "200" ] || exit 1
-          fi
-          echo "OK — service is awake."
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 120 "${URL}/health")
+            echo "Retry HTTP $code"
+            [ "$code" = "200" ]
+          }
+          ping_once || true
+          sleep 240
+          ping_once || true
+          sleep 240
+          ping_once || true
+          echo "Done — 3 keep-warm pings sent."

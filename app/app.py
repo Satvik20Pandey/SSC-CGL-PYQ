@@ -9,6 +9,7 @@ from flask import Flask, jsonify, render_template, request
 
 from app.database import get_completed_papers, get_performance, init_db, save_attempt
 from app.evaluation import evaluate_exam
+from app.keepalive import ping_on_activity, start_keepalive
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data" / "papers"
@@ -72,14 +73,26 @@ def load_paper(paper_id: str) -> dict | None:
 def setup():
     if request.path in ("/health", "/ping"):
         return None
+    ping_on_activity()
     init_db()
+
+
+# Also start keep-alive when Flask dev server loads app module directly
+start_keepalive()
 
 
 @app.route("/health")
 @app.route("/ping")
 def health_check():
     """Lightweight endpoint for uptime monitors (keeps Render free tier awake)."""
-    return jsonify({"status": "ok", "service": "ssc-cgl-pyq"}), 200
+    import os
+    from app.keepalive import _base_url, _started
+    return jsonify({
+        "status": "ok",
+        "service": "ssc-cgl-pyq",
+        "keepalive": _started,
+        "url": _base_url() or None,
+    }), 200
 
 
 @app.route("/")

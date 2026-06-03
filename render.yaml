@@ -10,3 +10,7 @@ services:
         value: "3.11.0"
       - key: FLASK_ENV
         value: production
+      - key: KEEPALIVE_ENABLED
+        value: "true"
+      - key: KEEPALIVE_INTERVAL_SECONDS
+        value: "300"
