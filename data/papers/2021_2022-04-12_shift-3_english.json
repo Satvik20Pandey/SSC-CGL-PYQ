@@ -1,0 +1,62 @@
+{
+  "id": "2021_2022-04-12_shift-3_english",
+  "year": "2021",
+  "date": "2022-04-12",
+  "shift": 3,
+  "language": "english",
+  "label": "SSC CGL 2021 Tier-I (2022-04-12) Shift 3",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 4,
+      "section": "reasoning",
+      "text": "Valuation Question ID : 65497843772 Status : Answered Chosen Option : 2 Q.13 Given below are four sentences which are jumbled. Pick the option that gives their correct order. cold. the pandemic raising its ugly head again. Ans",
+      "options": {
+        "a": "Schools are closed for the Christmas and winter break at this time of the year.",
+        "b": "Christmas and New Year are the time of the year to celebrate.",
+        "c": "All over the city, winter carnivals and Christmas bazaars lend fun and warmth in the",
+        "d": "For the second time in a row, we are likely to see restrained celebrations for fear of"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "",
+      "explanation": "",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    }
+  ],
+  "pdf_path": "question_papers/2021/2022-04-12_shift-3_english.pdf"
+}

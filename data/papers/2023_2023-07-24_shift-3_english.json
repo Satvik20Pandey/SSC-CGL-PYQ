@@ -1,0 +1,1711 @@
+{
+  "id": "2023_2023-07-24_shift-3_english",
+  "year": "2023",
+  "date": "2023-07-24",
+  "shift": 3,
+  "language": "english",
+  "label": "SSC CGL 2023 Tier-I (2023-07-24) Shift 3",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": "reasoning",
+      "text": "Three of the following four triads are alike in a certain way as they are formed by performing same mathematical operations among themselves and thus form a group. Which triad does NOT belong to that group?",
+      "options": {
+        "a": "11 : 21 : 121",
+        "b": "2 : 3 : 4",
+        "c": "7 : 15 : 49",
+        "d": "9 : 17 : 81"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Logic: [(First no.) : {(First no. × 2) - 1} : (First no.)2] Checking all the given options: (1) 11 : 21 : 121 → [(11) : {(11 × 2) - 1} : (11)2] (2) 2 : 3 : 4 → [(2) : {(2 × 2) - 1} : (2)2] (3) 7 : 15 : 49 → [(7) : {(7 × 2) + 1} : (7)2] (4) 9 : 17 : 81 → [(9) : {(9 × 2) - 1} : (9)2] Here, in (7 : 15 : 49) different logic is followed. Hence, the correct answer is \"7 : 15 : 49 \".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 2,
+      "section": "reasoning",
+      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): One more line is added. From Figure (2) to (3): One more line is added. From Figure (3) to (4): One more line is added. From Figure (4) to Answer Figure (5): One more line is added. Hence, the correct answer is \"Option (4)\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 3,
+      "section": "reasoning",
+      "text": "The fifteenth day of the month of June is a Saturday. What will be the last day of the next month which has 31 days?",
+      "options": {
+        "a": "Tuesday",
+        "b": "Monday",
+        "c": "Friday",
+        "d": "Wednesday"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The fifteenth day of the month of June is a Saturday. Saturday falls on these dates: 15 + 7 = 22 22 + 7 = 29 And the last day of June, i.e, 30 June is Sunday. And 1st of July will be Monday. Monday falls on these dates: 1 + 7 = 8 8 + 7 = 15 15 + 7 = 22 22 + 7 = 29 30th is Tuesday and 31st is Wednesday. Hence, the correct answer is \"Wednesday\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 5,
+      "section": "reasoning",
+      "text": "Elongate",
+      "options": {
+        "a": "3, 4, 1, 5, 2",
+        "b": "3, 5, 1, 4, 2",
+        "c": "4, 3, 5, 1, 2",
+        "d": "3, 5, 2, 4, 1"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "d",
+      "explanation": "Logic: The first word is a country, and the second word is its capital city. Portugal: Lisbon → Lisbon is the capital of Portugal. Similarly, Italy: Rome → Rome is the capital of Italy. Here ' Italy: Rome' is the correct pair. Hence, the correct answer is \" Italy: Rome \". Additional Information Country Capital Mozambique Maputo Turkey Ankara New Zealand Wellington",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 6,
+      "section": "reasoning",
+      "text": "Select the correct combination of mathematical signs to sequentially replace the @ signs and to balance the given equation. 72 @ 9 @3 @ 6 @ 6 @ 6 @ 6",
+      "options": {
+        "a": "÷, ×, +, =, -, +",
+        "b": "÷, ×, +, =,  × , -",
+        "c": "×, ÷, =, -, +, ×",
+        "d": "+. ×, =, -, ÷, +"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "b",
+      "explanation": "Here, we use the BODMAS table given below: Given: ⇒ 72 @ 9 @3 @ 6 @ 6 @ 6 @ 6 (1) ÷, ×, +, =, -, + ⇒ 72 @ 9 @3 @ 6 @ 6 @ 6 @ 6 After putting the signs: ⇒ 72 ÷ 9 × 3 + 6 = 6 - 6 + 6 Apply BODMAS rule: ⇒ 8 × 3 + 6 = 12 - 6 ⇒ 24 + 6 = 6 ⇒ 30 = 6 Here, the equation is not satisfied. (2) ÷, ×, +, =, × , - ⇒ 72 @ 9 @3 @ 6 @ 6 @ 6 @ 6 After putting the signs: ⇒72 ÷ 9 × 3 + 6 = 6 × 6 - 6 Apply BODMAS rule: ⇒ 8 × 3 + 6 = 36 - 6 ⇒ 24 + 6 = 30 ⇒ 30 = 30 Here, the equation is satisfied. (3) ×, ÷, =, -, +, ×",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 7,
+      "section": "reasoning",
+      "text": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 14 : 54 :: 21 : 82 :: 5 : ?",
+      "options": {
+        "a": "24",
+        "b": "19",
+        "c": "15",
+        "d": "18"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Given: 14 : 54 :: 21 : 82 :: 5 : ? Logic: Second no. = [(First no. × 4) - 2] 14 : 54 → ⇒ [(14 × 4) - 2] ⇒ (56 - 2) = 54 21 : 82 → ⇒ [(21 × 4) - 2] ⇒ (84 - 2) = 82 Similarly, for '5 : ?' → ⇒ [(5 × 4) - 2] ⇒ (20 - 2) = 18 Here, '5 : 18' is the correct pair. Hence, the correct answer is \"Option (4)\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 8,
+      "section": "reasoning",
+      "text": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols are moved as shown below. From Figure (2) to (3): The symbols are moved as shown below and the symbol L changes into (=). From Figure (3) to (4): The symbols are moved as shown below. From Figure (4) to Answer Figure (5): The symbols are moved as shown below and the symbol O changes into 6. Hence, the correct answer is \"Option (1)\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 9,
+      "section": "reasoning",
+      "text": "Three different positions of the same dice are shown. Find the number on the face opposite to the face showing '3'.",
+      "options": {
+        "a": "4",
+        "b": "5",
+        "c": "2",
+        "d": "6"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "As 2 and 1 are the common faces on both the dice, the remaining faces 6 and 5 are opposite to each other. As 5 and 2 are the common faces on both the dice, the remaining faces 1 and 4 are opposite to each other. Remaining faces 2 and 3 will be opposite to each other. Hence, '2' is the correct answer.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 10,
+      "section": "reasoning",
+      "text": "Which of the following numbers will replace the question mark (?) in the given series? 18, 20, 22, 27, 32, 39, ?",
+      "options": {
+        "a": "47",
+        "b": "42",
+        "c": "46",
+        "d": "45"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The logic followed here is: Hence, '46' is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 11,
+      "section": "reasoning",
+      "text": "Select the option that represents the letters that, when placed from left to right in the following blanks, will complete the letter-series. F G H _ Y _ G _ U Y F_ H _ Y F G _ W _",
+      "options": {
+        "a": "U F H G V I Y",
+        "b": "T G H G V H Y",
+        "c": "T F H G V H Y",
+        "d": "U G H G V H Y"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Given: F G H _ Y _ G _ U Y F_ H _ Y F G _ W _ Checking all the options: 1. U F H G V I Y F G H U Y / F G H U Y / FG H V Y / F G I W Y 2. T G H G V H Y F G H T Y / G G H U Y / FG H V Y / F G H W Y 3. T F H G V H Y F G H T Y / F G H U Y / FG H V Y / F G H W Y Here, the series is completed. 4. U G H G V H Y F G H U Y / G G H U Y / FG H V Y / F G H W Y Hence, the correct answer is \"Option (3)\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 12,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets: (4, 16, 8) (2, 14, 9) (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)",
+      "options": {
+        "a": "(2, 8, 10)",
+        "b": "(2, 8, 6)",
+        "c": "(2, 8, 16)",
+        "d": "(2, 8, 1)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "b",
+      "explanation": "Given: (4, 16, 8) (2, 14, 9) Logic: Third no. = [(First no.) + (Second no. ÷ First no.)] (4, 16, 8) → ⇒ [4 + (16 ÷ 4)] ⇒ (4 + 4) = 8 (2, 14, 9) → ⇒ [2 + (14 ÷ 2)] ⇒ (2 + 7) = 9 Checking all the given options: 1.(2, 8, 10) ⇒ [2 + (8 ÷ 2)] ⇒ (2 + 4) = 6 2. (2, 8, 6) ⇒ [2 + (8 ÷ 2)] ⇒ (2 + 4) = 6 3.(2, 8, 16) ⇒ [2 + (8 ÷ 2)] ⇒ (2 + 4) = 6 4.(2, 8, 1) ⇒ [2 + (8 ÷ 2)] ⇒ (2 + 4) = 6 Here, (2, 8, 6) shows a similar relation to the given set of numbers. Hence, the correct answer is \"Option (2)\".",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 13,
+      "section": "reasoning",
+      "text": "Select the correct mirror image from the following options, when the mirror is placed on the right side of the given figure.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The correct mirror image from the following options, when the mirror is placed on the right side of the given figure is shown below: Hence, 'option 4' is the correct answer.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 14,
+      "section": "reasoning",
+      "text": "Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: Some boats are ships. All ships are yachts. All yachts are barges. Conclusions: I. Some barges are ships. II. Some barges are boats. III. Some yachts are boats.",
+      "options": {
+        "a": "Only conclusions II and III follow",
+        "b": "Only conclusions I and III follow",
+        "c": "All conclusions follow",
+        "d": "Only conclusions I and II follow"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Syllogism — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The least possible Venn diagram is: Conclusions: I. Some barges are ships. → Follows (As, All ships are yachts. and All yachts are barges) II. Some barges are boats. → Follows (As, Some boats are ships, All ships are yachts and All yachts are barges) III. Some yachts are boats. → Follows (As, Some boats are ships and All ships are yachts) Hence, 'All conclusions follow' is the correct answer.",
+      "lucent_reference": "Syllogism — Lucent: Reasoning"
+    },
+    {
+      "id": 15,
+      "section": "reasoning",
+      "text": "In a certain code language, 'LIFETIME' is written as 'FGJMFNJU' and 'INTEGRAL' is written as 'FUOJMBSH'. How will 'INTEREST' be written in that language?",
+      "options": {
+        "a": "FUOKUTGS",
+        "b": "FUOJUTFS",
+        "c": "FUOJVUFS",
+        "d": "ETNITSER"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The logic followed here is: Similarly, Hence, 'FUOJUTFS' is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 16,
+      "section": "reasoning",
+      "text": "Select the option that is related to the sixth letter-cluster in the same way as the first letter-cluster is related to the second letter-cluster and the third letter-cluster is related to the fourth letter-cluster. EKH : BIE :: MGP : JEM :: ? : QDI",
+      "options": {
+        "a": "TGL",
+        "b": "SFK",
+        "c": "LFT",
+        "d": "TFL"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The logic followed here is: Similarly, Hence, 'TFL' is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 17,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (4, 14, 828) (3, 10, 620)",
+      "options": {
+        "a": "(1, 10, 100)",
+        "b": "(2, 50, 500)",
+        "c": "(5, 10, 980)",
+        "d": "(4, 32, 98)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "b",
+      "explanation": "Given: (4, 14, 828) (3, 10, 620) Logic: Third no. = [{(First no. × 100) + Second no.} × 2] (4, 14, 828) → ⇒ [{(4 × 100) + 14} × 2] ⇒ [(400 + 14) × 2] ⇒ (414 × 2) = 828 (3, 10, 620) → ⇒ [{(3 × 100) + 10} × 2] ⇒ [(300 + 10) × 2] ⇒ (310 × 2) = 620 Checking all the given options: 1.(1, 10, 100) ⇒ [{(1 × 100) + 10} × 2] ⇒ [(100 + 10) × 2] ⇒ (110 × 2) = 220 2. (2, 50, 500) ⇒ [{(2 × 100) + 50} × 2] ⇒ [(200 + 50) × 2] ⇒ (250 × 2) = 500 3.(5, 10, 980) ⇒ [{(5 × 100) + 10} × 2] ⇒ [(500 + 10) × 2] ⇒ (510 × ",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 18,
+      "section": "reasoning",
+      "text": "Select the correct mirror image of the given combination when the mirror is placed at line MN as shown.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Select the correct mirror image of the given combination when the mirror is placed at line MN as shown. Hence, 'option 4' is the correct answer.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 19,
+      "section": "reasoning",
+      "text": "Select the option figure which is embedded in the given figure(rotation is NOT allowed).",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The image embedded in given figure is as shown below: Hence, 'option 2' is the correct answer.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 20,
+      "section": "reasoning",
+      "text": "In this question, three statements are given, followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follows/follow from the statements. Statements: Some roses are yellow. Some yellow are buses. All buses are green. Conclusions: I. All yellow are roses. II. Some buses are yellow. III. All yellow are green.",
+      "options": {
+        "a": "Only conclusion III follows.",
+        "b": "None of the conclusions follows.",
+        "c": "Only conclusion II follows.",
+        "d": "Only conclusion I follows."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Syllogism — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The least possible Venn diagram is: Conclusions: I. All yellow are roses. → Does not follow (As, Some roses are yellow and Some yellow are buses → Some yellow are roses) II. Some buses are yellow. → Follows (As, Some yellow are buses) III. All yellow are green. → Does not follow (As, Some yellow are buses and All buses are green → Some yellow are green) Hence, 'Only conclusion II follows' is the correct answer.",
+      "lucent_reference": "Syllogism — Lucent: Reasoning"
+    },
+    {
+      "id": 21,
+      "section": "reasoning",
+      "text": "Which of the following terms will replace the question mark (?) in the given series? ZBQ, BFL, ?, FNB, HRW, JVR",
+      "options": {
+        "a": "DKG",
+        "b": "DJF",
+        "c": "DJG",
+        "d": "DKF"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The logic followed here is: Hence, 'DJG' is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 22,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (10, 5, 65) (9, 8, 89)",
+      "options": {
+        "a": "(12, 5, 89)",
+        "b": "(11, 10, 128)",
+        "c": "(4, 5, 29)",
+        "d": "(8, 7, 98)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "c",
+      "explanation": "Given: (10, 5, 65) (9, 8, 89) Logic:Third no. = [(First no. × Second no.) + (First no. + Second no.)] (10, 5, 65) → ⇒ [(10 × 5) + (10 + 5)] ⇒ (50 + 15) = 65 (9, 8, 89) → ⇒ [(9 × 8) + (9 + 8)] ⇒ (72 + 17) = 89 Checking all the given options: 1.(12, 5, 89) ⇒ [(12 × 5) + (12 + 5)] ⇒ (60 + 17) = 77 2.(11, 10, 128) ⇒ [(11 × 10) + (11 + 10)] ⇒ (110 + 21) = 131 3. (4, 5, 29) ⇒ [(4 × 5) + (4 + 5)] ⇒ (20 + 9) = 29 4.(8, 7, 98) ⇒ [(8 × 7) + (8 + 7)] ⇒ (56 + 15) = 71 Here, (4, 5, 29) shows a similar relati",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 24,
+      "section": "reasoning",
+      "text": "Three of the following four letter-clusters are alike in a certain way and one is different. Pick the odd one out.",
+      "options": {
+        "a": "HSF",
+        "b": "FUD",
+        "c": "BYZ",
+        "d": "JOH"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "d",
+      "explanation": "The logic followed here is: Logic: First and Second letter are exactly opposite to each other; First letter - 2 = Third letter 1. HSF → H ↔ S; H - 2 = F 2. FUD → F ↔ U; F - 2 = D 3. BYZ → B ↔ Y; B - 2 = Z 4. JOH → J ↔ Q ≠ O; J - 2 = H Hence, 'JOH' is the correct answer.",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 25,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (6, 4, 8) (17, 6, 28)",
+      "options": {
+        "a": "(8, 3, 12)",
+        "b": "(12, 9, 11)",
+        "c": "(11, 4, 19)",
+        "d": "(13, 5, 21)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "d",
+      "explanation": "Given: (6, 4, 8) (17, 6, 28) Logic: First no. = [(Second no. + Third no.) ÷ 2] (6, 4, 8) → ⇒ [(4 + 8) ÷ 2] ⇒ (12 ÷ 2) = 6 (17, 6, 28) → ⇒ [(6 + 28) ÷ 2] ⇒ (34 ÷ 2) = 17 Checking all the given options: 1.(8, 3, 12) ⇒ [(12 + 3) ÷ 2] ⇒ (15 ÷ 2) = 7.5 2. (12, 9, 11) ⇒ [(9 + 11) ÷ 2] ⇒ (20 ÷ 2) = 10 3. (11, 4, 19) ⇒ [(19 + 4) ÷ 2] ⇒ (23 ÷ 2) = 11.5 4. (13, 5, 21) ⇒ [(5 + 21) ÷ 2] ⇒ (26 ÷ 2) = 13 Here, (13, 5, 21)shows a similar relation to the given set of numbers. Hence, the correct answer is \"Optio",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 26,
+      "section": "gk",
+      "text": "Theoretical foundations of Bharatanatyam have been found in which of these Shastras?",
+      "options": {
+        "a": "Arth Shastra",
+        "b": "Vaimānika Shastra",
+        "c": "Dharma Shastra",
+        "d": "Natya Shastra"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Natya Shastra. Key Points Bharatanatyam is a classical dance form that originated in South India and is known for its intricate footwork, expressive gestures, and graceful movements. The theoretical foundations of Bharatanatyam can be traced back to the Natya Shastra, an ancient Indian treatise on the performing arts written by the sage Bharata. The Natya Shastra covers a wide range of topics related to dance, music, and theater, including the classification of dance forms,",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 27,
+      "section": "gk",
+      "text": "Which tunnel has been built with ultra-modern specifications in the Pir Panjal range of the Himalayas at an altitude of 3000 meters above Mean Sea Level?",
+      "options": {
+        "a": "Atal Tunnel",
+        "b": "Bhatan Tunnel",
+        "c": "Syama Prasad Mookerjee Tunnel",
+        "d": "Jawahar Tunnel"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Atal Tunnel. Key Points Atal Tunnel is a 9.02 km long highway tunnel built under the Rohtang Pass in the Pir Panjal range of the Himalayas in Himachal Pradesh, India. It is the world's longest highway tunnel above an altitude of 3,000 meters. The tunnel is named after former Prime Minister of India, Atal Bihari Vajpayee, who initiated the project in 2002 and inaugurated it in 2020. The tunnel connects Manali to Lahaul-Spiti Valley throughout the year and reduces the distanc",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 28,
+      "section": "gk",
+      "text": "In which Five-Year Plan was the Jawahar Rozgar Yojana started?",
+      "options": {
+        "a": "Seventh",
+        "b": "Fourth",
+        "c": "Sixth",
+        "d": "Fifth"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Seventh. Key Points Jawahar Rozgar Yojana was started during the Seventh Five-Year Plan, which was implemented from 1985-90. The aim of this scheme was to create employment opportunities in rural areas and to improve infrastructure in these regions. The scheme was targeted towards the poor and unemployed people in rural areas. The funds for this scheme were provided by the central and state governments, and the implementation was done through the Panchayati Raj institutions",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 29,
+      "section": "gk",
+      "text": "Identify the element that does NOT belong to Period 6 of the Modern Periodic Table.",
+      "options": {
+        "a": "Silicon",
+        "b": "Tungsten",
+        "c": "Rhenium",
+        "d": "Platinum"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Science — Lucent GK Chapter 1-3",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Silicon. Key Points Period 6 of the Modern Periodic Table consists of elements from atomic number 55 (cesium) to atomic number 86 (radon). Silicon belongs to Period 3 of the Periodic Table and is not part of Period 6. Tungsten (atomic number 74), Rhenium (atomic number 75), and Platinum (atomic number 78) all belong to Period 6 of the Periodic Table. Tungsten is a transition metal that is commonly used in the manufacture of electrical contacts, filaments, and X-ray tubes. R",
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+    },
+    {
+      "id": 30,
+      "section": "gk",
+      "text": "The Prime Minister in August 2021 announced the fortification of rice distributed under various government schemes including the Public Distribution System (PDS) and Mid-Day-Meal scheme by the year __________.",
+      "options": {
+        "a": "2023",
+        "b": "2025",
+        "c": "2024",
+        "d": "2026"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is 2024. Key Points Prime Minister announced the fortification of rice by 2024. The fortification of rice means adding essential micronutrients such as iron, zinc, and Vitamin B12 to the rice to improve its nutritional value. The fortification of rice is a part of the government's efforts to address malnutrition and improve the health of the population, especially children and women. The government of India's initiative to serve prepared lunches to students in all government e",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 31,
+      "section": "gk",
+      "text": "From which country were the Directive Principles of State Policy of the Indian Constitution borrowed?",
+      "options": {
+        "a": "The USSR",
+        "b": "The US",
+        "c": "Ireland",
+        "d": "China"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Ireland. Key Points The Directive Principles of State Policy of the Indian Constitution were borrowed from the Constitution of Ireland, which was adopted in 1937. The Directive Principles of State Policy are a set of guidelines for the government to frame policies and laws that promote the welfare of the people and establish a just and egalitarian society. They are not enforceable by any court, but they are considered fundamental in the governance of the country. Additional",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 32,
+      "section": "gk",
+      "text": "The national poverty line for 2011-12 was estimated at ________ per capita per month for rural areas of India.",
+      "options": {
+        "a": "Rs. 760",
+        "b": "Rs. 1,206",
+        "c": "Rs. 900",
+        "d": "Rs. 816"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Rs. 816. Key Points The national poverty line for 2011-12 was estimated at Rs. 816 per capita per month for rural areas of India. This poverty line was based on the Tendulkar Committee methodology, which calculated the minimum expenditure required for a person to meet their basic needs. The poverty line for urban areas was estimated at Rs. 1,000 per capita per month, which is higher than the rural poverty line due to higher living costs in cities. Additional Information The",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 33,
+      "section": "gk",
+      "text": "The 75-day festival of Bastar Dussehra is associated with which Indian state?",
+      "options": {
+        "a": "Chhattisgarh",
+        "b": "Odisha",
+        "c": "Jharkhand",
+        "d": "Bihar"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Chhattisgarh. Key Points The 75-day festival of Bastar Dussehra is celebrated in the Indian state of Chhattisgarh. The festival is dedicated to the Hindu goddess Danteshwari, who is worshipped in the form of a wooden idol. The festival is unique because it is celebrated in the month of October, which is different from other Dussehra celebrations in India. During the festival, people from different communities come together to participate in cultural programs, dance, and mus",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 34,
+      "section": "gk",
+      "text": "Which group of Kingdom Animalia has unsegmented, bilaterally symmetrical, soft bodies, with a triploblastic construction (comprising three layers of cells) and a lacking coelom, skeleton, and anus?",
+      "options": {
+        "a": "Ctenophora",
+        "b": "Cnidaria",
+        "c": "Porifera",
+        "d": "Platyhelminthes"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Science — Lucent GK Chapter 1-3",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Platyhelminthes. Key Points Platyhelminthes are also known as flatworms. Flatworms have unsegmented, bilaterally symmetrical, soft bodies, with a triploblastic construction (comprising three layers of cells) and a lacking coelom, skeleton, and anus. Example includes Planaria, Liver fluke (Fasciola hepatica), and Tapeworm. Additional Information Cnidaria includes jellyfish, corals, and sea anemones. They have radial symmetry, a single body opening, and stinging cells called ",
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+    },
+    {
+      "id": 35,
+      "section": "gk",
+      "text": "How many classes of Indian society are mentioned in Megasthene's book Indica?",
+      "options": {
+        "a": "12",
+        "b": "10",
+        "c": "5",
+        "d": "7"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is 7. Key Points Megasthene's book Indica mentions 7 classes of Indian society. These classes were Brahmins, Kshatriyas, Vaishyas, Shudras, Agriculturists, Artisans, and Hunters. Brahmins were the highest class and were responsible for religious duties, while Kshatriyas were warriors and rulers. Vaishyas were merchants and traders, while Shudras were considered to be of lower status and performed menial tasks. Agriculturists, artisans, and hunters were also mentioned in the bo",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 36,
+      "section": "gk",
+      "text": "Lanthanides are often called:",
+      "options": {
+        "a": "alkali metals",
+        "b": "rare earth elements",
+        "c": "inert gases",
+        "d": "d-block elements"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is rare earth elements. Key Points Lanthanides are a group of metallic elements that belong to the f-block of the periodic table. They are commonly known as rare earth elements because they are not found in large quantities in the Earth's crust and are difficult to extract. Lanthanides have unique magnetic, optical, and catalytic properties that make them useful in various applications, such as electronics, magnets, and batteries. Some of the lanthanides, such as neodymium and",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 37,
+      "section": "gk",
+      "text": "Which of the following hills is a part of the Western Ghats?",
+      "options": {
+        "a": "Anaimalai Hills",
+        "b": "Khasi Hills",
+        "c": "Jaintia Hills",
+        "d": "Garo Hills"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Anaimalai Hills. Key Points Anaimalai Hills, also known as the Elephant Mountains, is a part of the Western Ghats, a mountain range that runs parallel to the western coast of India. There is a lot of wildlife in the Anaimalai Hills. Elephants can be found in several of these hills, including Eravikulam National Park, Chinnar Wildlife Sanctuary, Idamalayar Reserve Forest, Mankulam Forest Division, Parambikulam Wildlife Sanctuary, and Anamalai Tiger Reserve. The Western Ghats",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 38,
+      "section": "gk",
+      "text": "Major Dhyan Chand Khel Ratna Awards-2022, which was presented by President of India Droupadi Murmu on 30th November 2022, was given to _________.",
+      "options": {
+        "a": "Venkatesh Prasad",
+        "b": "Deepika Kumari",
+        "c": "Sharath Kamal",
+        "d": "Manpreet Singh"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Sharath Kamal. Key Points Major Dhyan Chand Khel Ratna Award is the highest sporting honor in India, named after the legendary hockey player Major Dhyan Chand. It was instituted in 1991-92. Sharath Kamal is a table tennis player from Tamil Nadu, India. He has represented India at the Olympics. He received the Padma Shri, India's fourth-highest civilian honor, in 2019 and the Khel Ratna Award, India's greatest sporting honor, in 2022. Additional Information Venkatesh Prasad ",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 39,
+      "section": "gk",
+      "text": "The 'Pattanulkars' migrated from the Gujarat region to the Vijayanagar state. They were _________.",
+      "options": {
+        "a": "cotton traders",
+        "b": "diamond makers",
+        "c": "goldsmiths",
+        "d": "silk weavers"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is silk weavers. Key Points The Pattanulkars were silk weavers who migrated from Gujarat to the Vijayanagar state. The Pattanulkars were known for their expertise in silk weaving and were highly sought after by the rulers of the Vijayanagar state. The Vijayanagar state was a major center for silk trade and production, and the Pattanulkars played a significant role in the growth of the silk industry in the region. Additional Information Gujarat has a rich tradition of textile p",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 40,
+      "section": "gk",
+      "text": "With which of the following Government of India Acts did the Montagu- Chelmsford Reforms introduce Dyarchy in the provinces?",
+      "options": {
+        "a": "Government of India Act, 1945",
+        "b": "Government of India Act, 1935",
+        "c": "Government of India Act, 1923",
+        "d": "Government of India Act, 1919"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is the Government of India Act, 1919. Key Points The Montagu-Chelmsford Reforms introduced Dyarchy in the provinces through the Government of India Act, of 1919. Dyarchy was a system of government introduced by the British in India, which divided the powers of the government between the elected Indian ministers and the appointed British officials. The Government of India Act, of 1919 was also known as the Montagu- Chelmsford Reforms, named after the then Secretary of State for",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 41,
+      "section": "gk",
+      "text": "Who among the following was the first non-European to win a Nobel prize in 1913 in literature for his work 'Gitanjali'?",
+      "options": {
+        "a": "Abanindranath Tagore",
+        "b": "Bankim Chandra Chatterjee",
+        "c": "Rabindranath Tagore",
+        "d": "Dwarka Nath Tagore"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Rabindranath Tagore. Key Points Rabindranath Tagore was the first non-European to win a Nobel Prize in 1913 in literature for his work 'Gitanjali'. He was a Bengali poet, philosopher, and polymath who reshaped Bengali literature and music in the late 19th and early 20th centuries. He belonged to the Royal Asiatic Society as a fellow. The nickname \"the Bard of Bengal\" was applied to him. Additional Information Dwarka Nath Tagore, a relative of Rabindranath Tagore, was a soci",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 42,
+      "section": "gk",
+      "text": "Ramkrishna Talukdar received the Sangeet Natak Akademi Award in 2018 for his contribution to the Sattriya dance form. To which state does this dance form belong?",
+      "options": {
+        "a": "West Bengal",
+        "b": "Assam",
+        "c": "Meghalaya",
+        "d": "Jharkhand"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Assam. Key Points Sattriya dance form belongs to the state of Assam, which is in the northeastern part of India. Ramkrishna Talukdar is a renowned Sattriya dancer and choreographer who has made significant contributions to the development and promotion of this dance form. Sattriya is a classical dance form that originated in the Vaishnav monasteries or satras of Assam in the 15th century. It is characterized by graceful movements, intricate footwork, and expressive gestures",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 43,
+      "section": "gk",
+      "text": "According to the World Meteorological Organization report reviewed during 2010-2012, the highest registered shade temperature of ________ was recorded at Al Aziziyah, Libya.",
+      "options": {
+        "a": "72°C",
+        "b": "50°C",
+        "c": "68°C",
+        "d": "58°C"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is 58°C. Key Points Al Aziziyah is a small town located in northwest Libya, and it is known for its scorching temperatures. The temperature of 58°C recorded in Al Aziziyah was on September 13, 1922, and it still holds the record for the highest recorded shade temperature. For a long time, this was thought to be the hottest temperature ever recorded on Earth, but a 2012 WMO review declared the record to be invalid. Additional Information Al Aziziyah served as the capital of the",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 44,
+      "section": "gk",
+      "text": "Select the Indian musician who is associated with percussion instruments (played by striking).",
+      "options": {
+        "a": "Pandit Ayodhya Prasad",
+        "b": "Pandit Ravi Shankar",
+        "c": "Vishwa Mohan Bhat",
+        "d": "Bismillah Khan"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Pandit Ayodhya Prasad. Key Points Pandit Ayodhya Prasad is associated with percussion instruments. Percussion instruments are musical instruments that are played by striking, shaking, or scraping. Percussion instruments are often used to provide rhythm and tempo in music. Indian classical music has a rich tradition of percussion instruments, with many different types of drums, cymbals, and other instruments used in various styles and genres. Additional Information Pandit Ra",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 45,
+      "section": "gk",
+      "text": "Rovers Cup is associated with which game?",
+      "options": {
+        "a": "Tennis",
+        "b": "Badminton",
+        "c": "Football",
+        "d": "Hockey"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Football. Key Points Rovers Cup is associated with Football. It is an annual football tournament that takes place in India. The tournament was started in 1891 by the British Army regiment known as the Rovers. The tournament has seen some of the top football clubs in India participate over the years. The current champions of the Rovers Cup are the Mohun Bagan Athletic Club. Additional Information Tennis has tournaments like Wimbledon, the US Open, the French Open, the Austra",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 46,
+      "section": "gk",
+      "text": "Article 323 of the Indian Constitution deals with ___________.",
+      "options": {
+        "a": "power to extend functions of Public Services Commissions",
+        "b": "reports of Public Services Commissions",
+        "c": "functions of Public Services Commissions",
+        "d": "expenses of Public Services Commissions"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "b",
+      "explanation": "The correct answer isreports of Public Services Commissions. Key Points Article 323 of the Indian Constitution deals with the \"Reports of Public Services Commissions.\" Public Services Commissions are constitutional bodies established to conduct the recruitment and selection of personnel for various government departments. The reports of Public Services Commissions are submitted to the President or the Governor, as the case may be, and are required to be laid before the State Legislature or the P",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 47,
+      "section": "gk",
+      "text": "Which of the following statements is correct regarding cell membrane? I. The membrane is selectively permeable to some molecules present on either side of it. II. Water may also move across this membrane from lower to higher concentration.",
+      "options": {
+        "a": "Only II",
+        "b": "Only I",
+        "c": "Neither I nor II",
+        "d": "Both I and II"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Science — Lucent GK Chapter 1-3",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Only I. Key Points The cell membrane is a thin, flexible barrier that separates the inside of a cell from its external environment. It is selectively permeable, meaning that it allows some substances to pass through while preventing others from entering or leaving the cell. This selectivity is achieved through various mechanisms such as ion channels, transporters, and pumps. Water can also move across the membrane through a process called osmosis, but it always moves from a",
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+    },
+    {
+      "id": 48,
+      "section": "gk",
+      "text": "How many substitute players are there on a Beach Volleyball team?",
+      "options": {
+        "a": "3",
+        "b": "0",
+        "c": "2",
+        "d": "1"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is 0. Key Points Beach Volleyball teams do not have substitute players. Played on a sand court divided by a net, beach volleyball is a team sport between two teams of two or more players. The goal of the game is to send the ball over the net and land it on the court's opponent's side, much like indoor volleyball. In order to stop the other team from grounding the ball on their end of the court, each team collaborates as well. Additional Information While the contemporary two-p",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 49,
+      "section": "gk",
+      "text": "Identify the INCORRECT statement in the context of Microfinance Institutions in India. unit, i.e., husband, wife, and their unmarried children. account of the borrower. household income up to Rs. 3,00,000.",
+      "options": {
+        "a": "When giving a micro loan, a household means an individual family",
+        "b": "A microfinance loan is a collateral-free loan.",
+        "c": "A microfinance loan should be linked with a lien on the deposit",
+        "d": "A microfinance loan is given to a household having annual"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is A microfinance loan should be linked with a lien on the deposit account of the borrower. Key Points A microfinance loan is a collateral-free loan, meaning that it does not require any lien on the borrower's deposit account. Microfinance institutions provide small loans to low-income households and individuals who do not have access to traditional banking services. The annual household income limit for microfinance loans in India is up to Rs. 3,00,000. Microfinance loans are",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 50,
+      "section": "gk",
+      "text": "The Union Ministry of Environment, Forest, and Climate Change notified the E-Waste Management Rules in 2022. These rules are supposed to come into force from __________.",
+      "options": {
+        "a": "1 April 2023",
+        "b": "1 July 2023",
+        "c": "1 December 2022",
+        "d": "1 January 2023"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Geography — Lucent GK Chapter 9-12",
+      "correct_answer": "a",
+      "explanation": "The correct answer is 1 April 2023. Key Points The E-Waste Management Rules notified by the Union Ministry of Environment, Forest, and Climate Change will come into force from April 1, 2023. These rules are aimed at regulating the management of e-waste, which is a major environmental hazard due to the presence of toxic substances. The rules mandate the producers of electronic products to collect and dispose of e-waste in an environmentally sound manner. The rules also require the establishment o",
+      "lucent_reference": "Geography — Lucent GK Chapter 9-12"
+    },
+    {
+      "id": 51,
+      "section": "quant",
+      "text": "A car covers a distance of 350 km in 5 hours and covers another 450 km at a speed of 90 km/h. What is the average speed (in km/h) of the car?",
+      "options": {
+        "a": "72",
+        "b": "82",
+        "c": "80",
+        "d": "85"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given: A car covers a distance of 350 km in 5 hours and covers another 450 km at a speed of 90 km/h Formula used: Average speed = Total distance/ Total time Calculation Total distance covered = 350 km + 450 km = 800 km Total time = 5 hour + 5 hour = 10 hours Average speed = Total distance/ Total time Average speed = 800/10 = 80 km/hr His average speed for the whole journey is 80 km/hr.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 52,
+      "section": "quant",
+      "text": "Simplify the following. 10-3 10-3",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Given: Formula used: a3 + b3 = (a + b)(a2 - ab + b2) Calculation: ⇒ (0.013 + 0.0033 )/(5 × 0.01× 5 × 0.01 - 5 × 0.01 × 5 × 0.003 + 5 × 0.003 × 5 × 0.003) ⇒ (0.013 + 0.0033 )/(25 × 0.01 × 0.01 - 25 × 0.01 × 0.003 + 25 × 0.003 × 0.003) ​ 0.05×0.05−0.015×0.05+0.015×0.015 0.01×0.01×0.01+0.003×0.003×0.003 ​ 0.05×0.05−0.015×0.05+0.015×0.015 0.01×0.01×0.01+0.003×0.003×0.003 ⇒ (0.013 + 0.0033)/25(0.012 - 0.01 × 0.003 + 0.0032 ) ⇒ (0.01 + 0.003)/25 ⇒ 13/25 × 10- 3 ∴ The value is 13/25 × 10-3",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 53,
+      "section": "quant",
+      "text": "A shopping mart offers four different discounts schemes on the sale of an object as follows: (1) A discount of 30% (2) Two successive discounts of 15% (3) Buy 2, get 1 free (4) Buy 5, get 3 free Which discount scheme offers the maximum discount to a customer? ​ 0.05×0.05−0.015×0.05+0.015×0.015 0.01×0.01×0.01+0.003×0.003×0.003 ​× 15 13 ​ × 25 13 103 ​× 25 13 ​ × 15 13 103",
+      "options": {
+        "a": "(1)",
+        "b": "(4)",
+        "c": "(2)",
+        "d": "(3)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Formula used: Effective discount = x + y - (x × y)/100 effective discount = (Article get free)/(Total articles) × 100 Calculation: Scheme I. A discount of 30% = 30% Scheme II. Two successive discounts of 15% = 15 + 15 - (15 × 15)/100 = 30 - 2.25 = 27.75% Scheme III. Buy 2 get 1 free So, effective discount for scheme B is = (Article get free)/(Total articles) × 100 = 1/(1 + 2 ) × 100 = 33.33% Scheme IV. Buy 5 get 3 free So, effective discount for scheme A is = (Article get free)/(Total articles) ",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 54,
+      "section": "quant",
+      "text": "Two circles with radii 22 cm and 16 cm touch each other externally. The length of the direct common tangent is: cm cm cm cm",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "d",
+      "explanation": "Given: Radius (R) = 22 cm radius (r) = 16 cm Formula Used: Length of common tangent = 2√(R × r) R & r are radii Calculation: Solution: Length of common tangent = 2√(22 × 16) = 2√(352cm2) = 2 × 4 √(22cm2) = 8 √(22 ) Therefore, the length of the common tangent between the two circles is approximately8√(22 ) cm.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 55,
+      "section": "quant",
+      "text": "If ΔABC and ΔDEF are congruent triangles, then which of the following is FALSE?",
+      "options": {
+        "a": "The ratio of AC to DF is 2 ∶ 1.",
+        "b": "The perimeter of both the triangles is equal.",
+        "c": "AB = DE, and BC = EF.",
+        "d": "The ratio of the angles in both the triangles is the same."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "a",
+      "explanation": "Given If ΔABC and ΔDEF are congruent triangles Concept If ΔABC and ΔDEF are congruent triangles then: The ratio of AC to DF is 1 ∶ 1 The perimeter of both triangles is equal AB = DE, and BC = EF. The ratio of the angles in both triangles is the same. Calculation Since ΔABC and ΔDEF are congruent triangles, The ratio of AC to DF is 1 ∶ 1. The incorrect answer is option 1.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 56,
+      "section": "quant",
+      "text": "If tan x = , then the value of is: 4 ​ 22 8 ​ 11 4 ​ 11 8 ​ 22 ​5 7 ​ 15 sin x+21 cos x 9 sin x− ​ cos x 5 42",
+      "options": {
+        "a": "0",
+        "b": "1",
+        "c": "0.1",
+        "d": "0.5"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given tan x = 7/5 Formula used tan x = P/B sin x = P/H cos x = B/H Calculation tan x = 7/5 = P/B H2 = P2 + B2 H2 = 72 + 52 H2 = 49 + 25 = 74 h = √74. ⇒ (9 × 7/√74 - 42/5 × 5/√74)/(15 × 7/√74 + 21 × 5/√74) ⇒ (21/√74)/(210/√74) ⇒ 21/210 ⇒ 0.1 The value is 0.1",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 57,
+      "section": "quant",
+      "text": "The difference between the cubes of two given natural numbers is 6272, while the positive difference between the two given numbers is 8. What is the product of the two given numbers?",
+      "options": {
+        "a": "160",
+        "b": "240",
+        "c": "200",
+        "d": "320"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Given: ​ 15 sin x+21 cos x 9 sin x− ​ cos x 5 42 The difference between the cubes of two given natural numbers is 6272 Concept used: x3 - y3 = (x - y)((x + y)2 - xy) Calculation: Let the two numbers be x and y. x3 - y3 = (x - y)(x2+xy+y2 ) x3 - y3 =(x-y)(x2+y2+xy-3xy+3xy) x3 - y3 =(x-y)((x-y)2+3xy) ⇒ 6272 = 8(82 + 3xy ) ⇒ 784 = (64 + 3xy) ⇒ 784 - 64 = 3xy ⇒ 720 = 3xy ⇒ xy = 720/3 ⇒ xy = 240 The value is 240.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 58,
+      "section": "quant",
+      "text": "If , the find the value of the expression .",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Given a/b = 7/6 Concept used Combining ratio Calculation a/b = 7/6 = k a = 7k and b = 6k ⇒ ⇒ (6 × 7k + 13 × 6k)/(6 × 7k - 13 × 6k) ⇒ (120k)/( - 36 k) ⇒ -10/3 The value is -10/3.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 59,
+      "section": "quant",
+      "text": "In a 200-m linear race, if A gives B a start of 25 m, then A wins the race by 10 seconds. Alternatively, if A gives B a start of 45 m, the race ends in a dead heat. How long does A take to run 200m? ​ = b a ​6 7 ​ 6a−13b 6a+13b − ​ 10 3 ​ 3 10 − ​ 3 10 ​ 10 3",
+      "options": {
+        "a": "78 seconds",
+        "b": "77 seconds",
+        "c": "78.5 seconds",
+        "d": "77.5 seconds"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "Given In a 200-m linear race, if A gives B a start of 25 m, then A wins the race by 10 seconds. Formula used Distance = speed × time Calculation Let’s assume speed of A as va and speed of B as vb Then, in a 200 M race distance run by A = 200 m Distance run by B after getting head start of 25 M = 175 m Time taken by A = 200/va ​ 6a−13b 6a+13b Time taken by B = 175/vb Since B lacks behind by 10 sec therefore Time taken by B is more as compare to that of A by 10 sec, ⇒ 175/v b - 200/va = 10 if A gi",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 60,
+      "section": "quant",
+      "text": "Ram can copy 60 pages in 15 hours. If Ram and Riya together can copy 180 pages in 30 hours, then in how many hours can Riya copy 20 pages?",
+      "options": {
+        "a": "29 hours",
+        "b": "12 hours",
+        "c": "20 hours",
+        "d": "10 hours"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "Given: Ram can copy 60 pages in 15 hours. Ram and Riya together can copy 180 pages in 30 hours Formula Used: Efficiency = Work done/Time Taken Calculation: By using the above formula The efficiency of Ram is = 60/15= 4pages/hr The efficiency of Ram and Riya = 180/30 = 6 pages/min The efficiency of Riya = 6 - 4 = 2 pages/min The time taken by Riya to copy 20 pages will be ⇒ 20/2= 10 hr ∴ The Time taken by Riya is 10 hours.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 61,
+      "section": "quant",
+      "text": "4 women and 7 men earn a total of Rs. 11,480 in 7 days, while 10 women and 17 men earn a total of Rs. 36,360 in 9 days. How much will 11 women and 9 men together earn (in Rs.) in 13 days?",
+      "options": {
+        "a": "42900",
+        "b": "42640",
+        "c": "42510",
+        "d": "42770"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Given: 4 women and 7 men earn a total of Rs. 11,480 in 7 days 10 women and 17 men earn a total of Rs. 36,360 in 9 days Concept: Total work = number of workers doing work × time taken to complete the work. Calculation: (4W + 7M) × 7 = 11,480 ⇒ (4W + 7M) = 1640 ----(i) (10W + 17M) × 9 = 36360 ⇒ (10W + 17M) = 4040----(ii) solving equations (i) and (ii) ⇒ 10W + 17.5M = 4100---- (iii) ⇒ 10W + 17M = 4040---- (iv) by subtraction equations (iii) and (iv) ⇒ 0.5M = Rs. 60 Putting the value of G in equatio",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 62,
+      "section": "quant",
+      "text": "A notebook was sold for Rs. 28 with a profit of 12%. If it had been sold for Rs. 26.25, then what would have been the profit percentage?",
+      "options": {
+        "a": "5%",
+        "b": "7%",
+        "c": "4%",
+        "d": "6%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given: Selling price of notebook = Rs 28 Profit Percentage = 12% New selling price of notebook = 26.25 Concept Used: Cost Price = (100/100 + profit%) × Selling price Profit % = (Profit/C.P) × 100ääääääää × 100ääääääää × 100ääääääää×100 Calculation: Cost Price of pen = (100/100 + 12%) × 28 Cost Price of pen = ( 25/28)× 28 = 25 Rs When the pen is sold at Rs 26.25, ⇒ Profit = Selling Price – Cost Price ⇒ Profit = 26.25 – 25 = Rs 1.25 ⇒ So, Profit % =(1.25/25) × 100 ⇒ 5% The profit percentage will b",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 63,
+      "section": "quant",
+      "text": "A can complete a work in 9 days and B in 12 days. If they work together on it for 5 days, then the fraction of the work left is:",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Given: Time taken by A to complete the work = 9 days Time taken by B to complete the work = 12 days Calculation: Total work = L.C.M. of (12, 9) = 36 units Efficiency of A = 36/9 = 4 units/day Efficiency of B = 36/12 = 3 units/day Combined efficiency of A and B = (3 + 4) = 7 units/day If they work together on it for 5 days = 7 × 5 = 35 unit The fraction of the work left is = 1/36 The fraction of the work left is 1/36",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 64,
+      "section": "quant",
+      "text": "An airplane travels five times as fast as a bus. If the bus covers 60 km in 80 minutes, then what distance (in km) will the airplane cover in 25 minutes?",
+      "options": {
+        "a": "95.35",
+        "b": "93.75",
+        "c": "65.35",
+        "d": "18.75"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given: An aeroplane travels five times as fast as a bus. Time is taken by bus to cover 60 km = 1 hour 20 minutes(4/3 hour) Formula used: Speed = Distance/time Calculation: Speed of bus = 60/(4/3) ⇒ 45 km/hr Speed of aeroplane = 5 × 45 ⇒ 225 km/hr Distance covered in 25 minutes = 225 × 25/60 ⇒ 93.75 km Distance covered in 25 minutes by aeroplane is 93.75 km/hr.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 65,
+      "section": "quant",
+      "text": "The interest on a certain deposit at 4.5% p.a. is ₹135 in one year. How much will the additional interest in one year be on the same deposit at 5% p.a.? ​ 35 1 ​ 36 1 ​ 36 5 ​ 36 35",
+      "options": {
+        "a": "₹16",
+        "b": "₹15",
+        "c": "₹14",
+        "d": "₹18"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given: Initial R = 4.5 % Initial interest = Rs. 135 New R = 5% Formula used: Simple Interest = (Principle × Rate per annum ×Time)/100 Calculation: Let deposit = Rs. a ⇒ 135 = (a x 4.5 x 1)/100 ⇒ a = 3000 Now, Simple interest on 5% = (3000 x 5 x 1)/100 ⇒ 150 Additional interest = 150 - 135 = Rs. 15 ∴ Additional interest in one year = Rs. 15 Shortcut Trick If 4.5 = 135 ⇒ 1 = 30 ⇒ 5 = 5 x 30 = 150 Additional interest = 150 - 135 = Rs.15 ∴ Additional interest in one year is 15.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 66,
+      "section": "quant",
+      "text": "Simplify the following expression. 2 + (30 - 26)2 ÷ 83-2 × 0.5",
+      "options": {
+        "a": "2",
+        "b": "1",
+        "c": "3",
+        "d": "0"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Given : 2 + (30 - 26)2 ÷ 83-2 × 0.5 BODMAS Rule: Calculation : 2 + (30 - 26)2 ÷ 83-2 × 0.5 ⇒ 2 + (4)2 ÷ 81 × 0.5 ⇒ 2 + 2 × 0.5 ⇒ 2 + 1 ⇒ 3 ∴ The answer is 3.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 67,
+      "section": "quant",
+      "text": "The centroid of an equilateral triangle PQR is L. If PQ = 6 cm, the length of PL is: cm cm cm cm",
+      "options": {
+        "a": "2",
+        "b": "4",
+        "c": "5",
+        "d": "3"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "a",
+      "explanation": "Given: Equilateral triangle PQR with side PQ = 6 cm Formula Used: Circumradius of Equilateral triangle = side of equilateral triangle/√3 Concept Used: Centroid Divide the median in the ratio 2 : 1 All the centres of the Equilateral triangle lie at the same point. Be it circumcenter, orthocenter, incentre, and centroid. Calculation: Since all the centres lie at the same point L, PL is also the circumradius of Equilateral Triangle PQR Using the above formula, PL = PQ/√3 ⇒ PL = 6/√3 ⇒ PL = 2√3 cm. ",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 68,
+      "section": "quant",
+      "text": "Simplify the given expression. 15 - (-5) × {4 - (7 - 3)} ÷ [3 × {5 + (-3) × (-6)}] ​3 ​3 ​3 ​3",
+      "options": {
+        "a": "21",
+        "b": "15",
+        "c": "88",
+        "d": "125"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Given : 15 - (-5) × {4 - (7 - 3)} ÷ [3 × {5 + (-3) × (-6)}] BODMAS Rule: Calculation : 15 - (-5) × {4 - (7 - 3)} ÷ [3 × {5 + (-3) × (-6)}] ⇒ 15 - (-5) × {0} ÷ [3 × {5 + 18}] ⇒ 15 + 5 × 0 × 1/69 ⇒15 + 0 = 15 ∴ The answer is 15",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 69,
+      "section": "quant",
+      "text": "Study the given pie-chart and answer the question that follows. If the pie-chart shows the distribution of 36 marbles among 3 persons, then the number of marbles Madhuri has is:",
+      "options": {
+        "a": "8",
+        "b": "16",
+        "c": "18",
+        "d": "12"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Data Interpretation — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Calculation The number of marbles Madhuri has = 180 360° → 36 marbles 180 ° → 18 The number of marbles Madhuri has is 18",
+      "lucent_reference": "Data Interpretation — Lucent Maths"
+    },
+    {
+      "id": 70,
+      "section": "quant",
+      "text": "A person spends 25% of his income on goods of daily uses. Furthermore, he spends 18% of the rest on house rent and 16% of the rest on travel. After that, only Rs. 861 is left with him. What is his salary?",
+      "options": {
+        "a": "Rs. 1852",
+        "b": "Rs. 1666",
+        "c": "Rs. 1563",
+        "d": "Rs. 1426"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given: Spending on daily uses = 25% Spending on house rent = 18% Spending on travel = 16% Saving = Rs. 861 Calculation: Let total salary = a 25% = 1/4 18% = 9/50 16% = 4/25 ⇒ a × 3/4 × 41/50 × 21/25 = 861 ⇒ a = (861 × 50 × 25 × 4)/(3 × 41 × 21) ⇒ a = 5000/3 ⇒ a = 1666(2/3). The total salary is 1666(2/3).",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 71,
+      "section": "quant",
+      "text": "If sin θ + cosec θ = , then the value of sin3 θ + cosec3 θ = ___________.",
+      "options": {
+        "a": "0",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Given: sin θ + cosec θ = √5 Concept used: x3 + 1/x3 = (x + 1/x)3 - 3(x + 1/x) Calculation: sin θ + cosec θ = √5 ⇒ sin θ + 1/sin θ = √5 Now, sin3 θ + 1/sin3 θ = (√5)3 - 3(√5) ⇒ 5√5 - 3√5 = 2√5 ∴ The required answer is 2 √5.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 72,
+      "section": "quant",
+      "text": "If cosec θ + cot θ = , then what is the value of cosec θ?",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given : cosec θ + cot θ = 3/2 Formula used : cosec2θ - cot2θ = (cosec θ + cot θ)(cosec θ - cot θ) = 1 Calculations : cosec θ + cot θ = 3/2 ....(1) cosec θ - cot θ = 2/3 ....(2) Solving equations 1 and 2 , we get 2cosec θ = 13/6 ⇒ cosec θ = 13/12 ∴ cosec θ is equal to 13/12.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 73,
+      "section": "quant",
+      "text": "A, B and C together can complete a work in 12 days. A as well as B alone can do the same work in 36 days. In how many days can C alone complete the same work? ​3 1 ​3 2 ​3 1 ​3 1 ​5 3 ​5 ​ ​5 1 2 ​5 ​2 3 ​ 12 13 2 3 ​ 12 11 ​ 13 9",
+      "options": {
+        "a": "48",
+        "b": "25",
+        "c": "12",
+        "d": "36"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "Given: A, B and C together can finish the task in 12 days A and B alone can finish the task in 36 days Formula used: Time taken = Total work/Efficiency Calculation: Total work be 36 units (lcm of 12 and 36) A, B and C together can finish a task in 12 days Efficiency of (A + B + C) = 36/12 = 3 units per day Efficiency of (A) = 36/36 = 1 unit per day. Efficiency of (B) = 36/36 = 1 unit per day. Efficiency of C = 3 - 2 = 1 unit per day C alone complete the same work = 36/1 = 36 days Shortcut Trick ",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 74,
+      "section": "quant",
+      "text": "If the diameter of a sphere is 7 cm, then find the volume of the sphere. (use π = ) (Rounded up to two places of decimal).",
+      "options": {
+        "a": "184 cm3",
+        "b": "201.34 cm3",
+        "c": "128.87 cm3",
+        "d": "179.67 cm3"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "d",
+      "explanation": "Given: The diameter of a sphere is 7 cm. Formula used: The volume of a sphere = (4/3)πR3 Where R → The radius of the sphere Calculations: ⇒ (4/3)πR3 ⇒ 4/3 × 22/7 × 3.53 ⇒ 4/3 × 22/7 × 42.875 ⇒ 179.67 cm3 The volume of the sphere is 179.67 cm3",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 75,
+      "section": "quant",
+      "text": "Study the given bar graph carefully and answer the following question. What is the difference between the average demand and the average production of the three companies taken together? 7 22",
+      "options": {
+        "a": "1,272",
+        "b": "1,530",
+        "c": "1,850",
+        "d": "1,456"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Data Interpretation — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Formula used: Average of N numbers = sum of N numbers/N Calculation: Average demand of all 3 companies = (3800 + 4532 + 5318)/3 = 4550 Average production of all 3 companies = (3620 + 2829 + 2833)/3 = 3094 Required difference = 4550 - 3094 = 1456 ∴ The correct answer is 1456.",
+      "lucent_reference": "Data Interpretation — Lucent Maths"
+    },
+    {
+      "id": 76,
+      "section": "english",
+      "text": "Direction: Select the option that expresses the given sentence in passive voice. One group of the club has raised an undigestible criticism against the manager. the club against the manager. against the manager. against the manager. against the manager.",
+      "options": {
+        "a": "An undigestible criticism would have been raised by one group of",
+        "b": "An undigestible criticism was being raised by one group of the club",
+        "c": "An undigestible criticism was being raised by one group of the club",
+        "d": "An undigestible criticism has been raised by one group of the club"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"An undigestible criticism has been raised by one group of the club against the manager.\" Key Points The given sentence is in Present Perfect Tense and Active Voice. The rule for changing a Present Perfect Tense from Active voice to Passive voice: Interchange the object and subject with each other, i.e. object of the active sentence become the subject of the passive sentence. The subject is \"one group of the club\" and object is \"an undigestible criticism\" in active voice. S",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 77,
+      "section": "english",
+      "text": "Direction: Select the most appropriate idiom that can substitute the underlined segment in the given sentence. Vinay missed his flight, but good luck came to him from bad circumstances as the flight crashed into the sea.",
+      "options": {
+        "a": "it was a tinker's curse",
+        "b": "it was counting his blessings",
+        "c": "it was a blessing and a curse",
+        "d": "it was a blessing in disguise"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct answer is\"it was a blessing in disguise.\" Key Points The expression \"it was a blessing in disguise\" means that something initially perceived as a negative or unfortunate event turns out to have positive, beneficial, or advantageous consequences in the long run. (किसी चीज़ को शुरू में नकारात्मक या दुर्भाग्यपूर्ण घटना के रूप में देखा जाता है, लेकिन लंबे समय में उसके सकारात्मक, लाभदायक या लाभकारी परिणाम सामने आते हैं) Example: After losing my job, I thought it was a disaster, but lookin",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 78,
+      "section": "english",
+      "text": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. sports competition. and was revived in the late 19th century. amateur status, but in the 1980s many events were opened to professional athletes. in basketball and football (soccer).",
+      "options": {
+        "a": "ABDC",
+        "b": "BCDA",
+        "c": "CADB",
+        "d": "BDCA"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The correct answer is\"BCDA.\" Key Points The sequence is arranged to provide a logical and chronological flow of information about the Olympic Games. Here's the reasoning for the sequence: Sentence B: It introduces the Olympic Games, mentioning its origin in ancient Greece and its revival in the late 19th century. This sets the historical context. Sentence C: It introduces a historical aspect by mentioning that before the 1970s, the Games were limited to amateur competitors. This provides additio",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 79,
+      "section": "english",
+      "text": "Direction: Identify the INCORRECTLY spelt word from the given options.",
+      "options": {
+        "a": "Weave",
+        "b": "Heave",
+        "c": "Obssess",
+        "d": "Sieve"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"Obssess.\" Key Points The incorrectly spelt word is \"Obssess.\" The correct spelling is \"Obsess.\" It means to completely fill your mind so that you cannot think of anything else. (किसी बात को दिमाग़ में ऐसे भर लेना कि कुछ और न सूझे, किसी बात से मन का पूर्णतया आविष्‍ट या ग्रस्‍त हो जाना) Example: He became obsessed with getting his revenge. Therefore, the correct answer is Option 3. Additional Information Weave: to make cloth, etc. by passing threads under and over a set of t",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 80,
+      "section": "english",
+      "text": "Direction: Select the most appropriate synonym of the given word. Earnestly",
+      "options": {
+        "a": "Wordily",
+        "b": "Ambiguously",
+        "c": "Verbosely",
+        "d": "Sincerely"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"Sincerely.\" Key Points The word \"Earnestly\" means with sincere and intense conviction; seriously. (दृढ़निश्‍चय के साथ) Example: He stood with his hands on his hips, his head tilted slightly as he listened earnestly to questions. The synonym of \"Earnestly\" is \"Sincerely.\" The word \"Sincerely\" means in a sincere or genuine way. (निष्‍ठापूर्वक, सच्‍चाई से) Example: I am sincerely grateful to you for all your help. Therefore, the correct answer is Option 4. Additional Informat",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 81,
+      "section": "english",
+      "text": "Direction: Identify the sentence with the correct spellings.",
+      "options": {
+        "a": "There was not enouf food in the beggar's house.",
+        "b": "There was not enough food in the beggar's house.",
+        "c": "There was not enauf food in the beggar's house.",
+        "d": "There was not enoufh food in the beggar's house."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"There was not enough food in the beggar's house.\" Key Points The words \"enouf, enauf and enoufh\" are incorrectly spelt. The correct spelling is \"enough.\" It meansas much or as many of something as necessary. (पर्याप्त, काफ़ी, जितना (मात्रा या संख्‍या) आवश्‍यक हो उतना) Example: We’ve saved enough money to buy a computer. Therefore, the correct answer is Option 2.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 82,
+      "section": "english",
+      "text": "Direction: Select the option that can be used as a one-word substitute for the given group of words. A person whose age is between 70 and 79 years old",
+      "options": {
+        "a": "Septuagenarian",
+        "b": "Aged",
+        "c": "Pensioner",
+        "d": "Oldie"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The correct answer is \"Septuagenarian.\" Key Points The word \"Septuagenarian\" means a person who is between 70 and 79 years old. (एक व्यक्ति जिसकी आयु 70 से 79 वर्ष के बीच है) Example: It is a great relief when you are a septuagenarian and have retired. The option that can be used as a one-word substitute for the given group of words is \"Septuagenarian.\" Therefore, the correct answer is Option 1. Additional Information Aged: of the age mentioned. (अमुक आयु का) Pensioner: a person who receives a p",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 83,
+      "section": "english",
+      "text": "Direction: The following sentence has been split into four segments. Identify the segment that contains a grammatical error. I play / cricket in / my childhood / with my sister.",
+      "options": {
+        "a": "my childhood",
+        "b": "with my sister",
+        "c": "I play",
+        "d": "cricket in"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "Here, the erroneous part is \"I play.\" Key Points The error lies in the part \"I play.\" The sentence has a tense agreement error. Using \"played\" instead of \"play\" is appropriate because we are referring to a past activity (\"childhood\"). Therefore, the correct answer is Option 3. Correct sentence: I played cricket in my childhood with my sister.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 84,
+      "section": "english",
+      "text": "Direction: Select the most appropriate synonym of the given word. Announced",
+      "options": {
+        "a": "Estrange",
+        "b": "Declared",
+        "c": "Secret",
+        "d": "Hid"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"Declared.\" Key Points The word \"Announced\" means to make something known publicly and officially. (घोषणा करना, ऐलान करना) Example: They announced that our train had been delayed. The synonym of \"Announced\" is \"Declared.\" The word \"Declared\" means to state something publicly and officially or to make something known in a firm, clear way. ((कोई बात) सार्वजनिक और आधिकारिक रूप से घोषित करना, (किसी बात की) घोषणा करना) Example: They declared their support for the proposal. There",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 85,
+      "section": "english",
+      "text": "Direction: Select the most appropriate synonym of the given word. Crooked",
+      "options": {
+        "a": "Admirable",
+        "b": "Taken",
+        "c": "Twisted",
+        "d": "Toasted"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"Twisted.\" Key Points The word \"Crooked\" means not straight or even, bent. (मुड़ा-तुड़ा, टेढ़ा-मेढ़ा) Example: That picture is crooked. The synonym of \"Announced\" is \"Declared.\" The word \"Twisted\" means bent so that the original shape is changed or destroyed. (इस प्रकार मोड़ा जाता है कि मूल आकार बदल जाए या नष्ट हो जाए) Example: It was a twisted tree trunk. Therefore, the correct answer is Option 3. Additional Information Admirable: that you admire; excellent. (प्रशंसनीय; श्",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 86,
+      "section": "english",
+      "text": "Direction: The sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. world and some elements are estranged from the reality so as to take us to an unreal world. necessary means through which the SF is usually understood. premises often in a fantastical manner in a narrative.",
+      "options": {
+        "a": "CDBA",
+        "b": "BCAD",
+        "c": "DACB",
+        "d": "ADBC"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct answer is \"CDBA .\" Key Points The correct sequence is arranged to provide a logical flow of information about science fiction (SF) and its characteristics. Sentence C: It introduces the definition of science fiction, stating that it is a genre that uses scientific premises, often in a fantastical manner in a narrative. This sets the foundation for understanding what science fiction is. Sentence D: It follows up by stating that science fiction is highly seeped into the reality of this",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 87,
+      "section": "english",
+      "text": "Direction: Select the most appropriate option to fill in the blank. The princess firmly held the ______ in her hands.",
+      "options": {
+        "a": "rain",
+        "b": "ran",
+        "c": "reign",
+        "d": "rein"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Reading Comprehension — daily RC practice",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"rein .\" Key Points The word \"rein\" might be used in the blank depending on the context or intended meaning. In this context, if we assume that the princess is holding something that symbolizes control, authority, or guidance, \"rein\" could be used metaphorically. The word \"rein\" is often associated with controlling and guiding horses, as in holding the reins to direct them. (घोड़े की लगाम, रास) Example: This is a post that will give your talents full rein. When used metapho",
+      "lucent_reference": "English Comprehension — Lucent English section"
+    },
+    {
+      "id": 88,
+      "section": "english",
+      "text": "Direction: The following sentence has been split into four segments. Identify the segment that contains a grammatical error. The historians / are a great / asset to the / field of academia.",
+      "options": {
+        "a": "field of academia",
+        "b": "are a great",
+        "c": "asset to the",
+        "d": "The historians"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "Here, the erroneous part is \"The historians.\" Key Points The error lies in the part \"The historians.\" The definite article 'the' is used before a noun when one is referring to something specific. In the given sentence, using 'the' before 'historians' would suggest that the speaker is referring to a specific group of historians that have already been mentioned or are known to both speaker and listener. However, when we want to speak generally about all people in a certain group,we should use 'his",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 89,
+      "section": "english",
+      "text": "Direction: Select the option that can be used as a one-word substitute for the given group of words. A formal agreement between two or more nations or peoples",
+      "options": {
+        "a": "Pact",
+        "b": "Concord",
+        "c": "Bond",
+        "d": "Charter"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The correct answer is \"Pact.\" Key Points The word \"Pact\" means a formal agreement between two or more people, groups or countries. (दो या दो से अधिक व्‍यक्तियों, समूहों या देशों के बीच औपचारिक समझौता) Example: The United States and Canada have signed a free-trade pact. The option that can be used as a one-word substitute for the given group of words is \"Pact.\" Therefore, the correct answer is Option 1. Additional Information Concord: peace and agreement. (शांति और सामंजस्‍य; मेल व सहमति) Bond: s",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 90,
+      "section": "english",
+      "text": "Direction: Select the option that expresses the given sentence in active voice. The newspaper was read by me.",
+      "options": {
+        "a": "I was reading the newspaper.",
+        "b": "I had read the newspaper.",
+        "c": "I read the newspaper.",
+        "d": "I will read the newspaper."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"I read the newspaper.\" Key Points The given sentence is in Passive Voice. It is in Simple Past Tense. As per the given question, we must change it to Active Voice. The structure of the given sentence is as follows: Subject + V2 + Object. (Active Voice) Subject (objective case)+ was/were + V3 + Object (subjective case). (Passive Voice) Example: They were shown some rare photographs by their cousin. (Passive Voice) Their cousin showed them some rare photographs. (Active Voic",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 91,
+      "section": "english",
+      "text": "Direction: Select the most appropriate synonym of the underlined word. In order to support countries with a concerted approach for an inclusive, and government-led assessment of post-disaster damages, losses, and recovery needs, as well as the development of a comprehensive recovery plan, the European Commission, the World Bank, and the United Nations adopted the Post Disaster Needs Assessment (PDNA) process in 2008.",
+      "options": {
+        "a": "sustainable",
+        "b": "clear",
+        "c": "complete",
+        "d": "restricted"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"complete .\" Key Points The word \"comprehensive\" means complete and including everything that is necessary. (पूर्ण और इसमें वह सब कुछ शामिल है जो आवश्यक है) Example: We offer you a comprehensive training in all aspects of the business. The synonym of \"comprehensive\" is \"complete.\" The word \"complete\" means having or including all parts; with nothing missing. (संपूर्ण; सर्वांशपूर्ण, सारा) Example: I gave a complete list of the stolen items to the police. Therefore, the corre",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 92,
+      "section": "english",
+      "text": "Direction: Select the most appropriate option to fill in the blank. Mosquitoes ______ if there is no water logging.",
+      "options": {
+        "a": "breed",
+        "b": "will breed",
+        "c": "will not breed",
+        "d": "will have been breeding"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Reading Comprehension — daily RC practice",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"will not breed .\" Key Points Using \"will not breed\" in the blank indicates a future condition that prevents the breeding of mosquitoes. The phrase \"will not breed\" is appropriate in the blank of the sentence because it conveys a future condition or outcome. The phrase \"will not\" suggests a negative outcome in the absence of water logging, emphasizing the dependence of mosquito breeding on the presence of stagnant water. Therefore, the correct answer is Option 3. Correct se",
+      "lucent_reference": "English Comprehension — Lucent English section"
+    },
+    {
+      "id": 93,
+      "section": "english",
+      "text": "Direction: Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select 'No substitution'. Delegates of the conflicting countries formally meet at a conference to ironing out their differences.",
+      "options": {
+        "a": "No substitution",
+        "b": "to ironed",
+        "c": "for iron in",
+        "d": "to iron out"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"to iron out .\" Key Points The error in the sentence is the misuse of the phrase \"to ironing out.\" The correct form is \"to iron out.\" \"Iron out\" is the correct phrasal verb in this context, meaning to resolve or smooth out issues or differences through discussion and negotiation. Therefore, the correct answer is Option 4. Correct sentence: Delegates of the conflicting countries formally meet at a conference to iron out their differences.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 94,
+      "section": "english",
+      "text": "Direction: Select the most appropriate synonym of the given word from the sentence. Dangerous The traffic police have released a safe advisory that driving without seat belts is risky, beneficial, and fearful for human life.",
+      "options": {
+        "a": "Risky",
+        "b": "Beneficial",
+        "c": "Safe",
+        "d": "Released"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct answer is \"Risky .\" Key Points The word \"Dangerous\" means likely to cause injury or damage. (ख़तरनाक, भयंकर) Example: The men are armed and dangerous. The synonym of \"dangerous\" is \"risky.\" The word \"Risky\" means involving the possibility of something bad happening; dangerous. (जोखिम की संभावना वाला, जोखिम भरा; ख़तरनाक) Example: We shouldn't go there. It's too risky. Therefore, the correct answer is Option 1. Additional Information Beneficial: having a good or useful effect. (लाभकारी",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 95,
+      "section": "english",
+      "text": "Direction: Choose the most appropriate meaning of the underlined phrase. Many analysts are tipping stable, blue-chip companies to weather the storm.",
+      "options": {
+        "a": "to deal with a simple situation without being harmed",
+        "b": "to deal with a situation without thinking",
+        "c": "to deal with a difficult situation without being harmed",
+        "d": "to deal with a simple situation without harming anyone else"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"to deal with a difficult situation without being harmed.\" Key Points The phrase \"to weather the storm\" is an idiomatic expression that means to endure a difficult or challenging situation, often a metaphorical one, with resilience and perseverance. (किसी कठिन या चुनौतीपूर्ण स्थिति को, अक्सर एक रूपक के रूप में, लचीलेपन और दृढ़ता के साथ सहना) It implies successfully navigating through tough times, facing adversity, or overcoming obstacles. Example: Despite facing numerous fi",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 96,
+      "section": "english",
+      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Any ______ (1) ______ that revolves around a planet is a satellite. Mother Earth has a natural satellite in the moon. The earth is circled by a lot of man-made or artificial satellites. In 1957, the Soviet Sputnik was the first to be ______ (2) ______ into space. There are currently a number of artificial satellites launched into space by various nations. These satellites make it possible for us to talk on the phone, watch television, predict the weather, map the various surfaces of the earth and learn more about the world in which we live. How does a satellite get started? It is typically launched into space by means of a rocket. After ascending into the thinner air layers above the earth, the satellite is released from the rocket. For a successful satellite launch, a rocket's speed is carefully calculated and controlled. Every object in space is pushed toward the earth's centre by gravity. The inertia of motion will propel the object into space if it has its own velocity of motion. When the orbital velocity is exactly right, these two opposing forces are balanced, causing the satellite to ______ (3) ______ toward the earth while still hovering over its surface. A satellite is said to be in geo-stationary orbit when it completes one revolution around the earth in a 24-hour period; It doesn't change when compared to a point on the surface of the earth. These orbits are typically used by satellites for communication and weather. The camera on the weather satellites takes pictures and sends them back to Earth. These are helping aid in weather forecasting. Radio receivers and amplifiers on communication satellites can ______ (4) ______  waves back at a frequency that is different from the one the satellite received. The beaming frequencies of satellites that are 'parked' too close to one another must not interfere with one another. Television signals can be transmitted from one location to other using broadcast satellites, and scientists can ______ (5) ______  scientific data from numerous satellites. Select the most appropriate option to fill in blank no. 1.",
+      "options": {
+        "a": "piece",
+        "b": "being",
+        "c": "body",
+        "d": "object"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"object .\" Key Points In this context, \"object\" is a generic term that encompasses various entities, such as natural or artificial celestial bodies, that can orbit around a planet. (विभिन्न संस्थाएँ, जैसे प्राकृतिक या कृत्रिम आकाशीय पिंड) Using \"object\" provides a broad and inclusive description, allowing for the recognition of different types of satellites. The term \"object\" would be suitable to fill in the blank. Therefore, the correct answer is Option 4. Correct paragrap",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 97,
+      "section": "english",
+      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Any ______ (1) ______ that revolves around a planet is a satellite. Mother Earth has a natural satellite in the moon. The earth is circled by a lot of man-made or artificial satellites. In 1957, the Soviet Sputnik was the first to be ______ (2) ______ into space. There are currently a number of artificial satellites launched into space by various nations. These satellites make it possible for us to talk on the phone, watch television, predict the weather, map the various surfaces of the earth and learn more about the world in which we live. How does a satellite get started? It is typically launched into space by means of a rocket. After ascending into the thinner air layers above the earth, the satellite is released from the rocket. For a successful satellite launch, a rocket's speed is carefully calculated and controlled. Every object in space is pushed toward the earth's centre by gravity. The inertia of motion will propel the object into space if it has its own velocity of motion. When the orbital velocity is exactly right, these two opposing forces are balanced, causing the satellite to ______ (3) ______ toward the earth while still hovering over its surface. A satellite is said to be in geo-stationary orbit when it completes one revolution around the earth in a 24-hour period; It doesn't change when compared to a point on the surface of the earth. These orbits are typically used by satellites for communication and weather. The camera on the weather satellites takes pictures and sends them back to Earth. These are helping aid in weather forecasting. Radio receivers and amplifiers on communication satellites can ______ (4) ______  waves back at a frequency that is different from the one the satellite received. The beaming frequencies of satellites that are 'parked' too close to one another must not interfere with one another. Television signals can be transmitted from one location to other using broadcast satellites, and scientists can ______ (5) ______  scientific data from numerous satellites. Select the most appropriate option to fill in blank no. 2.",
+      "options": {
+        "a": "lobbed",
+        "b": "launched",
+        "c": "floated",
+        "d": "tossed"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"launched .\" Key Points The word \"launched\" accurately describes the action of sending the Soviet Sputnik into space. \"Launched\" means to start something new or to show something for the first time. (कोई नया काम शुरू करना या किसी वस्‍तु को पहली बार प्रदर्शित करना) In the context of space exploration, \"launched\" specifically denotes the act of propelling a spacecraft or satellite from Earth into space. Therefore, the correct answer is Option 2. Correct paragraph: Any object ",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 98,
+      "section": "english",
+      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Any ______ (1) ______ that revolves around a planet is a satellite. Mother Earth has a natural satellite in the moon. The earth is circled by a lot of man-made or artificial satellites. In 1957, the Soviet Sputnik was the first to be ______ (2) ______ into space. There are currently a number of artificial satellites launched into space by various nations. These satellites make it possible for us to talk on the phone, watch television, predict the weather, map the various surfaces of the earth and learn more about the world in which we live. How does a satellite get started? It is typically launched into space by means of a rocket. After ascending into the thinner air layers above the earth, the satellite is released from the rocket. For a successful satellite launch, a rocket's speed is carefully calculated and controlled. Every object in space is pushed toward the earth's centre by gravity. The inertia of motion will propel the object into space if it has its own velocity of motion. When the orbital velocity is exactly right, these two opposing forces are balanced, causing the satellite to ______ (3) ______ toward the earth while still hovering over its surface. A satellite is said to be in geo-stationary orbit when it completes one revolution around the earth in a 24-hour period; It doesn't change when compared to a point on the surface of the earth. These orbits are typically used by satellites for communication and weather. The camera on the weather satellites takes pictures and sends them back to Earth. These are helping aid in weather forecasting. Radio receivers and amplifiers on communication satellites can ______ (4) ______  waves back at a frequency that is different from the one the satellite received. The beaming frequencies of satellites that are 'parked' too close to one another must not interfere with one another. Television signals can be transmitted from one location to other using broadcast satellites, and scientists can ______ (5) ______  scientific data from numerous satellites. Select the most appropriate option to fill in blank no. 3.",
+      "options": {
+        "a": "migrate",
+        "b": "move",
+        "c": "stir",
+        "d": "jump"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"move .\" Key Points The phrase \"move towards\" means to change from a particular system, activity, etc. to another. (किसी विशेष प्रणाली, गतिविधि आदि से दूसरे में परिवर्तन करना) The reason for using the word \"move\" in the blank is to convey the action of the satellite in response to the balanced forces. In this context, \"move\" describes the continuous motion of the satellite as it orbits toward the Earth while still maintaining a hovering or orbiting state above the Earth's s",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 99,
+      "section": "english",
+      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Any ______ (1) ______ that revolves around a planet is a satellite. Mother Earth has a natural satellite in the moon. The earth is circled by a lot of man-made or artificial satellites. In 1957, the Soviet Sputnik was the first to be ______ (2) ______ into space. There are currently a number of artificial satellites launched into space by various nations. These satellites make it possible for us to talk on the phone, watch television, predict the weather, map the various surfaces of the earth and learn more about the world in which we live. How does a satellite get started? It is typically launched into space by means of a rocket. After ascending into the thinner air layers above the earth, the satellite is released from the rocket. For a successful satellite launch, a rocket's speed is carefully calculated and controlled. Every object in space is pushed toward the earth's centre by gravity. The inertia of motion will propel the object into space if it has its own velocity of motion. When the orbital velocity is exactly right, these two opposing forces are balanced, causing the satellite to ______ (3) ______ toward the earth while still hovering over its surface. A satellite is said to be in geo-stationary orbit when it completes one revolution around the earth in a 24-hour period; It doesn't change when compared to a point on the surface of the earth. These orbits are typically used by satellites for communication and weather. The camera on the weather satellites takes pictures and sends them back to Earth. These are helping aid in weather forecasting. Radio receivers and amplifiers on communication satellites can ______ (4) ______  waves back at a frequency that is different from the one the satellite received. The beaming frequencies of satellites that are 'parked' too close to one another must not interfere with one another. Television signals can be transmitted from one location to other using broadcast satellites, and scientists can ______ (5) ______  scientific data from numerous satellites. Select the most appropriate option to fill in blank no. 4.",
+      "options": {
+        "a": "locate",
+        "b": "send",
+        "c": "deliver",
+        "d": "discharge"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"send .\" Key Points \"Send\" means to make something go or be taken somewhere, especially by mail, radio, etc. (कहीं कुछ भेजना या भिजवाना (विशेषतः डाक, रेडियो आदि के द्वारा)) The reason for using \"send\" in the blank is to accurately describe the action of radio receivers and amplifiers on communication satellites. In this context, the term \"send\" implies the transmission or emission of radio waves from the satellite back to Earth. Therefore, the correct answer is Option 2. Co",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 100,
+      "section": "english",
+      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Any ______ (1) ______ that revolves around a planet is a satellite. Mother Earth has a natural satellite in the moon. The earth is circled by a lot of man-made or artificial satellites. In 1957, the Soviet Sputnik was the first to be ______ (2) ______ into space. There are currently a number of artificial satellites launched into space by various nations. These satellites make it possible for us to talk on the phone, watch television, predict the weather, map the various surfaces of the earth and learn more about the world in which we live. How does a satellite get started? It is typically launched into space by means of a rocket. After ascending into the thinner air layers above the earth, the satellite is released from the rocket. For a successful satellite launch, a rocket's speed is carefully calculated and controlled. Every object in space is pushed toward the earth's centre by gravity. The inertia of motion will propel the object into space if it has its own velocity of motion. When the orbital velocity is exactly right, these two opposing forces are balanced, causing the satellite to ______ (3) ______ toward the earth while still hovering over its surface. A satellite is said to be in geo-stationary orbit when it completes one revolution around the earth in a 24-hour period; It doesn't change when compared to a point on the surface of the earth. These orbits are typically used by satellites for communication and weather. The camera on the weather satellites takes pictures and sends them back to Earth. These are helping aid in weather forecasting. Radio receivers and amplifiers on communication satellites can ______ (4) ______  waves back at a frequency that is different from the one the satellite received. The beaming frequencies of satellites that are 'parked' too close to one another must not interfere with one another. Television signals can be transmitted from one location to other using broadcast satellites, and scientists can ______ (5) ______  scientific data from numerous satellites. Select the most appropriate option to fill in blank no. 5. Answers",
+      "options": {
+        "a": "access",
+        "b": "entry",
+        "c": "approach",
+        "d": "ingress"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The correct answer is \"access .\" Key Points The word \"access\" means to find information on a computer. (कंप्‍यूटर में विशिष्‍ट जानकारी तक पहुँचना) The reason for using \"access\" in the blank is to convey the action of retrieving or obtaining scientific data from numerous satellites. In the context of satellite communication and data retrieval, the term \"access\" implies the capability of scientists to connect with or retrieve information from satellites. Therefore, the correct answer is Option 1. ",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    }
+  ],
+  "pdf_path": "question_papers/2023/2023-07-24_shift-3_english.pdf"
+}

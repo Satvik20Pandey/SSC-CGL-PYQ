@@ -1,0 +1,1728 @@
+{
+  "id": "2023_2023-07-20_shift-4_english",
+  "year": "2023",
+  "date": "2023-07-20",
+  "shift": 4,
+  "language": "english",
+  "label": "SSC CGL 2023 Tier-I (2023-07-20) Shift 4",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": "reasoning",
+      "text": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the odd letter-cluster.",
+      "options": {
+        "a": "DJOS",
+        "b": "BHMQ",
+        "c": "PTXA",
+        "d": "HNSW"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "c",
+      "explanation": "Here, we use the table given below: Logic: Addition of (6), (5) and (4) in the position value of the first, second and third letter. 1. DJOS → 2. BHMQ → 3. PTXA → 4. HNSW → Here, in 'PTXA' different logic is followed. Hence, the correct answer is \"Option (3)\".",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 2,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (6, 14, 40) (10, 14, 48)",
+      "options": {
+        "a": "(11, 5, 87)",
+        "b": "(5, 9, 28)",
+        "c": "(5, 6, 45)",
+        "d": "(10, 5, 91)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "b",
+      "explanation": "Given: (6, 14, 40) (10, 14, 48) Logic: [{(First no.) + (Second no.)} × 2] (6, 14, 40) → ⇒ [(6 + 14) × 2] ⇒ (20 × 2) = 40 (10, 14, 48) → ⇒ [(10 + 14) × 2] ⇒ (24 × 2) = 48 Checking all the given options: 1. (11, 5, 87) → ⇒ [(11 + 5) × 2] ⇒ (16 × 2) = 32 2. (5, 9, 28) → ⇒ [(5 + 9) × 2] ⇒ (14 × 2) = 28 3. (5, 6, 45) → ⇒ [(5 + 6) × 2] ⇒ (11 × 2) = 22 4. (10, 5, 91) → ⇒ [(10 + 5) × 2] ⇒ (12 × 2) = 30 Here, (5, 9, 28) shows a similar relation to the given set of numbers. Hence, the correct answer is \"O",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 3,
+      "section": "reasoning",
+      "text": "A # B means 'A is the father of B' A @ B means 'A is the brother of B' A & B means 'A is the son of B' If H & I @ J # K @ L, then how is J related to L?",
+      "options": {
+        "a": "Brother",
+        "b": "Father",
+        "c": "Son's son",
+        "d": "Father's father"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Preparing the family tree diagram by using the following symbol: As per the given data: A is Symbol # @ & Means Father Brother Son of B Given expression: 'H & I @ J # K @ L' H is the son of I, I is the brother of J, J is the father of K and K is the brother of L. Here, J is the father of L. Hence, the correct answer is \"Option (2)\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 4,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (1000, 100, 10) (38, 19, 2) (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)",
+      "options": {
+        "a": "(125, 25, 5)",
+        "b": "(5, 5, 5)",
+        "c": "(3, 3, 9)",
+        "d": "(16, 8, 4)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "a",
+      "explanation": "Given: (1000, 100, 10) (38, 19, 2) Logic: Third number = [(First no.) ÷ (Second no.)] (1000, 100, 10) → ⇒ (1000 ÷ 100) = 10 (38, 19, 2) → ⇒ (38 ÷ 19) = 2 Checking all the given options: 1. (125, 25, 5) → ⇒ (125 ÷ 25) = 5 2. (5, 5, 5) → ⇒ (5 ÷ 5) = 1 3. (3, 3, 9) → ⇒ (3 ÷ 3) = 1 4. (16, 8, 4) → ⇒ (16 ÷ 8) = 2 Here, (125, 25, 5) shows a similar relation to the given set of numbers. Hence, the correct answer is \"Option (1)\".",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 5,
+      "section": "reasoning",
+      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. FRENCH : RFNEHC :: RESCUE : ERCSEU :: ANIMAL : ?",
+      "options": {
+        "a": "INALAM",
+        "b": "NAMILA",
+        "c": "NALAMI",
+        "d": "NAMIAL"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Given: FRENCH : RFNEHC :: RESCUE : ERCSEU :: ANIMAL : ? Logic: Diagonally rearranged. FRENCH : RFNEHC → RESCUE : ERCSEU → Similarly, for 'ANIMAL : ?' → Here, 'ANIMAL: NAMILA' is the correct pair. Hence, the correct answer is \"Option (2)\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 6,
+      "section": "reasoning",
+      "text": "If '+' means 'multiplication', '-' means 'division', '×' means 'subtraction' and '÷' means 'addition', then what is the value of the following expression? 26 + 342 - 19 × 73 ÷ 14",
+      "options": {
+        "a": "481",
+        "b": "409",
+        "c": "524",
+        "d": "510"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Here, we use the BODMAS table given below: As per the given data: Symbol Means + Multiplication - Division × Subtraction ÷ Addition Given: ⇒ 26 + 342 - 19 × 73 ÷ 14 After changing the sign as per the table: ⇒ 26 ×342 ÷ 19 - 73 + 14 Apply BODMAS rule: ⇒ 26 × 18 - 73 + 14 ⇒ 468 - 73 + 14 ⇒ 482 - 73 = 409 ⇒ '26 × 342 ÷ 19 - 73 + 14 = 409' Here, the value of the equation is '409' Hence, the correct answer is \"Option (2)\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 7,
+      "section": "reasoning",
+      "text": "Three different positions of the same dice are shown. Find the number on the face opposite to the face showing '2'.",
+      "options": {
+        "a": "3",
+        "b": "1",
+        "c": "4",
+        "d": "5"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Here, we use the figure (1) and (3) to find opposite faces, From the common number (1) written faces number in the clockwise direction. Here, the opposite of face showing 2 is face showing 5. Hence, the correct answer is \"Option (4)\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 8,
+      "section": "reasoning",
+      "text": "Select the Venn diagram that best represents the relationship between the following classes. Dolphins, Sharks. Sea creatures",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "b",
+      "explanation": "Given: Dolphins, Sharks. Sea creatures The Venn diagram for the given classes is: Dolphins and sharks both are different sea creatures. Hence, the correct answer is \"Option (2)\".",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 9,
+      "section": "reasoning",
+      "text": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and fourth number is related to the third number. 6 : 16 :: 10 : 28 :: 3 : ?",
+      "options": {
+        "a": "12",
+        "b": "14",
+        "c": "6",
+        "d": "7"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Given: 6 : 16 :: 10 : 28 :: 3 : ? Logic: Second no. = [(First no. × 3) - 2] 6 : 16 → ⇒ [(6 × 3) - 2] ⇒ (18 - 2) = 16 10 : 28 → ⇒ [(10 × 3) - 2] ⇒ (30 - 2) = 28 Similarly, for '3 : ?' → ⇒ [(3 × 3) - 2] ⇒ (9 - 2) = 7 Here, '3 : 7' is the correct pair. Hence, the correct answer is \"Option (4)\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 10,
+      "section": "reasoning",
+      "text": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols C and K change into O and T, a line is added at the bottom and the arrow rotates 45º in the clockwise direction. From Figure (2) to (3): A new symbol C is added, S changes into B, a line is added at the bottom and the arrow rotates 135 º in the clockwise direction. From Figure (3) to (4): The symbols C and T change into O and L, a line is added at the bottom and the arrow rotates 45º in the clockwise direction.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 11,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (300, 100, 100) (88, 66, 11)",
+      "options": {
+        "a": "(60, 40, 20)",
+        "b": "(44, 22, 11)",
+        "c": "(90, 50, 70)",
+        "d": "(50, 4, 25)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "b",
+      "explanation": "Given: (300, 100, 100) (88, 66, 11) Logic: Third no. = [(First no. - Second no.) ÷ 2] (300, 100, 100) → ⇒ [(300 - 100) ÷ 2] ⇒ (200 ÷ 2) = 100 (88, 66, 11) → ⇒ [(88 - 66) ÷ 2] ⇒ (22 ÷ 2) = 11 Checking all the given options: 1.(60, 40, 20) → ⇒ [(60 - 40) ÷ 2] ⇒ (20 ÷ 2) = 10 2. (44, 22, 11) → ⇒ [(44 - 22) ÷ 2] ⇒ (22 ÷ 2) = 11 3.(90, 50, 70) → ⇒ [(90 - 50) ÷ 2] ⇒ (40 ÷ 2) = 20 4. (50, 4, 25) → ⇒ [(50 - 4) ÷ 2] ⇒ (46 ÷ 2) = 23 Here, (44, 22, 11) shows a similar relation to the given set of numbers. ",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 12,
+      "section": "reasoning",
+      "text": "Three of the following four triads are alike in a certain way as they are formed by performing same mathematical operations among themselves and thus form a group. Which triad does NOT belong to that group?",
+      "options": {
+        "a": "9 : 18 : 728",
+        "b": "6 :12 : 215",
+        "c": "2 : 4 : 7",
+        "d": "5 : 10 : 126"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Logic: First no. : (First no. × 2) : [(First no.)3 - 1] Checking all the given options: (1) 9 : 18 : 728 → ⇒ (9) : (9 × 2) : [(9)3 - 1)] ⇒ (9) : (18) : [(729 - 1)] ⇒ 9 : 18 : 728 (2) 6 : 12 : 215 → ⇒ (6) : (6 × 2) : [(6)3 - 1)] ⇒ (6) : (12) : [(216 - 1)] ⇒ 6 : 12 : 215 (3) 2 : 4 : 7 → ⇒ (2) : (2 × 2) : [(2)3 - 1)] ⇒ (2) : (4) : [(8 - 1)] ⇒ 2 : 4 : 7 (4) 5 : 10 : 126 → ⇒ (5) : (5 × 2) : [(5)3+ 1)] ⇒ (5) : (10) : [(125 + 1)] ⇒ 5 : 10 : 126 Here, in '5 : 10 : 126' different logic is followed. Hence",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 13,
+      "section": "reasoning",
+      "text": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure :",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The mirror image of the given figure is : Hence, the correct answer is \"Option (4)\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 14,
+      "section": "reasoning",
+      "text": "Select the option figure in which the given figure is embedded (rotation is not allowed).",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The embedded part of this image is: Hence, the correct answer is \"Option (4)\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 15,
+      "section": "reasoning",
+      "text": "In a certain code language, if 'DXF' is written as '102 and 'URO' is written as '162', how will 'LNZ' be written in the same code language?",
+      "options": {
+        "a": "124",
+        "b": "148",
+        "c": "146",
+        "d": "156"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Here, we use the table given below: Logic: Code = [(Addition of all letter's position value) × (Number of letters)] 'DXF' is written as '102' → 'URO' is written as '162' → Similarly, 'LNZ' will be coded as: Here, the code for 'LNZ' is '156'. Hence, the correct answer is \"Option (4)\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 16,
+      "section": "reasoning",
+      "text": "Select the option that represents the letters that. when placed from left to right in the same blanks below, will complete the letter series. _ _ D C D _ _ C D _ D _",
+      "options": {
+        "a": "D C D C D D",
+        "b": "C D D C C D",
+        "c": "D C C D C C",
+        "d": "C D C D C C"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Given: _ _ D C D _ _ C D _ D _ Checking all the given options: 1.D C D C D D D C D C / D D C C / D D D D 2. C D D C C D C D D C / D D C C / D C D D 3. D C C D C C D C D C / D C D C / D C D C Here, the series is completed. 4.C D C D C C C D D C / D C D C / D C D C Hence, the correct answer is \"Option (3)\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 17,
+      "section": "reasoning",
+      "text": "Select the correct mirror image from the following options, when the mirror is placed on the right side of the given figure.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The mirror image of the given figure is : Hence, the correct answer is \"Option (2)\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 18,
+      "section": "reasoning",
+      "text": "In a certain code language, 'AROUND' is coded as 'CVUCXP' and 'ONLINE' is coded as 'QRRQXQ'. How will 'RUSTIC' be coded in the same language?",
+      "options": {
+        "a": "SXYBSP",
+        "b": "SXXARP",
+        "c": "TYYBSO",
+        "d": "TYXASO"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Here, we use the table given below: Logic: Addition of consecutive even numbers in the position value of the letters from the first letter to the sixth letter. 'AROUND' is coded as 'CVUCXP' → 'ONLINE' is coded as 'QRRQXQ' → Similarly, 'RUSTIC' will be coded as: Here, 'RUSTIC' is coded as 'TYYBSO'. Hence, the correct answer is \"Option (3)\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 19,
+      "section": "reasoning",
+      "text": "Which two signs should be interchanged to make the given equation correct? 15 ÷ 3 + 15 - 3 × 3 = 47",
+      "options": {
+        "a": "and ×",
+        "b": "÷ amd +",
+        "c": "÷ and ×",
+        "d": "+ and -"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "Here, we use the BODMAS table given below: Given: ⇒ 15 ÷ 3 + 15 - 3 × 3 = 47 (1) - and × ⇒ 15 ÷ 3 + 15 - 3 × 3 = 47 After interchanging the signs: ⇒ 15 ÷ 3 + 15 × 3 - 3 = 47 Apply BODMAS rule: ⇒ 5 + 15 × 3 - 3 ⇒ 5 + 4 5 - 3 ⇒ 50 - 3 = 47 ⇒ '15 ÷ 3 + 15 × 3 - 3 = 47' Here, the equation is satisfied. (2) ÷ and + ⇒ 15 ÷ 3 + 15 - 3 × 3 = 47 After interchanging the signs: ⇒ 15 + 3 ÷ 15 - 3 × 3 = 47 Apply BODMAS rule: ⇒ 15 + 0.2 - 3 × 3 ⇒ 15 + 0.2 - 9 ⇒ 15.2 - 9 = 6.2 Here, the equation is not satisfi",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 20,
+      "section": "reasoning",
+      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Mothers, Sisters and Females",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "b",
+      "explanation": "Given: Mothers, Sisters and Females The Venn diagram for the given classes is: Mothers and sisters are females and some sisters can be mothers too. Hence, the correct answer is \"Option (2)\".",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 21,
+      "section": "reasoning",
+      "text": "Which number would replace the question mark (?) in the following number series? 131, 132, 141, 166, 215, ?, 417",
+      "options": {
+        "a": "294",
+        "b": "296",
+        "c": "300",
+        "d": "286"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Given: 131, 132, 141, 166, 215, ?, 417 Logic: Addition of the square of consecutive odd numbers. Here, the missing term is '296'. Hence, the correct answer is \"Option (2)\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 22,
+      "section": "reasoning",
+      "text": "'Kidney' is related to 'Organ' in the same way as 'Apple' is related to '__________'.",
+      "options": {
+        "a": "Medicine",
+        "b": "Fruit",
+        "c": "Juicy",
+        "d": "Red"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "b",
+      "explanation": "Given: Kidney : Organ → Kidney is an organ of the body. Similarly, Apple : Fruit → Apple is a fruit. Here, 'Apple : Fruit' is the correct pair. Hence, the correct answer is \"Option (2)\".",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 23,
+      "section": "reasoning",
+      "text": "Each vowel in the word \"PURITAN\" is changed to the previous letter in the following letter in the English alphabetical series. In the newly formed word, how many alphabets are there in the English alphabetical series between the alphabet which is 1st from the left and 6th from the right?",
+      "options": {
+        "a": "One",
+        "b": "Two",
+        "c": "Three",
+        "d": "Four"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Given word: \"PURITAN\" After changing each vowel in the word \"PURITAN\" into the previous letter in the English alphabetical series and each consonant into the following letter in the English alphabetical series. \"PURITAN\" → QTSHUZM The 1st alphabet from the left is Q and the 6th alphabet from the right is T. Two alphabets R and S come between Q and T. Hence, the correct answer is \"Option (2)\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 24,
+      "section": "reasoning",
+      "text": "Select the figure from the options that can replace the question mark (?) and complete the given pattern.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols move as shown below. From Figure (2) to (3): The symbols move as shown below. From Figure (3) to (4): The symbols move as shown below. From Figure (4) to Answer Figure (5): The symbols move as shown below. Hence, the correct answer is \"Option (1)\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 25,
+      "section": "reasoning",
+      "text": "Which of the following letter-clusters will replace the question mark (?) in the given series? BFZV, EIXT, HLVR, ?, NRRN",
+      "options": {
+        "a": "KNTP",
+        "b": "KNSP",
+        "c": "KOTP",
+        "d": "KNTQ"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Here, we use the table given below: Logic: (3) is added to the position value of the first and second alphabet and (2) is subtracted from the position value of the third and fourth alphabet. Here, 'KOTP' is the missing term. Hence, the correct answer is \"Option (3)\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 26,
+      "section": "gk",
+      "text": "What is the name of the branch of river Godavari that joins the Bay of Bengal flowing through the Yanam enclave of the Union territory of Puducherry?",
+      "options": {
+        "a": "Kapila",
+        "b": "Indravati",
+        "c": "Gautami",
+        "d": "Bhavani"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Geography — Lucent GK Chapter 9-12",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Gautami. Key Points The correct answer is option 3, Gautami. Godavari is the second longest river in India after the Ganges. It originates in the Western Ghats of Maharashtra and flows through the states of Maharashtra, Telangana, Andhra Pradesh, and finally empties into the Bay of Bengal. The Yanam enclave of the Union territory of Puducherry is a small town located at the mouth of the Godavari river. Kapila is a river in Karnataka that flows through the town of Sringeri a",
+      "lucent_reference": "Geography — Lucent GK Chapter 9-12"
+    },
+    {
+      "id": 27,
+      "section": "gk",
+      "text": "As per National Multidimensional Poverty Index - Baseline Report, published by NITI Aayog in 2021, what percentage of population in urban areas is poor?",
+      "options": {
+        "a": "10.32%",
+        "b": "21.09%",
+        "c": "8.81%",
+        "d": "5%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is 8.81%. Key Points National Multidimensional Poverty Index (MPI) is an initiative by the Government of India to measure poverty in a comprehensive manner, taking into account various factors such as health, education, and living standards. The baseline report of MPI was published by NITI Aayog in 2021 and covers both rural and urban areas of the country. Therefore, the correct answer is option 3, i.e., 8.81%, which represents the percentage of the population in urban areas w",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 28,
+      "section": "gk",
+      "text": "Padma Shri and Padma Bhushan awardee, Yamini Krishnamurthy is renowned for Bharatanatyam and which of the following dances?",
+      "options": {
+        "a": "Kathak",
+        "b": "Manipuri",
+        "c": "Kuchipudi",
+        "d": "Kathakali"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer isKuchipudi. Key Points Yamini Krishnamurthy is renowned for Bharatanatyam and Kuchipudi dance forms. She has been awarded Padma Shri and Padma Bhushan for her contribution to Indian classical dance. Kathak is a North Indian classical dance form, Manipuri is a dance form from Manipur, and Kathakali is a dance form from Kerala, which is not associated with Yamini Krishnamurthy's expertise. Bharatanatyam is a classical dance form originating from Tamil Nadu, and Kuchipudi is a c",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 29,
+      "section": "gk",
+      "text": "When did the first 5 year plan start?",
+      "options": {
+        "a": "26 January 1950",
+        "b": "1 April 1951",
+        "c": "15 August 1947",
+        "d": "15 August 1948"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is 1 April 1951. Key Points The first 5-year plan started on April 1, 1951. This plan was launched by the government of India under the leadership of Jawaharlal Nehru, the first Prime Minister of India. The main aim of the plan was to develop the Indian economy and reduce poverty and unemployment. The plan focused on agriculture, irrigation, power, transport, and communication sectors. The plan was successful in achieving some of its objectives, such as increasing food product",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 30,
+      "section": "gk",
+      "text": "Which of the following personalities is a famous Bharatanatyam dancer?",
+      "options": {
+        "a": "Birju Maharaj",
+        "b": "Padma Subrahmanyam",
+        "c": "Naik Siddiqui",
+        "d": "Saswati Sen"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Padma Subrahmanyam. Key Points Bharatanatyam is a classical Indian dance form that originated in Tamil Nadu. Padma Subrahmanyam is not only a Bharatanatyam dancer but also a choreographer, research scholar, and music composer. Birju Maharaj is a famous Kathak dancer, not a Bharatanatyam dancer. Naik Siddiqui is not a well-known name in the field of Indian classical dance. Saswati Sen is a famous Kathak dancer and a disciple of Birju Maharaj. Therefore, the correct answer to",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 31,
+      "section": "gk",
+      "text": "Which of the following statements is/are correct regarding the Finance Commission of India? members. on the government and the government needs to grant funds according to the advice of the Commission, of the Finance Commission.",
+      "options": {
+        "a": "A and B only",
+        "b": "A, B and C",
+        "c": "A only",
+        "d": "B and C only"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is A only. Key Points The correct answer is option 3 (A only). The Finance Commission of India is a Constitutional body established under Article 280 of the Indian Constitution. The Commission consists of a Chairman and four other members appointed by the President of India. The recommendations made by the Finance Commission are advisory in nature and not binding on the government. The government may accept or reject the recommendations. The Commission recommends the distribut",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 32,
+      "section": "gk",
+      "text": "Which of the following state governments has launched the Paray Shikshalaya scheme in February 2022?",
+      "options": {
+        "a": "Jharkhand",
+        "b": "Odisha",
+        "c": "West Bengal",
+        "d": "Andhra Pradesh"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Current Affairs — Lucent + monthly CA",
+      "correct_answer": "c",
+      "explanation": "The correct answer is West Bengal. Key Points The correct answer is option 3, i.e., West Bengal. The Paray Shikshalaya scheme is a new initiative launched by the West Bengal government in February 2022. The scheme aims to provide free and quality education to children living in remote and backward areas of the state. The scheme will establish 10,000 schools in the state to provide education to around 5 lakh students. Additional Information The West Bengal government on Monday (February 7) launch",
+      "lucent_reference": "Current Affairs — Lucent + monthly CA"
+    },
+    {
+      "id": 33,
+      "section": "gk",
+      "text": "Where did Vivekananda participate at the World's Parliament of Religions?",
+      "options": {
+        "a": "San Francisco",
+        "b": "New York",
+        "c": "Washington",
+        "d": "Chicago"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "d",
+      "explanation": "The correct answer isChicago. Key Point Vivekananda participated in the World's Parliament of Religions held in Chicago in 1893. He was invited to represent Hinduism and deliver a speech on the first day of the conference. His speech, which began with the famous words \"Sisters and Brothers of America\", was a powerful message of universal brotherhood and the importance of tolerance and acceptance of all religions. Vivekananda's speech was widely acclaimed and made him an instant sensation in Amer",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 34,
+      "section": "gk",
+      "text": "The valency of argentic is :",
+      "options": {
+        "a": "+3",
+        "b": "-1",
+        "c": "-2",
+        "d": "+2"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is +2. Key Points The valency of argentic is +2, which means it can lose two electrons to form a cation with a charge of +2. The name argentic is derived from the Latin word argentum, which means silver. Valency: It is the combined capacity of an element to form bonds by sharing electron pairs to make stable chemical compounds. Therefore, the correct option is 4 (+2), which represents the valency of argentic. Silver [I] Argentous is Ag+ Silver [II] Argentic is Ag2+ Additional ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 35,
+      "section": "gk",
+      "text": "In which year did an American cytogeneticist named Joe Hin Tjio publish a research finding that defined 2n = 46 as the exact number of human chromosomes?",
+      "options": {
+        "a": "1950",
+        "b": "1952",
+        "c": "1956",
+        "d": "1960"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is1956. Key Points Joe Hin Tjio was an American cytogeneticist who published a research finding in the year 1956 that defined 2n = 46 as the exact number of human chromosomes. Tjio's research finding was based on his extensive experiments involving the counting of chromosomes in human cells using microscopy and other techniques. The discovery of the exact number of human chromosomes was a landmark achievement in the field of genetics and had significant implications for the st",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 36,
+      "section": "gk",
+      "text": "In which district of Gujarat is the Modhera dance festival organised by the Government of Gujarat?",
+      "options": {
+        "a": "Amreli",
+        "b": "Bharuch",
+        "c": "Dang",
+        "d": "Mehsana"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Mehsana. Key Points The Modhera dance festival is organized by the Government of Gujarat in the Mehsana district of Gujarat. The festival is held annually in the month of January at the Sun Temple in Modhera, which is a UNESCO World Heritage Site. The festival showcases various classical dance forms of India such as Kathak, Bharatnatyam, Kuchipudi, and Odissi. The festival also includes a handicraft fair and a food festival, offering a glimpse of the rich cultural heritage ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 37,
+      "section": "gk",
+      "text": "In 1995, with whom did Eric Cornell experimentally produce the first Bose- Einstein condensate in a rarefied gas of rubidium atoms at extremely low temperatures?",
+      "options": {
+        "a": "Carl Wieman",
+        "b": "Geoffrey Wilkinson",
+        "c": "Kary B Mullis",
+        "d": "Paul J Flory"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "Th e correct answer isCarl Wieman. Key Points Eric Cornell experimentally produced the first Bose-Einstein condensate in a rarefied gas of rubidium atoms at extremely low temperatures in 1995 with Carl Wieman. Bose-Einstein condensate is a state of matter that occurs at very low temperatures, close to absolute zero. Geoffrey Wilkinson was a Nobel Prize-winning chemist who made significant contributions to the field of organometallic chemistry. Kary B Mullis was a biochemist who won the Nobel Pri",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 38,
+      "section": "gk",
+      "text": "Identify the musician who is associated with musical instrument Sarod.",
+      "options": {
+        "a": "Vilayat Khan",
+        "b": "Hariprasad Chaurasia",
+        "c": "Annapurna Devi",
+        "d": "Allaudin Khan"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer isAllaudin Khan. Key Points Allaudin Khan is a renowned Indian musician who is associated with the musical instrument Sarod. He is considered to be one of the pioneers of Indian classical music and was the teacher of several famous musicians, including Ravi Shankar and Ali Akbar Khan. Allaudin Khan was also a composer and created several new ragas that are still performed today. He founded the Maihar gharana, a school of classical music that combines elements of the Hindustani",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 39,
+      "section": "gk",
+      "text": "When were the Commonwealth Games-2022 conducted?",
+      "options": {
+        "a": "From 15 April 2022 to 26 April 2022",
+        "b": "From 28 July 2022 to 8 August 2022",
+        "c": "From 2 March 2022 to 15 March 2022",
+        "d": "From 20 September 2022 to 30 September 2022"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer isFrom 28 July 2022 to 8 August 2022. Additional Information The Commonwealth Games-2022 was conducted from 28 July 2022 to 8 August 2022 in Birmingham, England. The games were originally scheduled to be held in 2022 but were postponed due to the COVID-19 pandemic. The 2022 Commonwealth Games (officially known as the XXII Commonwealth Games) will be held in Birmingham, England. The 2022 Commonwealth Games is the third Commonwealth Games to be hosted in England following London",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 40,
+      "section": "gk",
+      "text": "Which of the following Amendment Acts added four new subjects (Article 39, 39A, 43A, 48A) in the Directive Principles of State Policy?",
+      "options": {
+        "a": "42nd Amendment Act, 1976",
+        "b": "41st Amendment Act, 1976",
+        "c": "40th Amendment Act, 1976",
+        "d": "39th Amendment Act, 1975"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "a",
+      "explanation": "The correct answer is the 42nd Amendment Act, of 1976. Key Points The correct answer is option 1, i.e., the 42nd Amendment Act, of 1976 added four new subjects (Article 39, 39A, 43A, 48A) in the Directive Principles of State Policy. The Directive Principles of State Policy are the guidelines or principles given in Part IV of the Indian Constitution to the government for the welfare of the people and the development of the country. Article 39 deals with the principles of policy to be followed by ",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 41,
+      "section": "gk",
+      "text": "Where does the lower salinity water rest with the higher salinity dense water?",
+      "options": {
+        "a": "Above",
+        "b": "Below",
+        "c": "It combines",
+        "d": "It is separate"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Above. Key Points The lower salinity water rests above the higher salinity dense water due to the principle of density stratification. This occurs because saltwater is denser than freshwater, and as a result, the denser saltwater sinks below the less dense freshwater. This phenomenon is important in oceanography and marine biology, as it affects the distribution of nutrients and organisms in the water column. Option 2, below, is incorrect as it goes against the principle of",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 42,
+      "section": "gk",
+      "text": "Self-Government or 'Swaraj' as the ultimate goal of the Indian National Congress - this declaration was made by Dadabhai Naoroji in which of the following sessions of the INC?",
+      "options": {
+        "a": "Bombay",
+        "b": "Calcutta",
+        "c": "Madras",
+        "d": "Bankipur"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer isCalcutta. Key Points Swaraj means self-rule or self-governance in Hindi. Dadabhai Naoroji was a prominent Indian nationalist leader and a member of the Indian National Congress (INC) who served as the President of the INC thrice. Dadabhai Naoroji made the declaration of Self-Government or Swaraj as the ultimate goal of the Indian National Congress in the Calcutta session of the INC in 1906. This session was significant as it marked the beginning of the Swadeshi movement whic",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 43,
+      "section": "gk",
+      "text": "Which of the following is known as 'bodybuilding food'?",
+      "options": {
+        "a": "Fats",
+        "b": "Carbohydrates",
+        "c": "Proteins",
+        "d": "Vitamins"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer isProteins. Key Points Proteins are known as bodybuilding food as they are essential for muscle growth and repair. They contain amino acids that help in building and repairing muscles after a workout. Protein-rich foods include chicken, fish, eggs, beans, lentils, and dairy products. Proteins are needed for the growth and repair of our body. Food containing proteins is called bodybuilding food. Examples of food rich in protein are beans, dal, meat, soybean. Additional Informat",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 44,
+      "section": "gk",
+      "text": "The Vakataka dynasty was directly related to which Gupta emperor?",
+      "options": {
+        "a": "Chandra Gupta I",
+        "b": "Shree Gupta",
+        "c": "Samudra Gupta",
+        "d": "Chandra Gupta II"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Chandra Gupta II. Key Points The Vakataka dynasty ruled in central and southern India from the 3rd to 5th century CE. The Gupta dynasty was a powerful and influential dynasty that ruled in northern India from the 4th to 6th century CE. The Vakataka dynasty was directly related to Chandra Gupta II, who was a Gupta emperor. Chandra Gupta, I was the founder of the Gupta dynasty and ruled from 320 to 335 CE, which was before the Vakataka dynasty. Shree Gupta is not a known empe",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 45,
+      "section": "gk",
+      "text": "In which union budget was India's first sovereign wealth fund named 'National Investment and Infrastructure Fund (NIIF)' announced?",
+      "options": {
+        "a": "2015-16",
+        "b": "2021-22",
+        "c": "2017-18",
+        "d": "2019-20"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Economics — Lucent GK Chapter 17-18",
+      "correct_answer": "a",
+      "explanation": "The correct answer is2015-16. Key Points India's first sovereign wealth fund named 'National Investment and Infrastructure Fund (NIIF)' was announced in the union budget of 2015-16. The following are some of the key points that explain the answer: The aim of the National Investment and Infrastructure Fund (NIIF) is to attract investment from both domestic and international sources for infrastructure development in India. The fund is structured as a Category II Alternative Investment Fund (AIF) u",
+      "lucent_reference": "Economics — Lucent GK Chapter 17-18"
+    },
+    {
+      "id": 46,
+      "section": "gk",
+      "text": "What is the name of the scheme launched in 2022 for SC students who could not get higher quality education in high schools?",
+      "options": {
+        "a": "SAMARTH",
+        "b": "SAMBHAV",
+        "c": "SAMBAL",
+        "d": "SHRESHTA"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Current Affairs — Lucent + monthly CA",
+      "correct_answer": "d",
+      "explanation": "The correct answer is SHRESHTA. Key Points The correct answer to the question is option 4, which is \"SHRESHTA\". \"SHRESHTA\" is a scheme launched by the Government of India in 2022 for the benefit of Scheduled Caste (SC) students who could not get higher quality education in high schools. The main objective of this scheme is to provide financial assistance to SC students to pursue higher education in reputed institutions. Additional Information \"SAMARTH\" is a scheme launched by the Ministry of Ski",
+      "lucent_reference": "Current Affairs — Lucent + monthly CA"
+    },
+    {
+      "id": 47,
+      "section": "gk",
+      "text": "Krishnadeva Raya composed a work on __________ in Telugu known as the Amuktamalyada.",
+      "options": {
+        "a": "statecraft",
+        "b": "dance",
+        "c": "medicine",
+        "d": "music"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is statecraft. Key Points The correct answer is option 1, i.e., statecraft. Krishnadeva Raya was a ruler of the Vijayanagara Empire, and he was known for his administrative skills and patronage of arts and literature. Amuktamalyada is a Telugu composition that describes the story of the wedding of Lord Vishnu and Andal, a devotee of Vishnu. The work also includes advice on statecraft and governance. The work is considered a masterpiece of Telugu literature and is admired for i",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 48,
+      "section": "gk",
+      "text": "__________ has become the 100th 'Har Ghar Jal' district in February 2022.",
+      "options": {
+        "a": "Mewat",
+        "b": "Chamba",
+        "c": "Kurnool",
+        "d": "Kachchh"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Chamba. Key Points 'Har Ghar Jal' is a government initiative aimed at providing piped water supply to every household in India by 2024. Chamba, located in Himachal Pradesh, has become the 100th district to achieve the goal of providing a piped water supply to every household in February 2022. Kachchh, located in Gujarat, is a district that has been severely affected by earthquakes and has faced water scarcity issues in the past. However, it is not the correct answer to the ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 49,
+      "section": "gk",
+      "text": "What is known as aggregate monetary resources? (excluding National Savings Certificates) deposits held by commercial banks",
+      "options": {
+        "a": "M1 + Savings deposits with Post Office savings banks",
+        "b": "M1 + Net time deposits of commercial banks",
+        "c": "M3 + Total deposits with Post Office savings organisations",
+        "d": "Currency (notes plus coins) held by the public and demand"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Economics — Lucent GK Chapter 17-18",
+      "correct_answer": "b",
+      "explanation": "The correct answer isM1 + Net time deposits of commercial banks. Key Poin The correct answer to the given question is option 2, which is M1 (currency in circulation + demand deposits with commercial banks) + net time deposits of commercial banks. Aggregate monetary resources refer to the total amount of money available in an economy. Option 2, which is M1 (currency in circulation + demand deposits with commercial banks) + net time deposits of commercial banks, is known as aggregate monetary reso",
+      "lucent_reference": "Economics — Lucent GK Chapter 17-18"
+    },
+    {
+      "id": 50,
+      "section": "gk",
+      "text": "The colours of the squares used in a chessboard are ________ .",
+      "options": {
+        "a": "white and black",
+        "b": "red and black",
+        "c": "white and green",
+        "d": "white and red"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is white and black. Key Points The colours of the squares used in a chessboard are white and black. This is because the chessboard is designed to have a contrasting pattern of light and dark squares to make it easier to distinguish between the pieces. Red and black or white and green would not provide the necessary contrast for the chess pieces to stand out. White and red would also not work as it would be too bright and could cause eye strain. Option 1 is the correct answer a",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 51,
+      "section": "quant",
+      "text": "Pass percentage of an examination is 35%. If a student who get 210 marks, failed by 14 marks, then what are the maximum marks of the examination?",
+      "options": {
+        "a": "600",
+        "b": "660",
+        "c": "620",
+        "d": "640"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Given: Failed by = 14 marks Marks obtained = 210 marks Concept used: If he failed by means we need to add that and if he passed by we will subtract it. Calculations: Let, the total marks is x ⇒ (35x/100) = 210 + 14 ⇒ (35x/100) = 224 ⇒ x = 22400/35 ⇒ x = 640 The answer is 640 marks.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 52,
+      "section": "quant",
+      "text": "The following pie charts show the data of the number of appeared and passed student of class 12 in sections A, B, C, D and E. What is the percentage of students who appeared for the exam in section E (correct to one decimal place)?",
+      "options": {
+        "a": "29.1%",
+        "b": "16.8%",
+        "c": "18.2%",
+        "d": "16.1%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Calculation 360° → 100% 1° → 100/360 = 5/18 The students who appeared for the exam in section = 58° ⇒ 58° → 58 × 5/18 = 16.1% The answer is 16.1%",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 53,
+      "section": "quant",
+      "text": "If (X - ) = 6, and x > 0, find the value of (x2 - ). ​x 1 ​ x2 1 ​ 10 ​ 10 ​2 ​ 10",
+      "options": {
+        "a": "12",
+        "b": "18",
+        "c": "24",
+        "d": "24"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given x - 1/x = 6 Formula Used x + 1/x = √ ((x - 1/x)2 + 4) x2 - 1/x2 = ( x - 1/x)(x + 1/x) Calculation: x - 1/x = 6 x + 1/x = √ ((x - 1/x)2 + 4) ⇒ x + 1/x = √(40) ⇒ x + 1/x = 2 √10 x2 - 1/x2 = ( x - 1/x)(x + 1/x) = 2 √10 × 6 = 12√10 The answer is 12√10",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 54,
+      "section": "quant",
+      "text": "What is the value of sec2 A - tan2 A?",
+      "options": {
+        "a": "1",
+        "b": "cot2 A",
+        "c": "sin2 A",
+        "d": "0"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given: sec2 A - tan2 A417417 Concept Used: sec2 A - tan2 A = 1 Calculation: sec2 A - tan2 A = 1 The answer is 1.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 55,
+      "section": "quant",
+      "text": "The average monthly income of the father and mother is Rs. 5,000. The average monthly income of the mother and her son is Rs. 6,000. The average monthly income of the father and his son is Rs. 10,000. Find the monthly income (in Rs.) of the father.",
+      "options": {
+        "a": "9000",
+        "b": "8000",
+        "c": "12000",
+        "d": "10000"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "a",
+      "explanation": "Given: The average monthly income of the father and mother is Rs. 5,000 The average monthly income of the mother and her son is Rs. 6,000 The average monthly income of the father and his son is Rs. 10,000 Formula used: Average = Sum of numbers/numbers of units Calculation The monthly income of the father and mother = 2 × 5,000 = 10000 The monthly income of the mother and her son = 2 × 6,000 = 12000 The monthly income of the father and his son = 2 × 10,000 = 20000 The monthly income of the family",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 56,
+      "section": "quant",
+      "text": "ΔABC ∼ ΔPQR, ar (ΔABC) = 16 cm2 and ar (ΔPQR) = 25 cm2. If BC = 20 cm, then QR is equal to :",
+      "options": {
+        "a": "15 cm",
+        "b": "10 cm",
+        "c": "25 cm",
+        "d": "16 cm"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Concept used The ratio of the areas of two similar triangles is equal to the ratio of the squares of the corresponding sides & medians. Calculation ΔABC ∼ ΔPQR ∴ (BC/QR)2 = ar(∆ABC)/ar(∆PQR) ⇒ (20/QR)2 = 16/25 ⇒ 20/QR = 4/5 ∴ QR = 25 cm The answer is 25 cm.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 57,
+      "section": "quant",
+      "text": "X, Y and Z completed a work costing Rs. 3,400, X worked for 5 days, Y for 7 days and Z for 10 days. If their daily wages are in the ratio of 4 ∶ 5 ∶ 3, how much amount will be received by X?",
+      "options": {
+        "a": "Rs. 700",
+        "b": "Rs. 900",
+        "c": "Rs. 800",
+        "d": "Rs. 600"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given: The number of days required to complete the work by X, Y, and Z are 5 days, 7 days, and 10 days respectively Their daily salary ratio = 4: 5: 3 X, Y, and Z completed a work costing Rs. 3,400 Formula used Total wage = Days × Wage per day Calculation: The ratio of wages X, Y, Z = (4 × 5 : 5 × 7 : 10 × 3) = 20 : 35 : 30 ⇒ The ratio of wages A, B, C = 4 : 7 : 6 ⇒ X's share = (4/17) × 3400 = 800 ∴ The share of X is Rs. 800",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 58,
+      "section": "quant",
+      "text": "Ram rides at the rate of 36 km/h but stops for five minutes to take a drink at the end of every 10 km. Find the time that Ram will take to cover a distance of 84 km.",
+      "options": {
+        "a": "120 minutes",
+        "b": "220 minutes",
+        "c": "60 minutes",
+        "d": "180 minutes"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Formula used Distance = Speed × time Calculation Time required by Ram to cover 84 km distance with a rate 36km/hr = 84/36 = 7/3 or 2(1/3) = 2 hr 20 min (140 minutes) Also, if the vehicle stops for 5 min. at the end of every 10 km then, the vehicle has to stop a total 8 time for 5 min. = 1/10 × 80 = 8 times (the last 4 km will be covered at one go) Total stopping time = 8 × 5 = 40 min(s) Total time required = 140 + 40 = 180 minutes. The answer is 180 minutes.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 59,
+      "section": "quant",
+      "text": "A 15 cm long perpendicular is drawn from the centre of a circle to a 40 cm long chord. Find the diameter of the circle.",
+      "options": {
+        "a": "52 cm",
+        "b": "48 cm",
+        "c": "50 cm",
+        "d": "45 cm"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "c",
+      "explanation": "Given : A 15 cm long perpendicular is drawn from the centre of a circle to a 40 cm long chord Concept used : The line is drawn from the centre of a circle towards a chord always divides the chord in two equal parts and also perpendicular to the chord. Calculations : Let the centre of the circle be 'O' and 'OA' = OB is the radius Let the chord be 'AB' where 'P' is the midpoint of the chord. The length of chord AC is 40 cm so PA is equal to 20 cm Now according to the question OA2 = OP2 + PB2 OA2 =",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 60,
+      "section": "quant",
+      "text": "If (x + ) = 3 , and x > 1, what is the value of (x8 - )?",
+      "options": {
+        "a": "24364",
+        "b": "24384",
+        "c": "24384",
+        "d": "12192"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Formula used (a + b) = a2 + b2 + 2ab. a8 - b8 = (a4 + b4)(a4 - b4) Calculation ⇒ x + 1/x = 3√2 ⇒ (x +1/x)2 = 18 ⇒ x2 + 1/x2 + 2 = 18 ⇒ x2 + 1/x2 = 16 ⇒ (x2 + 1/x2)2 = 162 ⇒ x4 + 1/x4 + 2 = 256 ⇒ x4 + 1/x4 = 254 ⇒ x4 + 1/x4 - 2 = 254 - 2 ⇒ (x2 - 1/x2 )2 = 252 ⇒ x2 - 1/x2 = 6√7 ⇒ x8 - 1/x8 = (x4 + 1/x4 )(x4 - 1/x4 ) = 254 × 16 × 6√7 = 24384√7 The answer is 24384√7.",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 61,
+      "section": "quant",
+      "text": "In a ΔABC, DE ∥ BC, where D is a point on AB and E is a point on AC. If DE divides the area of ΔABC into two equal parts, then DB ∶ AB is equal to : ∶ ∶ + 1 + 1 ∶ - 1 ∶",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "d",
+      "explanation": "Concept used The ratio of the areas of two similar triangles is equal to the ratio of the squares of the corresponding sides & medians. Calculation As DE divides the area of ΔABC into two equal parts. ∴ D and E are the midpoint of AB and AC ΔABC ∼ ΔADE ∴ ΔABC/ΔADE = AB2/AD2 ⇒ AB2 /AD2= 2 ⇒ AB = √2AD ⇒ AB = √2(AB - DB) ⇒ √2AB - AB = √2DB ⇒ AB(√2 - 1) = √2DB ∴ DB/AB = (√2 - 1)/√2 The answer is (√2 - 1) : √2",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 62,
+      "section": "quant",
+      "text": "Simplify : [0.08 - {3.5 - 4.9 - (12.5 - 7.8 - 4.6)}]",
+      "options": {
+        "a": "0.08",
+        "b": "1.58",
+        "c": "12.58",
+        "d": "2.58"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Concept used: BODMAS rule calculation: [0.08 - {3.5 - 4.9 - (12.5 - 7.8 - 4.6)}] ⇒ [0.08 - {3.5 - 4.9 - (0.1)}] ⇒ [0.08 - {3.5 - 5}] ⇒ 0.08 + 1.5 ⇒ 1.58 ∴ The answer is 1.58.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 63,
+      "section": "quant",
+      "text": "In a right-angle triangle, the hypotenuse is 5 cm and the base is 3 cm. If one angle is θ, then tan θ is equal to : ​x 1 ​2 ​ x8 1 ​7 ​ 11 ​7 ​7 ​2 ​3 ​2 ​2 √2 ​2 ​2 ​2",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given The hypotenuse is 5 cm and the base is 3 cm. Concept used tan θ = perpendicular/Base(P/B) H2 = P2 + B2 Calculation H2 = P2 + B2 = 52 = P2 + 32 = P2 = 25 - 9 = 16 = P = 4 tan θ = 4/3 The answer is 4/3.",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 64,
+      "section": "quant",
+      "text": "The width of a rectangle is 2 m less than its length. If the perimeter of the rectangle is 68 m, then what is the length (in metres) of the rectangle?",
+      "options": {
+        "a": "20",
+        "b": "18",
+        "c": "16",
+        "d": "17"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given: The width of a rectangle is 2 m less than its length. Perimeter of the rectangle = 68 m Formula used: Perimeter of a rectangle = 2(Length + Breadth) Calculation: Let the breadth be = b and length be = b + 2 68 m = 2 [(b + 2 + b)] ⇒ 68 = 2 [2b + 2] ⇒ 68 = 4b + 4 ⇒ 4b = 68 - 4 = 64 ⇒ b = 64/8 = 16 m length = b + 2 = 16 + 2 = 18m ∴ The length of the recangle is 18 m.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 65,
+      "section": "quant",
+      "text": "Pipe A can fill a tank in 12 minutes; pipe B can fill it in 18 minutes, while pipe C can empty the full tank in 36 minutes. If all the pipes are opened simultaneously, how much time will it take to fill the empty tank completely?",
+      "options": {
+        "a": "7 minutes 30 seconds",
+        "b": "10 minutes",
+        "c": "9 minutes",
+        "d": "6 minutes"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Concept used: Efficiency = Total Work/ Total Time Calculation: Let the total capacity of the tank = 72 units [LCM of 12, 18 and 36] According to the question Efficiency of Pipe A = 72/12 = 6 Efficiency of Pipe B = 72/18 = 4 Efficiency of Pipe C = 72/36 = -2 (outlet pipe) Combined efficiency of (A + B + C) = 6 + 4 + (-2) = 8 So, Time taken by (A + B + C) to fill the tank = 72/8 = 9 minutes The answer is 9 minutes.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 66,
+      "section": "quant",
+      "text": "A vertical pole of 28 m height casts a 19.2 m long shadow. At the same time, find the length of the shadow cast by another pole of 52.5 m height. ​3 4 ​3 5 ​5 3 ​4 5",
+      "options": {
+        "a": "36 m",
+        "b": "35 m",
+        "c": "40 m",
+        "d": "30 m"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "a",
+      "explanation": "Given: The height of the pole is 28 m and it casts a shadow 19.2 m long. The shadow cast by the tower is 52.5 m long. Concepts used: The similarity of triangles using AA(angle-angle) rule The ratio of corresponding sides of similar triangles is equal. Calculation: In ΔABC and ΔEDC, ∠ABC = ∠EDC (each 90°) ∠ACB = ∠ECD (Common angle) ∴ ΔABC ∼ ΔEDC (By AA rule). ⇒ AB/ED = BC/DC ⇒ 52.5/28 = BC/19.2 ⇒ BC = 52.5 × 19.2/28 ⇒ BC = 36 m. ∴ The length of the shadow cast by another pole of 52.5 m heightis 3",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 67,
+      "section": "quant",
+      "text": "Find the value of",
+      "options": {
+        "a": "4",
+        "b": "2",
+        "c": "3",
+        "d": "1"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Concept used sin (90° – θ) = cos θ and cos (90° – θ) = sin θ Calculation ⇒ cos41/sin49 + sin51/cos39 sin (90° – 39) = cos 39 and cos (90° – 49) = sin49 ⇒ sin49/sin49 + cos39/cos39 ⇒ 1 + 1 = 2 The answer is 2.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 68,
+      "section": "quant",
+      "text": "The cost price and selling price of rice are the same. Due to a faulty weighing machine, the seller earns a 15% profit. If Rs. x is the cost price of 1000 gm rice and the machine is changed which shows 1000 gm instead of 950 gm, what should be the selling price (in Rs.) now to get the same percentage of profit?",
+      "options": {
+        "a": "1.0295x",
+        "b": "1.0259x",
+        "c": "1.0925x",
+        "d": "1.0950x"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Concept used: 1 Kilogram = 1000 gm Formula used Gain = Selling Price - Cost Price Gain% = (S.P - C.P)/C.P × 100(ääääääääääää − äääääääää )äääääääää × 100 % (äääääää äääää − ääää äääää)äääääääää×100% Calculation: The cost price of 1000 gm rice is x. The cost price of 950gm rice = x/1000 × 950 = Rs. 95x/100 To earn a profit of 15% after the faulty weight, the S.P should be: ⇒ 95x/100 × 115/100 ⇒ 10925x/10000 ⇒ 1.0925x The answer is 1.0925x.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 69,
+      "section": "quant",
+      "text": "The length, breadth and height of a cuboid are in the ratio 1 ∶ 2 ∶ 3. The length, breadth and height of the cuboid are increased by 200%, 300% ​ + sin 49 cos 41 ​ cos 39 sin 51 and 300%, respectively. Then compared to the original volume, the increase in the volume of the cuboid will be :",
+      "options": {
+        "a": "47 times",
+        "b": "26 times",
+        "c": "17 times",
+        "d": "15 times"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given: The length, breadth and height of a cuboid are in the ratio 1 : 2 : 3. Formula used: Volume of cuboid = Length(L) × Breadth(B) × Height(H) Calculation: Let the Length, breadth and height of the cuboid be 100, 200, and 300 respectively. Volume of cuboid = 100 × 200 × 300 = 6000000 Length increased by 200%, Breadth increase by 300% and height by 300% Now, new length = 300, breadth = 800 and height = 1200 respectively ⇒ new volume of cuboid = 300 × 800 × 1200 = 288000000 Increase in volume =",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 70,
+      "section": "quant",
+      "text": "A boat's speed in still water is 45 km/h, while the river is flowing at a speed of 15 km/h. The time taken to cover a certain distance upstream is 9 h more than the time taken to cover the same distance downstream. Find the distance (in km).",
+      "options": {
+        "a": "540",
+        "b": "320",
+        "c": "480",
+        "d": "450"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "GIVEN: Difference in time = 9 hours A boat's speed in still water = 45 km/h Stream speed = 15 km /h FORMULA USED: Distance = Speed × Time Speed in upstream = (still water's speed - stream speed) Speed in downstream = (still water speed + stream speed ) CALCULATION: Here, still water speed = 45 km/h , stream speed = 15 km/h Upstream speed = (45 - 15) = 30 km/h, Downstream speed = (45 + 15) = 60 km/h. According to the given question, The time taken to cover the Upstream distance is 9 hours more th",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 71,
+      "section": "quant",
+      "text": "A dealer's cost price for each fan he would like to sell is ₹2,000. After allowing a discount of 20% on its marked price, he gains 20%. His marked price of the fan is :",
+      "options": {
+        "a": "Rs. 5000",
+        "b": "Rs. 2,500",
+        "c": "Rs. 3,000",
+        "d": "Rs. 4,000"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given: Cost price = 2000 Discount is given on Marked Price = 20% Profit earned = 20% Formula used: S.P. = M.P. - D% of M.P. C.P. = (S.P. × 100)/(100 + P) Mark up% = {(M.P. - C.P.)/C.P.} × 100 Where, M.P. = Mark price, C.P. = Cost price, S.P. = Selling price P = Profit% Calculation: Let the M.P. be 100x Then, S.P. = 100 - 20% of 100 ⇒ 100 - (20/100) × 100 = 80x Now, S.P. = (2000)(100 + 20)/100 ⇒ 2400 ⇒ 80x = 2400 ⇒ x = 30 ⇒ M.P = 100x → 30 × 100 = 3000 ∴ The markup price is 3000.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 72,
+      "section": "quant",
+      "text": "Which number among 34936, 35508, 35580 and 36508 is divisible by 33?",
+      "options": {
+        "a": "35508",
+        "b": "35580",
+        "c": "36508",
+        "d": "34936"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Number System — Lucent Maths Ch. 1-3",
+      "correct_answer": "a",
+      "explanation": "Given: Divisor = 33 Concept Used: The divisibility rule of 3 = Sum of all number digits should be divisible by 3. Calculation: As 33 can be expressed as 3 × 11. For the first option, 35508 = 3 + 5 + 5 + 0 + 8 = 21, is divisible by 3. Difference between the sum of numbers at odd places and even places = (3 + 5 + 8) – (5 + 0) = 11. 11, is divisible by 11. For the second option, 35580 = 3 + 5 + 5 + 8 + 0 = 21, is divisible by 3. Difference between the sum of numbers at odd places and even places = ",
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+    },
+    {
+      "id": 74,
+      "section": "quant",
+      "text": "A sum of Rs. 30,000 becomes Rs. 38,400 after being invested at a simple interest of 8% per annum in how many years?",
+      "options": {
+        "a": "3.5",
+        "b": "4",
+        "c": "2.5",
+        "d": "3"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given:- Principle = 30,000 Amount = 38,400 Rate = 8 % Formula used:- Amount = Principle + SI SI = (P × R × T)/100 Calculation:- SI = 38400 - 30000 = 8400 Let the time be T SI = (P × R × T)/100 ⇒ 8400 = (30000 × T × 8)/100 ⇒ T = 3.5 Years ∴ The result will be 3.5 years.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 75,
+      "section": "quant",
+      "text": "Study the given table carefully and answer the following question. The table shows the percentage of students of four departments - Mechanical, Civil, Computer Science and Applied - with each student being in only one department. The table also shows the number of students of these four departments in five different colleges, with the total number of students being 2080. College Students Mechanical Civil Computer Science Applied IIT Delhi 430 - 20% - 10% IIT Kanpur 350 20% - 25% - IIT Bombay - 20% 18% - 32% IIT Madras - - 25% 18% 35% IIT Guwahati 400 20% 22% - 20% If the number of students in IIT Bombay is 20% less than the number of students in IIT Madras, then what is the difference between the total number of students who study in the Applied department in these two colleges and that of the students who study in the Civil department in these two colleges?",
+      "options": {
+        "a": "106",
+        "b": "206",
+        "c": "116",
+        "d": "126"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Calculation Let the number of students in IIT Madras be x. Then, the number of students in IIT Bombay = x × (100 - 20)/100 = 4/5x The number of students in IIT Bombay and in IIT Madras = 2080 - (430 + 350 + 400) = 2080 - 1180 = 900 ⇒ x + 4/5x = 900 ⇒ 9/5x = 900 ⇒ x = 500 ⇒ 4/5x → 500 × 4/5 = 400 The total number of students who study in the Applied department in these two colleges = 400 × 32% + 500 × 35% = 128 + 175 = 303 The total number of students who study in the Civil department in these tw",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 76,
+      "section": "english",
+      "text": "Select the most appropriate synonym of the given word. Immerse",
+      "options": {
+        "a": "Emerge",
+        "b": "Distant",
+        "c": "Involve",
+        "d": "Uncover"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"Involve.\" Key Points Let us understand the meanings of the given and the marked words: Immerse means to involve oneself deeply in a particular activity or interest.(तल्लीन) Example: I saw him fully immersed in his studies. Involve is a synonym of immerse. \"Involve\" means to take part into something fully.(सम्मिलित करना) Example: She likes to involve herself deeply in books. Hence, the correct answer is option 3. Additional Information Emerge means to become visible or know",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 77,
+      "section": "english",
+      "text": "Select the correct spelling of the incorrectly spelt word. Labradors are gentle, docil dogs.",
+      "options": {
+        "a": "Labradoors",
+        "b": "Labradaurs",
+        "c": "gentil",
+        "d": "docile"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"docile.\" Key Points Among the given options: The options 1, 2 and 3 are incorrectly spelled. The word 'docile' in option 4 is spelled correctly. It means easily trained or obedient. Example: She is a black, gentle and docile dog. The correct spelling of the word is 'docile' with one 'o' and one 'e'. Hence, the correct answer is option 4. Additional Information In options 1, 2 and 3 the correct spellings should be: \"Labradors\" which means a breed of dogs. \"Gentle\" means not",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 78,
+      "section": "english",
+      "text": "Parts of the following sentence have been underlined and given as options. Select the option that contains an error. I hadgone to Siliguri before I go to Rajganj.",
+      "options": {
+        "a": "go",
+        "b": "before",
+        "c": "had",
+        "d": "gone"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct answer is \"go.\" Key Points The sentence is in past perfect tense, indicating an action that happened before another past action. Example: I had finished the work, before I went to sleep. The past perfect simple, to refer to the action that happened first or earlier. Thus, \"had gone\" is used correctly. The past simple to refer to the action that happened second or later i.e. \"went.\" While in the sentence, the action of going to Rajganj happened later. Thus, the simple past tense will ",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 79,
+      "section": "english",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. gross record for more than a decade after its release. recounts the Titanic's fateful 1912 voyage.",
+      "options": {
+        "a": "CDAB",
+        "b": "BADC",
+        "c": "CADB",
+        "d": "ABDC"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"CADB.\" Key Points In the given question, we can understand that the subject is the film \"Titanic.\" Now, the sentence C is introducing the subject of the passage. Further, the sentence A explains the central theme of the passage. Later on, the sentence D explains how most of the story is told in flashbacks. At the end, the sentence B ends the passage and has a concluding tone to it. Thus, it is clear that the correct order is \"CADB.\" Hence, the correct answer is option 3.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 80,
+      "section": "english",
+      "text": "Select the most appropriate option that can substitute the underlined segment in the given sentence. Brian remained silent during the board meeting, though Rahul was unaware that he had an ace up his sheath the entire time.",
+      "options": {
+        "a": "an ace up his sleeve",
+        "b": "an ace up his fortune",
+        "c": "an ace up his teeth",
+        "d": "an ace up his head"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct answer is \"an ace up his sleeve\". Key Points In the given sentence, the phrase used is \"an ace up his sheath.\" The correct phrase to use is \"an ace up his sleeve.\" The phrase \"an ace up his sleeve\" means having a secret advantage or plan. The phrase is often used in a figurative sense, rather than a literal one. Example: I have an ace up my sleeve for this exam. Now, it is clear that among the given options, the correct option to replace the phrase is in option 1. Hence, the correct ",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 81,
+      "section": "english",
+      "text": "Select the most appropriate idiom to substitute the underlined segment in the given sentence. The peasants worked the whole day in the fields and stopped working in the evening and went to their homes.",
+      "options": {
+        "a": "gave it a whirl",
+        "b": "put ice on it",
+        "c": "ran around in circles",
+        "d": "called it a day"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"called it a day.\" Key Points In the given sentence, the phrase \"stopped working\" can be replaced by option 4. \"Called it a day\" means to stop working for the day. Example: I'm getting a bit tired now - let's call it a day. This idiom is appropriate in the given context as it accurately conveys that the peasants stopped working in the evening. Other options are not appropriate in the given context. Hence, the correct answer is option 4. Additional Information \"Gave it a whi",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 82,
+      "section": "english",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. outcomes, many employees are unable to enjoy a proper work life. or relationship issues, lack of support system at home and competitive focus on acquiring material symbols of success and career advancement. to stress. revenues and profits which, in effect, have put many jobs at risk resulting in the frequency of counselling support and guidance going up significantly.",
+      "options": {
+        "a": "DABC",
+        "b": "ABCD",
+        "c": "DCBA",
+        "d": "CBAD"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"CBAD.\" Key Points In the given question, Sentence C introduces the topic of stress among young professionals in today's fast-moving world. Sentence B explains the various sources of stress, including lifestyle, health, relationships, lack of support, and competitive focus on success and career advancement. Sentence A specifically mentions the impact of work-related stress due to tight deadlines and performance pressure. Sentence D provides additional context by highlightin",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 83,
+      "section": "english",
+      "text": "Identify how you will you ask everyone if the sweets will be delivered by jack today in active voice.",
+      "options": {
+        "a": "Jack will deliver the sweets today.",
+        "b": "Will Jack be delivering the sweets today?",
+        "c": "Will Jack deliver the sweets today?",
+        "d": "Are the sweets to be delivered by Jack today?"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Active/Passive Voice — Lucent English Grammar",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"Will Jack deliver the sweets today?\" Key Points We are required to ask the required information in active voice in for of an interrogation. Now, among the given options, the correct option is option 3. The sentence is in the active voice because the subject (Jack) is performing the action (delivering the sweets). The sentence is a question because it starts with the auxiliary verb \"will\" and ends with a question mark. The sentence is in the present tense because it refers ",
+      "lucent_reference": "Active/Passive Voice — Lucent English Grammar"
+    },
+    {
+      "id": 84,
+      "section": "english",
+      "text": "Select the most appropriate synonym of the underlined word. From the outset of the pandemic, the United Nations system mobilised early and comprehensively. It led on the global health response, provided life-saving humanitarian assistance to the most vulnerable, established instruments for rapid responses to the socio-economic impact and laid out a broad policy agenda for action on all fronts.",
+      "options": {
+        "a": "at risk",
+        "b": "poor",
+        "c": "arrogant",
+        "d": "adaptable"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The correct answer is \"at risk.\" Key Points Let us understand the meaning of the given and the marked words: Vulnerable means weak and easy to hurt physically or emotionally. Example: Poor organization left the troops vulnerable to enemy attack. Among the given options, the phrase in option 1 means \"at risk\" means exposed to harm or danger. Example: 23 million people in Africa are at risk from starvation. Thus, it can be concluded that the phrase \"at risk\" is the correct synonym of the word \"vul",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 85,
+      "section": "english",
+      "text": "Identify the sentence that correctly uses the indefinite article.",
+      "options": {
+        "a": "I have never seen an UFO in an English movie.",
+        "b": "I have never seen a UFO in a English movie.",
+        "c": "I have never seen a UFO in an English movie.",
+        "d": "I have never seen an UFO in a English movie."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"I have never seen a UFO in an English movie.\" Key Points The indefinite article (a, an) is used before a noun that is general or when its identity is not known. We use, \"a\" before a singular noun beginning with a consonant sound and \"an\" before a singular noun beginning with a vowel sound. Example: I went to a movie. and I saw an eagle. \"UFO\" is pronounced with a \"yoo\" sound, which is a consonant sound, so it requires the indefinite article \"a.\" The sentence in option 3 co",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 86,
+      "section": "english",
+      "text": "Select the option that can be used as a one-word substitute for the given group of words. A person who kills somebody, especially for political reasons",
+      "options": {
+        "a": "Monster",
+        "b": "Criminal",
+        "c": "Hangman",
+        "d": "Assassin"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"Assassin.\" Key Points Among the given options the word \"assassin\" can substitute the given phrase. An assassin is a person who kills somebody, especially for political reasons. Example: He was shot dead by an assassin. The act of assassination is considered illegal and is a serious crime. Hence, the correct answer is option 4. Additional Information Monster (Option 1): A monster is a mythical creature that is typically large, ugly, and frightening. Criminal (Option 2): A c",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 87,
+      "section": "english",
+      "text": "Select the word which means the same as the group of words underlined in the given sentence. By killing a large number of people, they thought they would get more benefits of the schemes.",
+      "options": {
+        "a": "Homicide",
+        "b": "Suicide",
+        "c": "Feticide",
+        "d": "Genocide"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"Genocide.\" Key Points In the given sentence, the underlined phrase can be replaced by the word \"genocide.\" The word \"genocide\" means the deliberate killing of a large group of people, especially those of a particular ethnic group or nation. In the given sentence, the act of killing a large number of people is mentioned, which matches the meaning of \"genocide\". Example: He may be charged with genocide. Thus, it becomes clear that option 4 can substitute the underlined phras",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 88,
+      "section": "english",
+      "text": "Select the most appropriate option to fill in the blank. Eshwar Chandra Vidyasagar fought hard against ___________ practices which affected Indian society of his time.",
+      "options": {
+        "a": "many evil",
+        "b": "all evil",
+        "c": "most evil",
+        "d": "more evil"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Reading Comprehension — daily RC practice",
+      "correct_answer": "a",
+      "explanation": "The correct answer is \"many evil\". Key Points The use of \"many\" is appropriate here because it indicates a large number or variety of evil practices that Vidyasagar fought against. Using \"all\" or \"most\" would not be accurate as it suggests that Vidyasagar fought against every single evil practice, which is unlikely. \"More\" implies a comparison, but there is no context provided for what Vidyasagar was comparing the evil practices to. The correct form of the sentence would be: \"Eshwar Chandra Vidy",
+      "lucent_reference": "English Comprehension — Lucent English section"
+    },
+    {
+      "id": 89,
+      "section": "english",
+      "text": "Select the most appropriate ANTONYM of the underlined word. It was evident from his gestures that he was feeling guilty.",
+      "options": {
+        "a": "Hidden",
+        "b": "Profuse",
+        "c": "Correct",
+        "d": "Visible"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The correct answer is \"Hidden.\" Key Points In the given question, let us understand the meaning of the given and the marked words: The word 'evident' means clearly visible or noticeable. Example: She ate the cake with evident delight. The antonym of 'evident' is 'hidden', which means not easily noticed or seen. Example: The file was hidden under the bed. Therefore, the most appropriate antonym for 'evident' in the given sentence is 'hidden'. Hence, the correct answer is option 1. Additional Info",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 90,
+      "section": "english",
+      "text": "Identify and correct the INCORRECTLY spelt word in the given sentence. India needs to do better on rights and freedoms, welfare and justice, growth and development, and in building a more egalitaerian society.",
+      "options": {
+        "a": "egalitaerian",
+        "b": "freedoms",
+        "c": "development",
+        "d": "justice"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct answer is 'egalitaerian'. Key Points The word \"egalitarian\" is misspelled in the sentence. The correct spelling is \"egalitarian\", which means \"favoring or promoting equality\". The word \"egalitaerian\" is an incorrect spelling of the word \"egalitarian\". Therefore, the correct answer is 'Option 1'. Additional Information The other options, \"freedoms\", \"development\", and \"justice\", are spelled correctly and are used correctly in the sentence.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 91,
+      "section": "english",
+      "text": "Select the most appropriate ANTONYM of the given word. Nervous",
+      "options": {
+        "a": "Hesitant",
+        "b": "Shaky",
+        "c": "Casual",
+        "d": "Courageous"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Option (4) \"Courageous.\" Key Points Let us understand the meaning of the given and the marked words: Nervous - feeling anxious, apprehensive, or lacking confidence. Example: I was very nervous before the interview. Courageous - Not deterred by danger or pain; brave. Example: The courageous firefighter saved the child from the burning building. Therefore, the correct antonym of nervous is courageous. Hence, the correct answer is option 4. Additional Information Option 1 (Hes",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 92,
+      "section": "english",
+      "text": "Select the most appropriate antonym of the given word. Meticulous",
+      "options": {
+        "a": "Heedful",
+        "b": "Careful",
+        "c": "Careless",
+        "d": "Untidy"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"Careless.\" Key Points Let us understand the meaning of the given and the marked words: Meticulous means showing great attention to detail, very careful and precise. Example: She is a meticulous kid. The antonym of meticulous is careless, which means not giving sufficient attention or thought to avoiding harm or errors. Example: You should not be careless about your belongings. Hence, the correct answer is option 3. Additional Information Heedful means paying attention; att",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 93,
+      "section": "english",
+      "text": "Select the most appropriate option to fill in the blank. The young one of a lion is called a __________ .",
+      "options": {
+        "a": "colt",
+        "b": "chick",
+        "c": "calf",
+        "d": "cub"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Reading Comprehension — daily RC practice",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"cub\". Key Points Let us understand the meaning of the given words in the options: \"Cub\" is the correct term for a young lion. The word \"colt\" refers to a young male horse. \"Chick\" is a term for a baby bird, not a lion. \"Calf\" is used for young cows, not lions. Thus, it can be concluded that the correct word to use in the blank is \"cub.\" Hence, the correct answer is option 4.",
+      "lucent_reference": "English Comprehension — Lucent English section"
+    },
+    {
+      "id": 94,
+      "section": "english",
+      "text": "Select the option that expresses the given sentence in active voice. Has the custard not been cooked by her?",
+      "options": {
+        "a": "Have she cooked the custard?",
+        "b": "Has she cooked the custard?",
+        "c": "Does she not cook the custard?",
+        "d": "Has she not cooked the custard?"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"Has she not cooked the custard? Key Points The sentence is in the passive voice, where the subject receives the action. To convert it to active voice, we need to make the subject the doer of the action. Therefore, we need to rearrange the sentence and use the subject 'she' as the doer of the action (cooking the custard.) The correct sentence in active voice is - Has she not cooked the custard? Hence, the correct answer is option 4. Additional Information Option 1 - Have sh",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 95,
+      "section": "english",
+      "text": "Select the most appropriate ANTONYM of the given word. Hinder",
+      "options": {
+        "a": "Monitor",
+        "b": "Aid",
+        "c": "Domesticate",
+        "d": "Force"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"Aid.\" Key Points Antonym of Hinder means the opposite of it. Hinder means to obstruct or prevent, while Aid means to assist or support. Aid is the opposite of Hinder because it implies helping or facilitating, rather than obstructing or impeding. Examples of Aid as an antonym of Hinder: The new software will aid in increasing productivity, whereas the old system hindered our progress. Hence, the correct answer is option 2. Additional Information Monitor (Option 1) means to",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 96,
+      "section": "english",
+      "text": "Direction : In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Fountains are used today to decorate city parks and squares; to honour individuals or events; for recreation (1) _____________ for entertainment. A splash pad or spray pool allows city residents to enter, get wet and cool off in summer. The musical fountain (2) ___________ moving jets of water, coloured lights and recorded music, controlled by a computer, for dramatic effects. Fountains can (3) _________ also be musical instruments played (4) ___________ obstruction of one or more of their water jets. Drinking fountains provide fresh (5) ___________ in public buildings, parks and public spaces. Select the most appropriate option to fill in blank no. 1.",
+      "options": {
+        "a": "because",
+        "b": "nor",
+        "c": "and",
+        "d": "yet"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"and\". Key Points In the given question the correct word for the blank is: \"And\" is the most appropriate option to fill in the blank as it connects two ideas that are related and continue the sentence's flow. The conjunction \"because\" indicates cause and effect, which may not be suitable in this context. The conjunction \"nor\" is used in negative sentences to indicate that something is not true, which does not fit in this context. The conjunction \"yet\" is used to show a cont",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 97,
+      "section": "english",
+      "text": "Direction : In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Fountains are used today to decorate city parks and squares; to honour individuals or events; for recreation (1) _____________ for entertainment. A splash pad or spray pool allows city residents to enter, get wet and cool off in summer. The musical fountain (2) ___________ moving jets of water, coloured lights and recorded music, controlled by a computer, for dramatic effects. Fountains can (3) _________ also be musical instruments played (4) ___________ obstruction of one or more of their water jets. Drinking fountains provide fresh (5) ___________ in public buildings, parks and public spaces. Select the most appropriate option to fill in blank no. 2.",
+      "options": {
+        "a": "be combined",
+        "b": "combine",
+        "c": "combines",
+        "d": "combined"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"combines.\" Key Points The subject of the sentence is \"The musical fountain,\" which is singular, so the correct verb form is \"combines.\" \"Combine\" is the present tense, while \"combined\" is the past tense. Since the sentence is discussing a current situation, the present tense is more appropriate. Option 1, \"be combined,\" is incorrect because it uses the passive voice and doesn't specify who or what is doing the combining. Option 2, \"combine,\" is also correct grammatically, ",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 98,
+      "section": "english",
+      "text": "Direction : In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Fountains are used today to decorate city parks and squares; to honour individuals or events; for recreation (1) _____________ for entertainment. A splash pad or spray pool allows city residents to enter, get wet and cool off in summer. The musical fountain (2) ___________ moving jets of water, coloured lights and recorded music, controlled by a computer, for dramatic effects. Fountains can (3) _________ also be musical instruments played (4) ___________ obstruction of one or more of their water jets. Drinking fountains provide fresh (5) ___________ in public buildings, parks and public spaces. Select the most appropriate option to fill in blank no. 3.",
+      "options": {
+        "a": "itself",
+        "b": "themselves",
+        "c": "herself",
+        "d": "himself"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"themselves\". Key Points The subject of the sentence is plural (\"fountains\"), so the pronoun must also be plural. \"Themselves\" is the correct plural reflexive pronoun to use in this context. Using \"itself\" would be incorrect because it implies a singular subject. Using \"herself\" or \"himself\" would be incorrect because they imply a singular, gendered subject. Thus, it is clear that the correct word to use is \"themselves.\" Hence, the correct answer is option 2.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 99,
+      "section": "english",
+      "text": "Direction : In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Fountains are used today to decorate city parks and squares; to honour individuals or events; for recreation (1) _____________ for entertainment. A splash pad or spray pool allows city residents to enter, get wet and cool off in summer. The musical fountain (2) ___________ moving jets of water, coloured lights and recorded music, controlled by a computer, for dramatic effects. Fountains can (3) _________ also be musical instruments played (4) ___________ obstruction of one or more of their water jets. Drinking fountains provide fresh (5) ___________ in public buildings, parks and public spaces. Select the most appropriate option to fill in blank no. 4.",
+      "options": {
+        "a": "with",
+        "b": "by",
+        "c": "off",
+        "d": "on"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"by\". Key Points Let us understand the usage of the following: \"By\" is used to indicate the means or method of doing something. Example: I travel to work by car. \"With\" is used to indicate the instrument or tool used to do something. Example: I cut the vegetables with a knife. \"Off\" is used to indicate separation or disconnection. Example: Turn off the lights when you leave the room. \"On\" is used to indicate activation or connection. Example: Turn on the TV to watch your fa",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 100,
+      "section": "english",
+      "text": "Direction : In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Fountains are used today to decorate city parks and squares; to honour individuals or events; for recreation (1) _____________ for entertainment. A splash pad or spray pool allows city residents to enter, get wet and cool off in summer. The musical fountain (2) ___________ moving jets of water, coloured lights and recorded music, controlled by a computer, for dramatic effects. Fountains can (3) _________ also be musical instruments played (4) ___________ obstruction of one or more of their water jets. Drinking fountains provide fresh (5) ___________ in public buildings, parks and public spaces. Select the most appropriate option to fill in blank no. 5. Answers",
+      "options": {
+        "a": "flow of money",
+        "b": "melodious music",
+        "c": "positive thought",
+        "d": "drinking water"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"drinking water.\" Key Points Drinking water is the most appropriate option to fill in blank no. 5. As we go through the given passage, we can understand that the passage is about \"fountains.\" The passage explains how the fountains are used by the society in various ways. Now, the sentence containing blank 5 refers to \"drinking fountain.\" Thus, the correct phrase to use in blank 5 should be \"drinking water\" that is provided in the public spaces. Also, the other options do no",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    }
+  ],
+  "pdf_path": "question_papers/2023/2023-07-20_shift-4_english.pdf"
+}

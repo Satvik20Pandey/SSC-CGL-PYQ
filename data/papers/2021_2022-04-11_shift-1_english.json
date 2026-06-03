@@ -1,0 +1,1728 @@
+{
+  "id": "2021_2022-04-11_shift-1_english",
+  "year": "2021",
+  "date": "2022-04-11",
+  "shift": 1,
+  "language": "english",
+  "label": "SSC CGL 2021 Tier-I (2022-04-11) Shift 1",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 2,
+      "section": "reasoning",
+      "text": "Six letters and symbols, H, h, I, @, % and $, are written on the different faces of a dice. Two position of this dice are shown. Select the letter or symbol that will be on the opposite to the one having 'H'.",
+      "options": {
+        "a": "@",
+        "b": "$",
+        "c": "%",
+        "d": "h"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "In first dice and second dice: Given: Logic: If two dice have the same face value in the given image then their clockwise or anticlockwise wise number are known as opposite numbers in dice. In first dice and second dice. The symbol 'l' is common. The left letter will be opposite each other writing them clockwise starting from I. Symbols Opposite H @ % h I $ Hence, the face opposite the H is “@”. Hence, the correct answer is “@”",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 3,
+      "section": "reasoning",
+      "text": "Select the number from among the given options that can replace the question mark (?) in the following series. 5, 18, 70, 278, ?",
+      "options": {
+        "a": "328",
+        "b": "298",
+        "c": "592",
+        "d": "1110"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The pattern followed here is: (Previous number × 3) + (previous number – 2) = next number Given: 5, 18, 70, 278, ? 1 st number → 5 2 nd number → (5 × 3) + (5 - 2) = 15 + 3 = 18 3 rd number → (18 × 3) + (18 - 2) = 54 + 16 = 70 4 th number → (70 × 3) + (70 - 2) = 210 + 68 = 278 5 th number → (278 × 3) + (278 - 2) = 834 + 276 = 1110 Hence, ''1110\" is the correct answer. Alternate Method The logic followed here is: The Previous number × 4 - 2 = next number. 5, 18, 70, 278, ? 5 × 4 - 2 = 18 18 × 4 - ",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 4,
+      "section": "reasoning",
+      "text": "Select the option that is related to the third term in the same way as the second term is related to the first term. BACTERIA : EXFWBUFX :: WOUNDS : ?",
+      "options": {
+        "a": "ZLSQFW",
+        "b": "ZLRQGV",
+        "c": "YLRQFV",
+        "d": "ZRXQGV"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The logic here is, Consonants alphabet + 3 = next alphabet Vowel alphabet - 3 = previous alphabet BACTERIA : EXFWBUFX Similarly, WOUNDS : ? Hence, \"ZLRQGV\" is the correct answer..",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 5,
+      "section": "reasoning",
+      "text": "Petitioned",
+      "options": {
+        "a": "3, 1, 4, 5, 2",
+        "b": "3, 1, 5, 4, 2",
+        "c": "4, 1, 2, 3, 5",
+        "d": "1, 2, 3, 4, 5"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "c",
+      "explanation": "Decoding the information, Sign @ # % $ Means + - × ÷ Given: 29 @ 128 $ 16 % 7 # 22 After replacing the signs from left to right and using the BODMAS rule, = 29 +128÷16× 7 - 22 = 29 +8× 7- 22 =29 + 56- 22 =85 - 22 = 63 Hence, “63” is the correct answer.",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 6,
+      "section": "reasoning",
+      "text": "Select the number from among the given options that can replace the question mark (?) in the following series. 237, 196, 155, 114, ?",
+      "options": {
+        "a": "98",
+        "b": "73",
+        "c": "64",
+        "d": "47"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The pattern followed here is: Hence, '73' is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 7,
+      "section": "reasoning",
+      "text": "In a certain language, CHHAPAK is coded as DJKEUGR. How will MALANGA be coded in that language? e. Question Not Attempted",
+      "options": {
+        "a": "NCEOSMC",
+        "b": "NCOCMSC",
+        "c": "NCOCSMC",
+        "d": "NCOESMH"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The table is alphabets place value: The pattern followed here is: CHHAPAK is coded as DJKEUGR. Similarly, ' MALANGA ' = ? Hence, the correct answer is \"NCOESMH\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 8,
+      "section": "reasoning",
+      "text": "Select the option that is related to the third number in the same way as the second number is related to the first number. 223 : 350 :: 519 : ?",
+      "options": {
+        "a": "736",
+        "b": "687",
+        "c": "654",
+        "d": "645"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The pattern followed here is, Sum of digits of 1 st number + 1 = Sum of digits of 2 nd number. Now follow the steps: 223 : 350 Sum of digits of 1st number + 1 = Sum of digits of 2nd number. => = (2 + 2 + 3) + 1 = 3 + 5 + 0 => 7 + 1 = 8 => 8 = 8 Similarly, 519 : ? => Sum of digits of 1 st number + 1 = (5 + 1 + 9) + 1 = 15 + 1 = 16 Check option all options: Option (1): 736 → 7 + 3 + 6 = 16 Option (2): 687 → 6 + 8 + 7 = 21 Option (3): 654 → 6 + 5 + 4 = 15 Option (4): 645 → 6 + 4 + 5 = 15 Hence, \"73",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 9,
+      "section": "reasoning",
+      "text": "Select the option in which the given figure is embedded (rotation is NOT allowed).",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The embedded part of this image is: Hence, option (3) is the correct answer.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 10,
+      "section": "reasoning",
+      "text": "The sequence of folding of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded?",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The image obtained when the paper is unfolded is, Hence, option 3 is the correct answer.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 11,
+      "section": "reasoning",
+      "text": "Study the given pattern carefully and select the number from among the given options that can replace the question mark (?) in it.",
+      "options": {
+        "a": "18",
+        "b": "17",
+        "c": "21",
+        "d": "19"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The logic followed here is: Top Number 48: Top number 63: Similarly, Top number 56: Middle number (?) = 21. Hence, the correct answer is \"21\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 12,
+      "section": "reasoning",
+      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The logic followed here is: The upper side three-figure rotates in a cyclic pattern in anticlockwise: 1)Triangle: 1st figure triangle position is upper right and the triangle in the rectangle. 1st to 2nd figure triangle shifted to upper left and triangle in the square. 2nd to 3rd figure triangle shifted to the middle and triangle in the pentagon. 3rd to 4th figure triangle shifted to the upper right side and in the rectangle. 2) Right angle triangle: 1st figure Right angle triangle position is u",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 13,
+      "section": "reasoning",
+      "text": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the letter-cluster that is different.",
+      "options": {
+        "a": "PMN",
+        "b": "GTQ",
+        "c": "SPK",
+        "d": "JGT"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "b",
+      "explanation": "Table show alphabet serial number – The pattern followed is, All follow the same pattern, except 'GTQ’. Hence, “ GTQ ” is the odd one.",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 14,
+      "section": "reasoning",
+      "text": "Mohit and Sudesh bought pens and notebooks from the same shop. Mohit bought 3 pens and 6 notebooks by paying an amount of Rs. 180. Sudesh bought 5 pens and 2 notebooks by paying an amount of Rs.  116. How much did Mohit spend on buying notebooks?",
+      "options": {
+        "a": "Rs. 84",
+        "b": "Rs. 115",
+        "c": "Rs. 138",
+        "d": "Rs. 122"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Let, Price of one pen = x Price of one notebook = y Given: 1) Mohit bought 3 pens and 6 notebooks by paying an amount of Rs. 180 => 3x + 6y = 180 => 3x = 180 – 6y => x = (180 – 6y) ÷ 3 => x = 60 – 2y --------------- (i) 2) Sudesh bought 5 pens and 2 notebooks by paying an amount of Rs. 116 => 5x + 2y = 116 Putting the value of x from eq (i) => 5(60 – 2y) + 2y = 116 => 300 – 10y + 2y = 116 => 300 – 116 = 10y – 2y => 8y = 184 => y = 23 Mohit spend on buying 6 notebooks => 6y = 6 × 23 = 138 Hence, ",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 15,
+      "section": "reasoning",
+      "text": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. TSF, RPJ, PMN, NJR, ?",
+      "options": {
+        "a": "LGN",
+        "b": "KGU",
+        "c": "LGV",
+        "d": "JFV"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Table show alphabet serial number – The pattern followed is, Hence, “LGV” is the complete series.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 16,
+      "section": "reasoning",
+      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: All flowers are beautiful. Vaidehi is beautiful. Conclusions: I. Vaidehi is a flower. II. Some beautiful are flowers.",
+      "options": {
+        "a": "Only conclusion I follows.",
+        "b": "Only conclusion II follows.",
+        "c": "Both the conclusions follow.",
+        "d": "Either conclusion I or II follows."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Syllogism — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Statements: All flowers are beautiful. Vaidehi is beautiful. The least possible diagram for the given statements is as follows Conclusions: I. Vaidehi is a flower → False (No direct relationship given between Vaidehi and flower, so it may be possible but not defined) II. Some beautiful are flowers → True (because all flowers are beautiful, so some beautiful are also flowers) Hence, “ Only conclusion II follows \".",
+      "lucent_reference": "Syllogism — Lucent: Reasoning"
+    },
+    {
+      "id": 17,
+      "section": "reasoning",
+      "text": "Saloni is the daughter of the only son of Kartik. Nirupama is the mother of Deepak. Yamini’s only son, Ankit, is married to Nirupama. Kartik is the paternal grandfather of Deepak. How is Kartik related to Ankit?",
+      "options": {
+        "a": "Brother",
+        "b": "Son",
+        "c": "Father",
+        "d": "Paternal uncle"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Preparing the family tree using the following symbols, Given: 1. Nirupama is the mother of Deepak. 2. Yamini’s only son, Ankit, is married to Nirupama. 3. Kartik is the paternal grandfather of Deepak. 4. Saloni is the daughter of the only son of Kartik. Hence, Kartik is the \"Father\" of Ankit .",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 18,
+      "section": "reasoning",
+      "text": "Gaurav exits from the backdoor of his north-facing house and walks 25 m straight, then he takes a left turn and walks 36 m, then he turns left and walks 47 m. He turns left again and walks 36 m. How far and in which direction is he from his house now?",
+      "options": {
+        "a": "22 m, North",
+        "b": "11 m, North",
+        "c": "22 m, South",
+        "d": "11 m, South"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "Gaurav exits from the backdoor of his north-facing house means Gaurav starts to walk south side. Drawing the diagram according to the given information, 1. Gaurav walks south 25 m straight 2. then he takes a left turn and walks 36 m 3. then he turns left and walks 47 m. 4. He turns left again and walks 36 m. So, Gaurav is 22 km far and the North direction is from his house now Hence, “22 m, North” is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 19,
+      "section": "reasoning",
+      "text": "Select the correct water image of the given combination of letters.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "d",
+      "explanation": "Option 1: - The water image of N is incorrect. Option 2: - The water image of R is incorrect. Option 3: - The water image of D and F are incorrect. Option 4: - This is correct. Hence, \"option (4)\" is the correct answer.",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 20,
+      "section": "reasoning",
+      "text": "Select the set of classes the relationship among which is best illustrated by the following Venn diagram.",
+      "options": {
+        "a": "Fathers, Brothers, Males",
+        "b": "Mothers, Aunts, Doctors",
+        "c": "Literates, Engineers, Farmers",
+        "d": "Grandfathers, Fathers, Males"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "d",
+      "explanation": "Check all the options Option 1:Fathers, Brothers, Males All fathers and brothers are males Option 2: Mothers, Aunts, Doctors Some mothers are Aunts and some mothers and aunties are doctors Option 3: Literates, Engineers, Farmers All engineers are Literates and some farmers are Literates. Option 4: Grandfathers, Fathers, Males All grandfathers are fathers All grandfathers and fathers are male. Hence, ‘ option 4’ is the correct answer.",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 21,
+      "section": "reasoning",
+      "text": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series. _ Z _ C _ L Z _ C _ L _ X _ V L _ _ _ V",
+      "options": {
+        "a": "L, X, V, V, X, C, C, X, Z, Z",
+        "b": "L, X, C, X, V, C, Z, C, Z, C",
+        "c": "X, Z, L, X, V, Z, C, C, C, L",
+        "d": "L, X, V, X, V, Z, C, Z, X, C"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Given: _ Z _ C _ L Z _ C _ L _ X _ V L _ _ _ V By checking options and substituting accordingly. 1) L, X, V, V, X, C, C, X, Z, Z → LZXCV /L ZVCX /LCXCV /LXZZV 2) L, X, C, X, V, C, Z, C, Z, C → LZXCC /L ZXCV /LCXZV /LCZCV 3) X, Z, L, X, V, Z, C, C, C, L →XZZCL /L ZXCV /LZXCV /LCCLV 4) L, X, V, X, V, Z, C, Z, X, C → LZXCV /L ZXCV /LZXCV /LZXCV Here \"L Z X C V\" is repeated itself. Option (4) gives a pattern of L ZX CV -L Z XC V- L ZX CV - LZ X C V Hence, ‘ L, X, V, X, V, Z, C, Z, X, C’ is the corre",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 22,
+      "section": "reasoning",
+      "text": "Select the correct combination of mathematical signs that can sequentially replace the * signs and balance the given equation. 60 * 48 * 36 * 6 * 15 * 53",
+      "options": {
+        "a": "+, ÷, ×, −, =",
+        "b": "+, ÷, −, ×, =",
+        "c": "÷, +, ×, −, =",
+        "d": "×, ÷, +, −, ="
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "a",
+      "explanation": "According to BODMAS rule: Given equation 60 * 48 * 36 * 6 * 15 * 53 Option 1 : Using the combination +, ÷, ×, −, = 60 + 48 ÷ 36 × 6 - 15 = 53 60 + 1.34 × 6 - 15 = 53 60 + 8 - 15 = 53 68 - 15 = 53 53 = 53 ( LHS = RHS ) Option 2 : Using combination +, ÷, −, ×, = 60 +48÷ 36- 6 × 15 = 53 60 + 1.34 -6× 15= 53 60 + 1.34– 90 = 53 61.34 – 90= 53 -28.66 = 53 (LHS ≠ RHS) Option 3 : Using the combination ÷, +, ×, −, = 60÷ 48+ 36 × 6 - 15 = 53 1.25 +36× 6- 15 = 53 1.25+ 216- 15 = 53 217.25 – 15= 53 202.25 =",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 23,
+      "section": "reasoning",
+      "text": "Amit, Gaurav, Hatim, Varun, Yukti and Zaid are sitting in a straight line, all facing the north. Gaurav is fourth to the left of Amit. Yukti is sitting at one corner. Hatim is fourth to the left of Yukti. Zaid is third to the right of Gaurav. Who is sitting at the second place to the left of Zaid?",
+      "options": {
+        "a": "Yukti",
+        "b": "Varun",
+        "c": "Hatim",
+        "d": "Amit"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Total 6 persons facing north:- Amit, Gaurav, Hatim, Varun, Yukti and Zaid. 1) Hatim is fourth to the left of Yukti. 2) Yukti is sitting at one corner. 3) Gaurav is fourth to the left of Amit. 4) Zaid is third to the right of Gaurav. 5) Only Varun is left which is sitting in a blank place. Hence, 'Hatim' is sitting in the second place to the left of Zaid. Hence, the correct answer is \"Hatim\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 24,
+      "section": "reasoning",
+      "text": "In a certain code language, ‘CROWD’ is coded as 23415924 and ‘TRHICK’ is coded as 162491997. How will ‘FRUGAL’ be coded in that language?",
+      "options": {
+        "a": "1221021186",
+        "b": "1226761821",
+        "c": "1521012291",
+        "d": "1512021921"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The table is alphabets place value: The pattern followed here is: Step 1: Vowels place values coded as numbers. Step 2: Consonants opposite alphabet place value code as numbers. Step 3: Then this coded number is arranged in reverse order. ‘CROWD’ is coded as 23415924 And, ‘TRHICK’ is coded as 162491997 Similarly, ‘FRUGAL’ be coded Hence, ‘FRUGAL’ is coded as \"1512021921\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 25,
+      "section": "reasoning",
+      "text": "In a certain code language, 6219 means ‘Sachin is a cricketer’ and 2646 means ‘He played from Mumbai’. Which of the following is the code for ‘Mumbai is very famous’?",
+      "options": {
+        "a": "7945",
+        "b": "2458",
+        "c": "6246",
+        "d": "6285"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The pattern followed here is: 6219 means ‘Sachin is a cricketer’ And, 2646 means ‘He played from Mumbai’ Similarly, ‘Mumbai is very famous’ means ? Hence, the correct answer is\" 6246 \".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 26,
+      "section": "gk",
+      "text": "The British East India Company captured Pondicherry (Puducherry) from the French in the year ______.",
+      "options": {
+        "a": "1674",
+        "b": "1699",
+        "c": "1738",
+        "d": "1761"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian History — Lucent GK Chapter 4-8",
+      "correct_answer": "d",
+      "explanation": "The correct answer is 1761. Key Points The British East India Company captured Pondicherry (Puducherry) from the French in the year 1761 . Puducherry changed hands throughout the Anglo-French wars from 1742 to 1763, with the British \"East India Company\" capturing Puducherry from the French in 1761 and the French Company administration being restored by the Treaty of Paris in 1763. The British \"East India Company\" acquired control of the territory during the French Revolution in 1793, and it was ",
+      "lucent_reference": "Indian History — Lucent GK Chapter 4-8"
+    },
+    {
+      "id": 27,
+      "section": "gk",
+      "text": "Who among the following Rajput rulers defeated Muhammad Ghori in the First Battle of Tarain in 1191 AD?",
+      "options": {
+        "a": "Maldeo Rathore",
+        "b": "Rana Kumbha",
+        "c": "Prithviraj Chauhan",
+        "d": "Bappa Rawal"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Prithviraj Chauhan. Key Points The Rajput ruler Prithviraj Chauhan defeated Muhammad Ghori in the First Battle of Tarain in 1191 AD . Near Tarain, in 1191, the invading Ghurid army led by Muhammad of Ghor and the Rajput confederacy led by Prithviraj Chauhan fought the First Battle of Tarain, also known as the First Battle of Taroari (modern Taraori in Haryana, India). The Rajputs won the battle decisively, but Shihabuddin managed to flee and return to Ghor. After the Ghorid",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 28,
+      "section": "gk",
+      "text": "The allocation towards health and well-being was increased by ______ over the previous year in Union Budget 2021-22.",
+      "options": {
+        "a": "140%",
+        "b": "125%",
+        "c": "137%",
+        "d": "100%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Economics — Lucent GK Chapter 17-18",
+      "correct_answer": "c",
+      "explanation": "The correct answer is 137%. Key Points The allocation towards health and well-being was increased by 137% over the previous year in Union Budget 2021-22 . According to analysts, one of the sectors that have continually been neglected is \"health.\" However, in her Budget 2021-22, Union Finance Minister Nirmala Sitharaman announced a 137 percent increase in the allocation for health from the previous year's budget estimate of over Rs. 94,000 crore (Rs. 94,452 crore) and a 118 percent increase from ",
+      "lucent_reference": "Economics — Lucent GK Chapter 17-18"
+    },
+    {
+      "id": 29,
+      "section": "gk",
+      "text": "Which of the following is also known as the ‘White Mountain’?",
+      "options": {
+        "a": "Cho Oyu",
+        "b": "Lhotse",
+        "c": "Dhaulagiri I",
+        "d": "Makalu"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Geography — Lucent GK Chapter 9-12",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Dhaulagiri I. Key Points Dhaulagiri Iis also known as the ‘White Mountain’. Dhaulagiri, at 8,167 metres above sea level, is the world's seventh-tallest mountain and the highest mountain within a single country's borders (Nepal). A Swiss-Austrian-Nepali expedition climbed it for the first time on May 13, 1960. Dhaulagiri is 34 kilometres east of Annapurna I (8,091 metres). The Kali Gandaki River flows between them in the world's deepest gorge, the Kaligandaki Gorge. Pokhara ",
+      "lucent_reference": "Geography — Lucent GK Chapter 9-12"
+    },
+    {
+      "id": 30,
+      "section": "gk",
+      "text": "Pneumatophores are specialised _______ in hydrophytes.",
+      "options": {
+        "a": "fruits",
+        "b": "roots",
+        "c": "flowers",
+        "d": "seeds"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is roots. Key Points Pneumatophores are specialized root structures that grow out from the water surface and help hydrophytic plants, such as many mangrove species, get the aeration they need for root respiration. Pneumatophores are specialized roots that sprout vertically out of the water or mud to reach the air and get oxygen for the root systems of marshy or tidal trees. Pneumatophores include mangrove knees and bald cypress. It is also known as the air root. These unique a",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 31,
+      "section": "gk",
+      "text": "Which of the following is an Indirect Tax in India?",
+      "options": {
+        "a": "Goods and Services Tax",
+        "b": "Corporation Tax",
+        "c": "Income Tax",
+        "d": "Capital Gains Tax"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Goods and Services Tax. Key Points The Goods and Services Tax (GST ) is a tax on goods and services. It is an indirect tax that was implemented to replace a variety of other indirect taxes such as VAT, service tax, purchase tax, excise duty, and so on. GST is a tax applied in India on the supply of certain goods and services . GST is a multi-stage, all-encompassing tax system that applies to the sale of goods and services. The fundamental goal of this taxing scheme, which i",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 32,
+      "section": "gk",
+      "text": "Which of the following statements is/are correct? I. Only marketed goods and considered while estimating Gross Domestic Product (GDP). II. The work done by a woman at her home is outside the purview of Gross Domestic Product. III. In estimating GDP, only final goods and services are considered.",
+      "options": {
+        "a": "Only I and III",
+        "b": "Only II",
+        "c": "I, II and III",
+        "d": "Only II and III"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Economics — Lucent GK Chapter 17-18",
+      "correct_answer": "c",
+      "explanation": "The correct answer is I, II and III. Key Points The total monetary or market worth of all finished goods and services produced inside a country's borders in a certain time period is known as Gross Domestic Product(GDP) . GDP includes the total value of final products that are produced and sold (and not resold) within the current year. It serves as a comprehensive scorecard of a country's economic health because it is a wide measure of entire domestic production. In a free market economy, GDP inc",
+      "lucent_reference": "Economics — Lucent GK Chapter 17-18"
+    },
+    {
+      "id": 33,
+      "section": "gk",
+      "text": "______ was an important port city in ancient India.",
+      "options": {
+        "a": "Tamralipti",
+        "b": "Ahichhatra",
+        "c": "Champa",
+        "d": "Shravasti"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Tamralipti. Key Points Tamralipti was an ancient Bengal port city and the capital of the Suhma Kingdom, located on the Bay of Bengal's shore. It is typically attributed to the Tamluk town in modern-day Purba Medinipur, West Bengal. It was close to the river Rupnarayan. Its name comes from the Sanskrit term \"tmra,\" which refers to copper, which was mined nearby at Ghatsila in the Chota Nagpur Plateau's Singbhum region and traded through this port. Tamralipta was the principa",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 34,
+      "section": "gk",
+      "text": "With which of the following oceans would you associate the ‘Ring of Fire’?",
+      "options": {
+        "a": "Pacific",
+        "b": "Indian",
+        "c": "Atlantic",
+        "d": "Arctic"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Pacific. Key Points Many volcanic eruptions and earthquakes occur in the Ring of Fire , which runs along much of the Pacific Ocean's rim . The Ring of Fire is a 40,000 km long and up to 500 km broad horseshoe- shaped ring. The Pacific coasts of South America, North America, and Kamchatka , as well as certain islands in the western Pacific Ocean, make up the Ring of Fire. Although geologists agree on almost all of the locations that make up the Ring of Fire, the dispute on t",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 35,
+      "section": "gk",
+      "text": "Who among the following became the Chief Minister of Uttarakhand in March 2021?",
+      "options": {
+        "a": "Madan Kaushik",
+        "b": "Dhan Singh Rawat",
+        "c": "BC Khanduri",
+        "d": "Tirath Singh  Rawa t"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Tirath Singh Rawat. Key Points Tirath Singh Rawat became the Chief Minister of Uttarakhand in March 2021 . He is a former Chief Minister of Uttarakhand and a serving Member of Parliament in India. In the 2019 Indian general election, he was elected to the 17th Lok Sabha from the Garhwal constituency as a member of the Bharatiya Janata Party. From 9 February 2013 until 31 December 2015, he was the party head of the Bharatiya Janata Party Uttarakhand and a former member of th",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 36,
+      "section": "gk",
+      "text": "In which of the following states/union territories was an election NOT held during March-April 2021?",
+      "options": {
+        "a": "West Bengal",
+        "b": "Bihar",
+        "c": "Tamil Nadu",
+        "d": "Puducherry"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Bihar. Key Points The election was NOT held in Bihar during March -April 2021 . Members of the Seventeenth Bihar Legislative Assembly were elected in three parts from October to November. The previous Bihar Sixteenth Legislative Assembly's tenure concluded on November 29, 2020. Following the elections, incumbent Chief Minister Nitish Kumar was re-sworn in as Chief Minister after being chosen as the leader of the National Democratic Alliance in Bihar, and two new deputy Chie",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 37,
+      "section": "gk",
+      "text": "Who among the following is the author of the book ‘The Secret of the Veda’?",
+      "options": {
+        "a": "Swami Vivekananda",
+        "b": "Annie Besant",
+        "c": "Sri Aurobindo",
+        "d": "J Krishnamurti"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Sri Aurobindo. Key Points The book ‘The Secret of the Veda' was written by Sri Aurobindo. This volume comprises Sri Aurobindo’s writings on and translations of the Rig Veda that were published in the monthly review ' Arya ' between 1914 and 1920 . Most of this material appeared under three headings: The Secret of the Veda , August 1914 – July 1916. Selected Hymns , August 1914 – July 1915. Hymns of the Atris , August 1915 – December 1917. Sri Aurobindo was an Indian nationa",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 38,
+      "section": "gk",
+      "text": "Which of the following teams won the Indian Super League 2020-21?",
+      "options": {
+        "a": "Kerala Blasters FC",
+        "b": "ATK Mohun Bagan",
+        "c": "Mumbai City FC",
+        "d": "NorthEast United FC"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Mumbai City FC. Key Points At the GMC Stadium in Goa, Mumbai City FC defeated ATK Mohun Bagan (ATKMB) 2-0 to win the Indian Super LeagueWinners Shield and the coveted AFC Champions League slot that comes with it. Mumbai and ATKMB tied for the first position with 40 points, but the former won due to a stronger head-to-head record. Mumbai City FC became the second Indian team to qualify for the AFC Champions League group stages. Mumbai City Football Team is an Indian professi",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 39,
+      "section": "gk",
+      "text": "The theme for International Mother Earth Day, 2021 was ‘________’.",
+      "options": {
+        "a": "Climate Action",
+        "b": "Restore our Earth",
+        "c": "End Plastic Pollution",
+        "d": "Protect our Species"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Restore our Earth. Key Points The theme for International Mother Earth Day, 2021 was 'Restore our Earth'. Every year on April 22nd, the world celebrates Earth Day, also known as International Mother Earth Day. The day will be commemorated around the world to raise awareness about the environment and encourage people to support environmental protection. The 51st anniversary of World Earth Day, which began in 1970, celebrated in 2021. In 2009, the United Nations renamed Earth",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 40,
+      "section": "gk",
+      "text": "Which of the following Amendments of the Constitution of India added a new fundamental duty under Article 51-A?",
+      "options": {
+        "a": "Eighty-Seventh Amendment Act, 2003",
+        "b": "Eighty-Eighth Amendment Act, 2003",
+        "c": "Eighty-Sixth Amendment Act, 2002",
+        "d": "Eighty-Fifth Amendment Act, 2001"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Eighty-Sixth Amendment Act, 2002. Key Points Eighty-Sixth Amendment Act, 2002 added a new fundamental duty under Article 51-A . The Constitution of India's Eighty-sixth Amendment guarantees the right to education for children aged six to fourteen and early childhood care for children under the age of six. It has replaced Article 45 (Early Childhood Education) of directive principles of State policy with Article 21A (Right to Education as a Fundamental Right) and altered Art",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 41,
+      "section": "gk",
+      "text": "At least ________ of the carbon dioxide fixation on earth is carried out by algae through photosynthesis.",
+      "options": {
+        "a": "a quarter",
+        "b": "one-tenth",
+        "c": "one-third",
+        "d": "a half"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is a half. Key Points Algae photosynthesis accounts for at least half of all carbon dioxide fixing on the planet. They enhance the amount of dissolved oxygen in their immediate environment because they are photosynthetic . The conversion of inorganic carbon to organic carbon by living organisms is known as carbon dioxide fixation. Important Points Biological carbon fixation, also known as carbon assimilation, is the process by which living organisms transform inorganic carbon ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 42,
+      "section": "gk",
+      "text": "A Ghatam is a ______. instrument",
+      "options": {
+        "a": "small handheld drum that resembles a tambourine",
+        "b": "percussion instrument made of leather and jackwood",
+        "c": "large, narrow-mouthed earthenware pot used as a percussion",
+        "d": "wind instrument made of wood and metal"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is large, narrow-mouthed earthenware pot used as a percussion instrument. Key Points A Ghatam is a large, narrow-mouthed earthenware pot used as a percussion instrument. The ghatam is a percussion instrument that is utilized in several Indian repertoires. The ghatam is an Indian percussion instrument that dates back thousands of years. It's a narrow-mouthed clay pot. A small amount of plasticine clay or water can be used to change the pitch significantly. Important Points The ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 43,
+      "section": "gk",
+      "text": "Tribes of the Nicobar Islands pay their respects to the departed soul of the head of the family during the ________.",
+      "options": {
+        "a": "Ossuary Feast",
+        "b": "Jagaddhatri Puja",
+        "c": "Kalpataru Utsav",
+        "d": "Gajan Festival"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Ossuary Feast. Key Points Tribes of the Nicobar Islands pay their respects to the departed soul of the head of the family during the Ossuary Feast . The Andaman and Nicobar Islands' Nicobar dance is a captivating indigenous circle dance . It is typically performed in or around the houses on the island of Car Nicobar during the Ossuary Festival or the Pig Festival. This dance is devoted to the house's deceased head. Long night dances under the swaying palms in total moonligh",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 44,
+      "section": "gk",
+      "text": "Which of the following days is celebrated as ‘World Water Day’?",
+      "options": {
+        "a": "18 February",
+        "b": "29 March",
+        "c": "22 March",
+        "d": "5 April"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is 22 March. Key Points World Water Day is an annual United Nations (UN) commemoration held on March 22 that emphasises the importance of clean water. The day is used to advocate for sustainable freshwater resource management. Each day's subject focuses on topics related to clean water, sanitation, and hygiene (WASH), which aligns with the Sustainable Development Goal 6 aims. World Water Day is organized by UN-Water , which chooses the theme each year in conjunction with UN in",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 45,
+      "section": "gk",
+      "text": "In which year was the ‘Lotteries Regulation Act’ passed?",
+      "options": {
+        "a": "1991",
+        "b": "1993",
+        "c": "1999",
+        "d": "1998"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is 1998. Key Points The Lotteries Regulation Act of 1998 is a significant piece of law that establishes detailed standards for the central government's handling of Indian lotteries. It also permits state governments to conduct and regulate lotteries under certain conditions. This legislation was passed on the 7th of July, 1998, and went into effect on the 2nd of October, 1998. The Lotteries (Regulation) Ordinance of 1998 is repealed. Furthermore, the phrase \"bumper draw of the",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 46,
+      "section": "gk",
+      "text": "The numerical taxonomy of plants is based on which of the following?",
+      "options": {
+        "a": "All observable characteristics",
+        "b": "Chemical constituents",
+        "c": "Structure",
+        "d": "Chromosome number"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is All observable characteristics. Key Points Numerical taxonomy is a biological systematics classification system that deals with the numerical grouping of taxonomic units based on their character states. Its goal is to establish a taxonomy utilizing numerical algorithms such as cluster analysis rather than subjective property evaluation. Robert R. Sokal and Peter H. A. Sneath first proposed the idea in 1963, and the same authors later expanded on it. They divided the field i",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 47,
+      "section": "gk",
+      "text": "According to Ramsar Convention, which of the following is World Wetlands Day?",
+      "options": {
+        "a": "2 nd February",
+        "b": "15 th January",
+        "c": "19 th December",
+        "d": "18 th March"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is 2 nd February. Key Points World Wetlands Day is an environmental celebration that began in 1971 when a group of environmentalists gathered to reaffirm the protection and love for wetlands, which are small ecosystems of plant life and organisms found within water bodies that provide abundant ecological health to not only water bodies but entire environments. The World Wetlands Secretary Department is based in Gland, Switzerland , and according to the Ramsar Convention, the f",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 48,
+      "section": "gk",
+      "text": "The former Spanish footballer, Antonio Lopez Habas, was the coach at the Hero ISL 2020-21 of which of the following football teams?",
+      "options": {
+        "a": "FC Goa",
+        "b": "ATK Mohun Bagan",
+        "c": "Kerala Blasters",
+        "d": "SC East Bengal"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is ATK Mohun Bagan. Key Points The former Spanish footballer, Antonio Lopez Habas, was the coach at the Hero ISL 2020-21 of ATK Mohun Bagan. He is a former defender and manager in the Spanish professional football league. On March 15, 2020, he signed with the newly created ATK Mohun Bagan. His team finished level with Mumbai City in the first stage of his debut season, but was pushed down to second place on head-to-head points and lost the final 2–1. He agreed to a one-year co",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 49,
+      "section": "gk",
+      "text": "On which day was the National Emblem of India adopted?",
+      "options": {
+        "a": "15th August 1947",
+        "b": "26th January 1959",
+        "c": "26th January 1950",
+        "d": "15th August 1952"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is 26 th January 1950. Key Points The National Emblem of India was adopted on 26 th January 1950 . It is a representational seal of the Republic of India, based on Ashoka Pillar's Lion Capital (based in Sarnath, Uttar Pradesh.) The Indian National Emblem's motto is 'Satyamev Jayate, ' which means 'Truth Alone Triumphs.' The National Emblem is a symbol of power that appears in all official government communications. \"A heraldic instrument or symbolic object as a unique insignia",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 50,
+      "section": "gk",
+      "text": "________ is reducing the degree or intensity of, or eliminating, pollution.",
+      "options": {
+        "a": "Aeration",
+        "b": "Aerosol",
+        "c": "Absorption",
+        "d": "Abatement"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Abatement. Key Points Abatement is reducing the degree or intensity of or eliminating, pollution. Restoration, reclamation, or recovery of natural resources are examples of abatement methods for reducing the degree or intensity of pollution. Only until the causes of pollution have been thoroughly identified can pollution abatement strategies be successfully implemented. Because it is intimately linked to urban planning, urban greenery and its role in pollution abatement is ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 51,
+      "section": "quant",
+      "text": "The average weight of P and his three friends is 55 kg. If P is 4 kg more than the average weight of his three friends, what is P's weight (in kg)?",
+      "options": {
+        "a": "60",
+        "b": "54",
+        "c": "58",
+        "d": "62"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Given: The average weight of P and his three friends = 55 kg The weight of P = 4 kg more than the average weight of his three friends Formula used: The total sum of the terms = Average × Number of terms Calculation: The total weight of P and his three friends = 55 × 4 = 220 kg Let, the average weight of three friends = x So, the total weight of three friends = 3x The weight of P = x + 4 Then, (x + 4) + 3x = 220 ⇒ 4x + 4 = 220 ⇒ 4x = 220 - 4 = 216 ⇒ x = 216/4 = 54 ∴ P's weight = 4 + 54 = 58 kg ∴ ",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 52,
+      "section": "quant",
+      "text": "A sold a mobile phone to B at a gain of 25% and B sold it to C at a loss of 10%. If C paid Rs. 5,625 for it, how much did A pay (in Rs.) for the phone?",
+      "options": {
+        "a": "4,500",
+        "b": "4,800",
+        "c": "5,100",
+        "d": "5,000"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Given: A sold a mobile phone to B at a gain of 25% B sold the mobile to C at a loss of 10% Total money paid by C = Rs. 5625 Calculation: Let, the A paid for the mobile phone = x So, x × (125/100) × (90/100) = 5625 ⇒ x = 5625 × (100/125) × (100/90) ⇒ x = 5000 ∴ A paid Rs. 5000 (in Rs.) for the phone",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 53,
+      "section": "quant",
+      "text": "The angle of elevation of the top of an unfinished tower at a point distant 78 m from its base is 30°. How much higher must the tower be raised (in m) so that the angle of elevation of the top of the finished tower at the same point will be 60º?",
+      "options": {
+        "a": "52√3",
+        "b": "26√3",
+        "c": "80",
+        "d": "78√3"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given: The angle of elevation of the top of an unfinished tower at a point = 30° The angle of elevation of the top of the finished tower at the point = 60° The distance from the tower to the point = 78 m Calculation: Here, OC = Height of the unfinished tower AC = The height will be the finished tower's height In ΔOBC, tan 30° = OC/BC ⇒ 1/√3 = OC/78 [∵ tan 30° = 1/√3 ] ⇒ OC = 78/√3 ⇒ OC = (78 × √3)/( √3 × √3) = 26√3 .....(1) Let, the height of the tower will be raised (AO) = x In ΔABC, tan 60° = ",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 54,
+      "section": "quant",
+      "text": "A motorboat whose speed is 20 km/h in still water takes 30 minutes more to go 24 km upstream than to cover the same distance downstream. If the speed of the boat in still water is increased by 2 km/h, then how much time will it take to go 39 km downstream and 30 km upstream?",
+      "options": {
+        "a": "2 h 50 m",
+        "b": "3 h 10 m",
+        "c": "3 h 40 m",
+        "d": "2 h 40 m"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given: The speed of the motorboat in still water = 20 km/h Concept used: If the speed of a boat in still water is x km/h and the speed of the stream is y km/h, then Downstream speed = (x + y) km/h Upstream speed = (x - y) km/h Time = Distance/Speed Calculation: According to the question, the motorboat takes 30 minutes more to go 24 km upstream than to cover the same distance downstream. Let, the speed of the water = x km/h So, 24/(20 - x) = 24/(20 + x) + (1/2) [∵ 30 minutes = 1/2 hour] ⇒ 24/(20 ",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 55,
+      "section": "quant",
+      "text": "If 4sin 2 θ = 3(1+ cos θ), 0° < θ < 90°, then what is the value of (2tan θ + 4sin θ - sec θ)?",
+      "options": {
+        "a": "4√15 - 3",
+        "b": "3√15 - 4",
+        "c": "15√3 + 3",
+        "d": "15√3 - 4"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given: 4sin 2 θ = 3(1+ cos θ), 0° < θ < 90° Calculation: 4 (1 - cos 2 θ) = 3 + 3cos θ ⇒ 4 - 4cos 2 θ = 3 + 3cos θ ⇒ 4cos 2 θ + 3cos θ - 1 = 0 ⇒ 4cos 2 θ + 4cos θ - cos θ - 1 = 0 ⇒ 4cos θ (cos θ + 1) - 1 (cos θ + 1) = 0 ⇒ (4cos θ - 1) (cos θ + 1) = 0 ⇒ cos θ + 1 = 0 ⇒ cos θ = - 1 [Not possible because 0° < θ < 90] ⇒ 4cos θ - 1 = 0 ⇒ cos θ = 1/4 We can get all value by using the image below, The height will be = √(4 2- 1 2) = √(16 - 1) = √15 So, (2tan θ + 4sin θ - sec θ) = (2 × √15) + (4 × √15/4) ",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 56,
+      "section": "quant",
+      "text": "Find the greatest number 23a68b, which is divisible by 3 but NOT divisible by 9.",
+      "options": {
+        "a": "238689",
+        "b": "239685",
+        "c": "239688",
+        "d": "237687"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Number System — Lucent Maths Ch. 1-3",
+      "correct_answer": "b",
+      "explanation": "Given: The given number = 23a68b Concept used: Divisibility rule of 3: A number will be divisible by 3 if the sum of the digits of the number is divisible by 3 Divisibility rule of 9: A number will be divisible by 9 if the sum of the digits of the number is divisible by 9 Calculation: For option 1, t he sum of the digits = 2 + 3 + 8 + 6 + 8 + 9 = 36 (Divisible by 3 and 9) For option 2, t he sum of the digits = 2 + 3 + 9 + 6 + 8 + 5 = 33 (Divisible by 3 but not divisible by 9) For option 3, the s",
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+    },
+    {
+      "id": 57,
+      "section": "quant",
+      "text": "Some students (only boys and girls) from different schools appeared for an Olympiad exam. 20% of the boys and 15% of the girls failed the exam. The number of boys who passed the exam was 70 more than that of the girls who passed the exam. A total of 90 students failed. Find the number of students that appeared for the exam.",
+      "options": {
+        "a": "350",
+        "b": "420",
+        "c": "400",
+        "d": "500"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Given: 20% of the boys and 15% of the girls failed the exam. Total number of students who failed = 90 Calculation: The percentage of boys who passed = (100 - 20)% = 80% The percentage of girls who passed = (100 - 15)% = 85% Let, the number of appeared boys = x The number of appeared girls = y So, 80x/100 - 85y/100 = 70 ⇒ 5 (16x - 17y) = 7000 ⇒ 16x - 17y = 1400 .....(1) Also, 20x/100 + 15y/100 = 90 ⇒ 5 (4x + 3y) = 9000 ⇒ 4x + 3y = 1800 .....(2) Multiplying 4 to equation (2), 16x + 12y = 7200 ....",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 58,
+      "section": "quant",
+      "text": "If (x + 6y) = 8, and xy = 2, where x > 0, what is the value of (x 3+ 216y 3)?",
+      "options": {
+        "a": "476",
+        "b": "368",
+        "c": "224",
+        "d": "288"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given: (x + 6y) = 8 xy = 2 Formula used: (a + b) 3= a 3+ b 3+ 3ab (a + b) Calculation: xy = 2 ⇒ y = 2/x .....(1) Also, (x + 6y) = 8 ⇒ x + (6 × 2/x) = 8 ⇒ x + 12/x = 8 .....(2) ⇒ (x + 12/x) 3= 8 3 [Taking cube of both sides] ⇒ x 3+ (12/x) 3+ 3 × x × (12/x) (x + 12/x) 512 ⇒ x 3 + (12/x) 3 + 3 × 12 × 8 = 512 [∵ We get from equation (2), x + 12/x = 8] ⇒ x 3 + (12/x) 3 + 288 = 512 ⇒ x 3 + (12/x) 3 = 512 - 288 ⇒ x 3 + [(2 × 6)/x] 3= 224 ⇒ x 3 + (6y) 3= 224 [∵ y = 2/x] ⇒ x 3 + 216y 3= 224 ∴ The value o",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 59,
+      "section": "quant",
+      "text": "In a ΔABC, points P, Q and R are taken on AB, BC and CA, respectively, such that BQ = PQ and QC = QR. If ∠BAC = 75º, what is the measure of ∠PQR (in degrees)?",
+      "options": {
+        "a": "75",
+        "b": "50",
+        "c": "30",
+        "d": "40"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Shortcut Trick ∠BAC = 75º ∠ABC + ∠ACB + ∠BAC = 180° ∠ABC + ∠ACB + 75° = 180° ∠ABC + ∠ACB = 180° - 75° = 105° Let, ∠ABC = ∠PBQ = 70° and ∠ACB = ∠RCQ = 35° So, ∠PQR = 180° - (∠PQB + ∠RQC) = 180° - [(180° - 2∠PBQ) + (180° - 2∠RQC) [∵ BQ = PQ; QC = QR] = 180° - [(180° - 2 × 70°) + (180° - 2 × 35°)] = 180° - (40° + 110°) = 180° - 150° = 30° Alternate Method Given: In a ΔABC, ∠BAC = 75º BQ = PQ and QC = QR Concept used: The sum of all three angles of a triangle = 180° The sum of all angles on a straig",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 60,
+      "section": "quant",
+      "text": "A can finish a piece of the work in 16 days and B can finish it in 12 days. They worked together for 4 days and then A left. B finished the remaining work. For how many total number of days did B work to finish the work completely?",
+      "options": {
+        "a": "6",
+        "b": "4",
+        "c": "8",
+        "d": "9"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "Shortcut Trick Total work = 48 (LCM of 16 and 12) Efficiency = Work/Time Total efficiency = 3 + 4 = 7 units Remaining work after 4 days = 48 - (7 × 4) = 48 - 28 = 20 units Time is taken by B to finish the remaining work = 20/4 = 5 days Total number of days B work = 4 + 5 = 9 days ∴ B work the total number 9 days to finish the work completely. Alternate Method Given: A can finish a piece of the work in 16 days B can finish the same work in 12 days Calculation: A can finish in 1 day = 1/16 work A ",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 61,
+      "section": "quant",
+      "text": "The value of:",
+      "options": {
+        "a": "0",
+        "b": "4",
+        "c": "3",
+        "d": "2"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Given: The given expression = Formula used: cos 67° = sin (90° - 67°) = sin 23° sin 67° = cos ( 90° - 67° ) = cos 23° sin 2 θ + cos 2 θ = 1 sec 2 θ - tan 2 θ = 1 Calculation: = = = sin 2 23° + 1 + cos 2 23° + 1 ​ cosec 20 −tan 70 2 ∘ 2 ∘ sin 23 cos 67 +sec 52 sin 38 +cos 23 sin 67 +cosec52 cos 38 ∘ ∘ ∘ ∘ ∘ ∘ ∘ ∘ ​ cosec 20 −tan 70 2 ∘ 2 ∘ sin 23 cos 67 +sec 52 sin 38 +cos 23 sin 67 +cosec52 cos 38 ∘ ∘ ∘ ∘ ∘ ∘ ∘ ∘ ​ sec 70 −tan 70 2 ∘ 2 ∘ sin 23 sin 23 + ​ sin 38 +cos23 cos23 + ​ cos 38 ∘ ∘ cos 5",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 62,
+      "section": "quant",
+      "text": "LCM of two numbers is 56 times their HCF, with the sum of their HCF and LCM being 1710. If one of the two numbers is 240, then what is the other number? ​ cosec 20 −tan 70 2 ∘ 2 ∘ sin 23 cos 67 +sec 52 sin 38 +cos 23 sin 67 +cosec52 cos 38 ∘ ∘ ∘ ∘ ∘ ∘ ∘ ∘",
+      "options": {
+        "a": "210",
+        "b": "171",
+        "c": "57",
+        "d": "1680"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given: LCM = 56 × HCF HCF + LCM = 1710 Formula used: HCF × LCM = Product of two numbers Calculation: Let, HCF = x and LCM = 56x So, x + 56x = 1710 ⇒ 57x = 1710 ⇒ x = 1710/57 = 30 Then, HCF = 30 and LCM = 30 × 56 = 1680 One number = 240 Let, another number = a Therefore, 30 × 1680 = 240 × a ⇒ a = ( 30 × 1680 )/240 = 210 ∴ The other number is 210",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 63,
+      "section": "quant",
+      "text": "The following bar graph shows exports of cars of type A and B (in Rs. millions) from 2014 to 2018. What is the ratio of the total exports of cars of type A in 2014 and 2017 to the total exports of cars of type B in 2015 and 2016?",
+      "options": {
+        "a": "5 : 6",
+        "b": "3 : 2",
+        "c": "10 : 9",
+        "d": "11 : 10"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given: The total exports of cars of type A and B (in Rs. millions) from 2014 to 2018 are shown in the bar graph. Calculation: Total total exports of cars of type A in 2014 and 2017 = 200 + 175 = 375 T he total exports of cars of type B in 2015 and 2016 = 250 + 200 = 450 The ratio = 375 : 450 = 5 : 6 ∴ The ratio of the total exports of cars of type A in 2014 and 2017 to the total exports of cars of type B in 2015 and 2016 is 5 : 6",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 64,
+      "section": "quant",
+      "text": "A certain sum is deposited for 4 years at a rate of 10% per annum on compound interest compounded annually. The difference between the interest at the end of 2 years and that at the end of 4 years is Rs. 5,082. Find the sum (in Rs.).",
+      "options": {
+        "a": "20,000",
+        "b": "10,164",
+        "c": "50,820",
+        "d": "25,500"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Shortcut Trick We know, successive interest of a% and b% = [a + b + ab/100]% The successive interest for 2 years = [10 + 10 + (10 × 10)/100]% = 21% The successive interest for 3 years = [21 + 10 + (21 × 10)/100]% = 33.1% The successive interest for 4 years = [33.1 + 10 + (33.1 × 10)/100]% = 46.41 % The difference of interest between 4 and 2 years = 46.41 - 21 = 25.41% So, 25.41% → 5082 Then, 100% → (5082/25.41) × 100 = 20000 ∴ The sum (in Rs.) is Rs. 20000 Alternate Method Given: A certain sum i",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 65,
+      "section": "quant",
+      "text": "An equilateral triangle ABC is inscribed in a circle with centre O. D is a point on the minor arc BC and ∠CBD = 40º. Find the measure of ∠BCD.",
+      "options": {
+        "a": "40º",
+        "b": "30º",
+        "c": "50º",
+        "d": "20º"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "d",
+      "explanation": "Given: An equilateral triangle ABC is inscribed in a circle with centre O ∠CBD = 40º Concept used: The sum of the opposite angles of a cyclic quadrilateral = 180° The sum of all three angles of a triangle = 180° Calculation: ∠ABC = ∠ACB = ∠BAC = 60° [∵ ΔABC is an equilateral triangle ] Also, ∠BAC + ∠BDC = 180° ⇒ 60° + ∠BDC = 180° ⇒ ∠BDC = 180° - 60° = 120° Also, ∠CBD + ∠BDC + ∠BCD = 180° ⇒ 40° + 120° + ∠BCD = 180° ⇒ ∠BCD = 180° - 40° - 120° = 20° ∴ The value of ∠BCD is 20°",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 66,
+      "section": "quant",
+      "text": "The lengths of the three sides of a right-angled triangle are (x - 1) cm, (x + 1) cm and (x + 3) cm, respectively. The hypotenuse of the right-angled triangle (in cm) is:",
+      "options": {
+        "a": "6",
+        "b": "12",
+        "c": "7",
+        "d": "10"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Given: The lengths of the three sides of a right-angled triangle are (x - 1) cm, (x + 1) cm and (x + 3) cm Formula used: In a right-angled triangle, Hypotenuse2 = Perpendicular2 + Base2 Calculation: Here, (x + 3) is greater than other sides for each value of x We can take (x + 3) as the hypotenuse So, (x + 3)2 = (x + 1)2 + (x - 1)2 ⇒ x2 + 6x + 9 = 2 (x2 + 1) [By using (a + b) 2 + (a - b) 2 = 2 (a2 + b2) formula] ⇒ x2 + 6x + 9 = 2x 2 + 2 ⇒ 2x 2 - x 2 - 6x + 2 - 9 = 0 ⇒ x 2 - 6x - 7 = 0 ⇒ x 2 - 7x",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 67,
+      "section": "quant",
+      "text": "The given histogram represents the marks of students in Mathematics test of a certain class. The total number of students is 350. Study the graph and answer the question that follows. What is the ratio of the total number of students who scored 140 marks and above to the total number of students who scored marks between 60 to 120?",
+      "options": {
+        "a": "11 : 9",
+        "b": "9 : 11",
+        "c": "110 : 137",
+        "d": "137 : 110"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given: The total number of students = 350 Calculation: The total number of students who scored 140 marks and above = 55 + 40 + 15 = 110 The total number of students who scored marks between 60 to 120 = 32 + 45 + 60 = 137 The ratio = 110 : 137 ∴ T he ratio of the total number of students who scored 140 marks and above to the total number of students who scored marks between 60 to 120 is 110 : 137",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 68,
+      "section": "quant",
+      "text": "The ratio of the monthly incomes of A and B is 11 : 13 and the ratio of their expenditures is 9 : 11. If both of them manage to save Rs. 4,000 per month, then find the difference in their incomes (in Rs.)",
+      "options": {
+        "a": "4,000",
+        "b": "2,500",
+        "c": "3,000",
+        "d": "3,200"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Shortcut Trick The difference = 2 ratio = Rs. 4000 Their income difference = 13 - 11 = 2 ratio ∴ Income difference = Rs. 4000 ∴ The difference between A and B's incomes (in Rs.) is Rs. 4000 Alternate Method Given: The ratio of the monthly incomes of A and B = 11 : 13 The ratio of expenditures of A and B = 9 : 11 Both of them save = Rs. 4000 per month Calculation: Let, the monthly income of A = 11x The monthly income of B = 13x The monthly expenditures of A = 9y The monthly expenditures of B = 11",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 69,
+      "section": "quant",
+      "text": "A solid cube of side 8 cm is dropped into a rectangular container of length 16 cm, breadth 8 cm and height 15 cm which is partly filled with water. If the cube is completely submerged, then the rise of water level (in cm) is:",
+      "options": {
+        "a": "6",
+        "b": "4",
+        "c": "2",
+        "d": "5"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given: Each side of the cube = 8 cm The rectangular container has a length of 16 cm, breadth of 8 cm, and height of 15 cm Formula used: The volume of cube = (Edge) 3 The volume of a cuboid = Length × Breadth × Height Calculation: The volume of cube = The volume of the rectangular container with a length of 16 cm, breadth of 8 cm, and height of the water level rise Let, the height of the water level will rise = x cm So, 8 3= 16 × 8 × x ⇒ 512 = 128 × x ⇒ x = 512/128 = 4 ∴ The rise of water level (",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 70,
+      "section": "quant",
+      "text": "The number of cars passing the road near a colony from 6 am to 12 noon has been shown in the following histogram. What is the ratio of the number of cars passed between 6 am and 8 am to the number of cars passed between 9 am and 11 am?",
+      "options": {
+        "a": "7 : 4",
+        "b": "21 : 19",
+        "c": "14 : 23",
+        "d": "5 : 6"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Given: There are the number of cars passing the road near a colony from 6 am to 12 noon has been shown in the following histogram. Calculation: The number of cars passed between 6 am and 8 am = 70 + 105 = 175 The number of cars passed between 9 am and 11 am = 115 + 95 = 210 The ratio = 175 : 210 = 5 : 6 ∴ The ratio of the number of cars passed between 6 am and 8 am to the number of cars passed between 9 am and 11 am is 5 : 6",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 71,
+      "section": "quant",
+      "text": "An item costs Rs. 400. During a festival sale, a company offers a sale discount that offers x% off on its regular price along with a discount coupon of 10%. The price of the item after using both the sale discount and the discount coupon, is Rs. 216. What is the value of x?",
+      "options": {
+        "a": "30",
+        "b": "40",
+        "c": "35",
+        "d": "25"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given: The cost price of an item = Rs. 400 The selling price of the item = Rs. 216 Sale discount = x% Coupon discount = 10% Formula used: The successive discount of a% and b% = (a + b - ab/100)% Discount% = (Discount/M.P.) × 100 Where, M.P. = Marked price Calculation: Here, Marked price = The cost price of an item = Rs. 400 (Because discount is given on this price.) The discount = 400 - 216 = Rs. 184 The total discount = (184/400) × 100 = 46% So, x + 10 - (10x/100) = 46 ⇒ x + 10 - x/10 = 46 ⇒ 9 ",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 72,
+      "section": "quant",
+      "text": "If x + y + 3 = 0, then find the value of x 3+ y 3- 9xy + 9.",
+      "options": {
+        "a": "-36",
+        "b": "-18",
+        "c": "36",
+        "d": "18"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given: x + y + 3 = 0 Formula used: (a + b) 3 = a 3 + b 3 + 3ab (a + b) Calculation: x + y + 3 = 0 ⇒ x + y = - 3 .....(1) ⇒ (x + y) 3= (- 3) 3 [Taking cube of both sides] ⇒ x 3 + y 3 + 3xy (x + y) = - 27 ⇒ x 3 + y 3 + 3xy × (- 3) = - 27 [∵ x + y = - 3] ⇒ x 3 + y 3 - 9xy = - 27 ⇒ x 3 + y 3 - 9xy + 9 = - 27 + 9 [Adding 9 in both sides] ⇒ x 3 + y 3 - 9xy + 9 = - 18 ∴ The value of x 3 + y 3 - 9xy + 9 is (- 18)",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 73,
+      "section": "quant",
+      "text": "AB is a diameter of a circle with centre O. A tangent is drawn at point A. C is a point on the circle such that BC produced meets the tangent at P. If ∠APC = 62º, then find the measure of the minor arc AC.",
+      "options": {
+        "a": "31º",
+        "b": "62º",
+        "c": "28º",
+        "d": "56º"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "d",
+      "explanation": "Given: AB is a diameter of a circle with center O ∠APC = 62º Concept used: The radius of a circle is always perpendicular to the tangent line. The sum of all three angles of a triangle = 180° The angle subtended by diameter on the circumference is 90 Calculation: Here, Diameter AB is perpendicular to tangent AP ∠BAP = 90° The angle subtended by diameter on the circumference is 90° ∠ACB = 90° ∠ ACP = 90° ----(By Linear pair) In ΔAPC, ∠PAC + 90 ° + 62 ° = 180° ⇒ ∠PAC = 28° Now, ∠OAC = 90° - 28° = ",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 74,
+      "section": "quant",
+      "text": "Monthly expenditure of a family on different heads is shown in the following pie chart. The amount spent on Children Education, Transport and Rent is what percentage of the total earnings? Expenditure on different Heads",
+      "options": {
+        "a": "50%",
+        "b": "45%",
+        "c": "55%",
+        "d": "40%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given: There is the monthly expenditure of a family on different heads is shown in the following pie chart. Calculation: The total angle of all expenditures = 75° + 60° + 70° + 65° + 50° + 40° = 360° The total angle of the amount spent on Children Education, Transport and Rent = 70° + 50° + 60° = 180° The percentage = (180/360) × 100 = 50% ∴ The amount spent on Children Education, Transport and Rent is 50% of the total earnings.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 75,
+      "section": "quant",
+      "text": "Find the value of the following expression: 372 ÷ 56 × 7 - 5 + 2 ​2 1 −2 ​ 98 95 2 ​ 98 93",
+      "options": {
+        "a": "58",
+        "b": "43",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Given: The given expression = 372 ÷ 56 × 7 - 5 + 2 Calculation: 372 ÷ 56 × 7 - 5 + 2 = (93/14) × 7 - 5 + 2 = (93/2) - 5 + 2 = (93/2) - 3 = 87/2 = 43 ∴ The value of the given expression is 43",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 76,
+      "section": "english",
+      "text": "Select the most appropriate meaning of the given idiom. Be hard up",
+      "options": {
+        "a": "Find it very difficult to wake up early",
+        "b": "Have very little money",
+        "c": "Unable to calculate",
+        "d": "Have difficulty in climbing stairs"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is 'Have very little money'. Key Points The most appropriate meaning of the given idiom 'Be hard up' is 'Have very little money'. Be hard up: having very little money. (बहुत कम पैसा होना) Example: We're a bit hard up at the moment so we're not thinking about holidays. Correct Answer:Have very little money.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 77,
+      "section": "english",
+      "text": "The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. It was / the very well-directed film / and we enjoyed it.",
+      "options": {
+        "a": "It was",
+        "b": "No error",
+        "c": "the very well-directed film",
+        "d": "and we enjoyed it"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "",
+      "explanation": "",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 78,
+      "section": "english",
+      "text": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. Every / curious child / want to / rip open a toy.",
+      "options": {
+        "a": "rip open a toy",
+        "b": "want to",
+        "c": "curious child",
+        "d": "Every"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The correct answer is 'want to'. Key Points The given sentence is grammatically incorrect. Here, 'wants to' should be used instead of 'want to'. We know that after 'each, every, everyone, someone, nobody, one' a singular verb, singular noun, singular adjective, and a singular pronoun is used. Example: Each student has come. Thus, the correct answer is Option 2. Correct Sentence: Every curious child wants to rip open a toy.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 79,
+      "section": "english",
+      "text": "Select the most appropriate synonym of the given word. Avert",
+      "options": {
+        "a": "Face",
+        "b": "Permit",
+        "c": "Confront",
+        "d": "Prevent"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is ' Prevent '. Key Points The most appropriate synonym of the given word ' Avert ' is ' Prevent '. Avert : to prevent something unpleasant. (अप्रिय घटना को घटने से रोक लेना; अप्रिय स्थिति का निवारण करना, टालना) Example: The accident could have been averted . Synonyms: forestall, head off, help, obviate, preclude, prevent, stave off Near Antonyms: nurture, promote, allow, leave, let, permit Prevent : to stop something from happening or to stop somebody from doing something. (क",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 80,
+      "section": "english",
+      "text": "Select the option that expresses the given sentence in direct speech. He asked me when I had booked the flight tickets.",
+      "options": {
+        "a": "He said to me, “When did you book the flight tickets?”",
+        "b": "He said to me, “When are you booking the flight tickets?”",
+        "c": "He said to me, “When do you book the flight tickets?”",
+        "d": "He said to me, “When you had book the flight tickets?”"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct answer is He said to me, “When did you book the flight tickets?” Key Points The given sentence is in Indirect Speech. As per the question we have to change it into Direct Speech. The process of transformation is as follows: ' Asked ' will be changed into ' said to ' because the given question is an example of an interrogative sentence with a question word. Comma and inverted commas will be added. 'had booked' will be changed into 'did book'. 'I' will be changed into 'you' because we ",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 81,
+      "section": "english",
+      "text": "Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select ‘No substitution required’. The authorities are assured the people that they will look into the matter.",
+      "options": {
+        "a": "have been assured",
+        "b": "No substitution required",
+        "c": "has assured",
+        "d": "have assured"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct answer is 'have assured'. Key Points The given sentence is grammatically incorrect. Here, 'have assured' should be used instead of 'are assured'. The given sentence is in the active voice hence the use of 'are assured' is completely out of context The present perfect tense is used to discuss something that happened at a non-specific time before now. It may have been moments ago, already, several times, or so far. This verb form is made with has/have + past participle . Example: The t",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 82,
+      "section": "english",
+      "text": "The following sentence has been divided into parts. One of them may contain a grammatical error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. If the economy fails / this year it reflect badly / on the government.",
+      "options": {
+        "a": "No error",
+        "b": "on the government",
+        "c": "this year it reflect badly",
+        "d": "If the economy fails"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The erroneous part is 'this year it reflect badly'. Key Points The given sentence is grammatically incorrect. Here, 'this year it will reflect badly' should be used instead of 'this year it reflect badly'. The given sentence is an example of a conditional sentence. The type 1 conditional is used to refer to the present or future where the situation is real. Type 1 conditional refers to a possible condition and its probable result. Let's look at the structure of these kinds of sentences: If + sim",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 83,
+      "section": "english",
+      "text": "The following sentence has been split into segments. One of them may contain an error. Identify the segment that contains a grammatical error. If you don’t find any error, mark ‘No error’ as your answer. No one were / present when I / entered the hall.",
+      "options": {
+        "a": "present when I",
+        "b": "No one were",
+        "c": "No error",
+        "d": "entered the hall"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The erroneous part is 'No one were'. Key Points The given sentence is grammatically incorrect. Here, 'No one was' should be used instead of 'No one were'. \">The indefinite pronouns \">anyone, everyone, someone, no one, nobody \"> are always singular and, therefore, require singular verbs. \">E.X.- No one is interested in the game. Thus, the correct answer is Option 2. Note- We use no one, nobody, nothing and nowhere to refer to an absence of people, things or places. We use them with a singular ver",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 84,
+      "section": "english",
+      "text": "Select the option that can be used as a one-word substitute for the given group of words. The study of earthquakes",
+      "options": {
+        "a": "Geography",
+        "b": "Seismology",
+        "c": "Topography",
+        "d": "Geology"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is ' Seismology '. Key Points The most appropriate word for the given group of words is ' Seismology '. It means 'the scientific study of movements in the earth’s surface(earthquakes)'. [भूकंप-विज्ञान] Example: Large scale global seismology has helped to identify areas at risk from earthquakes and tsunami. Correct Answer:Seismology. Additional Information Let's look at the meaning of other words: Geography : the study of the world’s surface, physical qualities, climate, popula",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 85,
+      "section": "english",
+      "text": "Select the most appropriate option to fill in the blank. The increasing concerns about climate change point to the need for enhanced efforts towards ________ sustained growth.",
+      "options": {
+        "a": "to achieve",
+        "b": "achieve",
+        "c": "achieved",
+        "d": "achieving"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Reading Comprehension — daily RC practice",
+      "correct_answer": "d",
+      "explanation": "The correct answer is ' achieving '. Key Points The most appropriate word for the given blank is ' achieving '. In the given sentence ' towards ' is a preposition. If we want to follow a preposition by a verb, we must use the \"-ing\" form which is really a gerund or verb in noun form . Example: I will call you after arriving at the office. Thus, the correct answer is Option 4. Correct Sentence:The increasing concerns about climate change point to the need for enhanced efforts towards achieving su",
+      "lucent_reference": "English Comprehension — Lucent English section"
+    },
+    {
+      "id": 86,
+      "section": "english",
+      "text": "Select the INCORRECTLY spelt word.",
+      "options": {
+        "a": "Circuit",
+        "b": "Genuine",
+        "c": "Manners",
+        "d": "Tution"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is ' Tution '. Key Points Among the given Options the incorrectly spelt word is ' Tution '. Its correct spelling is ' Tuition '. It means 'teaching, especially to a small group of people'. [किसी विषय में ट्‌यूशन देना, उसे पढ़ाना (विशेषतः छोटे समूह को)] Example: tuition fees/private tuition ... Thus, the correct answer is Option 4. Correct Answer:Tution. Additional Information Let's look at the meaning of other words: Circuit : a circular journey or track around something. (परि",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 87,
+      "section": "english",
+      "text": "Select the most appropriate ANTONYM of the given word. Raze",
+      "options": {
+        "a": "Comfort",
+        "b": "Ease",
+        "c": "Ruin",
+        "d": "Build"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is ' Build '. Key Points The most appropriate antonym of the given word ' Raze ' is ' Build '. Raze : to completely destroy a building, town, etc. so that nothing is left. [(भवन, शहर आदि) पूर्णतः नष्‍ट कर देना; ध्‍वस्‍त करना] Example: The building was razed to the ground. Build : to make something by putting pieces, materials, etc. together. (बनाना, निर्माण करना) Example: They’ve built a new bridge across the river. Correct Answer:Build. Additional Information Let's look at th",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 88,
+      "section": "english",
+      "text": "Select the most appropriate synonym of the given word. Retaliate",
+      "options": {
+        "a": "Facilitate",
+        "b": "Rotate",
+        "c": "Clap",
+        "d": "React"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is ' React '. Key Points The most appropriate synonym of the given word ' Retaliate ' is ' React '. Retaliate : to react to something unpleasant that somebody does to you by doing something unpleasant in return. (किसी के दुर्व्यवहार का जवाब कटु व्‍यवहार से देना, बदले की कार्रवाई करना) Example: He insulted people who could be guaranteed to retaliate hurtfully. React : to do or say something because of something that has happened or been said. [प्रतिक्रिया व्‍यक्त करना (कोई क्रि",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 89,
+      "section": "english",
+      "text": "Select the option that can be used as a one-word substitute for the given group of words. To walk aimlessly",
+      "options": {
+        "a": "Wander",
+        "b": "Sprint",
+        "c": "Crawl",
+        "d": "Slither"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The one-word substitute for \"to walk aimlessly\" is wander. Correct Answer:Amble. Additional Information Let's look at the meaning of other words: Sprint : run a short distance as fast as you can. [(थोड़ी दूरी) अति वेग से दौड़ना] Crawl : move slowly with your body on or close to the ground, or on your hands and knees. (हाथों और घुटनों के बल चलना; रेंगना) Slither : to move by sliding from side to side along the ground like a snake. (साँप की तरह ज़मीन पर दाएँ-बाएँ फिसलते हुए चलना)",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 90,
+      "section": "english",
+      "text": "Select the option that expresses the given sentence in passive voice. She handles all tasks efficiently.",
+      "options": {
+        "a": "All tasks are handled efficiently by her.",
+        "b": "All tasks were handled efficiently by her.",
+        "c": "All tasks have been handled efficiently by her.",
+        "d": "All tasks are being handled efficiently by her."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct answer is 'All tasks are handled efficiently by her'. Key Points The given sentence is in Active Voice. As per the question we have to change it into Passive Voice. The structure of the given sentence is as follows: Subject + V 1 + Object. (Active Voice) Subject (Objective Case) + is/am/are + V 3 + Object (Subjective Case). (Passive Voice) Example: Aastha teaches English. (Active Voice) English is taught by Aastha. (Passive Voice) The subject of the given sentence is 'She'. The objec",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 91,
+      "section": "english",
+      "text": "Select the most appropriate ANTONYM of the given word. Modest",
+      "options": {
+        "a": "Unhappy",
+        "b": "Conceited",
+        "c": "Sullen",
+        "d": "Glum"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is ' Conceited '. Key Points The most appropriate antonym of the given word ' Modest ' is ' Conceited '. Modest : not talking too much about your own abilities, good qualities, etc. [विनम्र, विनीत (अपनी क्षमताओं आदि का बखान न करने वाला)] Example: She got the best results in the exam but she was too modest to tell anyone. Conceited : excessively proud of oneself; vain. (अहंकारी, घमंडी) Example: He’s so conceited —he thinks he’s the best at everything! Correct Answer:Conceited. ",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 92,
+      "section": "english",
+      "text": "Select the most appropriate meaning of the given idiom. In the same breath",
+      "options": {
+        "a": "Try and hold your breath",
+        "b": "Practice breathing exercises",
+        "c": "Say two contradictory things at the same time",
+        "d": "Able to get a foul smell"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct answer is 'Say two contradictory things at the same time'. Key Points The most appropriate meaning of the given idiom 'In the same breath' is 'Say two contradictory things at the same time'. In the same breath: If you say two things in the same breath, you say two things that are so different that if one is true, the other must be false. Example: You say he treats you badly but in the same breath you tell me how much you love him! Correct Answer:Say two contradictory things at the sa",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 93,
+      "section": "english",
+      "text": "Select the most appropriate synonym of the given word. ostentatious",
+      "options": {
+        "a": "showy",
+        "b": "tasteful",
+        "c": "quick",
+        "d": "sudden"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The correct answer is ' showy '. Key Points The most appropriate synonym of the given word ' Ostentatious ' is ' Showy '. Ostentations : expensive or noticeable in a way that is intended to impress other people. [तड़क-भड़क वाला, आडंबरपूर्ण (महँगा या दिखावटी कि लोग प्रभावित हों)] Example: ostentatious gold jewellery ... Showy : having a striking appearance or style, typically by being excessively bright, colourful, or ostentatious. (आम तौर पर अत्यधिक उज्ज्वल, रंगीन, या दिखावटी होने के कारण एक आकर",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 94,
+      "section": "english",
+      "text": "Select the option that expresses the given sentence in active voice. All weapons were surrendered by them.",
+      "options": {
+        "a": "They had surrendered all weapons.",
+        "b": "They surrendered all weapons.",
+        "c": "They are surrendering all weapons.",
+        "d": "They have surrendered all weapons."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The correct answer is 'They surrendered all weapons'. Key Points The given sentence is in Passive Voice. As per the given question, we have to change it into Active Voice. The structure of the given sentence is as follows: Subject + V2+ Object. (Active Voice) Subject (objective case)+ was/were + V3 + Object (subjective case). (Passive Voice) Example: Their cousin showed them some rare photographs. (Active Voice) They were shown some rare photographs by their cousin. (Passive Voice) The subject o",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 95,
+      "section": "english",
+      "text": "Select the most appropriate option to substitute the underlined segment in the given sentence. If there is no need to substitute it, select ‘No substitution required.’ A tigress has given birth to a cub in the Ranthambore Tiger Reserve, taking the big cat population to 78.",
+      "options": {
+        "a": "was birthed",
+        "b": "has give birth",
+        "c": "is given births",
+        "d": "no substitution required"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct answer is 'no substitution required'. Key Points The given sentence is grammatically correct. In the given sentence 'A tigress' is a singular subject. Hence, a singular auxiliary verb 'has ' is used. We know that ' has ' is followed by the 'past participle'. In the given sentence 'given' is the past participle of the verb 'give '. Thus, the correct answer is Option 4. Correct Sentence:A tigress has given birth to a cub in the Ranthambore Tiger Reserve, taking the big cat population t",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 96,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The rise in the Irrawaddy dolphin (1) ______ in Chilika can be attributed to the eviction of (2) ______ fish enclosures. After thousands of hectares of Chilika lake were made (3) ______ free, Irrawaddy dolphins found unobstructed area for movement. (4) ______, due to the COVID-19 lockdown last year, there were comparatively fewer tourist boats on Chilika lake, which made it (5) ______ for dolphins to move from one part of the lake to another. Select the most appropriate option to fill in blank no.1.",
+      "options": {
+        "a": "natives",
+        "b": "inhabitants",
+        "c": "population",
+        "d": "clan"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct answer is ' population '. Key Points The title of the given passage can be 'Dolphin boom in Odisha's Chilika lake'. The most appropriate word for the given blank is ' population '. It means 'all the people who live in a particular place or all the people or animals of a particular type that live somewhere'. (विशेष स्‍थान पर रहने वाले समस्‍त व्‍यक्ति या कहीं पर रहने वाले विशेष प्रकार के समस्‍त व्‍यक्ति या जीव-जंतु) Example: the local population ... Thus, the correct answer is Option 3",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 97,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The rise in the Irrawaddy dolphin (1) ______ in Chilika can be attributed to the eviction of (2) ______ fish enclosures. After thousands of hectares of Chilika lake were made (3) ______ free, Irrawaddy dolphins found unobstructed area for movement. (4) ______, due to the COVID-19 lockdown last year, there were comparatively fewer tourist boats on Chilika lake, which made it (5) ______ for dolphins to move from one part of the lake to another. Select the most appropriate option to fill in blank no.2.",
+      "options": {
+        "a": "unconstitutional",
+        "b": "illegal",
+        "c": "unwarranted",
+        "d": "illegitimate"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is ' illegal '. Key Points The title of the given passage can be 'Dolphin boom in Odisha's Chilika lake'. The most appropriate word for the given blank is ' illegal '. It means 'not allowed by the law'. (गै़र-क़ानूनी, अवैध) Example: It is illegal to own a gun without a special license. Thus, the correct answer is Option 2. Correct Passage:The rise in the Irrawaddy dolphin population in Chilika can be attributed to the eviction of illegal fish enclosures. After thousands of hec",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 98,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The rise in the Irrawaddy dolphin (1) ______ in Chilika can be attributed to the eviction of (2) ______ fish enclosures. After thousands of hectares of Chilika lake were made (3) ______ free, Irrawaddy dolphins found unobstructed area for movement. (4) ______, due to the COVID-19 lockdown last year, there were comparatively fewer tourist boats on Chilika lake, which made it (5) ______ for dolphins to move from one part of the lake to another. Select the most appropriate option to fill in blank no.3.",
+      "options": {
+        "a": "intervention",
+        "b": "trespass",
+        "c": "confiscation",
+        "d": "encroachment"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is ' encroachment '. Key Points The title of the given passage can be 'Dolphin boom in Odisha's Chilika lake'. The most appropriate word for the given blank is ' encroachment '. It means 'intrusion on a person's territory, rights, etc'. (किसी व्यक्ति के क्षेत्र, अधिकार, आदि पर घुसपैठ) Example: Minor encroachments on our individual liberties. Thus, the correct answer is Option 4. Correct Passage:The rise in the Irrawaddy dolphin population in Chilika can be attributed to the ev",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 99,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The rise in the Irrawaddy dolphin (1) ______ in Chilika can be attributed to the eviction of (2) ______ fish enclosures. After thousands of hectares of Chilika lake were made (3) ______ free, Irrawaddy dolphins found unobstructed area for movement. (4) ______, due to the COVID-19 lockdown last year, there were comparatively fewer tourist boats on Chilika lake, which made it (5) ______ for dolphins to move from one part of the lake to another. Select the most appropriate option to fill in blank no.4.",
+      "options": {
+        "a": "Nevertheless",
+        "b": "Whereas",
+        "c": "However",
+        "d": "Moreover"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is ' Moreover '. Key Points The title of the given passage can be 'Dolphin boom in Odisha's Chilika lake'. The most appropriate word for the given blank is ' Moreover '. It means '(used for adding another fact) also; in addition'. [(कुछ और जोड़ने के लिए प्रयुक्त) साथ ही; के अतिरिक्त] Example: This firm did the work very well. Moreover , the cost was not too high. Thus, the correct answer is Option 4. Correct Passage:The rise in the Irrawaddy dolphin population in Chilika can b",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 100,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The rise in the Irrawaddy dolphin (1) ______ in Chilika can be attributed to the eviction of (2) ______ fish enclosures. After thousands of hectares of Chilika lake were made (3) ______ free, Irrawaddy dolphins found unobstructed area for movement. (4) ______, due to the COVID- 19 lockdown last year, there were comparatively fewer tourist boats on Chilika lake, which made it (5) ______ for dolphins to move from one part of the lake to another. Select the most appropriate option to fill in blank no.5. Answers",
+      "options": {
+        "a": "hurtful",
+        "b": "disturbing",
+        "c": "detrimental",
+        "d": "conducive"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is ' conducive '. Key Points The title of the given passage can be 'Dolphin boom in Odisha's Chilika lake'. The most appropriate word for the given blank is ' conducive '. It means 'helping or making something happen'. (सहायक या किसी का कारण बनना) Example: This hot weather is not conducive to hard work. Thus, the correct answer is Option 4. Correct Passage:The rise in the Irrawaddy dolphin population in Chilika can be attributed to the eviction of illegal fish enclosures. Afte",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    }
+  ],
+  "pdf_path": "question_papers/2021/2022-04-11_shift-1_english.pdf"
+}

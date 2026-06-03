@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSC CGL PYQ Practice — Tier I</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-row">
+            <div class="brand-block">
+                <img src="{{ url_for('static', filename='img/ssc-logo.webp') }}" alt="SSC">
+                <div class="brand-text">
+                    <h1>Staff Selection Commission</h1>
+                    <p>Combined Graduate Level Examination — Tier I (Phase 1)</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button type="button" class="btn-link" id="openPerformance">Performance Report</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-main">
+        <div class="panel">
+            <div class="panel-head">SSC CGL PYQ Practice — Candidate Login</div>
+            <div class="panel-body">
+                <h2>Previous Year Question Paper — Tier I</h2>
+                <p class="panel-desc">Select your name, year and shift to begin the examination in the official CBT interface.</p>
+
+                {% if error %}
+                <div class="alert-error">{{ error }}</div>
+                {% endif %}
+
+                <form id="startForm" action="/instructions" method="GET">
+                    <table class="form-table">
+                        <tr>
+                            <td>Candidate Name <span class="req">*</span></td>
+                            <td><input type="text" id="candidateName" name="name" required maxlength="80" autocomplete="name"></td>
+                        </tr>
+                        <tr>
+                            <td>Year <span class="req">*</span></td>
+                            <td>
+                                <select id="paperYear" required>
+                                    <option value="">-- Select Year --</option>
+                                    {% for year in years %}
+                                    <option value="{{ year }}">{{ year }}</option>
+                                    {% endfor %}
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Exam Date <span class="req">*</span></td>
+                            <td>
+                                <select id="paperDate" required disabled>
+                                    <option value="">-- Select Date --</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Shift <span class="req">*</span></td>
+                            <td>
+                                <select id="paperShift" required disabled>
+                                    <option value="">-- Select Shift --</option>
+                                </select>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <input type="hidden" name="paper_id" id="paperId" value="">
+
+                    <div class="paper-info" id="paperPreview" hidden>
+                        <strong>Selected:</strong> <span id="previewText"></span>
+                    </div>
+
+                    <div class="specs-row">
+                        <div class="spec-cell"><strong>100</strong>Questions</div>
+                        <div class="spec-cell"><strong>200</strong>Marks</div>
+                        <div class="spec-cell"><strong>60</strong>Minutes</div>
+                        <div class="spec-cell"><strong>+2/-0.5</strong>Marking</div>
+                        <div class="spec-cell"><strong>160</strong>Cutoff</div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary" id="startBtn" disabled>Start Exam</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-box">
+                <h3>CBT Interface</h3>
+                <p>Timer, question palette, mark for review, save and next — same as SSC Tier-I exam.</p>
+            </div>
+            <div class="info-box">
+                <h3>Performance Analysis</h3>
+                <p>Section-wise score, weak areas, Lucent GK and maths topics to focus on.</p>
+            </div>
+            <div class="info-box">
+                <h3>Progress Tracking</h3>
+                <p>Daily activity log, per-exam results, pass/fail against cutoff of 160 marks.</p>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal-overlay" id="perfModal" hidden>
+        <div class="modal-panel">
+            <div class="modal-head">
+                <span>Performance Report</span>
+                <button type="button" class="modal-close" id="closePerfModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p style="margin-bottom:8px;font-size:11px;color:#555;">Enter candidate name to view performance records.</p>
+                <div class="perf-search-row">
+                    <input type="text" id="perfNameInput" placeholder="Candidate name">
+                    <button type="button" id="loadPerfBtn" class="btn-primary">View</button>
+                </div>
+                <div id="perfResults"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        SSC CGL PYQ Practice Portal | For educational practice purposes only
+    </footer>
+
+    <script>const ALL_PAPERS = {{ papers | tojson }};</script>
+    <script src="{{ url_for('static', filename='js/home.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{
+  "id": "2024_2024-09-13_shift-1_english",
+  "year": "2024",
+  "date": "2024-09-13",
+  "shift": 1,
+  "language": "english",
+  "label": "SSC CGL 2024 Tier-I (2024-09-13) Shift 1",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 4,
+      "section": "reasoning",
+      "text": "Ineligible Question ID : 630680160080 Option 1 ID : 630680619707 Option 2 ID : 630680619705 Option 3 ID : 630680619704 Option 4 ID : 630680619706 Status : Answered Chosen Option : 1 Q.15 Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence. Ans",
+      "options": {
+        "a": "Smoking in",
+        "b": "Your youth stunts",
+        "c": "The body and",
+        "d": "Clouds the brain"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "",
+      "explanation": "",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    }
+  ],
+  "pdf_path": "question_papers/2024/2024-09-13_shift-1_english.pdf"
+}

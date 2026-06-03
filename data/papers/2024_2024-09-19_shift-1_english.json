@@ -1,0 +1,62 @@
+{
+  "id": "2024_2024-09-19_shift-1_english",
+  "year": "2024",
+  "date": "2024-09-19",
+  "shift": 1,
+  "language": "english",
+  "label": "SSC CGL 2024 Tier-I (2024-09-19) Shift 1",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 4,
+      "section": "reasoning",
+      "text": "3048132 Question ID : 630680413473 Option 1 ID : 6306801612716 Option 2 ID : 6306801612717 Option 3 ID : 6306801612718 Option 4 ID : 6306801612719 Status : Answered Chosen Option : 3 Q.25 Pipe X can fill a tank in 9 hours and Pipe Y can fill it in 21 hours. If they are opened on alternate hours and Pipe X is opened first, in how many hours shall the tank be full? Ans 1. 2. 3. 4. Question ID : 630680487596 Option 1 ID : 6306801904492 Option 2 ID : 6306801904491 Option 3 ID : 6306801904493 Option 4 ID : 6306801904490 Status : Answered Chosen Option : 4 Section : English Comprehension Q.1 Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. starling, and the rock pigeon. structures). Ans",
+      "options": {
+        "a": "However, their population is declining nowadays due to noise pollution.",
+        "b": "It is one of the most common birds along with the other two species, the European",
+        "c": "Their constant presence outside our homes makes it easy to overlook them.",
+        "d": "House sparrows can be found in most places with and without houses (or other"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "",
+      "explanation": "",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    }
+  ],
+  "pdf_path": "question_papers/2024/2024-09-19_shift-1_english.pdf"
+}

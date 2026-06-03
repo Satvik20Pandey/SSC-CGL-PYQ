@@ -1,0 +1,1693 @@
+{
+  "id": "2024_2024-09-09_shift-1_english",
+  "year": "2024",
+  "date": "2024-09-09",
+  "shift": 1,
+  "language": "english",
+  "label": "SSC CGL 2024 Tier-I (2024-09-09) Shift 1",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": "reasoning",
+      "text": "Three statements are given, followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All pages are diaries. Some diaries are books. All books are notebooks. Conclusions: I. No page is a notebook. II. All pages are notebooks. III. All diaries being notebooks is a possibility.",
+      "options": {
+        "a": "Both conclusion I and II follow",
+        "b": "Only conclusions I and III follow",
+        "c": "Only conclusion III follows",
+        "d": "Only conclusion II follows"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Syllogism — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Conclusion III logically follows because it is possible for all diaries to be notebooks based on the given statements. Conclusions I and II contradict the given facts.",
+      "lucent_reference": "Syllogism — Lucent: Reasoning"
+    },
+    {
+      "id": 2,
+      "section": "reasoning",
+      "text": "The position of how many letters will remain unchanged, if all the letters in the word BINDER are arranged in English alphabetical order?",
+      "options": {
+        "a": "None",
+        "b": "One",
+        "c": "Two",
+        "d": "Three"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "When BINDER is arranged alphabetically as BDEINR, the letters B and R retain their positions. Thus, two positions remain unchanged.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 3,
+      "section": "reasoning",
+      "text": "In a certain code language: ‘A + B’ means ‘A is the mother of B’; ‘A − B’ means ‘A is the brother of B’; ‘A × B’ means ‘A is the wife of B’; ‘A ÷ B’ means ‘A is the father of B’. Based on the above, how is 4 related to 2 if ‘4 + 3 ÷ 2 ÷ 1 − 5’?",
+      "options": {
+        "a": "Father’s father",
+        "b": "Mother’s mother",
+        "c": "Mother’s father",
+        "d": "Father’s mother"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The relationship sequence deciphers that 4 is the mother of 3, who is the father of 2. Thus, 4 is 2’s Father's Mother.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 4,
+      "section": "reasoning",
+      "text": "Identify the figure given in the options which when put in place of ‘?’ will logically complete the series.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Option 3.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 5,
+      "section": "reasoning",
+      "text": "‘WISK’ is related to ‘DRHP’ in a certain way based on the English alphabetical order. In the same way, ‘LENT’ is related to ‘OVMG’. To which of the following is ‘BANG’ related, following the same logic?",
+      "options": {
+        "a": "ZYLU",
+        "b": "ZYNS",
+        "c": "YZNU",
+        "d": "YZMT"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The logic involves reversing of positions in alphabetical order. Applying the same to ‘BANG’ gives ‘YZMT’.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 6,
+      "section": "reasoning",
+      "text": "Two sets of numbers are given below. In each set of numbers, certain mathematical operation(s) on the first number result(s) in the second number. Similarly, certain mathematical operation(s) on the second number result(s) in the third number and so on. Which of the given options follows the same set of operations as in the given sets? (Given Sets: 18 – 36 – 72 – 107; 15 – 30 – 60 – 95)",
+      "options": {
+        "a": "22 – 44 – 88 – 123",
+        "b": "25 – 50 – 100 – 125",
+        "c": "11 – 22 – 66 – 101",
+        "d": "30 – 60 – 90 – 115"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The pattern is: 1. Multiply by 2 for the first two steps. 2. Add 35 for the third step. For 22 – 44 – 88 – 123: 22×2=44 44×2=88 88+35=123 Thus, it follows the same logic. Answer: 22 – 44 – 88 – 123. Each set follows a consistent arithmetic or geometric progression. Doubling, followed by addition, matches with option 1.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 7,
+      "section": "reasoning",
+      "text": "Select the number from the given options to complete the series: 25, 30, 40, 55, 75, ___",
+      "options": {
+        "a": "105",
+        "b": "85",
+        "c": "80",
+        "d": "100"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The series increments by +5, +10, +15, +20. The next increment is +25, resulting in 100.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 8,
+      "section": "reasoning",
+      "text": "The position(s) of how many letters will remain unchanged if all the letters in the word ‘ENTOMB’ are arranged in English alphabetical order?",
+      "options": {
+        "a": "Two",
+        "b": "None",
+        "c": "One",
+        "d": "Three"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "When ENTOMB is rearranged alphabetically as BEMNOT, the positions of M and O remain unchanged. Thus, two positions remain unchanged.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 9,
+      "section": "reasoning",
+      "text": "Six words Eat, Cry, Play, Sleep, Run and Bath are written on different faces of a dice. Three positions of this dice are shown in the figure. Find the word on the face opposite to Eat.",
+      "options": {
+        "a": "Play",
+        "b": "Cry",
+        "c": "Sleep",
+        "d": "Run"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "By analyzing the dice positions and the relative arrangement of the words, we can determine that \"Run\" is opposite to \"Eat.\"",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 10,
+      "section": "reasoning",
+      "text": "Two different positions of the same dice with faces T, O, B, L, Y and V are shown below. Select the letter that will be on the face opposite to the one having L.",
+      "options": {
+        "a": "Y",
+        "b": "B",
+        "c": "O",
+        "d": "V"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "From the dice positions provided, the faces opposite to each other can be deduced. \"O\" is opposite to \"L.\"",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 11,
+      "section": "reasoning",
+      "text": "Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below. Virus : Parasite",
+      "options": {
+        "a": "Fungus : Jasmine",
+        "b": "Amaltas : Tree",
+        "c": "Fenugreek : Micro organism",
+        "d": "Algae : Flower"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "b",
+      "explanation": "The pair \"Virus : Parasite\" represents a relationship where one entity is a type of another. Similarly, \"Amaltas : Tree\" represents a classification.",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 12,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the given sets: (213, 157), (185, 129)",
+      "options": {
+        "a": "(171, 123)",
+        "b": "(189, 141)",
+        "c": "(164, 108)",
+        "d": "(192, 152)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "c",
+      "explanation": "The pattern between the numbers involves subtraction of a consistent value. Observing the difference (i.e 56), the correct set is (164, 108).",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 13,
+      "section": "reasoning",
+      "text": "Three of the following four options are alike in a certain way and thus form a group. Which is the one that does NOT belong to that group? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.)",
+      "options": {
+        "a": "540 – 188 – 128",
+        "b": "72 – 284 – 266",
+        "c": "81 – 101 – 92",
+        "d": "90 – 22 – 12"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The sequences follow a specific arithmetic progression, except for \"72 – 284 – 266,\" which does not match the consistent logic of the other groups.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 14,
+      "section": "reasoning",
+      "text": "Which of the following terms will replace the question mark (?) in the given series? IMHP, MPJQ, QSLR, UVNS, ?",
+      "options": {
+        "a": "YYPT",
+        "b": "YYOT",
+        "c": "YXPT",
+        "d": "XYPT"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "Observing the sequence, each letter in the series follows a consistent progression in the alphabetical order. The correct term that completes the series is \"YYPT.\"",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 15,
+      "section": "reasoning",
+      "text": "In a certain code language, ‘FACED’ is written as ‘GZDDE’ and ‘VACAY’ is written as ‘WZDZZ’. How will ‘LABOR’ be written in that language?",
+      "options": {
+        "a": "MZCNS",
+        "b": "MBCPS",
+        "c": "MBDPS",
+        "d": "MADMS"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "16. Answer: b Explanation: By interchanging − and + the equation becomes mathematically valid: 247 ÷ 13 − 16 × 3 + 148 = 119",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 16,
+      "section": "reasoning",
+      "text": "Which two signs should be interchanged to make the following equation correct? 247 ÷ 13 + 16 × 3 − 148 = 119",
+      "options": {
+        "a": "+ and ×",
+        "b": "− and +",
+        "c": "− and ×",
+        "d": "÷ and ×"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "",
+      "explanation": "",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 17,
+      "section": "reasoning",
+      "text": "How many triangles are there in the given figure?",
+      "options": {
+        "a": "18",
+        "b": "16",
+        "c": "21",
+        "d": "20"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Counting all possible triangles in the figure, including smaller and larger ones formed by combining multiple segments, the total is 21.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 18,
+      "section": "reasoning",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at MN.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The correct mirror image of the figure when the mirror is placed at MN is depicted by Figure 2. This is determined by reflecting the elements across the mirror line.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 19,
+      "section": "reasoning",
+      "text": "Select the figure from the given option that can replace the question mark (?) in the following series.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The correct answer is option 1 that follow the pattern.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 20,
+      "section": "reasoning",
+      "text": "In a certain code language, 'FIVE' is written as '12184410' and 'FOUR' is written as '12304236'. How will 'THREE' be written in that language?",
+      "options": {
+        "a": "4016361110",
+        "b": "4016361310",
+        "c": "4016361212",
+        "d": "4016361010"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Analyzing the encoding rules, the code for each letter is generated based on specific arithmetic operations. Applying these rules to \"THREE\" gives \"4016361010\"",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 21,
+      "section": "reasoning",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The correct mirror image is determined by reflecting all elements across the mirror line MN. Figure 2 represents this accurately.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 22,
+      "section": "reasoning",
+      "text": "In the following series, only one letter-cluster is incorrect. Select the incorrect letter-cluster: YCG, IMQ, SVZ, CGK, MQU",
+      "options": {
+        "a": "SVZ",
+        "b": "MQU",
+        "c": "CGK",
+        "d": "IMQ"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "All the given words have difference of 4 between there next letter (i.e Y + 4 = C , C + 4 = G), SVG is different from this letter cluster.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 23,
+      "section": "reasoning",
+      "text": "Based on the English alphabetical order, three of the following four letter- clusters are alike in a certain way and thus form a group. Which is the one that DOES NOT belong to that group? (Note: The odd man out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+      "options": {
+        "a": "KJE",
+        "b": "JHD",
+        "c": "FDZ",
+        "d": "AYU"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The letter-clusters follow a pattern where the difference between the positions of letters in each cluster is consistent. \"KJE\" does not follow this pattern, making it the odd one out. (i.e J - 2 = H - 4 = D)",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 24,
+      "section": "reasoning",
+      "text": "What will come in the place of the question mark (?) in the following equation, if ‘+’ and ‘−’ are interchanged and ‘×’ and ‘÷’ are interchanged? 342 × 18 + 79 − 45 ÷ 3 = ?",
+      "options": {
+        "a": "65",
+        "b": "85",
+        "c": "75",
+        "d": "55"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "After interchanging the signs as indicated, the equation becomes: 342 ÷ 18 − 79 + 45 × 3 = 75. Calculating step by step: 342 ÷ 18 = 19, 19 − 79 = −60, −60 + (45 × 3) = −60 + 135 = 75.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 25,
+      "section": "reasoning",
+      "text": "24/7 ​ is related to 12/ 7 ​ following a certain logic. Following the same logic, 11 /15 ​ is related to 11/30 . To which of the following is 9/ 13  related, following the same logic? NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. For example, operations on 13 such as adding, deleting, multiplying, etc., can be performed. However, breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.",
+      "options": {
+        "a": "15/26",
+        "b": "9/39",
+        "c": "9/26",
+        "d": "10/27"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The correct answer is option 3. Step 1: Understand the relationship 1. 7/24 and 12/7 We examine how 7/24 is related to 12/7: Numerator transformation: 7 → 12 (Add 5 to the numerator). Denominator transformation: 24 → 7 (Take the reciprocal of the numerator and denominator from 24 → 7). 2. 11/15 and 11/30 Now, analyze how 11/15 is related to 11/30: Numerator transformation: 11 → 11 (No change in the numerator). Denominator transformation: 15 → 30 (Multiply the denominator by 2). Step 2: Apply the",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 26,
+      "section": "gk",
+      "text": "Who among the following is the world-renowned exponent of the bamboo flute?",
+      "options": {
+        "a": "MS Subbulakshmi",
+        "b": "Ravi Shankar",
+        "c": "Hariprasad Chaurasia",
+        "d": "Bismillah Khan"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "Hariprasad Chaurasia is globally recognized for his mastery of the bamboo flute and has contributed significantly to Indian classical music.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 27,
+      "section": "gk",
+      "text": "What is net investment?",
+      "options": {
+        "a": "Sum of all the investments in a country",
+        "b": "Gross investment + depreciation",
+        "c": "Gross capital investment - indirect taxes",
+        "d": "Gross investment - depreciation"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "Net investment is calculated as Gross Investment minus Depreciation, representing the actual increase in the asset base.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 28,
+      "section": "gk",
+      "text": "India won the ICC Men Cricket World Cup for the first time in which of the following years?",
+      "options": {
+        "a": "1996",
+        "b": "1992",
+        "c": "1987",
+        "d": "1983"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "India won its first ICC Men’s Cricket World Cup under the captaincy of Kapil Dev in 1983 by defeating the West Indies in the final.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 29,
+      "section": "gk",
+      "text": "Match the following - Institutes                                                                   Their respective founder",
+      "options": {
+        "a": "a-ii, b-i, c-iv, d-iii",
+        "b": "a-iii, b-iv, c-i, d-ii",
+        "c": "a-iv, b-iii, c-ii, d-i",
+        "d": "a-i, b-ii, c-iii, d-iv"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Option 3. a. Asiatic Society of Bengal - iv. Sir William Jones b. Sanskrit College of Benaras - iii. Jonathan Duncan c. Fort William College - ii. Lord Wellesley d. Calcutta Madrasa - i. Warren Hastings",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 30,
+      "section": "gk",
+      "text": "Kathakali, one of the classical dances of India, is predominantly performed in which of the following states of India?",
+      "options": {
+        "a": "Assam",
+        "b": "Manipur",
+        "c": "Uttar Pradesh",
+        "d": "Kerala"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "Kathakali is a traditional Indian dance-drama style that originated in Kerala, known for its elaborate costumes and facial makeup.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 31,
+      "section": "gk",
+      "text": "Identify the oldest iron and steel company of India from the following options.",
+      "options": {
+        "a": "Tata Iron & Steel Company (TISCO)",
+        "b": "Visvesvaraya Iron & Steel Works",
+        "c": "Indian Iron & Steel Company (IISCO)",
+        "d": "Mysore Iron & Steel Works"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "Tata Iron & Steel Company, established in 1907, is the oldest iron and steel company in India.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 32,
+      "section": "gk",
+      "text": "The magnificent Kailasa temple at Ellora was built during the reign of which Rashtrakuta king?",
+      "options": {
+        "a": "Krishna I",
+        "b": "Indra III",
+        "c": "Govinda III",
+        "d": "Amoghavarsha"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The Kailasa temple at Ellora was constructed under the patronage of Krishna I of the Rashtrakuta dynasty during the 8th century.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 33,
+      "section": "gk",
+      "text": "In which state/UT is the Hemis festival celebrated?",
+      "options": {
+        "a": "Punjab",
+        "b": "Sikkim",
+        "c": "Lakshadweep",
+        "d": "Ladakh"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The Hemis festival is celebrated in Ladakh to honor Guru Padmasambhava, an important figure in Tibetan Buddhism.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 34,
+      "section": "gk",
+      "text": "Which of the following is the largest artificial lake of Asia?",
+      "options": {
+        "a": "Naini Lake",
+        "b": "Bhopal Lake",
+        "c": "Dal Lake",
+        "d": "Chilika Lake"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "Bhopal Lake, also known as the Upper Lake, is the largest artificial lake in Asia and is located in Madhya Pradesh, India.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 35,
+      "section": "gk",
+      "text": "In 2002, Zakir Hussain became the youngest percussionist to be honored with which award?",
+      "options": {
+        "a": "Sangeet Natak Akademi Award",
+        "b": "Grammy Award",
+        "c": "Padma Bhushan",
+        "d": "National Heritage Fellowship"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "Zakir Hussain, a renowned tabla player, received the Padma Bhushan Award in 2002, recognizing his contribution to Indian classical music.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 36,
+      "section": "gk",
+      "text": "Microbes like Rhizobium, Nitrosomonas, and Nitrobacter are used for:",
+      "options": {
+        "a": "nitrogen cycling",
+        "b": "carbon cycling",
+        "c": "water cycling",
+        "d": "sulphur cycling"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "Rhizobium, Nitrosomonas, and Nitrobacter are crucial in the nitrogen cycle. Rhizobium fixes atmospheric nitrogen into usable forms for plants through symbiosis with legumes. Nitrosomonas converts ammonia to nitrites, and Nitrobacter converts nitrites to nitrates, which are absorbed by plants.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 37,
+      "section": "gk",
+      "text": "With reference to the Sepoy Mutiny of 1857, on which of the following dates did the soldiers at Meerut start their journey to Delhi?",
+      "options": {
+        "a": "10 May",
+        "b": "19 April",
+        "c": "2 June",
+        "d": "29 March"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The Sepoy Mutiny of 1857 began at Meerut on 10 May 1857, when soldiers rebelled against the British East India Company over grievances. They marched to Delhi to seek support from the Mughal emperor Bahadur Shah II, marking a significant moment in India's struggle for independence.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 38,
+      "section": "gk",
+      "text": "Who among the following was selected as the Sherpa for India’s G20 hosted in 2022-23?",
+      "options": {
+        "a": "Piyush Goyal",
+        "b": "Ashwini Vaishnaw",
+        "c": "Shaktikanta Das",
+        "d": "Amitabh Kant"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "Amitabh Kant, former CEO of NITI Aayog, was appointed as the Sherpa for India during its presidency of the G20 in 2022-23. The Sherpa prepares agendas and facilitates discussions among member countries on economic and development issues.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 39,
+      "section": "gk",
+      "text": "Purvanchal Himalayas does NOT comprise of:",
+      "options": {
+        "a": "Naga hills",
+        "b": "Pir Panjal range",
+        "c": "Manipur hills",
+        "d": "Mizo hills"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The Purvanchal Himalayas, located in northeastern India, include the Naga hills, Manipur hills, and Mizo hills. The Pir Panjal range, however, is part of the western Himalayas, primarily located in Jammu and Kashmir, and is unrelated to the Purvanchal range.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 40,
+      "section": "gk",
+      "text": "In which year did India make its Olympic debut in hockey?",
+      "options": {
+        "a": "1936",
+        "b": "1932",
+        "c": "1924",
+        "d": "1928"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "India made its Olympic debut in hockey in 1928 at the Amsterdam Olympics. The team, led by Jaipal Singh, won its first gold medal without conceding a single goal throughout the tournament. This marked the beginning of India's dominance in field hockey at the Olympics.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 41,
+      "section": "gk",
+      "text": "A student, on his school assignment, is taking a session on how to make compost at home for using it at a park. Which fundamental duty is he performing? activity",
+      "options": {
+        "a": "To strive towards excellence in all spheres of individual and collective",
+        "b": "To safeguard public property and to abjure violence",
+        "c": "To develop the scientific temper, humanism and the spirit of inquiry",
+        "d": "To protect and improve the natural environment"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "Creating compost is an activity that directly contributes to protecting and improving the natural environment, aligning with Article 51A(g) of the Indian Constitution. This fundamental duty emphasizes environmental conservation, including actions to prevent pollution and maintain ecological balance.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 42,
+      "section": "gk",
+      "text": "In August 2022, the Ministry of Social Justice and Empowerment launched the ________ scheme, with an aim to provide comprehensive rehabilitation services to people engaged in begging in 75 municipalities.",
+      "options": {
+        "a": "TWINKLE-75",
+        "b": "BEAM-75",
+        "c": "SMILE-75",
+        "d": "RISE-75"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Current Affairs — Lucent + monthly CA",
+      "correct_answer": "c",
+      "explanation": "SMILE-75 (Support for Marginalized Individuals for Livelihood and Enterprise) is a scheme launched to rehabilitate individuals engaged in begging. It provides skill development, rehabilitation centers, and social integration, to help them reintegrate into society and lead dignified lives.",
+      "lucent_reference": "Current Affairs — Lucent + monthly CA"
+    },
+    {
+      "id": 43,
+      "section": "gk",
+      "text": "Which is the National Mission for Financial Inclusion to ensure access to financial services, namely, a basic savings and deposits account, remittance, credit, insurance, pension in an affordable manner?",
+      "options": {
+        "a": "Deendayal Antyodaya Yojana",
+        "b": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
+        "c": "Swarnjayanti Gram Swarozgar Yojana",
+        "d": "Pradhan Mantri Jan Dhan Yojana"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "Pradhan Mantri Jan Dhan Yojana (PMJDY) is a financial inclusion initiative launched in 2014 to provide access to basic banking services, including savings accounts, credit, insurance, and pensions. It aims to promote financial literacy and inclusion, especially among the unbanked population in rural and urban areas.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 44,
+      "section": "gk",
+      "text": "Which of the following plays was NOT written by Harshavardhana?",
+      "options": {
+        "a": "Vikramorvasiyam",
+        "b": "Ratnavali",
+        "c": "Nagananda",
+        "d": "Priyadarshika"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "Harshavardhana authored three Sanskrit plays: Ratnavali, Nagananda, and Priyadarshika. \"Vikramorvasiyam,\" however, was written by Kalidasa, making it unrelated to Harshavardhana’s works.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 45,
+      "section": "gk",
+      "text": "The organisms that do not have a defined nucleus or organelles are classified into _______ Kingdom.",
+      "options": {
+        "a": "Fungi",
+        "b": "Protista",
+        "c": "Monera",
+        "d": "Plantae"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "Organisms in the Kingdom Monera, such as bacteria, are prokaryotic. They lack a defined nucleus and membrane-bound organelles, with their genetic material freely floating in the cytoplasm. This characteristic distinguishes them from other kingdoms like Protista, Fungi, and Plantae, which have eukaryotic cells.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 46,
+      "section": "gk",
+      "text": "Which Article of the Constitution of India provides that ‘there shall be a Vice President of India’?",
+      "options": {
+        "a": "Article 61",
+        "b": "Article 63",
+        "c": "Article 65",
+        "d": "Article 62"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "b",
+      "explanation": "Article 63 of the Indian Constitution states that \"there shall be a Vice President of India.\" The Vice President acts as the ex-officio Chairman of the Rajya Sabha and steps in as acting President during a vacancy in the office of the President.",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 47,
+      "section": "gk",
+      "text": "A javelin thrown by an athlete is in ________ motion.",
+      "options": {
+        "a": "Oscillatory",
+        "b": "Periodic",
+        "c": "Rectilinear",
+        "d": "Curvilinear"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "A javelin follows a curvilinear motion as it travels in a curved path due to the combined effects of the athlete's throw (initial velocity) and the force of gravity acting on it. This type of motion is common in projectile objects.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 48,
+      "section": "gk",
+      "text": "The green revolution technology resulted in an increase in the production of cereal crops from 72.4 million tons in 1965-66 to ________ million tons in 1978-79.",
+      "options": {
+        "a": "150.8",
+        "b": "165.9",
+        "c": "131.9",
+        "d": "141.2"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The Green Revolution introduced high-yield variety seeds, improved irrigation methods, fertilizers, and pesticides, significantly boosting agricultural productivity. Cereal production rose from 72.4 million tons in 1965-66 to 131.9 million tons in 1978- 79.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 49,
+      "section": "gk",
+      "text": "Calculate the oxidation number of ‘S’ in H2S2O7.",
+      "options": {
+        "a": "3",
+        "b": "7",
+        "c": "6",
+        "d": "2"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "To calculate the oxidation number of sulfur (S) in H2S2O7: - Let the oxidation number of sulfur be x. - Equation: 2(+1) + 2(x) + 7(-2) = 0 → x = 6. Thus, the oxidation number of sulfur in H2S2O7 is 6.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 50,
+      "section": "gk",
+      "text": "Which of the following is NOT an amendment made to the Airport Economic Regulatory Authority (AERA) Amendment Act, 2021? airport a major airport just by notification. profit-making and loss-making airports. as a package in PPP mode to the prospective bidders. annual traffic of minimum 35 lakh passengers.",
+      "options": {
+        "a": "The government can call any",
+        "b": "The government will club together",
+        "c": "The government can offer airports",
+        "d": "A major airport is one which has an"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The AERA Amendment Act, 2021, introduced changes such as defining major airports with 35 lakh passengers annually, bundling profit-making and loss-making airports for Public-Private Partnership (PPP). However, criteria for major airports must still be met.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 51,
+      "section": "quant",
+      "text": "Which digits should come in place * and $, respectively, if the number 72864*$ is divisible by both 8 and 5?",
+      "options": {
+        "a": "4 and 0",
+        "b": "2 and 0",
+        "c": "2 and 5",
+        "d": "4 and 5"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Number System — Lucent Maths Ch. 1-3",
+      "correct_answer": "a",
+      "explanation": "A number divisible by 5 must end with 0 or 5, so ) must form a number divisible by 8. Substituting * = 4 and $ = 0, the number 7286440 is divisible by 8 and 5. Hence, the correct answer is \"4 and 0.\"",
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+    },
+    {
+      "id": 52,
+      "section": "quant",
+      "text": "The given table shows the number of soaps sold by four different companies in 4 different months. The total no. of soaps sold by companies Q and S together in May is what percentage more than the no. of soaps sold by company P in July?",
+      "options": {
+        "a": "75%",
+        "b": "90%",
+        "c": "65%",
+        "d": "80%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "mustbe0.Fordivisibilityby8, thelastthreedigits(4∗ Step 1: Extract the relevant data From the table: Soaps sold by Company Q in May = 1540 Soaps sold by Company S in May = 1736 Soaps sold by Company P in July = 1820 Step 2: Calculate the total soaps sold by Q and S in May Total soaps sold by Q and S in May - 1540+1736=3276 Step 3: Find the difference between Q and S in May and P in July Difference = Total soaps sold by Q and S in May −Soaps sold by P in July Difference=3276−1820=1456 Step 4: Calc",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 53,
+      "section": "quant",
+      "text": "In a triangle PQR, S is a point on the side QR such that PS⊥QR. Then which of the following options is true?",
+      "options": {
+        "a": "PS2 + PR2 = PQ2 + QR2",
+        "b": "PR2 + QS2 = PQ2 + SR2",
+        "c": "PQ2 + PR2 = QS2 + SR2",
+        "d": "PS2 + QS2 = PQ2 + PR2"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "b",
+      "explanation": "In triangle PQR: PS⊥QR, splitting the triangle into two right-angled triangles: △PQS and △PRS. Using the Pythagorean Theorem: For △PQS: 1. PQ2=PS2+QS2 For △PRS: 1. PR2=PS2+SR2 Adding these two equations: PPQ2 + PR2 = PS2 + QS2+ PS2+ SR2 PQ2 + PR2 = QS2 + SR2 + 2PS2 Rearranging, we get: PR2+ QS2 = PQ2 + SR2 In a right triangle, by the Pythagorean theorem and properties of perpendiculars, we derive: PR2 + QS2 = PQ2 + SR2 Hence, the correct answer is option 2.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 54,
+      "section": "quant",
+      "text": "Simplify: 15.5 − [3 − {7 − (5 − (14.5 − 13.5))}].",
+      "options": {
+        "a": "15.5",
+        "b": "13.5",
+        "c": "12.5",
+        "d": "14.5"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "a",
+      "explanation": "Step-by-step: 14.5 − 13.5 = 1 → 5 − 1 = 4 → 7 − 4 = 3 → 3 − 3 = 0 → 15.5 − 0 = 15.5. Final Answer: 15.5.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 55,
+      "section": "quant",
+      "text": "The incomes of P, Q, and R are in the ratio 10 : 12 : 9, and their expenditures are in the ratio 12 : 15 : 8. If Q saves 25% of his income, then what is the ratio of the savings of P, Q, and R?",
+      "options": {
+        "a": "15 : 14 : 21",
+        "b": "14 : 15 : 21",
+        "c": "21 : 15 : 14",
+        "d": "21 : 14 : 15"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Solution Let the incomes of P, Q, and R be: 10x, 12x, and 9x, respectively. Let the expenditures of P, Q, and R be: 12y, 15y, and 8y, respectively. 1. Q's Savings Q saves 25% of his income: Savings of Q = 0.25 × 12x = 3x Therefore, Expenditure of Q = Income - Savings: 15y = 12x - 3x Simplify to find y: 15y = 9x → y = (3x) / 5 2. Expenditures of P and R Expenditure of P = 12y = 12 × (3x / 5) = (36x) / 5 Expenditure of R = 8y = 8 × (3x / 5) = (24x) / 5 3. Savings of P and R Savings of P: Savings o",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 56,
+      "section": "quant",
+      "text": "The classification of 100 students based on the marks obtained by them in Study the table and answer the question that follows: Student/Subject Maths Physics Chemistry Physical Education Tarun 65 80 75 85 90 Rohit 69 76 80 88 94 Mohit 73 84 77 90 95 Shobhit 76 85 76 86 78 Sumit 90 88 78 82 68 If at least 40% marks in Mathematics are required for pursuing higher studies in Mathematics, how many students will be eligible to pursue higher studies in Mathematics?",
+      "options": {
+        "a": "55",
+        "b": "65",
+        "c": "70",
+        "d": "50"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "40% of 50 marks is 20 marks. From the table, the number of students scoring 20 marks and above in Mathematics is 65. Therefore, 65 students are eligible to pursue higher studies in Mathematics.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 57,
+      "section": "quant",
+      "text": "In triangles ABC and DEF, AB = FD and ∠A = ∠D. The two triangles are congruent by SAS criterion if:",
+      "options": {
+        "a": "BC = DE",
+        "b": "AC = DE",
+        "c": "BC = EF",
+        "d": "AC = EF"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "b",
+      "explanation": "For congruence by the SAS (Side-Angle-Side) criterion, two sides and the included angle must be equal. Since AB = FD and ∠A = ∠D, the triangles will be congruent if AC = DE.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 58,
+      "section": "quant",
+      "text": "Two pipes, A and B, can fill a tank in 10 minutes and 20 minutes, respectively. The pipe C can empty the tank in 30 minutes. All three pipes are opened at the beginning, but pipe C is closed 2 minutes before the tank is filled. In what time will the tank be full (in minutes)?",
+      "options": {
+        "a": "12",
+        "b": "10",
+        "c": "8",
+        "d": "6"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Solution Let the rates of the pipes be as follows: - Pipe A can fill the tank in 10 minutes ⟹ Rate = 1/10 of the tank per minute. - Pipe B can fill the tank in 20 minutes ⟹ Rate = 1/20 of the tank per minute. - Pipe C can empty the tank in 30 minutes ⟹ Rate = -1/30 of the tank per minute. 1. Time breakdown Let the total time taken to fill the tank be T minutes. - For the first (T - 2) minutes, all three pipes (A, B, and C) are open. - For the last 2 minutes, pipes A and B are open, but pipe C is",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 59,
+      "section": "quant",
+      "text": "A payment of ₹120 is made with ₹10, ₹5, and ₹2 coins. A total of 25 coins are used. Which of the following is the number of ₹10 coins used in the payment?",
+      "options": {
+        "a": "6",
+        "b": "8",
+        "c": "10",
+        "d": "4"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Solution Let the number of ₹10 coins, ₹5 coins, and ₹2 coins be x, y, and z respectively. We are given the following conditions: Total number of coins = 25 ⟹ x + y + z = 25 Total value of coins = ₹120 ⟹ 10x + 5y + 2z = 120 Step 1: Solve for z From the first equation: z = 25 - x - y. Substitute this into the second equation: 10x + 5y + 2(25 - x - y) = 120. Step 2: Simplify the equation Expand and simplify: 10x + 5y + 50 - 2x - 2y = 120 Combine like terms: 8x + 3y + 50 = 120 Subtract 50 from both ",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 60,
+      "section": "quant",
+      "text": "If 28.9 : x :: x : 36.1, and x > 0, then find the value of x.",
+      "options": {
+        "a": "38.3",
+        "b": "30.4",
+        "c": "32.3",
+        "d": "35"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Solution Given the proportion: 28.9 : x :: x : 36.1 This can be written as: 28.9 / x = x / 36.1 Step 1: Cross-multiply Cross-multiplying to eliminate the fractions: 28.9 × 36.1 = x2 Step 2: Solve for x Calculate the product: 28.9 × 36.1 = 1043.29 Now take the square root of both sides: x = √1043.29 Step 3: Find the square root √1043.29 = 32.3 Final Answer The value of x is: 32.3",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 61,
+      "section": "quant",
+      "text": "Study the given pie chart carefully and answer the question that follows. The given pie chart shows that the number of successful start-ups in different sectors in a particular year. If the total no. of successful start-ups is 2910 the find the number of start-ups in the education and agriculture sectors. (Neglect the decimal part).",
+      "options": {
+        "a": "698",
+        "b": "1048",
+        "c": "1074",
+        "d": "1047"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Data Interpretation — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Problem: The total number of successful start-ups is 2910. The pie chart shows the percentage distribution of start-ups in different sectors. Find the number of start-ups in the Education and Agriculture sectors combined. (Neglect the decimal part.) Solution: Step 1: Extract percentages for Education and Agriculture sectors: Education sector: 24% Agriculture sector: 12% Step 2: Calculate the number of start-ups in each sector: Number of start-ups in the Education sector: (24 ÷ 100) × 2910 = 698.",
+      "lucent_reference": "Data Interpretation — Lucent Maths"
+    },
+    {
+      "id": 62,
+      "section": "quant",
+      "text": "The height of a cylinder is 20 cm. The lateral surface area is 1760 cm2. Its volume is:",
+      "options": {
+        "a": "12320 cm3",
+        "b": "12302 cm3",
+        "c": "12203 cm3",
+        "d": "7600 cm3"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "a",
+      "explanation": "Solution Given: - Height of the cylinder h = 20 cm - Lateral surface area We need to find the volume of the cylinder. Step 1: Formula for lateral surface area The lateral surface area of a cylinder is given by: Lateral Surface Area = 2πrh Where is the radius of the base and is the height. Substitute the known values: Step 2: Solve for Simplify the equation: Divide both sides by : Approximate : Step 3: Find the volume of the cylinder The volume of a cylinder is given by: Volume = πr2h Substitute ",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 63,
+      "section": "quant",
+      "text": "Raj divides ₹1,200 in the ratio 2 : 1 : 3 among three of his friends. The amount equal to the sum of three times the largest share and two times the smallest share is:",
+      "options": {
+        "a": "₹2,400",
+        "b": "₹1,800",
+        "c": "₹2,200",
+        "d": "₹2,000"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "The ratio 2:1:3 gives shares 2x, x, and 3x. With x = ₹200, the required amount is 3×₹600 + 2×₹200 = ₹2200.",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 64,
+      "section": "quant",
+      "text": "A shopkeeper marked an article at ₹5,000. The shopkeeper allows successive discounts of 20%, 15%, and 10%. The selling price of the article is:",
+      "options": {
+        "a": "₹2,750",
+        "b": "₹3,000",
+        "c": "₹2,800",
+        "d": "₹3,060"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Applying successive discounts, the final price is ₹5000 × (1 − 0.20) × (1 − 0.15) × (1 − 0.10) = ₹3060.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 65,
+      "section": "quant",
+      "text": "The average of 12 numbers is 48. The average of the first 5 numbers is 45, and the average of the next 4 numbers is 52. If the 10th number is 10 less than the 11th number and 5 more than the 12th number, then the average of the 11th and 12th numbers is:",
+      "options": {
+        "a": "50.5",
+        "b": "46.5",
+        "c": "47.5",
+        "d": "48.5"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "Solution Given: - The average of 12 numbers = 48. - The average of the first 5 numbers = 45. - The average of the next 4 numbers = 52. - The 10th number is 10 less than the 11th number and 5 more than the 12th number. We need to find the average of the 11th and 12th numbers. Step 1: Find the total sum of the 12 numbers The total sum of the 12 numbers is: Average × Total Numbers = 48 × 12 = 576. Step 2: Find the sum of the first 9 numbers - The sum of the first 5 numbers is: 5 × 45 = 225. - The s",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 66,
+      "section": "quant",
+      "text": "Find the value of the following expression.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "a",
+      "explanation": "The given expression is: √⁡(1 + sinθ⁄1 − sinθ) Step 1: Use the trigonometric identity We know the identity: 1 − sin2θ = cos2θ This identity helps simplify expressions involving sine and cosine. Step 2: Multiply numerator and denominator by (1 + sinθ) To simplify the square root, multiply both the numerator and denominator by (1 + sinθ): x = 56 x −15 = 56 −15 = 41 Average = ​ 2 11th number + 12th number Average = ​ = 2 56 + 41 ​ = 2 97 48.5 √⁡((1 + sinθ)2⁄cos2θ) Step 3: Simplify the fraction The ",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 67,
+      "section": "quant",
+      "text": "a. 2 68.",
+      "options": {
+        "b": "1",
+        "c": "2",
+        "d": "1/2",
+        "a": "1/5"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "The given expression is: (sinθ − 2sin³θ⁄2cos³θ − cosθ)3 × 1⁄tanθ − sec²θ Step 1: Simplify the numerator and denominator of the fraction: Numerator: sinθ − 2sin³θ = sinθ(1 − 2sin²θ). Denominator: 2cos³θ − cosθ = cosθ(2cos²θ − 1). The fraction becomes: sinθ(1 − 2sin²θ)⁄cosθ(2cos²θ − 1). Step 2: Use trigonometric identities: We know that: 1 − 2sin²θ = cos2θ (double angle identity). 2cos²θ − 1 = cos2θ (double angle identity). Substituting these, the fraction simplifies to: sinθ × cos2θ⁄cosθ × cos2θ.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 69,
+      "section": "quant",
+      "text": "M and N walk along a circular track. They start at 5:00 a.m. from the same point in the opposite directions. M and N walk at a speed of 5 rounds per hour and 2 rounds per hour, respectively. How many times will they cross each other before 6.30 a.m. on the same day? 70.",
+      "options": {
+        "a": "(+2, -0.5)",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "a",
+      "explanation": "Step 1: Calculate the relative speed of M and N. M and N are walking in opposite directions. Their relative speed is the sum of their individual speeds: Relative speed = Speed of M + Speed of N = 5 rounds/hour + 2 rounds/hour = 7 rounds/hour. Step 2: Calculate the total time in hours. From 5:00 a.m. to 6:30 a.m., the total time is: 1 hour 30 minutes = 1.5 hours. Step 3: Calculate the total number of crossings. In 1.5 hours, the total distance covered relative to each other is: Relative distance ",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 71,
+      "section": "quant",
+      "text": "a. - 48/7",
+      "options": {
+        "b": "-22/7",
+        "c": "48/7",
+        "d": "22/7"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Problem: If x + 1/x = 15, find the value of: 7x2 − 9x + 7⁄x2 − x + 1. Solution: Step 1: Use the given equation: We are given: x + 1⁄x = 15. Square both sides: (x + 1⁄x)2 = 152. Expand the left-hand side using the formula : x2 + 2 + 1⁄x2 = 225. Simplify: x2 + 1⁄x2 = 223. Step 2: Find the denominator: The denominator is: x2 − x + 1. Using the relationships derived from , calculate and simplify directly. Step 3: Find the numerator: The numerator is: 7x2 − 9x + 7. Substitute and other terms derived ",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 72,
+      "section": "quant",
+      "text": "Study the given table and answer the question that follows. The given table shows the production of different types of refrigerators in a company. In which of the given year(s) was the production of B type refrigerator closest to its average production over the given years?",
+      "options": {
+        "a": "Both 2012 and 2013",
+        "b": "Both 2013 and 2015",
+        "c": "2014",
+        "d": "Only 2012"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Data Interpretation — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Problem: Study the given table and determine the year(s) in which the production of B-type refrigerators was closest to its average production over the given years. Solution: Step 1: Extract the production data for B-type refrigerators: 2011: 1800 2012: 1890 2013: 1910 2014: 1940 2015: 1960 Step 2: Calculate the average production: The formula for average production is: Average Production = (Sum of all productions) / (Number of years) Sum of productions = 1800 + 1890 + 1910 + 1940 + 1960 = 9500 ",
+      "lucent_reference": "Data Interpretation — Lucent Maths"
+    },
+    {
+      "id": 73,
+      "section": "quant",
+      "text": "The measures of the three angles of a triangle are in the ratio 17 : 13 : 15. Find the positive difference between the greatest and the smallest of these three angles. 74.",
+      "options": {
+        "a": "45°",
+        "b": "90°",
+        "c": "30°",
+        "d": "75°"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Problem: The measures of the three angles of a triangle are in the ratio 17 : 13 : 15. Find the positive difference between the greatest and the smallest of these three angles. Solution: Step 1: Use the sum of angles in a triangle: The sum of the angles in a triangle is always 180°. Let the angles be 17x, 13x, and 15x, where x is the common multiple. 17x + 13x + 15x = 180 Simplify: 45x = 180 Solve for x: x = 180 ÷ 45 = 4 Step 2: Calculate the three angles: The largest angle = 17x = 17 × 4 = 68° ",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 75,
+      "section": "quant",
+      "text": "A certain sum of money becomes seven times itself when invested at a certain rate of simple interest, in 14 years. How much time (in years, rounded off to 2 decimal places) will it take to become 18 times itself at the same rate?",
+      "options": {
+        "a": "27.33",
+        "b": "39.67",
+        "c": "42.78",
+        "d": "35.5"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Step 1: Use the formula for simple interest: The formula for the total amount is: A = P(1 + rt) Where: A = Final amount P = Principal r = Rate of interest per year (in decimal form) t = Time (in years) Step 2: Given data and calculate the rate: The sum becomes seven times itself in 14 years: A = 7P, t = 14 years Substitute into the formula: 7P = P(1 + r × 14) Divide both sides by P: 7 = 1 + 14r Simplify: 14r = 6 r = 6 ÷ 14 = 3 ÷ 7 ≈ 0.4286 Step 3: Find the time for the sum to become 18 times its",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 76,
+      "section": "english",
+      "text": "Select the option that can be used as a one-word substitute for the given group of words: A false idea or belief",
+      "options": {
+        "a": "Reticence",
+        "b": "Atrophy",
+        "c": "Fallacy",
+        "d": "Entropy"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "\"Fallacy\" refers to a false idea or belief. It is commonly used to describe incorrect reasoning in arguments or deceptive ideas.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 77,
+      "section": "english",
+      "text": "Identify the most appropriate ANTONYM of the given word: Secure",
+      "options": {
+        "a": "Succeed",
+        "b": "Save",
+        "c": "Attack",
+        "d": "Trundle"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The antonym of \"secure\" is \"attack,\" as securing implies protection, while attacking involves causing harm or destruction.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 78,
+      "section": "english",
+      "text": "Select the most appropriate option to substitute the underlined segment in the given sentence: Gourav was no good than a foolish person.",
+      "options": {
+        "a": "no better",
+        "b": "not good",
+        "c": "no best",
+        "d": "not best"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "\"No better than\" is the correct phrase. The sentence should read: \"Gourav was no better than a foolish person.\"",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 79,
+      "section": "english",
+      "text": "Select the option that corrects the error in the given sentence: He ran quick to catch the bus.",
+      "options": {
+        "a": "quiet",
+        "b": "rapid",
+        "c": "insipid",
+        "d": "quickly"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct form is \"quickly,\" as it is the adverb modifying the verb \"ran.\" The corrected sentence is: \"He ran quickly to catch the bus.\"",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 80,
+      "section": "english",
+      "text": "Select the most appropriate synonym of the given word: Acquiesce",
+      "options": {
+        "a": "Desist",
+        "b": "Cease",
+        "c": "Thwart",
+        "d": "Concur"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "\"Acquiesce\" means to agree or comply silently or without protest. The synonym \"concur\" also means to agree or come to the same decision.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 81,
+      "section": "english",
+      "text": "Select the option that can be used as a one-word substitute for the given group of words: That which cannot be conquered",
+      "options": {
+        "a": "Invisible",
+        "b": "Indelible",
+        "c": "Ineffable",
+        "d": "Invincible"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "\"Invincible\" means incapable of being conquered or defeated. It is the appropriate one-word substitute for the given description.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 82,
+      "section": "english",
+      "text": "Select the most appropriate synonym for the underlined word in the given sentence: His ambition in life is to become a happy and satisfied man.",
+      "options": {
+        "a": "Apathy",
+        "b": "Satisfaction",
+        "c": "Eagerness",
+        "d": "Amend"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "\"Ambition\" refers to a strong desire or eagerness to achieve something. Thus, \"eagerness\" is the correct synonym.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 83,
+      "section": "english",
+      "text": "Read the sentence carefully and select the most suitable idiom to fill in the blank: The renowned publisher decided to withdraw a book from the market. No one was interested in the book as the arguments presented were ____________.",
+      "options": {
+        "a": "high and mighty",
+        "b": "out of the woods",
+        "c": "beside the mark",
+        "d": "under the rose"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "\"Beside the mark\" is an idiom meaning irrelevant or not accurate. This fits the context where the book's arguments failed to interest readers.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 84,
+      "section": "english",
+      "text": "Select the most appropriate ANTONYM of the given word: Receive",
+      "options": {
+        "a": "Admit",
+        "b": "Exile",
+        "c": "Reward",
+        "d": "Fund"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The antonym of \"receive\" is \"exile,\" as \"receive\" means to accept, while \"exile\" involves rejection or banishment.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 85,
+      "section": "english",
+      "text": "Select the option that expresses the following sentence in passive voice: Sonam does not like bananas.",
+      "options": {
+        "a": "Banana is not liked by Sonam.",
+        "b": "Bananas have not been liked by Sonam.",
+        "c": "Bananas are not liked by Sonam.",
+        "d": "Bananas had not been liked by Sonam."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The sentence in passive voice is: \"Bananas are not liked by Sonam.\" This correctly conveys the subject-object relationship in the original sentence.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 86,
+      "section": "english",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph: children; and even if they depart from these beliefs in later life time of stress or crisis great and well recognized by all against fundamental change",
+      "options": {
+        "a": "DCAB",
+        "b": "DABC",
+        "c": "CBAD",
+        "d": "CABD"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct sequence is CABD: - Sentence C introduces the importance of education. - Sentence A elaborates on how beliefs are formed. - Sentence B discusses how these beliefs are deeply rooted. - Sentence D concludes with the conservative role of education in society.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 87,
+      "section": "english",
+      "text": "Select the option that can be used as a one-word substitute for the underlined group of words: In Indian mythology, most of the Asuras wish to be never able to die.",
+      "options": {
+        "a": "Invincible",
+        "b": "Impervious",
+        "c": "Invisible",
+        "d": "Immortal"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "\"Immortal\" means not subject to death, which aligns with the context of Asuras wishing to live forever in Indian mythology.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 88,
+      "section": "english",
+      "text": "Select the option that expresses the given sentence in passive voice: Someone has taken my secret diary.",
+      "options": {
+        "a": "My secret diary had been taken by someone.",
+        "b": "My secret diary has to be taken by someone.",
+        "c": "My secret diary has been taken by someone.",
+        "d": "My secret diary will have been taken by someone."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The sentence in passive voice is: \"My secret diary has been taken by someone.\" This maintains the tense and meaning of the original sentence while making the object (diary) the subject of the passive form.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 89,
+      "section": "english",
+      "text": "Select the most appropriate synonym of the bracketed word in the following sentence to fill in the blank: During Covid times, many organizations made ________(sentimental) appeals to raise funds for migrant workers.",
+      "options": {
+        "a": "Mawkish",
+        "b": "Sincere",
+        "c": "Cynical",
+        "d": "Practical"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "\"Mawkish\" refers to excessively sentimental appeals. It fits the context of the sentence, describing appeals made to evoke emotional responses for raising funds.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 90,
+      "section": "english",
+      "text": "Select the most appropriate meaning of the underlined word in the given sentence: He is an atheist, although he respects everyone’s belief.",
+      "options": {
+        "a": "One who believes in God",
+        "b": "One who believes in nature",
+        "c": "One who is extremist",
+        "d": "One who does not believe in God"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "\"Atheist\" refers to a person who does not believe in the existence of God or deities. This definition directly aligns with the given context.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 91,
+      "section": "english",
+      "text": "Select the most appropriate meaning of the underlined idiom in the following sentence: In my new office, all employees were different, so I felt like a fish out of water.",
+      "options": {
+        "a": "Uncomfortable",
+        "b": "Homeless",
+        "c": "Frustrated",
+        "d": "Disappointed"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The idiom \"a fish out of water\" means feeling uncomfortable or out of place in an unfamiliar situation. In the context of the sentence, the speaker feels uneasy in a new office environment.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 92,
+      "section": "english",
+      "text": "Select the INCORRECTLY spelt word:",
+      "options": {
+        "a": "Embarrass",
+        "b": "Occurrence",
+        "c": "Exhilerate",
+        "d": "Accommodate"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct spelling is \"exhilarate.\" The word \"exhilerate\" is incorrectly spelt, making it the correct choice. The other words are spelled correctly.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 93,
+      "section": "english",
+      "text": "The following sentence has been divided into four segments. Identify the segment that contains an error: Mrs. Sreelakshmi’s / musical intelligence / is superior than / Mrs. Suma’s.",
+      "options": {
+        "a": "Mrs. Suma’s.",
+        "b": "musical intelligence",
+        "c": "is superior than",
+        "d": "Mrs. Sreelakshmi’s"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The correct phrase is \"is superior to,\" as \"superior\" is always followed by \"to\" and not \"than.\" The error is in the segment \"is superior than.\"",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 94,
+      "section": "english",
+      "text": "Select the option that will improve the underlined part of the given sentence: If I was the queen, I would give a handsome sum towards education.",
+      "options": {
+        "a": "will be the queen",
+        "b": "were the queen",
+        "c": "have been the queen",
+        "d": "would be the queen"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "In conditional sentences expressing hypothetical situations, \"were\" is used instead of \"was.\" The corrected sentence is: \"If I were the queen, I would give a handsome sum towards education.\"",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 95,
+      "section": "english",
+      "text": "Select the INCORRECTLY spelt word:",
+      "options": {
+        "a": "Exceed",
+        "b": "Proceed",
+        "c": "Succeed",
+        "d": "Preceed"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct spelling is \"precede,\" meaning to come before in time or order. \"Preceed\" is incorrectly spelt, making it the correct choice. The other words are spelled correctly.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 96,
+      "section": "english",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The beginning of the story is (1)______ in its presentation but (2)______ the style eases out and becomes haunting in its simplicity. The author brings out the human elements in his story. This common element of sympathy and sacrifice is given a new (3)_____ by the old artist who shows by his last desperate act that one can be a hero for one day if only one cares (4)______. O Henry’s treatment of his material is balanced and controlled, a fine (5)______ of humour and pathos. Select the most appropriate option to fill in blank number 1:",
+      "options": {
+        "a": "Prone",
+        "b": "Delectable",
+        "c": "Quaint",
+        "d": "Habitual"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "\"Quaint\" means attractively unusual or old-fashioned. It suits the context as the beginning of the story is being described in a unique and appealing manner.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 97,
+      "section": "english",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The beginning of the story is (1)______ in its presentation but (2)______ the style eases out and becomes haunting in its simplicity. The author brings out the human elements in his story. This common element of sympathy and sacrifice is given a new (3)_____ by the old artist who shows by his last desperate act that one can be a hero for one day if only one cares (4)______. O Henry’s treatment of his material is balanced and controlled, a fine (5)______ of humour and pathos. Select the most appropriate option to fill in blank number 2:",
+      "options": {
+        "a": "Hardly",
+        "b": "Recently",
+        "c": "Initially",
+        "d": "Gradually"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "\"Gradually\" means occurring in small stages over time. It fits well as the style transitions smoothly, becoming hauntingly simple as the story progresses.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 98,
+      "section": "english",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The beginning of the story is (1)______ in its presentation but (2)______ the style eases out and becomes haunting in its simplicity. The author brings out the human elements in his story. This common element of sympathy and sacrifice is given a new (3)_____ by the old artist who shows by his last desperate act that one can be a hero for one day if only one cares (4)______. O Henry’s treatment of his material is balanced and controlled, a fine (5)______ of humour and pathos. Select the most appropriate option to fill in blank number 3:",
+      "options": {
+        "a": "Supervision",
+        "b": "Condition",
+        "c": "Dimension",
+        "d": "Infection"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "\"Dimension\" refers to an aspect or feature. In this context, it emphasizes that the theme of sympathy and sacrifice is explored in a new and profound way.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 99,
+      "section": "english",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The beginning of the story is (1)______ in its presentation but (2)______ the style eases out and becomes haunting in its simplicity. The author brings out the human elements in his story. This common element of sympathy and sacrifice is given a new (3)_____ by the old artist who shows by his last desperate act that one can be a hero for one day if only one cares (4)______. O Henry’s treatment of his material is balanced and controlled, a fine (5)______ of humour and pathos. Select the most appropriate option to fill in blank number 4:",
+      "options": {
+        "a": "Through",
+        "b": "Though",
+        "c": "Tough",
+        "d": "Enough"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "\"Enough\" conveys that a person can be a hero if they care sufficiently or deeply. This fits the intended meaning of the sentence.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 100,
+      "section": "english",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The beginning of the story is (1)______ in its presentation but (2)______ the style eases out and becomes haunting in its simplicity. The author brings out the human elements in his story. This common element of sympathy and sacrifice is given a new (3)_____ by the old artist who shows by his last desperate act that one can be a hero for one day if only one cares (4)______. O Henry’s treatment of his material is balanced and controlled, a fine (5)______ of humour and pathos. Select the most appropriate option to fill in blank number 5: Answers",
+      "options": {
+        "a": "Legend",
+        "b": "Ascend",
+        "c": "Blend",
+        "d": "Amend"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "\"Blend\" refers to a harmonious combination. In this context, it aptly describes O Henry’s skillful mix of humor and pathos in his storytelling.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    }
+  ],
+  "pdf_path": "question_papers/2024/2024-09-09_shift-1_english.pdf"
+}

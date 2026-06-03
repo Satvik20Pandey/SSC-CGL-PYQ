@@ -1,0 +1,62 @@
+{
+  "id": "2024_2024-09-23_shift-1_english",
+  "year": "2024",
+  "date": "2024-09-23",
+  "shift": 1,
+  "language": "english",
+  "label": "SSC CGL 2024 Tier-I (2024-09-23) Shift 1",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 4,
+      "section": "reasoning",
+      "text": "one’s Question ID : 630680206321 Option 1 ID : 630680800063 Option 2 ID : 630680800066 Option 3 ID : 630680800065 Option 4 ID : 630680800064 Status : Answered Chosen Option : 4 Q.8 Given below are four jumbled sentences. Select the option that gives their correct logical sequence. Ans",
+      "options": {
+        "a": "These are responsible for producing the major fuel used across the globe.",
+        "b": "The country has 100 major oil and gas fields.",
+        "c": "The economy of Saudi Arabia is based on petroleum.",
+        "d": "The chief oil field is Ghawar Field having an estimated 70 billion reserve resource."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "",
+      "explanation": "",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    }
+  ],
+  "pdf_path": "question_papers/2024/2024-09-23_shift-1_english.pdf"
+}

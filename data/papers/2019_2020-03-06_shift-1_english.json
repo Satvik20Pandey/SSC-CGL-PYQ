@@ -1,0 +1,62 @@
+{
+  "id": "2019_2020-03-06_shift-1_english",
+  "year": "2019",
+  "date": "2020-03-06",
+  "shift": 1,
+  "language": "english",
+  "label": "SSC CGL 2019 Tier-I (2020-03-06) Shift 1",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 4,
+      "section": "reasoning",
+      "text": "take out Question ID : 123568401 Status : Answered Chosen Option : 3 Q.12 Given below are four jumbled sentences. Out of the given options pick the one that gives their correct order. Ans",
+      "options": {
+        "a": "The mountain range was covered with snow.",
+        "b": "Napoleon had to cross the Alps in winter.",
+        "c": "Napoleon replied that the word 'impossible' did not exist for him.",
+        "d": "So, someone told Napoleon that the task was impossible."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "",
+      "explanation": "",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    }
+  ],
+  "pdf_path": "question_papers/2019/2020-03-06_shift-1_english.pdf"
+}

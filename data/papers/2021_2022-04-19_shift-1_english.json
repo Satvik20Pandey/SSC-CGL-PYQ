@@ -1,0 +1,1728 @@
+{
+  "id": "2021_2022-04-19_shift-1_english",
+  "year": "2021",
+  "date": "2022-04-19",
+  "shift": 1,
+  "language": "english",
+  "label": "SSC CGL 2021 Tier-I (2022-04-19) Shift 1",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": "reasoning",
+      "text": "Select the option that is related to the third number in the same way as the second number is related to the first number and the sixth number is related to the fifth number. 5 : 27 :: 7 : ? :: 8 : 39",
+      "options": {
+        "a": "38",
+        "b": "37",
+        "c": "35",
+        "d": "36"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The logic followed here is: Logic: (First number × 4) + 7 = Second Number 1) 5 : 27 ⇒ 5 × 4 + 7 = 20 + 7 = 27 And, 2) 8 : 39 ⇒ 8 × 4 + 7 = 32 + 7 = 39 Similarly, 3) 7 : ? ⇒ 7 × 4 + 7 = 28 + 7 = 35 Hence, the correct answer is \"35\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 2,
+      "section": "reasoning",
+      "text": "Which two numbers need to be interchanged to make the following equation correct? 119 + 11 × 5 – 153 ÷ 17 = 201",
+      "options": {
+        "a": "17 and 5",
+        "b": "119 and 17",
+        "c": "119 and 153",
+        "d": "11 and 17"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "BODMAS rule: Let's check each option one by one. Option 1) 17 and 5. So the equation will become: ⇒ 119 + 11 × 17 -153 ÷ 5= 201 ⇒ 119 +11 × 17- 30.6 = 201 ⇒119 + 187- 30.6 = 201 ⇒ 306 - 30.6 = 201 ⇒ 275.4 ≠ 201 ⇒ LHS ≠ RHS Option 2) 119 and 17. So the equation will become: ⇒ 17 + 11 × 5 -153 ÷ 119= 201 ⇒ 17 +11 × 5- 1.2857 = 201 ⇒17 + 55- 1.2857 = 201 ⇒72 - 1.2857= 201 ⇒ 70.7143 ≠ 201 ⇒ LHS ≠ RHS Option 3) 119 and 153. So the equation will become: ⇒ 153 + 11 x 5 -119 ÷ 17= 201 ⇒ 153 +11 x 5- 7 =",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 3,
+      "section": "reasoning",
+      "text": "An amount of ₹1,003 is to be distributed among A, B and C in the ratio of 11 : 23 : 25. How many rupees would B get more than A?",
+      "options": {
+        "a": "₹29",
+        "b": "₹187",
+        "c": "₹204",
+        "d": "₹238"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Given: The ratio of the share of A, B and C respectively = 11 : 23 : 25 Calculation: Let the share of A, B and C be 11x, 23x and 25x respectively. According to the question ⇒ 11x + 23x + 25x = 1003 ⇒ 59x = 1003 ⇒ x = 17 Now B get more than A = B -A = 23 - 11 = 12 ⇒ Now, 17 × 12 = 204 Hence, the correct answer is \"204\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 4,
+      "section": "reasoning",
+      "text": "Bindu, Krunal, Manoj, Nilima, Omkar, Piyush, Renu and Sundar are sitting around a circular table facing the centre, but not necessarily in the same order. Sundar sits second to the right of Piyush. Only two persons sit between Sundar and Krunal. Omkar sits opposite to Bindu, who is not an immediate neighbour of Krunal and Piyush. Nilima is the immediate neighbour of Krunal and Bindu. Manoj sits third to the right of Bindu. Which of the following statements is/are true?",
+      "options": {
+        "a": "Omkar is the immediate neighbour of Renu and Piyush.",
+        "b": "Sundar sits third to the right of Krunal.",
+        "c": "Nilima sits opposite the one who sits to the immediate left of Renu.",
+        "d": "Manoj is the immediate neighbour of Nilima."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Eight person: Bindu, Krunal, Manoj, Nilima, Omkar, Piyush, Renu and Sundar are sitting around a circular table facing the centre. 1) Sundar sits second to the right of Piyush. 2) Only two persons sit between Sundar and Krunal. 3) Omkar sits opposite to Bindu, who is not an immediate neighbour of Krunal and Piyush. 4) Manoj sits third to the right of Bindu. 5) Nilima is the immediate neighbour of Krunal and Bindu. 6) Only one position left for Renu. Clearly, Nilima sits opposite the one who sits ",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 5,
+      "section": "reasoning",
+      "text": "Select the option in which the given figure is embedded (rotation is NOT allowed).",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "Given: Hence, the correct answer is \"Option 1\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 6,
+      "section": "reasoning",
+      "text": "Select the option that is related to the third term in the same way as the second term is related to the first term. FASTER : AEFRST :: KINGDOM : ?",
+      "options": {
+        "a": "DGIKNOM",
+        "b": "DGKIMON",
+        "c": "DIGKMNO",
+        "d": "DGIKMNO"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The pattern followed here is: FASTER : AEFRST Similarly, KINGDOM : ? Hence, the correct answer is \"DGIKMNO\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 7,
+      "section": "reasoning",
+      "text": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded?",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The paper unfolded will appear as shown below: Hence, the correct answer is \"Option 3\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 8,
+      "section": "reasoning",
+      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The pattern followed here is: 1) Number of triangle is decrease by two in every next figure. 2) Number of quadrilateral is increase by one in every next figure. Hence, the correct answer is \"Option 4\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 9,
+      "section": "reasoning",
+      "text": "Select the number from among the given options that can replace the question mark (?) in the following series. 30, ?, 83, 118, 160, 210",
+      "options": {
+        "a": "62",
+        "b": "54",
+        "c": "60",
+        "d": "42"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The pattern followed here is: Hence, the correct answer is \"54\"",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 11,
+      "section": "reasoning",
+      "text": "Select the number from among the given options that can replace the question mark (?) in the following series. 115, 178, 241, 304, ?",
+      "options": {
+        "a": "337",
+        "b": "370",
+        "c": "367",
+        "d": "348"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The pattern followed here is: Hence, the correct answer is \"367\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 12,
+      "section": "reasoning",
+      "text": "A cube is made by folding the given sheet along the lines. In the cube so formed, what would be the number on the face opposite to the one having 5?",
+      "options": {
+        "a": "6",
+        "b": "4",
+        "c": "1",
+        "d": "2"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The faces opposite to each other is shown below: The opposite sides are: 1 → 6 2 → 5 4 → 3 Clearly, 5 is opposite to 2. Hence, the correct answer is \"2\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 13,
+      "section": "reasoning",
+      "text": "In a certain code language, ‘BUILDER’ is written as ‘VZNFXJL’. How will ‘PARKING’ be written in that language?",
+      "options": {
+        "a": "JLFNEHA",
+        "b": "EIFLBIM",
+        "c": "IELFMIB",
+        "d": "JFLENHA"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The position of letters according to the English alphabet series: Logic: Consonant - Subtract of - 6 in every consonant. Vowel - Addition of + 5 in every alphabet. ‘BUILDER’ is written as ‘VZNFXJL’ Similarly, ‘PARKING’ be written as '?' Hence, the correct answer is \"JFLENHA\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 14,
+      "section": "reasoning",
+      "text": "'P$Q' means ' P is to the north of Q'. 'P&Q' means 'P is to the east of Q'. 'P*Q' means 'Q is to the west of P'. 'P%Q' means 'Q is to the south of P'. 'P@QR' means 'P stands exactly in the middle of horizontal line QR'. 'P!QR' means 'P stands exactly in the middle of vertical line QR'. Note: 'P6m$Q' means 'P is 6 m to the north of Q' and so on. Find the shortest distance between G and C in the following expression. C12m$S5m*G3m&J6m%K!JT",
+      "options": {
+        "a": "15 m",
+        "b": "12 m",
+        "c": "10 m",
+        "d": "13 m"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Direction Sense — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Let us first decode the given data: Code $ & * % P@QR P!QR Meaning North East West South 'P stands exactly in the middle of horizontal line QR 'P stands exactly in the middle of vertical line QR Given: C12m$S5m*G3m&J6m%K!JT According to the Pythagoras theorem, (Hypotenuse) 2 = Base 2 + Height 2 ⇒ CS is Height = (12) 2 ⇒ GS is the Base = (5) 2 ⇒ GC is the Hypotenuse = ? Therefore, ⇒ (GC) 2 = (GS) 2 + (CS) 2 ⇒ (GC) 2 = (5) 2 + (12) 2 ⇒ (GC) 2 = 25 + 144 ⇒ (GC) 2 = 169 ⇒ GC = √ 169 ⇒ GC = 13 Hence,",
+      "lucent_reference": "Direction Sense — Lucent: Reasoning"
+    },
+    {
+      "id": 15,
+      "section": "reasoning",
+      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: All calculators are markers. Some markers are pencils. Some pencils are erasers. Conclusions: I. Some erasers are markers. II. Some pencils are calculators.",
+      "options": {
+        "a": "Only conclusion II follows.",
+        "b": "Both the conclusions follow",
+        "c": "Neither conclusion I nor II follows.",
+        "d": "Only conclusion I follows."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Syllogism — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The least possible Venn diagram is shown below: Conclusions: I. Some erasers are markers → Does not follow → (As all calculators are marker, some pencil are marker and some eraser are pencil. So, some eraser are markers is possibility but not definite true) II. Some pencils are calculators → Does not follow → (As all calculators are marker and some pencil are marker. So, some pencils are calculators is possibility but not definite true) Hence, the correct answer is \"Neither conclusion I nor II f",
+      "lucent_reference": "Syllogism — Lucent: Reasoning"
+    },
+    {
+      "id": 16,
+      "section": "reasoning",
+      "text": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. SKHM, OODQ, KSZU, GWVY, ?",
+      "options": {
+        "a": "CBRD",
+        "b": "BAQC",
+        "c": "CARC",
+        "d": "CASC"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The position of letters according to the English alphabet series: Hence, the correct answer is \"CARC\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 17,
+      "section": "reasoning",
+      "text": "Which order of letters will complete the following sequence? _A_GGA_GGAN_",
+      "options": {
+        "a": "GNNG",
+        "b": "NGNG",
+        "c": "TGTG",
+        "d": "SGSA"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "Given: _A_GGA_GGAN_ 1. GNNG → GA NG-GA NG-GAN G 2. NGNG → NA GG-GA NG-GAN G 3. TGTG → TA GG-GA TG-GAN G 4. SGSA → SA GG-GA SG-GAN A Option 1 is followed the cycle of GANG Hence, the correct answer is \"GNNG\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 18,
+      "section": "reasoning",
+      "text": "In a certain code language, ‘GLOVE’ is coded as 148. How will ‘OBDURATE’ be coded in that language?",
+      "options": {
+        "a": "602",
+        "b": "402",
+        "c": "520",
+        "d": "502"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The position of letters according to the English alphabet series: Logic: Given alphabet is coded as reverse value × Number of vowel = Code ‘GLOVE’ is coded as 148 ⇒ 20 + 15 + 12 + 5 + 22 = 74 × 2 = 148 Similarly, ‘OBDURATE’ is coded as '?' ⇒ 12 + 25 + 23 + 6 + 9 + 26 + 7 + 22 = 130 × 4 = 520 Hence, the correct answer is \"520\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 19,
+      "section": "reasoning",
+      "text": "In a certain code language, ‘Min Fin Dig’ means ‘Sohan is Engineer’ and ‘Sic Ric Min Dic Fin’ means ‘Profession of Engineer is tough’. Which of the following is the code for ‘Sohan’?",
+      "options": {
+        "a": "Dig",
+        "b": "Min",
+        "c": "Fin",
+        "d": "Dic"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The logic followed here is: Here 'Sohan' is coded as 'Dig'. Hence, the correct answer is \"Dig\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 20,
+      "section": "reasoning",
+      "text": "Study the given pattern carefully and select the number from among the given options that can replace the question mark (?) in it.",
+      "options": {
+        "a": "9",
+        "b": "11",
+        "c": "8",
+        "d": "10"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Format of Question: The logic followed here is: Here middle number = 4 + 4 = 8 And Here middle number = 5 + 3 = 8 Similarly, Here middle number(?) = 7 + 4 = 11 Hence, the correct answer is \"11\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 21,
+      "section": "reasoning",
+      "text": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the letter-cluster that is different.",
+      "options": {
+        "a": "PSH",
+        "b": "SWD",
+        "c": "LPK",
+        "d": "FJQ"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "a",
+      "explanation": "The position of letters according to the English alphabet series: Logic: first letter + 4 = second letter then, third letter is opposite of second letter. 1) PSH ⇒ P(16) + 3 = S(19) ⇒ S(19) opposite value is H(8) 2) SWD ⇒ S(19) + 4 = W(23) ⇒ W(23) opposite value is D(4) 3) LPK ⇒ L(12) + 4 = P(16) ⇒ P(16) opposite value is K(11) 4() FJQ ⇒ F(6) + 4 = J(10) ⇒ J(10) opposite value is Q(17) Cleary, PSH is different from all. Hence, the correct answer is \"PSH\".",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 22,
+      "section": "reasoning",
+      "text": "Select the correct mirror image of the given combination when the mirror is placed at 'PQ' as shown.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The pattern followed here is: Detailed Explanation: The line PQ is the mirror. The word \" \" the given is \" \" it is not the mirror image⇒ Option 1 is eliminated. The word \" \" the fifth letter is \"C\". So, the mirror image should be \" \" ⇒ Option 2 is eliminated. The word \" \" the given is \" \" it is not the mirror image ⇒ Option 3 is eliminated. Hence, the correct answer is \"Option 4\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 23,
+      "section": "reasoning",
+      "text": "'Z + Y' means 'Y is the son of Z'. 'Z $ Y' means 'Y is the father of Z'. 'Y % Z' means 'Y is the son-in-law of Z'. 'Z – Y' means 'Y is the wife of Z'. 'Y * Z' means 'Z is the brother of Y'. 'Y # Z' means 'Z is the only sister of Y' Which two symbols can sequentially replace the question marks (?) in the following expression to show that ‘D is the wife of W’? W % O – B ? C ? D",
+      "options": {
+        "a": "% and –",
+        "b": "$ and +",
+        "c": "+ and #",
+        "d": "+ and –"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Let us first decode the given data: Code + $ % - * # Meaning Son Father Son-in-law wife brother sister Family Chart:- Given: W % O – B ? C ? D Option 1) % and – After interchanging we get: W % O – B % C - D 1) W % O means W is the son-in-law of O. 2) O - B means B is the wife of O. 3) B % C means B is son-in-law of C. (Here B is not a son-in-law of C because B is a female) 4) C - D means D is wife of C. It is false because, here B is the female and given relation is wrong. Option 2) $ and + Afte",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 24,
+      "section": "reasoning",
+      "text": "Which two digits should be interchanged to make the given equation correct? 37 + 1152 × 8 ÷ 768 − 47 = 22",
+      "options": {
+        "a": "5 and 6",
+        "b": "4 and 5",
+        "c": "3 and 4",
+        "d": "2 and 3"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "BODMAS rule: Option 1) 5 and 6 After interchanging the digits we get: ⇒ 37 + 1162 ×8 ÷ 758- 47 = 22 ⇒ 37 +1162 × 0.010- 47 = 22 ⇒37 + 12.26- 47 = 22 ⇒49.26 - 47= 22 ⇒ 2.26 ≠ 22 ⇒ LHS ≠ RHS Option 2) 4 and 5 After interchanging the digits we get: ⇒ 37 + 1142 × 8 ÷ 768- 57 = 22 ⇒ 37 +1142 × 0.010- 57 = 22 ⇒37 + 11.42- 57 = 22 ⇒48.42 - 57= 22 ⇒ -8.58 ≠ 22 ⇒ LHS ≠ RHS Option 3) 3 and 4 After interchanging the digits we get: ⇒ 47 + 1152 × 8 ÷ 768- 37 = 22 ⇒ 47 + 1152 × - 37 = 22 ⇒ 47 + 3 × - 37 = 22 ",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 25,
+      "section": "reasoning",
+      "text": "In the following Venn diagram, the triangle stands for 'fathers', the circle stands for 'engineers', the hexagon stands for 'tax-payers', and the rectangle stands for 'blood donors'. The given numbers represent the number of persons in that particular category. How many tax-payers are also blood donors?",
+      "options": {
+        "a": "38",
+        "b": "63",
+        "c": "61",
+        "d": "55"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The tax-payers who also are blood donors is shown below: Number of tax-payers who also are blood donors is 27 + 36 = 63 Hence, the correct answer is \"63\"",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 26,
+      "section": "gk",
+      "text": "Honoured with Padma Vibushan and Padma Bhushan, Kishori Amonkar was a renowned personality related to which of the following fields?",
+      "options": {
+        "a": "Economics",
+        "b": "Science",
+        "c": "Dance",
+        "d": "Music"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is music. Key Points Kishori Amonkar was an Indian classical vocalist . She belonged to the Jaipur Gharana. Birth - April 10, 1932. Death - April 3, 2017. She also won Padma Bhushan (1987) and Padma Vibhushan (2002). Additional Information Jaipur Gharana : The Jaipur-Atrauli Gharana emerged from Alladiya Khan's family which originated from Atrauli and migrated to Jaipur. The Jaipur-Atrauli Gharana is Hindustani music founded by Alladiya Khan (1855–1946) in the late 19th centur",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 27,
+      "section": "gk",
+      "text": "Which of the following musical instruments is also known as a ‘Mangal Vadya’?",
+      "options": {
+        "a": "Shehnai",
+        "b": "Santoor",
+        "c": "Tabla",
+        "d": "Damaru"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Shehnai. Key Points Shehnai: It is a reed instrument in which there are seven holes along the tube which are used for playing the melody by opening and closing them with the fingers. It is known as a Mangal Vadya and is usually played on all auspicious occasions in north India such as marriages, temple festivals, etc. The Shehnai is considered to have come to India from West Asia, there are other scholars who believe that this instrument travelled to China from India. It is",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 28,
+      "section": "gk",
+      "text": "Right to Information Act ______ mandates timely response to citizen requests for government information.",
+      "options": {
+        "a": "2005",
+        "b": "2004",
+        "c": "2003",
+        "d": "2002"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is 2005. Key Points Right to Information (RTI),2005, is an act set up by the Parliament of India that frames the procedures and rules for the right to information to the citizen. RTI has replaced the Freedom of information act, 2002 . The following are the features of the RTI Act: It promotes accountability and transparency in every public authority. It promotes effective and timely dissemination of correct information by the public authority to any individual. It promotes the",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 29,
+      "section": "gk",
+      "text": "Who among the following was honoured by the Abel Prize of 2021 in Mathematics ?",
+      "options": {
+        "a": "Karen Uhlenbeck",
+        "b": "Qaboos",
+        "c": "Laszlo Lovasz",
+        "d": "Andrew Wiles"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer isLaszlo Lovasz. Key Points Abel Prize is presented by the King of Norway and is often called the Nobel Prize in Mathematics . The Abel Prize was established on 1 January 2002. The purpose is to award the Abel Prize for outstanding scientific work in the field of mathematics . The prize amount is 7.5 million NOK and was awarded for the first time on 3 June 2003 . The prize is awarded by the Norwegian Academy of Science and Letters . The Abel Prize 2021 was awarded to Avi Wigde",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 30,
+      "section": "gk",
+      "text": "Which of the following is a type of plant disease?",
+      "options": {
+        "a": "Blight",
+        "b": "Mastitis",
+        "c": "Botulism",
+        "d": "Coccidiosis"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Blight. Key Points Blight refers to a type of plant disease caused by fungal or bacterial pathogens . These pathogens cause cell death or necrosis, and when large areas of plants have been quickly killed, the disease is described as blight. There are different types of blight that can affect your plants and understanding how to best treat them is crucial for their health. Early blight, also known as target spot, is a common disease of tomatoes and potatoes. The fungus can i",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 31,
+      "section": "gk",
+      "text": "Which of the following states won the maximum number of medals at the Khelo India Youth Games 2020?",
+      "options": {
+        "a": "Punjab",
+        "b": "Maharashtra",
+        "c": "Haryana",
+        "d": "Kerala"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Maharashtra. Key Points Maharashtra topped the Khelo India Youth Games of the year 2020 with a total of 256 medals. Haryana and Delhi were in the 2nd and 3rd positions. Avinash Joshi, CEO of the \"Khelo India Games 2020\" event has announced that lawn bowls and cycling will be included in the Khelo India for the first time. The \"Khelo India Games 2020\" event is the 3rd edition of the games that have taken place between the dates of 10th January 2020 to 22nd January 2020 in Gu",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 32,
+      "section": "gk",
+      "text": "In which of the following cities were the first and second test cricket matches (2021) between India and England held?",
+      "options": {
+        "a": "Mumbai",
+        "b": "Ahmedabad",
+        "c": "Chennai",
+        "d": "Pune"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer isChennai. Key Points The first two Test matches of the IND vs ENG Test series were held at the MA Chidambaram Stadium , also known as Chepauk Stadium, in Chennai . India and England have faced each other in 9 Test matches at 'Chepauk', with the hosts registering five wins and England winning three matches. The Test match in 1982 ended in a draw. Overall, India has played 32 Test matches against all comers at Chepauk, registering 14 wins, losing 6 matches, and drawing 11. In N",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 33,
+      "section": "gk",
+      "text": "How many sodium atoms are there in one molecule of sodium peroxide? सोडियम पेरोक्साइड के एक अणु में कितने सोडियम परमाणु होते हैं?",
+      "options": {
+        "a": "Four",
+        "b": "Three",
+        "c": "One",
+        "d": "Two"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Two. Key Points Sodium Peroxide It is an inorganic compound with the formula Na 2 O 2 . This yellowish solid is the product of sodium ignited in excess oxygen. It is a strong base. This metal peroxide exists in several hydrates and peroxyhydrates. Additional Information Sodium It is a chemical element with the symbol Na and atomic number 11. Sodium is silver-white colour metal with malleable and ductile properties. It is a metal that can easily be cut with a knife. It is a ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 34,
+      "section": "gk",
+      "text": "Which one of the following words does not come before the word 'Republic' in the Preamble of the Constitution of India?",
+      "options": {
+        "a": "Socialist",
+        "b": "Federal",
+        "c": "Sovereign",
+        "d": "Democratic"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "b",
+      "explanation": "The correct answer isFederal. Key Points The preamble is the introductory part of the Constitution which sets out the principles on which the Constitution is based. The preamble declares India to be a sovereign, socialist, secular and democratic republic. The word Federal is nowhere mentioned in the Indian constitution. The ideals behind the Preamble to India’s Constitution were laid down by Jawaharlal Nehru’s Objectives Resolution, adopted by the Constituent Assembly on January 22, 1947 . The d",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 35,
+      "section": "gk",
+      "text": "Which of the following events occurred before 1919?",
+      "options": {
+        "a": "Lahore Session of Congress",
+        "b": "Partition of Bengal",
+        "c": "Chauri Chaura Incident",
+        "d": "Gandhi-Irwin Pact"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Partition of Bengal. Key Points Partition of Bengal Lord Curzon announced the partition of Bengal on 20th July 1905 . The partition came into effect on 16th October 1905. At that time of partition, Bengal was the biggest province of British India that included Bihar and parts of Orissa. The British argued that the division was for administrative convenience. The partition of the Bengal is an example of the British policy of divide and rule. The main reason for the partition",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 36,
+      "section": "gk",
+      "text": "Which of the following is a group of islands found in the tropical oceans consisting of coral reefs and a central depression?",
+      "options": {
+        "a": "Seamount",
+        "b": "Atoll",
+        "c": "Lagoon",
+        "d": "Guyots"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Atoll. Atoll is a group of islands found in the tropical oceans consisting of coral reefs and a central depression Key Points An atoll is a ring-shaped coral reef, island, or series of islets. An atoll surrounds a body of water called a lagoon. The term “atoll” is derived from a Maldivian (divehi) word, atolu. Atolls develop with underwater volcanoes, called seamounts . Atolls consist of ribbons of reefs that may not always be circular but whose broad configuration is a clo",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 37,
+      "section": "gk",
+      "text": "Which of the following was the first development bank in India?",
+      "options": {
+        "a": "National Housing Bank",
+        "b": "Export Import Bank of India",
+        "c": "Industrial Finance Corporation of India",
+        "d": "Industrial Development Bank of India"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Economics — Lucent GK Chapter 17-18",
+      "correct_answer": "c",
+      "explanation": "The correct answer is theIndustrial Finance Corporation of India. Key Points Industrial Finance Corporation of India It was established on July 1, 1948 The primary goal of establishing this development bank was to help the industrial sector meet its medium- and long-term financial demands. The IFCI's authorized capital is 250 crores. People's deposits are not accepted When a firm issues shares or debentures, the Industrial Finance Corporation of India may choose to underwrite securities. The IFC",
+      "lucent_reference": "Economics — Lucent GK Chapter 17-18"
+    },
+    {
+      "id": 38,
+      "section": "gk",
+      "text": "Which of the following is NOT abiotic?",
+      "options": {
+        "a": "Plant",
+        "b": "Soil",
+        "c": "Wind",
+        "d": "Rainfall"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Plant. Key Points Biotic Factor: The word ‘biotic’ refers to having to do with living organisms. They refer to the biological component of the ecosystem , consisting of a population of plants, animals and micro-organisms in complex communities. The biotic factors influencing an organism, viruses and other parasitic organisms cause diseases. These are all parts of an organism’s biotic environment. The biotic component consists of three distinct groups of organisms, producers",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 39,
+      "section": "gk",
+      "text": "'Sangken' is a festival of _______.",
+      "options": {
+        "a": "Sikhs",
+        "b": "Jains",
+        "c": "Buddhists",
+        "d": "Christians"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Buddhists. Key Points Sangken Festival is one of the important festivals celebrated by Khamtis, one of the oldest tribes of the Lohit District of Arunachal Prades. The festival is a Buddhist festival celebrated with respect where Buddha is worshipped for humanity's welfare. The celebration takes place for three consecutive days when the images of Lord Buddha are provided with a bath ceremoniously. The festival's main attraction is splashing clean water, which is the symbol ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 40,
+      "section": "gk",
+      "text": "As per the Economic Survey of India 2021, SENSEX and NIFTY resulted in India’s market-cap to GDP ratio crossing ______ for the first time since October 2010.",
+      "options": {
+        "a": "100%",
+        "b": "75%",
+        "c": "80%",
+        "d": "50%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Economics — Lucent GK Chapter 17-18",
+      "correct_answer": "a",
+      "explanation": "The correct answer is100% . Key Points As per the Economic Survey of India 2021, SENSEX and NIFTY resulted in India’s market-cap to GDP ratio crossing 100% for the first time since October 2010. This, however, raises concerns about the disconnect between the financial markets and the real sector. The central theme of this year’s Economic Survey is the “Agile approach” , implemented through India’s economic response to the COVID-19 Pandemic shock. As per the Agile approach, short-term policy resp",
+      "lucent_reference": "Economics — Lucent GK Chapter 17-18"
+    },
+    {
+      "id": 41,
+      "section": "gk",
+      "text": "Which one of the following sages of ancient India wrote 'Mimamsa-sutra'?",
+      "options": {
+        "a": "Badrayan",
+        "b": "Charak",
+        "c": "Jaimini",
+        "d": "Panini"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer isGemini. Key Points Mimamsa-sutra was written by Gemini(Jamini) encompasses the Nyaya- vaisheshika systems and emphasises the concept of valid knowledge . According to Purva Mimamsa, Vedas are eternal and possess all knowledge. According to Mimamsa's philosophy, Vedas are eternal and possess all knowledge, and religion means the fulfilment of duties prescribed by the Vedas. It says that the essence of the Vedas is dharma. By the execution of dharma, one earns merit which lead",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 42,
+      "section": "gk",
+      "text": "Which of the following is NOT a chemical coagulant used in water treatment?",
+      "options": {
+        "a": "Aluminium sulfate (Alum)",
+        "b": "Polyaluminium chloride (PAC)",
+        "c": "Aluminium chloride",
+        "d": "Nitrogen dioxide"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Science — Lucent GK Chapter 1-3",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Nitrogen dioxide. Chemical Wastewater Treatment Key Points The chemical used in this process is Aluminium Sulfate (Alum), Polyaluminium chloride (PAC), and Aluminium chloride. Chemicals are used during wastewater treatment in an array of processes to expedite disinfection. Specialized chemicals such as chlorine, hydrogen peroxide, sodium chlorite, and sodium hypochlorite (bleach) act as agents that disinfect, sanitize, and assist in the purification of wastewater at treatme",
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+    },
+    {
+      "id": 43,
+      "section": "gk",
+      "text": "As per the theory of demographic transition, the post-transitional stage of demographic transition is characterised by ______.",
+      "options": {
+        "a": "high and nearly equal birth and death rates",
+        "b": "falling birth rates and high death rates",
+        "c": "falling death rates and high birth rates",
+        "d": "low and nearly equal birth and death rates"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is low and nearly equal birth and death rates. Key Points Demographic Transition Theory It predicts the shift in the population (birth and death rate) of an area. This theory also studies the relationship between economic development and population growth. The Demographic Transition Model was developed by the American demographer Warren Thompson in 1929. Additional Information There are 5 stages of Demographic Transition : Stage 1 : High Population Growth Potential This is a s",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 44,
+      "section": "gk",
+      "text": "William Hawkins met Emperor Jahangir as a representative of the ______ East India Company.",
+      "options": {
+        "a": "English",
+        "b": "Portuguese",
+        "c": "Dutch",
+        "d": "French"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is English. Key Points The East India Company sent Captain William Hawkins to the court of Emperor Jahangir in 1608 to seek permission to open a factory at Surat. He was well versed with Turkish and Jahangir also knew some of it since it was the native tongue of Mughal Emperor Babur. He was called 'English Khan' by Jahangir. William Hawkins was the commander of Hector, the first ship of the British East India Company to anchor at Surat in 1608. In 1613, Jahangir issued the fir",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 45,
+      "section": "gk",
+      "text": "Saccharomyces Cerevisiae is commonly used to make ______.",
+      "options": {
+        "a": "cheese",
+        "b": "bread",
+        "c": "yoghurt",
+        "d": "carbonated beverages"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer isbread. Key Points Saccharomyces cerevisia e is the best-studied eukaryote and a valuable tool for most aspects of basic research on eukaryotic organisms. S. cerevisiae's biotechnological usefulness resides in its unique biological characteristics, i.e., Its fermentation capacity is accompanied by the production of alcohol and CO2 and its resilience to adverse conditions of osmolarity and low pH. Among the most prominent applications involving the use of S. cerevisiae are the",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 46,
+      "section": "gk",
+      "text": "Which of the following is an example of ‘Arthropod’?",
+      "options": {
+        "a": "Blood sucking leech",
+        "b": "Scorpion",
+        "c": "Hookworm",
+        "d": "Earthworm"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Scorpion. Key Points Phylum Arthropoda is the largest phylum in the animal kingdom. It was first created by Von Seibold in 1845. Around two-thirds of all named species on earth come under phylum arthropods. The body of arthropods is covered by a chitinous exoskeleton. Phylum Arthropoda has jointed appendages. Respiratory organs of arthropods are gills , book gills, book lungs, or tracheal system. The circulatory system in Arthropoda is of open type. Excretion in Arthropoda ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 47,
+      "section": "gk",
+      "text": "The Economic Survey of 2020-21 mentions that India’s fiscal policy should reflect ______ sentiment of ‘a mind without fear’.",
+      "options": {
+        "a": "Shyama Prasad Mukherjee’s",
+        "b": "Jawaharlal Nehru’s",
+        "c": "Mahatma Gandhi’s",
+        "d": "Gurudev Rabindranath Tagore’s"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Economics — Lucent GK Chapter 17-18",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Gurudev Rabindranath Tagore’s. The Economic Survey of 2020-21 mentions that India’s fiscal policy should reflect Gurudev Rabindranath Tagore’s sentiment of ‘a mind without fear'. Key Points India’s willingness to pay is unquestionably demonstrated through its zero sovereign default history. India’s ability to pay can be gauged by low foreign currency-denominated debt and forex reserves. Sovereign credit rating changes for India have no or weak correlation with macroeconomic",
+      "lucent_reference": "Economics — Lucent GK Chapter 17-18"
+    },
+    {
+      "id": 48,
+      "section": "gk",
+      "text": "According to World Health Organization (WHO), “Hygiene refers to ______ and practices that help to maintain ______ and ______ the spread of diseases.”",
+      "options": {
+        "a": "situations, fitness, prevent",
+        "b": "conditions, health, prevent",
+        "c": "conditions, physique, retard",
+        "d": "values, health, stop"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is conditions, health, prevent. According to World Health Organization (WHO), “Hygiene refers to conditions and practices that help to maintain health and prevent the spread of diseases. Key Points Hygiene refers to conditions and practices that help to maintain health and prevent the spread of diseases. Medical hygiene, therefore, includes a specific set of practices associated with this preservation of health, for example, environmental cleaning, sterilization of equipment, ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 49,
+      "section": "gk",
+      "text": "Alladi Krishnaswami Ayyar was the chairman of the ______ of the Constituent Assembly of India.",
+      "options": {
+        "a": "Order of Business Committee",
+        "b": "Credential Committee",
+        "c": "Union Powers Committee",
+        "d": "Fundamental Rights Sub-Committee"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer isCredential Committee. Key Points Alladi Krishnaswami Ayyar was the chairman of the Credential Committee of the Constituent Assembly of India. He served as the Advocate General of Madras State from 1929 to 1944. Minor committee name Head of the committee Press Gallery Committee Usha Nath Sen House Committee B Pattabhi Sitaramayya. Credentials Committee Alladi Krishnaswami Ayyar Order of Business Committee Dr. K.M. Munshi Additional Information IMPORTANT COMMITTEES OF THE CONS",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 50,
+      "section": "gk",
+      "text": "Who among the following won the 2020 JCB Prize for Literature?",
+      "options": {
+        "a": "Santhosh Echikkanam",
+        "b": "Kureepuzha Sreekumar",
+        "c": "S Hareesh",
+        "d": "KR Meera"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is S Hareesh. Key Points Malayalam author S Hareesh won the coveted JCB Prize for Literature 2020 for his novel, ‘ Moustache’ . Translated in English by Jayasree Kalathil and published by HarperCollins India, the book has been praised for its impeccable confluence of myth and magic. The winner was announced by JCB chairman Lord Bamford in a virtual ceremony. The prize, worth Rs 25 lakh , is one of the most prestigious literary awards in India. Hareesh has won a host of prizes ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 51,
+      "section": "quant",
+      "text": "A takes 3 hours more than B to walk 'd' km. If A doubles his speed, then he can make it in 1 hour less than B. How much time (in hours) does A require to walk 'd' km?",
+      "options": {
+        "a": "9",
+        "b": "4",
+        "c": "5",
+        "d": "8"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "Given: A takes 3 hours more than B to walk 'd' km. If A doubles his speed, then he can make it in 1 hour less than B. Concept used: Time = Distance/speed Calculation: Let the speed of the A be a and B be b According to the question, (d/a) - (d/b) = 3 ----(i) Again, (d/b) - (d/2a) = 1 ----(i) By adding eq (i) and eq (ii) we get, d/2a = 4 ⇒ d/a = 4 × 2 = 8 So, it will take 8 hours by A to cover the distance d ∴ A requires 8 hours to walk 'd' km.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 52,
+      "section": "quant",
+      "text": "A man started off a business with a certain capital amount. In the first year, he earned 60% profit and donated 50% of the total capital (initial amount + profit). He followed the same procedure with the remaining capital after the second and the third year. If at the end of the three years, he is left with Rs. 15,360, what was the initial amount (in Rs.) with which the man started his business?",
+      "options": {
+        "a": "30,000",
+        "b": "25,000",
+        "c": "20,000",
+        "d": "32,000"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given: Profit % = 60% on capital Donation = 50% of total capital( initial amount + profit ) Concept used: Total capital = I nitial amount + profit Calculation: Let the captial at the starting be 100a After 1st year, his capital = 100a + 100a × 60% ⇒ 160a After donating, his capital = 160a - 160a × 50% ⇒ 80a After 2nd year, his capital = 80a + 80a × 60% ⇒ 128a After donating, his capital = 128a - 128a × 50% ⇒ 64a After 3rd year, his capital = 64a + 64a × 60% ⇒ 102.4a After donating, his capital =",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 53,
+      "section": "quant",
+      "text": "If A = 60°, what is the value of: ​ = 7 sin ​ − 12cosA 2 3A 10 sin ​ + 8cosA 2 A ?",
+      "options": {
+        "a": "10",
+        "b": "12",
+        "c": "7",
+        "d": "9"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Given: A = 60° Concept used: Calculation: ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ 9 ∴ Required answer is 9.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 54,
+      "section": "quant",
+      "text": "In a ΔABC, D, E and F are the mid-points of side BC, CA and AB respectively. If BC = 14.4 cm, CA = 15.2 cm and AB = 12.4 cm, what is the perimeter (in cm) of the Δ DEF?",
+      "options": {
+        "a": "28",
+        "b": "42",
+        "c": "35",
+        "d": "21"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "Given: ​ 7 sin ​ − 12cosA 2 3A 10 sin ​ + 8cosA 2 A ​ 7 sin ​ − 12cos60° 2 180° 10 sin ​ + 8cos60° 2 60° ​ 7 sin90° − 12cos60° 10 sin30° + 8cos60° ​ 7×1 − 12× ​2 1 10× ​ + 8× ​ 2 1 2 1 ​ 7 − 6 5 + 4 ​1 9 BC = 14.4 cm CA = 15.2 cm AB = 12.4 cm Concept used: Midpoint theorem - The line segment in a triangle joining the midpoint of two sides of the triangle is said to be parallel to its third side and is also half of the length of the third side. Calculation: F and E are the mid point of AB and AC ",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 55,
+      "section": "quant",
+      "text": "The profit earned by selling an article for Rs. 832 is equal to the loss incurred when the article is sold for Rs. 448. What should be the selling price (in Rs.) to make a profit of 10%?",
+      "options": {
+        "a": "750",
+        "b": "715",
+        "c": "640",
+        "d": "704"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Given: Profit on selling the article in Rs. 832 = Loss on selling the article in Rs. 448 Concept used: SP = CP + CP × profit% Here, SP = selling price CP = cost price Calculation: Let CP be x According to the question, 832 - x = x - 448 ⇒ 832 + 448 = x + x ⇒ 1280 = 2x ⇒ x = 1280/2 = 640 Now, To make 10% profit, SP = 640 + 640 × 10% ⇒ 640 + 64 ⇒ 704 So, SP = Rs. 704 ∴ The selling price (in Rs.) to make a profit of 10% is 704.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 56,
+      "section": "quant",
+      "text": "A shopkeeper offers his customers a discount of 10%. On an item marked at a price of Rs. 400, which was a little damaged, he offered additional discount of 10%. At what price (in Rs.) is the item available to customers?",
+      "options": {
+        "a": "324",
+        "b": "300",
+        "c": "320",
+        "d": "340"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given: MP of the item = Rs. 400 Discount % for 1st and 2nd = 10% Concept used: SP = MP - (MP × Discount%) Calculation: Price after 1st discount = 400 - (400 × 10%) ⇒ 360 Price after 2nd discount = 360 - (360 × 10%) ⇒ 324 So, the cost price of the customers after two discounts = Rs. 324 ∴ T he item is available to customers at Rs. 324.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 57,
+      "section": "quant",
+      "text": "The length of the shadow on the ground of a tall tree of height 30 m is m. What is the angle (in degrees) of elevation of the sun?",
+      "options": {
+        "a": "45",
+        "b": "30",
+        "c": "60",
+        "d": "15"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given: The length of the shadow = 10√3 m Tree's height = 30 m Concept used: tanθ = Perpendicular/Base Calculation: Let AB be the height of the tree and BC be the length of the shadow. Let the angle of elevation of the sun be θ Now, tanθ = AB/BC ⇒ tanθ = 30/10√3 ⇒ tanθ = 3/√3 ⇒ tanθ = √3 ⇒ tanθ = tan60° So, θ = 60° ∴ The angle (in degrees) of elevation of the sun is 60.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 58,
+      "section": "quant",
+      "text": "If 3 sin 2 θ + 4cos θ - 4 = 0, 0° < θ  < 90 ° , then the value of (cosec 2 θ + cot 2 θ) is",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given: 3sin 2θ + 4cos θ - 4 = 0 Formula used: sin 2θ + cos 2θ = 1 Hypotenuse(H) 2 = Perpendicular(P) 2 + Base(B) 2 Calculation: 3sin 2 θ + 4cos θ - 4 = 0 ⇒ 3(1 - cos 2 θ) + 4cos θ - 4 = 0 ⇒ 3 - 3cos 2 θ + 4cos θ - 4 = 0 ⇒ - 3cos 2 θ + 4cos θ - 1 = 0 ⇒ 3cos 2 θ - 4cos θ + 1 = 0 ⇒ 3cos 2 θ - 3cosθ - cos θ + 1 = 0 ⇒ 3cosθ(cosθ - 1) - 1(cosθ - 1) = 0 ⇒ (cosθ - 1)(3cosθ - 1) = 0 ⇒ cosθ = 1, 1/3 But cosθ = 1 is not possible because it is given 0° < θ < 90° and cos0° = 1 So, cosθ = 1/3 Now, Cosθ = B/H ",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 59,
+      "section": "quant",
+      "text": "If a 3+ b 3= 218 and a + b = 2, then the value of is: 10 ​3 ​4 5 ​3 4 ​ 9 17 ​ 3 25 ​ 1 −ab",
+      "options": {
+        "a": "4",
+        "b": "3",
+        "c": "5",
+        "d": "6"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "Given: a 3 + b 3 = 218 a + b = 2 Concept used: a 3 + b 3 = (a + b)(a 2 + b 2 - ab) (a + b) 2 = a 2 + b 2 + 2ab Calculation: a 3 + b 3 = 218 ⇒ 2(a 2+ b 2- ab) = 218 ⇒ a 2 + b 2 - ab = 109 ----(i) Again, a + b = 2 ​4 5 ⇒ (a + b) 2= 2 2 ⇒ a 2+ b 2+ 2ab = 4 ----(ii) By subtracting eq (i) from eq (ii) we get, 3ab = - 105 ⇒ ab = - (105/3) ⇒ ab = - 35 Now, = ⇒ ⇒ ⇒ 6 ∴ Required answer is 6.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 60,
+      "section": "quant",
+      "text": "From the body of a solid cube of edge 7 cm, a solid sphere is removed. The volume of the remaining solid was found to be cm 3. What is the diameter (in cm) of the sphere? (Take )",
+      "options": {
+        "a": "8",
+        "b": "7",
+        "c": "10",
+        "d": "5"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "b",
+      "explanation": "Given: Edge of cube = 7cm Concept used: Volume of a cube = a 3 Volume of a sphere = (4/3)πr 3 Here, ​ 1 −ab ​ 1 −(−35) ​ 1 + 35 ​ 36 a = side or edge of the cube r = radius of the sphere Calculation: Let the radius of the sphere be x cm According to the question, a 3- (4/3)πr 3= ⇒ 73 - πr 3= ⇒ 343 - = πr 3 ⇒ = πr 3 ⇒ = πr 3 ⇒ 539 = 4πr 3 ⇒ (539 × 7)/(22 × 4) = r 3 ⇒ 42.875 = r 3 ⇒ r = 3.5 cm So, diameter = 3.5 × 2 = 7 cm ∴ The diameter (in cm) of the sphere is 7.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 61,
+      "section": "quant",
+      "text": "The value of is",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "Given: 163 ​3 1 ​3 4 ​ 3 490 ​ 3 490 ​3 4 ​ 3 1029 −490 ​3 4 ​ 3 539 ​3 4 ​ 4 ​ ÷ 2.5 × 0.2 ÷ ​ of 50 + ​ − ​ 6 1 5 1 ( 4 3 8 1) ​ − ​ − ​ − ​ of 4.8 −0.9 [ 8 3 { 8 3 ( 8 5 8 3)}] Concept used: Calculation: ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ ​ 4 ​ ÷ 2.5 × 0.2 ÷ ​ of 50 + ​ − ​ 6 1 5 1 ( 4 3 8 1) ​ − ​ − ​ − ​ of 4.8 −0.9 [ 8 3 { 8 3 ( 8 5 8 3)}] ​ 4 ​ ÷ 2.5 × 0.2 ÷ ​ of 50 + ​ 6 1 5 1 ( 8 6 −1) ​ − ​ − ​ of 4.8 −0.9 [ 8 3 { 8 3 ( 8 5 −3)}] ​ 4 ​ ÷ 2.5 × 0.2 ÷ ​ of 50 + ​ 6 1 5 1 ( 8 5) ​ − ​ − ​ of 4.8 −0.9 [ ",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 62,
+      "section": "quant",
+      "text": "A invested 30% more than B. B invested 40% less than C, who invested Rs. 8,000. The average of the total amount invested by all of them together (to the nearest Rs.) is: 163 ​3 1 π = ​ 7 22 ​ 4 ​ ÷ 2.5 × 0.2 ÷ ​ of 50 + ​ − ​ 6 1 5 1 ( 4 3 8 1) ​ − ​ − ​ − ​ of 4.8 −0.9 [ 8 3 { 8 3 ( 8 5 8 3)}] ​ 79 42 ​ 79 30 ​ 79 24 ​ 79 36",
+      "options": {
+        "a": "6,417",
+        "b": "6,215",
+        "c": "6,143",
+        "d": "6,347"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Given: A invested 30% more than B B invested 40% less than C Investment of C = Rs. 8000 Concept used: Average = Sum of elements/No. of elements Calculation: Investment of B = 8000 - 8000 × 40% ⇒ Rs. 4800 Investment of A = 4800 + 4800 × 30% ⇒ Rs. 6240 Total investment of them = 6240 + 4800 + 8000 ⇒ 19040 Average of the investment of them = 19040/3 ​ ​ 120 4 + 75 1.2 −0.9 ​ ​ 120 79 0.3 ​ 79 36 ​ 79 36 ⇒ Rs. 6346.67 ≈ Rs. 6347 ∴ The average of the total amount invested by all of them together (to ",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 63,
+      "section": "quant",
+      "text": "PQ and RS are two parallel chords of a circle of length 14 cm and 48 cm, respectively, and lie on the same side of the centre O. If the distance between the chords is 17 cm, what is the radius (in cm) of the circle?",
+      "options": {
+        "a": "28",
+        "b": "25",
+        "c": "20",
+        "d": "24"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "b",
+      "explanation": "Given: PQ = 14 cm RS = 48 cm O is the centre Concept used: The perpendicular from the center of a circle to a chord bisects the chord. Pythagoras theorem = Hypotenuse 2 = Perpendicular 2+ Base 2 Calculation: Let OX ⊥ RS and OY ⊥ PQ Let OX be d And XY = 17 So, OY = (d + 17) Applying pythagoras theorem in ΔOXS OS 2= OX 2+ XS 2 ⇒ OS 2= d 2+ 24 2 Again, In ΔOYQ OQ 2= OY 2+ YQ 2 ⇒ OQ 2 = (d + 17) 2+ 7 2 Now, d 2 + 24 2= (d + 17) 2 + 7 2 [∵ OS = OQ = radius of the circle] ⇒ d 2 + 576 = d 2+ 17 2 + 2 ×",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 64,
+      "section": "quant",
+      "text": "Study the given bar graph and answer the question that follows. The bar graph shows the exports of cars of type A and B (in Rs. millions) from 2014 to 2018. What is the ratio of the total exports of cars of type A in 2016 and 2018 to the total exports of cars of type B in 2014 and 2017?",
+      "options": {
+        "a": "11 : 10",
+        "b": "23 : 20",
+        "c": "10 : 9",
+        "d": "25 : 16"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Calculation: Number of exports of cars of type A in 2016 = 275 Number of exports of cars of type A in 2018 = 300 Total numbers of exports of cars of type A in 2016 and 2018 = 275 + 300 ⇒ 575 Number of exports of cars of type B in 2014 = 225 Number of exports of cars of type B in 2017 = 275 Total numbers of exports of cars of type B in 2014 and 2017 = 225 + 275 ⇒ 500 Ratio of type A cars and type B cars = 575 : 500 ⇒ 23 : 20 ∴ Required answer is 23 : 20.",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 65,
+      "section": "quant",
+      "text": "A sum of Rs. 18,000 becomes Rs. 21,780 after 2 years on compound interest compounded annually. What will be the compound interest (in Rs.) on the same sum for the same period if the rate of interest increases by 5%",
+      "options": {
+        "a": "1,845",
+        "b": "5,500",
+        "c": "5,805",
+        "d": "4,670"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given: Sum = Rs. 18000 Amount = Rs. 21780 Time = 2 years Concept used: A = P(1 + r/100) t I = P(1 + r/100) t - P Here, A = amount P = principal and sum r = rate t = time I = interest Calculation: Let the rate of interest be r So, 21780 = 18000(1 + r/100) 2 ⇒ 21780/18000 = (1 + r/100) 2 ⇒ 1089 /900 = (1 + r/100) 2 ⇒ (33 /30) 2 = (1 + r/100) 2 ⇒ 33 /30 = (1 + r/100) ⇒ 33 /30 = [(100 + r)/100] ⇒ 3300 = 3000 + 30r ⇒ 30r = 300 ⇒ r = 300/30 ⇒ r = 10 So, rate of interest = 10% New rate = 15% So, I = 18",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 66,
+      "section": "quant",
+      "text": "14 men can complete a work in 15 days. If 21 men are employed, then in how many days will they complete the same work?",
+      "options": {
+        "a": "14",
+        "b": "15",
+        "c": "10",
+        "d": "12"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Given: 14 men can complete a work in 15 days Concept used: M 1 × D 1 = M 2 × D 2 Here, M 1 = Men at the 1st case D 1 = Time at the 1st case M 2 = Men at the 2nd case D 2 = Time at the 2nd case Calculation: According to the concept, M 1 = 14 D 1 = 15 M 2 = 21 Let D 2 be x So, 14 × 15 = 21 × x ⇒ 210 = 21x ⇒ x = 210/21 ⇒ x = 10 So, D 2 = 10 days ∴ They will complete the same work in 10 days.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 67,
+      "section": "quant",
+      "text": "Of the three numbers, second is one-third of first and is also three-fourth of the third number. If the average of three numbers is 112, then what is the smallest number?",
+      "options": {
+        "a": "84",
+        "b": "45",
+        "c": "63",
+        "d": "189"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Given: Average of three numbers = 112 Concept used: Average = sum of elements/no of elements Calculation: Total of three numbers = 112 × 3 ⇒ 336 Let 2nd number be 3a According to the question, 1st number × 1/3 = 3a ⇒ 1st number = 3a × 3 = 9a Again, 3rd number × 3/4 = 3a ⇒ 3rd number = 3a × (4/3) = 4a Now, 9a + 3a + 4a = 336 ⇒ 16a = 336 ⇒ a = 336/16 ⇒ a = 21 Smallest among three = 3 × 21 = 63 ∴ The smallest number is 63.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 68,
+      "section": "quant",
+      "text": "The number of cars passing the road near a colony from 6 am to 12 noon has been shown in the following histogram. What is the maximum change percentage in the number of cars as compared to the previous hour? (correct to 2 decimal places)",
+      "options": {
+        "a": "Increase of 58.5%",
+        "b": "Decrease of 52.63%",
+        "c": "Increase of 55.56%",
+        "d": "Decrease of 58.5%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Calculation: 1) Cars during 6 to 7 = 70 Cars during 7 to 8 = 105 Increase in number of cars = 105 - 70 = 35 Percentage change = (35/70) × 100 ⇒ 50% increase 2) Cars during 8 to 9 = 130 Increase in number of cars = 130 - 105 = 25 Percentage change = (25/105) × 100 ⇒ 23.809% ≈ 23.81% increase 3) Cars during 9 to 10 = 115 Decreased in number of cars = 130 - 115 = 15 Percentage change = (15/130) × 100 ⇒ 11.538% ≈ 11.54% decrease 4) Cars during 10 to 11 = 95 Decreased in number of cars = 115 - 9 5 = ",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 69,
+      "section": "quant",
+      "text": "The following pie charts show the number of students studying in different departments of an institute during the academic years 2019 and 2020. The total number of students was 2000 and 2400 in academic years 2019 and 2020, respectively. Students studying humanities in 2019 and 2020 taken together is what percentage of the total number of students studying during the two years taken together? (correct to 2 decimal places)",
+      "options": {
+        "a": "18.52%",
+        "b": "18.75%",
+        "c": "19.91%",
+        "d": "19.19%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Calculation: Number of students studying humanities in the year 2019 = 2000 × (21/100) ⇒ 420 Number of students studying humanities in the year 2020 = 2400 × (19/100) ⇒ 456 Total number of students studying humanities in the year 2019 and 2020 = 420 + 456 ⇒ 876 Percentage of students studying humanities in the year 2019 and 2020 = [876/(2000 + 2400)] × 100 ⇒ [876 /4400] × 100 ⇒ 876/44 ⇒ 19.909 ≈ 19.91 ∴ Requried answer is 19.91%.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 70,
+      "section": "quant",
+      "text": "If each of the two numbers 5 16 and 5 25  are divided by 6, the remainders are R 1and R 2 respectively. What is the value of ​? R ​2 R ​+R ​ 1 2",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Given: Two numbers 5 16 and 5 25 are divided by 6, the remainders are R 1 and R 2 respectively. Concept used: If a number in the form of (b - 1) nis divided by b Then, Remainder = 1 if n is an even number Remainder = (b - 1) if n is an odd number Calculation: 5 16 = (6 - 1) 16 So, remainder = = 1 i.e R 1 again, 5 25 = (6 - 1) 25 So, remainder = = (6 - 1) = 5 i.e R 2 Now, = ​ 6 (6−1)16 ​ 6 (6−1)25 ​ R ​2 R ​+R ​ 1 2 ​ 5 1 + 5 ⇒ ∴ Required answer is .",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 71,
+      "section": "quant",
+      "text": "Let ΔABC ~ ΔQPR and (Area of ΔABC) : (Area of ΔPQR) = 121 : 64. If QP = 14.4 cm, PR = 12 cm and AC = 18 cm, then what is the length of AB?",
+      "options": {
+        "a": "19.8 cm",
+        "b": "16.2 cm",
+        "c": "21.6 cm",
+        "d": "32.4 cm"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "a",
+      "explanation": "Given: (Area of ΔABC) : (Area of ΔPQR) = 121 : 64 QP = 14.4 cm PR = 12 cm AC = 18 cm Concept used: If, ΔXYZ∼ΔPTR, then Calculation: As ΔABC ~ ΔQPR So, AB 2/QP 2= 121/64 ⇒ AB/QP = 11/8 ​5 6 ​5 6 ​ = ​ = ​ = ​ PT2 XY2 TR2 YZ2 PR2 XZ2 AreaofΔPTR AreaofΔXYZ ⇒ AB/14.4 = 11/8 ⇒ 8AB = 11 × 14.4 ⇒ AB = (11 × 14.4)/8 ⇒ AB = 19.8 cm ∴ The length of AB is 19.8 cm. Additional Information Here we do not need to work on the values of other sides as in the question only AB is asked.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 72,
+      "section": "quant",
+      "text": "Three numbers are in the proportion of 3 : 8 : 15 and their LCM is 8280. What is their HCF?",
+      "options": {
+        "a": "75",
+        "b": "60",
+        "c": "57",
+        "d": "69"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Given: Three numbers are in the proportion of 3 : 8 : 15 Concept used: HCF or Highest Common Factor is the greatest number that divides each of the two or more numbers. Least Common Multiple(LCM) is a method to find the smallest common multiple between any two or more numbers. Calculation: Let the numbers be 3x, 8x, and 15x Here x is their HCF LCM of 3x, 8x, and 15x = 120x According to the question, 120x = 8280 ⇒ x = 8280/120 ⇒ x = 69 So, the HCF of the numbers is 69 ∴ Their HCF is 69.",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 73,
+      "section": "quant",
+      "text": "A vegetable vendor supplies vegetables to a housing complex of 50 families. On a particular day, the break-up sale of vegetables is represented in the form of a pie chart as shown. ​6 5 ​5 6 ​6 1 ​5 1 Study the pie chart carefully and answer the question that follows. What is the ratio of the central angle corresponding to the sale of potatoes, tomatoes and beans together to the central angle corresponding to the combined sale of onions and others?",
+      "options": {
+        "a": "13 : 15",
+        "b": "13 : 11",
+        "c": "11 : 13",
+        "d": "15 : 13"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Calculation: Total sales of potatoes, tomatoes, beans = 80 + 70 + 45 ⇒ 195 Total sales of onions, others = 90 + 75 ⇒ 165 Ratio of them = 195 : 165 ⇒ 13 : 11 ∴ Required answer is 13 : 11. Additional Information Here we do not need to calculate the central angle of the total because the angle is calculated on the basis of 360° so, it will be cancelled out at the time of calculating the ratio.",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 74,
+      "section": "quant",
+      "text": "In the following figure, MN is a tangent to a circle with centre O at point A. If BC is a diameter and ∠ABC = 42°, then find the measure of ∠MAB.",
+      "options": {
+        "a": "45°",
+        "b": "42°",
+        "c": "84°",
+        "d": "48°"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "d",
+      "explanation": "Given: BC is a diameter ∠ABC = 42° Concept used: Alternate segment theorem = The angle between a tangent and a chord is equal to the angle in the alternate segment. Diameter makes an angle of 90 degree on circumference Calculation: According to the concept, ∠BAC = 90° So, ∠BCA = 180° - 42° - 90° ⇒ 48° Now, according to the concept, ∠MAB = ∠BCA So, ∠MAB = 48° ∴ The measure of ∠MAB is 48°.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 75,
+      "section": "quant",
+      "text": "If x + y + z = 7, xy + yz + zx = 8, then what is the value of x 3+ y 3+ z 3- 3xyz?",
+      "options": {
+        "a": "175",
+        "b": "150",
+        "c": "125",
+        "d": "200"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given: x + y + z = 7 xy + yz + zx = 8 Formula used: a 3+ b 3+ c 3- 3abc = (a + b + c)[(a + b + c) 2- 3(ab + bc + ac)] Calculation: Putting the values in the formula we get x 3 + y 3 + z 3 - 3xyz = 7 × (7 2 - 3 × 8) ⇒ 7 × (49 - 24) ⇒ 7 × 25 ⇒ 175 ∴ The value of x 3 + y 3 + z 3 - 3xyz is 175.",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 76,
+      "section": "english",
+      "text": "Select the most appropriate synonym of the given word. Commute",
+      "options": {
+        "a": "Condense",
+        "b": "Convert",
+        "c": "Conserve",
+        "d": "Consume"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"Convert\" Key Points Let's see the meanings of the given words- Commute- to reduce (a ju dicial sentence, especially a sentence of death) to another less severe one or to travel some distance between one's home and place of work on a regular basis Synonyms of commute are: trade, swap, exchange, change, substitute, shift, switch, interchange, replace, etc. Condense- make (something) denser or more concentrated. Convert- change the form, character, or function of something. C",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 77,
+      "section": "english",
+      "text": "Select the most appropriate ANTONYM of the given word. Altercation",
+      "options": {
+        "a": "Quarrel",
+        "b": "Agreement",
+        "c": "Controversy",
+        "d": "Argument"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"Agreement\" Key Points Let's see the meanings of the given words- Altercation- a noisy argument or disagreement, especially in public. Quarrel- a heated argument or disagreement, typically about a trivial issue and between people who are usually on good terms. Agreement- harmony or accordance in opinion or feeling. Controversy- aprolonged public disagreement or heated discussion. Argument- an exchange of diverging or opposite views, typically a heated or angry one Hence, ac",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 78,
+      "section": "english",
+      "text": "Select the correct passive voice form of the given sentence. The children are doing hard work.",
+      "options": {
+        "a": "Hard work was being done by the children.",
+        "b": "Hard work had been done by the children.",
+        "c": "Hard work is being done by the children.",
+        "d": "Hard work is done by the children."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"Hard work is being done by the children. \" Key Points The given sentence has a present continuous tense. Also, it is in the Active voice. The structure of present continuous tense in the passive voice is- Object (in active voice) + be(forms) + V 1 -ing + Subject (in active voice). Let's see an example- Active: He is playing football. Passive: Football is being played by him. So the correct passive voice is- Hard work is being done by the children.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 79,
+      "section": "english",
+      "text": "Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select ‘No substitution required’. In the olden days, many people use to think that the earth was flat.",
+      "options": {
+        "a": "people were used to think",
+        "b": "No substitution required",
+        "c": "people used to think",
+        "d": "people were thinking"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"people used to think\" Key Points In the given sentence, the usage of \"use to\" is incorrect instead of this we need to use \"used to\" hence, the correct phrase is \"people used to think.\" \"used to\" is a modal verb that shows past habits. (done or experienced in the past, but no longer done or experienced) Let's see an example- I used to eat meat, but now I’m a vegetarian. Hence, the correct sentence is-In the olden days, many people used to think that the earth was flat.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 80,
+      "section": "english",
+      "text": "Select the option that expresses the given sentence in passive voice. Arrest the thief.",
+      "options": {
+        "a": "Let the thief is arrested.",
+        "b": "Let the thief be arrested.",
+        "c": "The thief has been arrested.",
+        "d": "The thief is arrested."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"Let the thief be arrested.\" Key Points The given sentence is in the Active voice and an imperative sentence. While changing the imperative sentence into the passive voice then, we have to follow the following structure- Let + object + be + past participle. For example- Active: Carry it home. Passive: Let it be carried home. So the correct passive voice is - Let the thief be arrested.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 81,
+      "section": "english",
+      "text": "Given below are four sentences which are jumbled. Pick the option that gives their correct order. food and improved their overall health. focus again. program of children. program.",
+      "options": {
+        "a": "ADCB",
+        "b": "ADBC",
+        "c": "BACD",
+        "d": "BCDA"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"BCDA\" Key Points The passage talks about the \"midday meal scheme\". The first sentence will be sentence B as it tells that the Midday meal scheme. The second sentence will be sentence C as it further tells about the Midday meal scheme and how many schools are covered under this scheme. The third sentence will be sentence D as it tells what the government is doing. The fourth sentence will be sentence A what the government wants to know after the implementation of the progra",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 82,
+      "section": "english",
+      "text": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. Several minutes had passed / before she returned / carry milk / for the dog.",
+      "options": {
+        "a": "before she returned",
+        "b": "carry milk",
+        "c": "for the dog",
+        "d": "Several minutes had passed"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The erroneous part is \"carry milk\" Key Points In the given sentence, the usage of \"carry\" is incorrect instead of this we need to use \"carrying\" In the given sentence, there are two clauses the main clause and the subordinate clause. In the subordinate clause, i.e. \"before clause\" \"returned\" is the main verb and a transitive verb and we know that after the transitive verb we always need to use an object. \"carry\" is a verb hence, we need to use a present participle form of this i.e. \"carrying\" so",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 83,
+      "section": "english",
+      "text": "Select the option that expresses the given sentence in indirect speech. “What is Sonia saying?” said Rohit.",
+      "options": {
+        "a": "Rohit asked what was Sonia saying.",
+        "b": "Rohit asked that what was Sonia saying.",
+        "c": "Rohit asked what is Sonia saying.",
+        "d": "Rohit asked what Sonia was saying."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"Rohit asked what Sonia was saying. \" Key Points In the case of Interrogative sentences like this, “said” in Direct Speech is changed into “enquired (of)”, “wanted to know”, “asked”, etc. In Indirect speech, the verb is always placed after the subject , unlike in direct speech. For example: The teacher said to him, “What is your name?” (Direct Speech) The teacher asked him what his name was. (Indirect Speech) Hence, 'is Soniya saying' is changed into 'Sonia was saying'. (ve",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 84,
+      "section": "english",
+      "text": "Select the most appropriate meaning of the given idiom. Sticky fingers",
+      "options": {
+        "a": "A habit of licking fingers",
+        "b": "A tendency to forget",
+        "c": "An inclination to steal",
+        "d": "A tendency to interfere"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"An inclination to steal\" Key Points The meaning of the idiom \"sticky fingers\" is \"a propensity to steal.\" Let's see an example- The last person we hired as a cashier turned out to have sticky fingers. So the correct answer is Option 3 i.e. \"An inclination to steal.\"",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 85,
+      "section": "english",
+      "text": "Select the option that can be used as a one-word substitute for the given group of words. A person who travels on foot.",
+      "options": {
+        "a": "Dweller",
+        "b": "Flyer",
+        "c": "Rover",
+        "d": "Pedestrian"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"pedestrian\" Key Points Let's see the meanings of the given words- Dweller- a person who lives in a city, town, cave, etc. Flyer- a small piece of paper with information on it about a product or event Rover- a person who spends their time traveling from place to place Pedestrian- a person who is walking, especially in an area where vehicles go. Hence, according to the meanings of the given words, the correct answer is Option 4 i.e. Pedestrian.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 86,
+      "section": "english",
+      "text": "The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. It has been / raining intermittently / since two days.",
+      "options": {
+        "a": "raining intermittently",
+        "b": "No error",
+        "c": "It has been",
+        "d": "since two days"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The erroneous part is \"since two days\" Key Points In the given sentence, the usage of \"since\" is incorrect instead of this we need to use \"for\" \"Since\" is used to show points in time whereas \"for\" is used to show periods of time. Let's see some examples- It has been raining since 8 a.m. It has been raining for 8 hours. Hence, the correct sentence is-It has been raining intermittently for two days.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 87,
+      "section": "english",
+      "text": "Select the option that gives the most appropriate meaning of the underlined idiom. The new electrician is a green horn , but will learn fast.",
+      "options": {
+        "a": "Professional",
+        "b": "Inexperienced",
+        "c": "Proficient",
+        "d": "Efficient"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"Inexperienced\" Key Points The given idiom \"a greenhorn\" means \"a person who is new to or inexperienced at a particular activity.\" \"एक व्यक्ति जो किसी विशेष गतिविधि में नया या अनुभवहीन है। Let's see an example- I’m a greenhorn when it comes to skiing. So the correct answer is Option 2.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 88,
+      "section": "english",
+      "text": "Select the most appropriate option to fill in the blank. I am expected to follow all your instructions, ______?",
+      "options": {
+        "a": "is it",
+        "b": "am I",
+        "c": "isn’t it",
+        "d": "aren’t I"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Reading Comprehension — daily RC practice",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"aren't I\" Key Points In the given sentence, the usage of \"aren't I\" is correct. In the question tags' questions, when \"I am\" is a subject and a verb mentioned then we need to use \"are\" as a verb in the question tag and \"negative\" and \"positive\" statements should be according to sentence if the sentence is positive then we need to use a negative question tag vice-versa. Let's see an example- I'm going to get an email with the details, aren't I? Hence, the correct sentence i",
+      "lucent_reference": "English Comprehension — Lucent English section"
+    },
+    {
+      "id": 89,
+      "section": "english",
+      "text": "The following sentence has been divided into parts. One of them contains an error. Select the part that contains the error from the given options. The Taj Mahal / is one of / the most beautiful / creation in the world.",
+      "options": {
+        "a": "is one of",
+        "b": "creation in the world",
+        "c": "the most beautiful",
+        "d": "The Taj Mahal"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The erroneous part is \"creation in the world\" Key Points In the given sentence, the usage of \"creation\" is incorrect instead of this we need to use \"creations\" According to grammar, whenever we use \"one of\" then, we need to use a plural noun after this because we are doing a selection from many hence, we need to use a plural noun after this phrase. Let's see an example- He is one of the soldiers who fight for his country. Sothe correct sentence is- The Taj Mahal is one of the most beautiful crea",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 90,
+      "section": "english",
+      "text": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. She performed / the task / at the best / of her ability.",
+      "options": {
+        "a": "at the best",
+        "b": "the task",
+        "c": "of her ability",
+        "d": "She performed"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The erroneous part is \"at the best\" Key Points In the given sentence, the usage of \"at\" is incorrect instead of this we need to use \"to\" According to grammar, \"to the best of one's ability\" means \"To the limit of one's skills, resources, or energy; as well as one is able to do.\" Let's see an example- I tried to the best of my ability to secure a seat at the event, but it was impossible to find tickets. So the correct sentence is-She performed the task to the best of her ability.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 91,
+      "section": "english",
+      "text": "Select the most appropriate ANTONYM of the given word. Spacious",
+      "options": {
+        "a": "Boundless",
+        "b": "Extensive",
+        "c": "Roomy",
+        "d": "Cramped"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"cramped\" Key Points Let's see the meanings of the given words- Spacious- (especially of a room or building) having ample space. Boundless- unlimited or immense. Extensive- covering or affecting a large area. Roomy- (especially of accommodation) having plenty of room; spacious. Cramped- uncomfortably small or restricted. Hence, according to the meanings of the given words, the correct answer is Option 4 i.e. cramped. Hinglish आइए देखें दिए गए शब्दों के अर्थ- Spacious- (विशे",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 92,
+      "section": "english",
+      "text": "Select the INCORRECTLY spelt word.",
+      "options": {
+        "a": "Adjourn",
+        "b": "Exhast",
+        "c": "Ensure",
+        "d": "Purity"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The erroneous spelling is \"Exhast\" Key Points The correct spelling of the given word is \"Exhaust\" which means \"make (someone) feel very tired.\" Let's see an example- The long journey exhausted the children. So the correct answer is Option 2. Additional Information Adjourn- to have a pause or rest during a formal meeting or trial Ensure- to make something certain to happen Purity- the state of not being mixed with anything else",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 93,
+      "section": "english",
+      "text": "Select the option that can be used as a one-word substitute for the given group of words. A fixed sum paid annually",
+      "options": {
+        "a": "Bonus",
+        "b": "Honorarium",
+        "c": "Alimony",
+        "d": "Annuity"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"Annuity\" Key Points Let's see the meanings of the given words- Bonus- a sum of money added to a person's wages as a reward for good performance. Honorarium- a payment given for professional services that are rendered nominally without charge. Alimony- financial support that a person is ordered by a court to give to their spouse during separation or following divorce; maintenance. Annuity- a fixed sum of money paid to someone each year, typically for the rest of their life.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 94,
+      "section": "english",
+      "text": "Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select ‘No substitution required’. Such was his performance that the audience gave a standing ovation.",
+      "options": {
+        "a": "No substitution required",
+        "b": "So was",
+        "c": "Much was",
+        "d": "Such as"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct answer is \"No substitution required\" Key Points In the given sentence, \"No substitution required\" is the correct answer. According to grammar, \"such\" is used before a noun or noun phrase to add emphasis. In the given sentence, \"such\" acts as a noun. Let's see an example- Such cruelty really is beyond my comprehension. So the correct sentence is- Such was his performance that the audience gave a standing ovation.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 95,
+      "section": "english",
+      "text": "Select the most appropriate synonym of the given word. Obstruct",
+      "options": {
+        "a": "Approve",
+        "b": "Permit",
+        "c": "Match",
+        "d": "Block"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"Block\" Key Points Let's see the meanings of the given words- Obstruct- block (an opening, path, road, etc.); be or get in the way of. Approve- officially agree to or accept as satisfactory. Permit- officially allow (someone) to do something. Match- a person or thing that is equal to another in quality or strength. Block- make the movement or flow in (a passage, pipe, road, etc.) difficult or impossible. Hence, according to the meanings of the given words, the correct answe",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 96,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Select the most appropriate option to fill in each blank. There is so much (1) ______ and confusion in life today because the goal of human beings is not clear. Each person (2) ______ to fulfil his desires and dreams without (3) ______ the interest of the other. When we have a (4) ______ motive, we lose the sense of the higher objective of attaining happiness. Therefore, there is lot of (5) ______ in our life. Select the most appropriate option to fill in blank number 1.",
+      "options": {
+        "a": "certainty",
+        "b": "uncertainty",
+        "c": "reliability",
+        "d": "positivity"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"uncertainty\". Key Points Let us see the meanings of the given options: Certainty : feeling of being completely sure about something.(किसी चीज के बारे में पूरी तरह से सुनिश्चित होने की भावना।) Uncertainty : means the lack of certainty or sureness of an event. (अनिश्‍चितता) Reliability : the quality or state of being reliable.(विश्‍वसनीयता) Positivity: the practice of being or tendency to be positive or optimistic in attitude.(सकारात्मकता) \"There is so much (1) ______ and co",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 97,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Select the most appropriate option to fill in each blank. There is so much (1) ______ and confusion in life today because the goal of human beings is not clear. Each person (2) ______ to fulfil his desires and dreams without (3) ______ the interest of the other. When we have a (4) ______ motive, we lose the sense of the higher objective of attaining happiness. Therefore, there is lot of (5) ______ in our life. Select the most appropriate option to fill in blank number 2.",
+      "options": {
+        "a": "want",
+        "b": "wants",
+        "c": "has want",
+        "d": "have want"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"wants\". Key Points \" Each person (2) ______ to fulfil his desires and dreams without (3)\" in this sentence we need to fill the blank as per correct grammatical rule. In this at the beginning,we are having 'each' which is always used with a singular countable noun. Verbs with 'each' is always conjugated in the singular form. When 'each' is part of the subject of the sentence ,it is used with a singular verb ,except when it follows a plural subject. From the given options,on",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 98,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Select the most appropriate option to fill in each blank. There is so much (1) ______ and confusion in life today because the goal of human beings is not clear. Each person (2) ______ to fulfil his desires and dreams without (3) ______ the interest of the other. When we have a (4) ______ motive, we lose the sense of the higher objective of attaining happiness. Therefore, there is lot of (5) ______ in our life. Select the most appropriate option to fill in blank number 3.",
+      "options": {
+        "a": "describing",
+        "b": "considering",
+        "c": "disregarding",
+        "d": "excluding"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"considering\". Key Points The given sentence 'Each person wants to fulfil his desires and dreams without (3) ______ the interest of the other. ' is saying that everyone is striving hard to fulfill their dreams and desires without taking into account of others interest. As per the above given explanation, ' considering' is the best fit to be filled in the blank. Therefore,the correct answer is option 2. Correct Paragraph :There is so much uncertainty and confusion in life to",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 99,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Select the most appropriate option to fill in each blank. There is so much (1) ______ and confusion in life today because the goal of human beings is not clear. Each person (2) ______ to fulfil his desires and dreams without (3) ______ the interest of the other. When we have a (4) ______ motive, we lose the sense of the higher objective of attaining happiness. Therefore, there is lot of (5) ______ in our life. Select the most appropriate option to fill in blank number 4.",
+      "options": {
+        "a": "humane",
+        "b": "selfless",
+        "c": "selfish",
+        "d": "noble"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"Selfish\". Key Points In this given sentence 'When we have a (4) ______ motive, we lose the sense of the higher objective of attaining happiness. ' we need an appropriate word to be filled in the blank that will convey the sense of the sentence. Let us discuss the meanings of the given options : humane : having or showing kindness or understanding, especially to a person or animal that is suffering selfish :thinking only about your own needs or wishes and not about other pe",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 100,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Select the most appropriate option to fill in each blank. There is so much (1) ______ and confusion in life today because the goal of human beings is not clear. Each person (2) ______ to fulfil his desires and dreams without (3) ______ the interest of the other. When we have a (4) ______ motive, we lose the sense of the higher objective of attaining happiness. Therefore, there is lot of (5) ______ in our life. Select the most appropriate option to fill in blank number 5. Answers",
+      "options": {
+        "a": "concord",
+        "b": "strife",
+        "c": "harmony",
+        "d": "peace"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"Strife\". Key Points ' Therefore, there is lot of (5) ______ in our life.' In the given sentence,we need an appropriate word to be filled in the blank. Let us discuss the meanings of the given options : Concord: peace and agreement(शांति और सामंजस्‍य; मेल व सहमति) Strife : defined as the act of conflict or something that is difficult to do. (कलह) Harmony: a state of agreement or of peaceful existence together(सामंजस्‍य, तालमेल) Peace: a situation or a period of time in whic",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    }
+  ],
+  "pdf_path": "question_papers/2021/2022-04-19_shift-1_english.pdf"
+}

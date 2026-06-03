@@ -1,0 +1,1728 @@
+{
+  "id": "2023_2023-07-24_shift-4_english",
+  "year": "2023",
+  "date": "2023-07-24",
+  "shift": 4,
+  "language": "english",
+  "label": "SSC CGL 2023 Tier-I (2023-07-24) Shift 4",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": "reasoning",
+      "text": "Which of the following terms will replace the question mark (?) in the given series? XGR, TKN, POJ, LSF, ?, DAX",
+      "options": {
+        "a": "HVB",
+        "b": "HWB",
+        "c": "GWB",
+        "d": "HWA"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The logic followed here is: Hence, 'HWB' is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 2,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (15, 28, 41) (19, 32, 45)",
+      "options": {
+        "a": "(16, 28, 43)",
+        "b": "(12, 25, 36)",
+        "c": "(24, 38, 55)",
+        "d": "(22, 35, 48)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "d",
+      "explanation": "The logic followed here is: Logic: First number + 13 = Second number and Second number + 13 = Third number (15, 28, 41) → 15 + 13 = 28 and 28 + 13 = 41 (19, 32, 45) → 19 + 13 = 32 and 32 + 13 = 45 Similarly, (22, 35, 48) → 22 + 13 = 35 and 34 + 13 = 48 Hence, '(22, 35, 48)' is the correct answer.",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 3,
+      "section": "reasoning",
+      "text": "A% B means 'A is the daughter of B' A = B means 'A is the sister of B' A $ B means 'A is the father of B' If E = F = G $ H = I, then how is G related to E?",
+      "options": {
+        "a": "Brother",
+        "b": "Son's son",
+        "c": "Son's daughter",
+        "d": "Father"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "A is Symbol % = $ Meaning Daughter Sister Father to B E = F = G $ H = I → E is sister of F, F is sister of G, G is father of H, H is sister of I By using the symbols in the table given below, we can draw the following family tree: Clearly, G is brother of E. Hence, ‘Brother’ is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 4,
+      "section": "reasoning",
+      "text": "In a certain code language, \"PRECIOUS\" is written as \"UOICERPS\" and \"FLAGRANT\" is written as \"NARGALFT\". How will \"CHILDISH\" be written in that language?",
+      "options": {
+        "a": "HCSIDLIH",
+        "b": "SIDLIHCH",
+        "c": "SCHILDIH",
+        "d": "HSIDLIHC"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The logic followed here is: Logic: All the letters except last one, the code for the word is found by writing the letters from right to left. \"PRECIOUS\" is written as \"UOICERPS\" \"FLAGRANT\" is written as \"NARGALFT\" Similarly, \"CHILDISH\" Hence, 'SIDLIHCH' is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 5,
+      "section": "reasoning",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at the right side of the figure.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The correct mirror image of the given figure when the mirror is placed at the right side of the figure is shown below: Hence, 'option 3' is the correct answer.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 6,
+      "section": "reasoning",
+      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Mobile, Book, Digital device",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "a",
+      "explanation": "The Venn diagram that best illustrates the relationship between Mobile, Book, and Digital device is shown below: A digital device is an electronic device that can receive, store, process. or send digital information. Mobile phone is a digital device. Mobile refers to the ability to move or be moved freely or easily. So, some mobile are digital device. Book is a written or printed work consisting of pages glued or sewn together along one side and bound in covers. Hence, 'option 1' is the correct ",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 7,
+      "section": "reasoning",
+      "text": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. (6, 8, 11) (2, 1, 2) (6, 7, ?) (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+      "options": {
+        "a": "12",
+        "b": "13",
+        "c": "10",
+        "d": "4"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The logic followed here is: Logic: (First number + Second number) - (First number ÷ 2) = Third number (6, 8, 11) → (6 + 8) - (6 ÷ 2) = 14 - 3 = 11 (2, 1, 2) → (2 + 1) - (2 ÷ 2) = 3 - 1 = 2 Similarly, (6, 7, ?) → (6 + 7) - (6 ÷ 2) = 13 - 3 = 10 Hence, '10' is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 8,
+      "section": "reasoning",
+      "text": "Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below. Shovel : Scoop",
+      "options": {
+        "a": "Spanner : Grip",
+        "b": "Lever : Cut",
+        "c": "Chisel : Grip",
+        "d": "Hammer : Iron"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "a",
+      "explanation": "The logic followed here is: Shovel : Scoop → Shovel is a tool used to dig or scoop as well as to move loose, granular materials (like dirt, gravel, grain, or snow) from one spot to another. Similarly, Spanner : Grip → Spanner is a hand-held tool used to provide grip and tighten or loosen fasteners. Hence, 'Spanner : Grip' is the correct answer.",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 9,
+      "section": "reasoning",
+      "text": "Three of the following four letter-clusters are alike in a certain way and one is different. Pick the odd one out.",
+      "options": {
+        "a": "VWZE",
+        "b": "TUXC",
+        "c": "ABEJ",
+        "d": "FGJP"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "d",
+      "explanation": "The logic followed here is: Logic: First letter + 1 = Second letter; Second letter + 3 = Third letter; Third letter + 5 = Fourth letter 1.FGJP → F + 1 = G; G + 3 = J; J + 5 = O ≠ P 2. ABEJ → A + 1 = B; B + 3 = E; E + 5 = J 3. TUXC → T + 1 = U; U + 3 = X; X + 5 = C 4. VWZE → V + 1 = W; W + 3 = Z; Z + 5 = E Hence, 'FGJP' is the correct answer",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 10,
+      "section": "reasoning",
+      "text": "Select the option figure which is embedded in the given figure as its part (rotation is NOT allowed).",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The image embedded in given figure is as shown below: Hence, 'option 2' is the correct answer.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 11,
+      "section": "reasoning",
+      "text": "Which two signs and numbers need to be interchanged to make the following equation correct? (31 × 3) - (27 × 4) + (81 ÷ 9) = 126",
+      "options": {
+        "a": "27 and 81, + and -",
+        "b": "31 and 27, + and -",
+        "c": "3 and 4, ÷ and +",
+        "d": "27 and 9, + and -"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "1. 27 and 81, + and - (31 × 3) + (81 × 4) - (27 ÷ 9) = 126 ⇒ (31 × 3) + (81 × 4) - (27 ÷ 9) = 126 ⇒ 93 + 324 - 3 = 126 ⇒ 417 - 3 = 126 ⇒ 414 ≠ 126 2. 31 and 27, + and - (27 × 3) + (31 × 4) - (81 ÷ 9) = 126 ⇒ 81 + 124 - 9 = 126 ⇒ 205 - 9 = 126 ⇒ 196 ≠ 126 3. 3 and 4, ÷ and + (31 × 4) - (27 × 3) ÷ (81 + 9) = 126 ⇒ 124 - 81 ÷ 90 = 126 ⇒ 124 - 0.9 = 126 ⇒ 123.1 ≠ 126 4. 27 and 9, + and - (31 × 3) + (9 × 4) - (81 ÷ 27) = 126 ⇒ 93 + 36 - 3 = 126 ⇒ 129 - 3 = 126 ⇒ 126 = 126 Hence, '27 and 9, + and -' i",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 12,
+      "section": "reasoning",
+      "text": "The second number in the given number-pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) is/are followed in all the number-pairs except one. Find that odd number-pair.",
+      "options": {
+        "a": "16 : 2",
+        "b": "100 : 5",
+        "c": "36 : 3",
+        "d": "186 : 7"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "d",
+      "explanation": "The logic followed here is: Logic: (Second number)2 × 4 = First number 1. 16 : 2 → 22 × 4 = 4 × 4 = 16 2. 100 : 5 → 52 × 4 = 25 × 4 = 100 3. 36 : 3 → 32 × 4 = 9 × 4 = 36 4. 186 : 7 → 72 × 4 = 49 × 4 = 196 ≠ 186 Hence, '186 : 7' is the correct answer.",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 14,
+      "section": "reasoning",
+      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Player, Captain, Coach",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "a",
+      "explanation": "The Venn diagram that best illustrates the relationship between Player, Captain, and Coach is: Captain is one of the Players only. So, Captain is a player. Coach is a person who trains the players. Hence, ‘option 1’ is the correct answer.",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 15,
+      "section": "reasoning",
+      "text": "Select the figure from the options that can replace the question mark (?) and complete the given pattern.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The figure from the options that can replace the question mark (?) and complete the given pattern is shown below: The way each element in the figure changes its position is shown below: Hence, ‘option 1’ is the correct answer.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 16,
+      "section": "reasoning",
+      "text": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and the fourth term is related to the third term. 24 : 2 :: 81 : 3 :: 375 : ?",
+      "options": {
+        "a": "15",
+        "b": "5",
+        "c": "9",
+        "d": "7"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The logic followed here is: Logic: (Sum of digits of first number) ÷ 3 = Second number 24 : 2 → (2 + 4) ÷ 3 = 6 ÷ 3 = 2 81 : 3 → (8 + 1) ÷ 3 = 9 ÷ 3 = 3 Similarly, 375 : ? → (3 + 7 + 5) ÷ 3 = 15 ÷ 3 = 5 Hence, '5' is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 17,
+      "section": "reasoning",
+      "text": "In a certain code language, 'meet them now' is coded as 'el cn ah'; 'never meet alone' is coded as 'cn sm uv' and 'not alone now' is coded as 'ah sm rt'. (All the codes are two-letter codes only.) How will 'not them' be coded in that language?",
+      "options": {
+        "a": "rt sm",
+        "b": "el uv",
+        "c": "el rt",
+        "d": "uv cn"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The code for each word is shown below: Code for: not - rt and then - el So, 'el rt' is the code for 'not them' in that language. Hence, 'el rt' is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 18,
+      "section": "reasoning",
+      "text": "Which of the following interchange of numbers would make the given equation correct? 5 × 15 ÷ 3 + 20 - 9 = 4",
+      "options": {
+        "a": "5, 20",
+        "b": "3, 9",
+        "c": "4, 20",
+        "d": "15, 20"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "1. 5, 20 20 × 15 ÷ 3 + 5 - 9 = 4 ⇒ 20 × 5 + 5 - 9 = 4 ⇒ 100 + 5 - 9 = 4 ⇒ 105 - 9 = 4 ⇒ 104 ≠ 4 2. 15, 20 5 × 20 ÷ 3 + 15 - 9 = 4 ⇒ 5 × 6.67 + 15 - 9 = 4 ⇒ 33.34 + 15 - 9 = 4 ⇒ 48.34 - 19 = 4 ⇒ 29.34 - 19 ≠ 4 3. 3, 9 5 × 15 ÷ 9 + 20 - 3 = 4 ⇒ 5 × 1.67 + 20 - 3 = 4 ⇒ 8.35 + 20 - 3 = 4 ⇒ 28.35 - 3 = 4 ⇒ 25.35 - 3 ≠ 4 4. 4, 20 5 × 15 ÷ 3 + 4 - 9 = 20 ⇒ 5 × 5 + 4 - 9 = 20 ⇒ 29 - 9 = 20 ⇒ 20 = 20 Hence, '4, 20' is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 19,
+      "section": "reasoning",
+      "text": "Select the option that represents the letters that, when placed from left to right in the blanks below, will complete the letter series. D _ B A _ C B _ D C B _ D _ B A",
+      "options": {
+        "a": "C D A A C",
+        "b": "D B C A C",
+        "c": "D C B C A",
+        "d": "C B D C A"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The option that represents the letters that, when placed from left to right in the blanks below, will complete the letter series is: 1. C D A A C → D C B A / D C B A / D C B A / D C B A 2. D B C A C → D D B A / B C B C / D C B A / D C B A 3. D C B C A → D D B A / C C B B / D C B C / D A B A 4. C B D C A → D C B A / B C B D / D C B C / D A B A In option 1, DCBA is repeated. Hence, ‘C D A A C’ is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 20,
+      "section": "reasoning",
+      "text": "Select the number from among the given options that can replace the question mark (?) in the following series. 31, 37, 46, 60, 81, ?",
+      "options": {
+        "a": "117",
+        "b": "106",
+        "c": "122",
+        "d": "111"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The logic followed here is: Hence, '111' is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 21,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (28, 65, 261) (37, 83, 342)",
+      "options": {
+        "a": "(39, 42, 393)",
+        "b": "(46, 92, 414)",
+        "c": "(29, 54, 358)",
+        "d": "(78, 95, 485)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "b",
+      "explanation": "The logic followed here is: Logic: (Third number - Second number) ÷ 7 = First number (28, 65, 261) → (261 - 65) ÷ 7 = 196 ÷ 7 = 28 (37, 83, 342) → (342 - 83) ÷ 7 = 259 ÷ 7 = 37 Similarly, (46, 92, 414) → (414 - 92) ÷ 7 = 322 ÷ 7 = 46 Hence, '(46, 92, 414)' is the correct answer.",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 22,
+      "section": "reasoning",
+      "text": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The figure that will replace the question mark (?) in the following figure series is: The way each element in the series changes its position is shown below: Hence, 'option 1' is the correct answer.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 23,
+      "section": "reasoning",
+      "text": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The image embedded in given figure is as shown below: Hence, 'option 3' is the correct answer.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 24,
+      "section": "reasoning",
+      "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The paper when unfolded will appear as shown below: Hence, 'option 3' is the correct answer.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 25,
+      "section": "reasoning",
+      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. ORANGE : FIQEWU :: MANGO : PIQER :: APPLE : ?",
+      "options": {
+        "a": "ELPPA",
+        "b": "GNSTG",
+        "c": "FNSTF",
+        "d": "ENSTE"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The logic followed here is: Similarly, Hence, 'FNSTF' is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 26,
+      "section": "gk",
+      "text": "_________ was the chairman of the planning commission when the first five year plan was formulated in India.",
+      "options": {
+        "a": "Dr Rajendra Prasad",
+        "b": "Subhash Chandra Bose",
+        "c": "Lal Bahadur Shastri",
+        "d": "Jawaharlal Nehru"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Jawaharlal Nehru. Key Points Jawaharlal Nehru was the chairman of the planning commission when the first five year plan was formulated in India. This five-year plan was based on Harrod- Domer model of USSR. The first plan stressed more on Agriculture in the view of large scale import of food grain and other areas of emphasis were power and Transport The annual average growth rate during the first five-year plan was estimated as 3.61% as against a target of 2.1%. Additional ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 27,
+      "section": "gk",
+      "text": "In the self-help group, the loan and saving decisions are taken by the __________.",
+      "options": {
+        "a": "group members",
+        "b": "non-government organisation",
+        "c": "bank",
+        "d": "government"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is group members. Key Points In a self-help group, the members collectively take the decisions regarding loans and savings. The group members decide the terms and conditions of the loan, the repayment schedule, the interest rate, and the purpose of the loan. The saving decisions are also taken by the group members, such as the amount to be saved, the frequency of saving, and the purpose of saving. The self-help group model is based on the principle of mutual trust and cooperat",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 28,
+      "section": "gk",
+      "text": "As per the announcement made by the Education Minister, Dharmendra Pradhan in August 2021, the duration of Samagra Shiksha Scheme 2 is from 1 April 2021 to __________.",
+      "options": {
+        "a": "31 December 2021",
+        "b": "31 December 2024",
+        "c": "31 March 2026",
+        "d": "31 March 2023"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is 31 March 2026. Key Points The duration of Samagra Shiksha Scheme 2 is from 1 April 2021 to Tue Mar 31 2026 00:00:00 GMT+0530 (India Standard Time). The Education Minister, Dharmendra Pradhan, made an announcement in August 2021 regarding the duration of the Samagra Shiksha Scheme 2. The Samagra Shiksha Scheme is a flagship programme of the Government of India that aims to provide quality education to all children in the age group of 3-18 years. Additional Information All ch",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 29,
+      "section": "gk",
+      "text": "According to Kautilya's Arthashastra, the Commanding Officer of the cavalry in the Mauryan administration was known as:",
+      "options": {
+        "a": "Hastyadhyaksha",
+        "b": "Ashwadhyaksha",
+        "c": "Rathadhyaksha",
+        "d": "Patyadhyaksha"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Ashwadhyaksha. Key Points According to Kautilya's Arthashastra, the commanding officer of the cavalry in the Mauryan administration was known as Ashwadhyaksha. The term 'Ashwa' means horse and 'dhyaksha' means commander or supervisor. The Ashwadhyaksha was responsible for managing and training the cavalry soldiers, selecting and breeding horses, and ensuring the proper maintenance of the horses and equipment. The cavalry played a crucial role in the Mauryan army, and the As",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 30,
+      "section": "gk",
+      "text": "Doongri festival of Himachal Pradesh is primarily celebrated by which religious community?",
+      "options": {
+        "a": "Buddhist",
+        "b": "Sikh",
+        "c": "Muslim",
+        "d": "Hindu"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Hindu. Key Points Doongri festival is primarily celebrated by the Hindu community in Himachal Pradesh. The festival is dedicated to Goddess Hadimba, who is considered the patron deity of the Kullu valley. The festival is celebrated in the month of May every year and lasts for three days. The festival is marked by processions, folk dances, and music performances. The festival also features the sacrifice of animals, which is a controversial aspect of the celebration. Addition",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 31,
+      "section": "gk",
+      "text": "Arjun Singh Dhurve was conferred the Padma Shri in 2022 for his contribution to the Baiga dance form of which state?",
+      "options": {
+        "a": "Rajasthan",
+        "b": "Madhya Pradesh",
+        "c": "Odisha",
+        "d": "West Bengal"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Madhya Pradesh. Key Points Arjun Singh Dhurve was conferred the Padma Shri in 2022 for his contribution to the Baiga dance form of Madhya Pradesh. Baiga dance form is a traditional dance form of the Baiga tribe, which is an indigenous community residing in the central Indian state of Madhya Pradesh. The dance form is characterized by its unique costumes, music, and movements, which depict the daily life and culture of the Baiga tribe. Arjun Singh Dhurve is a renowned Baiga ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 32,
+      "section": "gk",
+      "text": "Which of the soluble fibres found in fruits is used as a thickener in cooking and baking?",
+      "options": {
+        "a": "Lignin",
+        "b": "Cellulose",
+        "c": "Pectin",
+        "d": "Inulin"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Pectin. Key Points Pectin is a soluble fiber found in fruits that is commonly used as a thickener in cooking and baking. It is particularly useful for making jams and jellies as it helps to set the fruit mixture. Pectin is also used in the food industry as a stabilizer and emulsifier, and it is found in many processed foods such as yogurt, ice cream, and salad dressings. Additional Information Lignin is also a type of fiber found in fruits, but it is not soluble in water an",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 33,
+      "section": "gk",
+      "text": "'Vazhuvoor' is one of the styles of which Indian classical dance form?",
+      "options": {
+        "a": "Bharatanatyam",
+        "b": "Kathakali",
+        "c": "Kathak",
+        "d": "Mohiniyattam"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Bharatanatyam. Key Points Vazhuvoor is a style of Bharatanatyam, which is a classical dance form originating from Tamil Nadu, India. This style is named after the village of Vazhuvoor, which is known for its contribution to Bharatanatyam. Vazhuvoor style is characterized by its graceful movements, intricate footwork, and emphasis on abhinaya (expressional) aspects of the dance. Other styles of Bharatanatyam include Pandanallur, Thanjavur, and Kalakshetra. Additional Informa",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 34,
+      "section": "gk",
+      "text": "Who was the Mughal emperor during the third battle of Panipat?",
+      "options": {
+        "a": "Akbar II",
+        "b": "Shahalam II",
+        "c": "Bahadur Shah I",
+        "d": "Bahadurshah Jafar"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian History — Lucent GK Chapter 4-8",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Shahalam II. Key Points The Mughal emperor during the third battle of Panipat was Shahalam II. The battle took place on 14th January 1761 between the Marathas and the Afghans led by Ahmad Shah Durrani. The Marathas were defeated in the battle which resulted in a huge loss of life and property. Shahalam II was the son of Alamgir II and the grandson of Jahandar Shah. He became the Mughal emperor in 1759 after the death of his father. Additional Information Akbar II was the so",
+      "lucent_reference": "Indian History — Lucent GK Chapter 4-8"
+    },
+    {
+      "id": 35,
+      "section": "gk",
+      "text": "The Champaran Satyagraha took place in ___________.",
+      "options": {
+        "a": "1923",
+        "b": "1920",
+        "c": "1917",
+        "d": "1914"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is 1917. Key Points The Champaran Satyagraha took place in 1917 in the Champaran district of Bihar. It was led by Mahatma Gandhi and was his first successful Satyagraha in India. The Satyagraha was against the forced indigo cultivation by British landlords and the exploitation of farmers. The Satyagraha resulted in the formation of the Champaran Agrarian Bill, which provided relief to the farmers. Additional Information 1920 is important for the non-cooperation movement led by",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 36,
+      "section": "gk",
+      "text": "According to Koeppen's Scheme, which type of climate is denoted by the letter 'E' in India?",
+      "options": {
+        "a": "Tropical savannah",
+        "b": "Hot desert",
+        "c": "Monsoon with dry summer",
+        "d": "Polar type"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Geography — Lucent GK Chapter 9-12",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Polar type. Key Points Koeppen's scheme is a classification system for climates based on temperature, precipitation and vegetation. It was developed by Wladimir Kundefinedppen, a German botanist, in the early 20th century. The letter 'E' in Koeppen's scheme denotes polar type climate, which is characterized by extremely low temperatures and dry conditions. This type of climate is found in the high latitudes near the poles, such as in Antarctica and Greenland. India does not",
+      "lucent_reference": "Geography — Lucent GK Chapter 9-12"
+    },
+    {
+      "id": 37,
+      "section": "gk",
+      "text": "When did Carl Friedrich Gauss and Wilhelm Eduard Weber invent the world's first electromagnetic telegraph?",
+      "options": {
+        "a": "1833",
+        "b": "1832",
+        "c": "1830",
+        "d": "1831"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is 1833. Key Points Carl Friedrich Gauss and Wilhelm Eduard Weber invented the world's first electromagnetic telegraph in 1833. The telegraph was capable of transmitting signals over long distances using electricity and magnetism. Gauss and Weber's invention paved the way for modern communication systems, including the internet. Gauss was a renowned mathematician and physicist, known for his contributions to number theory, astronomy, and geodesy. Weber was a physicist who work",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 38,
+      "section": "gk",
+      "text": "Who among the following was one of the founders of Rahnumai Mazdayasnan Sabha or Religious Reform Association?",
+      "options": {
+        "a": "Muhammad Iqbal",
+        "b": "Aatmarang Pandurang",
+        "c": "Kesub Chandra Sen",
+        "d": "Dadabhai Naoroji"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Dadabhai Naoroji. Key Points Rahnumai Mazdayasnan Sabha was founded in Bombay in 1851 to promote the reform of Zoroastrianism, an ancient religion of Persia. The association aimed to modernize the religion by advocating for changes in rituals and practices that were deemed outdated or superstitious. The founders of the association were mainly Parsi intellectuals who were influenced by the ideas of the Indian Renaissance and the reform movements in other religions. Dadabhai ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 39,
+      "section": "gk",
+      "text": "In which of the following cities of British India was Lata Mangeshkar born?",
+      "options": {
+        "a": "Calcutta",
+        "b": "Lucknow",
+        "c": "Bombay",
+        "d": "Indore"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian History — Lucent GK Chapter 4-8",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Indore. Key Points Lata Mangeshkar, the legendary Indian playback singer, was born in Indore, which is now a part of the Indian state of Madhya Pradesh. She is regarded as one of the most talented and well-known singers from the Indian subcontinent. She died on 6 February 2022. Indore was a princely state under British India and was a part of the Central Provinces and Berar province. Additional Information Bombay (now Mumbai) is the birthplace of many Bollywood actors and a",
+      "lucent_reference": "Indian History — Lucent GK Chapter 4-8"
+    },
+    {
+      "id": 40,
+      "section": "gk",
+      "text": "When did India first win the first World Cup title in Hockey?",
+      "options": {
+        "a": "1971",
+        "b": "1978",
+        "c": "1975",
+        "d": "1982"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is 1975. Key Points India won the first World Cup title in Hockey in 1975, which was held in Kuala Lumpur, Malaysia. In the final match, India defeated Pakistan by 2-1 to lift the trophy. This was a historic moment for Indian hockey as it marked the first time that India had won a major international tournament in 15 years. The captain of the Indian team at that time was Ajit Pal Singh, who led the team to victory and was also awarded the Player of the Tournament title. Additi",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 41,
+      "section": "gk",
+      "text": "Which of the following periods is known as the period of population explosion in India?",
+      "options": {
+        "a": "1931 - 1961",
+        "b": "1921 - 1951",
+        "c": "1981 - 2021",
+        "d": "1951 - 1981"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is 1951 - 1981. Key Points The period of population explosion in India is from 1951-1981. During this time, India's population grew at an unprecedented rate of 2.2% per year. The population explosion was due to a combination of factors such as improvements in healthcare, increased food production, and a decrease in infant mortality rates. This period also saw the implementation of family planning programs in India to control population growth. Additional Information 1931-1961 ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 42,
+      "section": "gk",
+      "text": "Which of the following is NOT one of the scenarios of National Digital Education Architecture (NDEAR) launched by the Government of India in 2021?",
+      "options": {
+        "a": "Manage Learn",
+        "b": "Learn",
+        "c": "Develop Learn",
+        "d": "Help Learn"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Current Affairs — Lucent + monthly CA",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Develop Learn. Key Points National Digital Education Architecture (NDEAR) is a program launched by the Government of India in 2021 to provide a digital infrastructure for education in the country. Manage Learn: This scenario aims to provide a platform for educators and learners to manage their learning activities. It includes features such as course management, assessment tools, and analytics. Learn: This scenario focuses on providing access to digital resources for learner",
+      "lucent_reference": "Current Affairs — Lucent + monthly CA"
+    },
+    {
+      "id": 43,
+      "section": "gk",
+      "text": "Which form of leucoplast specialises in oil synthesis and storage and is mainly found in the layer of cells in pollen grains that develop pollen grains?",
+      "options": {
+        "a": "Gerontoplasts",
+        "b": "Proteinoplasts",
+        "c": "Chloroplasts",
+        "d": "Elaioplasts"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Science — Lucent GK Chapter 1-3",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Elaioplasts. Key Points Elaioplasts are a type of leucoplasts that specialize in oil synthesis and storage. They are mainly found in the layer of cells in pollen grains that develop pollen grains. Elaioplasts are also found in the seeds of plants and are responsible for storing oils and fats. Additional Information Gerontoplasts are the type of plastids that are formed from chloroplasts during the process of senescence (aging) of the plant cell. Proteinoplasts are the type ",
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+    },
+    {
+      "id": 44,
+      "section": "gk",
+      "text": "Which of the following statements are correct regarding the State Executive? requires, the expression 'State' does not include Jammu and Kashmir'. appointment of the same person as Governor for two or more states. under the control of the Central Government.",
+      "options": {
+        "a": "A, B and C",
+        "b": "B and C only",
+        "c": "A and B only",
+        "d": "A and C only"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is A and B only. Key Points Article 152 of the Indian Constitution states 'Unless the context otherwise requires, the expression 'State' does not include Jammu and Kashmir'. This statement is correct. It means that unless the context requires otherwise, the laws and provisions applicable to other states in India do not apply to Jammu and Kashmir. The 7th Constitutional Amendment Act has provided for the appointment of the same person as Governor for two or more states. This st",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 45,
+      "section": "gk",
+      "text": "The 'East-West' corridor connects which of the following cities?",
+      "options": {
+        "a": "Itanagar and Dwarka",
+        "b": "Guwahati and Gandhinagar",
+        "c": "Shillong and Kandla",
+        "d": "Silchar and Porbandar"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Silchar and Porbandar. Key Points The 'East-West' corridor is a major highway project undertaken by the Indian government to connect the eastern and western regions of the country. It is also known as National Highway 27 (NH-27). The corridor starts from Porbandar in Gujarat and ends at Silchar in Assam, covering a distance of around 3,400 km. It passes through several major cities and towns, including Ahmedabad, Udaipur, Ajmer, Jaipur, Agra, Kanpur, Varanasi, Kolkata, Guwa",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 46,
+      "section": "gk",
+      "text": "The centre of a cyclone is a calm area. It is called the ___________ of the storm.",
+      "options": {
+        "a": "base",
+        "b": "focal point",
+        "c": "eye",
+        "d": "trigger point"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is eye. Key Points Eye is the calm centre of the storm or cyclone. The eye of the storm is typically circular or oval in shape and can range from a few kilometers to more than 200 kilometers in diameter. The eye is surrounded by the eyewall, which is the most dangerous part of the storm with the highest wind speeds and heaviest rainfall. Additional Information The eye of the storm is an important feature for meteorologists to study and track as it can provide information about",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 47,
+      "section": "gk",
+      "text": "The feature of fundamental duties in the Indian Constitution is adopted from which of the following countries?",
+      "options": {
+        "a": "Soviet Union (USSR)",
+        "b": "UK",
+        "c": "Germany",
+        "d": "US"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Soviet Union (USSR). Key Points The feature of fundamental duties in the Indian Constitution is adopted from the Soviet Union (USSR). The idea of fundamental duties was added to the Indian Constitution in 1976 through the 42nd amendment, which was inspired by the Soviet Union's Constitution. The USSR's Constitution had a section on fundamental duties that emphasized the responsibilities of citizens towards the state and society. The fundamental duties in the Indian Constitu",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 48,
+      "section": "gk",
+      "text": "The Nehru trophy boat race was organised by which of the following states?",
+      "options": {
+        "a": "Tamil Nadu",
+        "b": "Kerala",
+        "c": "West Bengal",
+        "d": "Karnataka"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Kerala. Key Points The Nehru Trophy Boat Race is an annual event held in the Punnamada Lake in Alappuzha district of Kerala. The race was first held in 1952 to commemorate a visit by India's first Prime Minister, Jawaharlal Nehru, to the state. The event attracts thousands of visitors from all over the world and features traditional snake boats (Chundan Vallam) competing against each other. The boats are rowed by more than a hundred oarsmen and the race is a spectacular dis",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 49,
+      "section": "gk",
+      "text": "As mentioned in the Government of India's Economic Survey 2022-23, Aadhaar is an essential tool for social delivery of how many Central Schemes as notified under Section 7 of the Aadhaar Act, 2016?",
+      "options": {
+        "a": "228",
+        "b": "318",
+        "c": "564",
+        "d": "720"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is 318. Key Points As per the Economic Survey 2022-23, Aadhaar is an essential tool for social delivery of 318 Central Schemes as notified under Section 7 of the Aadhaar Act, 2016. This means that these schemes require Aadhaar authentication for availing their benefits. Aadhaar has become an important tool for the government to ensure the effective implementation of various welfare schemes and to prevent leakages and duplication of beneficiaries. Some of the Central Schemes th",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 50,
+      "section": "gk",
+      "text": "Which suffix is used when the -CHO group is attached to a carbon atom of a ring or ring system, or to a heteroatom?",
+      "options": {
+        "a": "Amide",
+        "b": "Halide",
+        "c": "Nitrile",
+        "d": "Carbaldehyde"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Carbaldehyde. Key Points The suffix used when the -CHO group is attached to a carbon atom of a ring or ring system, or to a heteroatom is \"carbaldehyde\". This suffix is used to indicate the presence of an aldehyde functional group (- CHO) in a cyclic or heterocyclic compound. Additional Information Amide is a suffix used to indicate the presence of an amide functional group (- CONH2) in a compound. Halide is a suffix used to indicate the presence of a halogen atom (such as ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 51,
+      "section": "quant",
+      "text": "6 labourers can finish a work in 16 days. 10 labourers are available, but the work is to be finished by 8 days. How many more labourers are to be called to finish the work in time?",
+      "options": {
+        "a": "0",
+        "b": "1",
+        "c": "4",
+        "d": "2"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "Given: 6 labourers can finish a work in 16 days. Formula used: Men × day = Total work Calculation: Total work = 6 × 16 = 96 unit. According to the question, the work is to be finished by 8 days Let the number of men required be a. ⇒ (10 + a) × 8 = 96 ⇒ (10 + a) = 12 ⇒ a = 2 ∴ The number of extra labour required is 2.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 52,
+      "section": "quant",
+      "text": "R, S and T can finish a work in 20, 15 and 10 days, respectively. R works on all days and S and T work on alternate days with T starting the work on the first day. In how many days is the work finished?",
+      "options": {
+        "a": "50/7",
+        "b": "57/8",
+        "c": "52/7",
+        "d": "61/7"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Given: R, S and T can finish a work in 20, 15 and 10 days, respectively R works on all days and S and T work on alternate days with T starting the work on the first day. Formula Used: Efficiency = Total work/Time taken Calculation: Let the total work be 60 units(LCM of 20, 15, and 10). Efficiency of R = 60/20 = 3 units/day The efficiency of S = 60/15 = 4 units/day Efficiency of T = 60/10 = 6 units/day On the first day, R and T work = 9 units On the second day, R and S work = 7 units 2 day's work",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 53,
+      "section": "quant",
+      "text": "The side of an equilateral triangle is 12 cm. What is the area (in cm2, rounded off to 2 decimal places) of the triangle? Given: = 1.732 ​3",
+      "options": {
+        "a": "68.07",
+        "b": "63.89",
+        "c": "62.35",
+        "d": "65.23"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "c",
+      "explanation": "Given: The side of an equilateral triangle is 12 cm. Concept used: The area an equilateral triangle = (√3/4)a2 Calculation: The area of an equilateral triangle = √3/4 a2 ⇒ (√3/4) × 144 ⇒ 1.732 × 36 ⇒ 62.35 The area is 62.35.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 54,
+      "section": "quant",
+      "text": "A dishonest shopkeeper sells mangoes at Rs. 30/kg bought at Rs. 20/kg and he is giving 800 g instead of 1 kg. The shopkeeper's actual profit percentage is:",
+      "options": {
+        "a": "75%",
+        "b": "37.5%",
+        "c": "50%",
+        "d": "87.5%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Given: Cost Price of the mangoes = Rs.20 per kg Selling Price of the mangoes = Rs.30 per kg Cheats by 1000 - 800 = 200 gram Formula used: Profit % = (Profit / Cost Price) × 100 Profit = (Selling Price – Cost Price) Calculations: The cost price of 1000 grams of sugar = Rs.20 The cost price of 1 gram of sugar = 20/1000 He gave only 800 grams, and cheat on the customer with 200 grams So the cost price of 800 gram sugar = (20 × 800)/1000 The cost price of 800 grams of sugar = 16 The selling price of",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 55,
+      "section": "quant",
+      "text": "Simplify , where p = , if q = and r = .",
+      "options": {
+        "a": "1",
+        "b": "x + y + z",
+        "c": "2",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "a",
+      "explanation": "Calculation ⇒ 1/(2 + 2 × (x/y + z)) + 1/(2 + 2 × (y/x+ z)) + 1/(2 + 2 × (z/x+ y)) ⇒ [(y + z)/2x + 2y + 2z] + [( x + z)/2x + 2y + 2z] + [( y + x)/2x + 2y + 2z] ⇒ (2x + 2y + 2z)/(2x + 2y + 2z) ⇒ 1 The value is 1.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 56,
+      "section": "quant",
+      "text": "A ball is to be made with inner radius of 2 units and outside radius of 3 units. How much material is required to make the ball? π π + 2+2p 1 ​ + 2+2q 1 ​ 2+2r 1 ​ y+z x ​ z+x y ​ x+y z ​2 1 ​ 3 19 ​ 3 76",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "19π",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "π"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given: A ball is to be made with an inner radius of 2 units and an outside radius of 3 units Concept: The volume of sphere = 4/3π(R3 - r3) Calculation: The volume of the spherical balls = Material is required to make the ball. The material required to make the ball = 4/3π(R3 - r3) ⇒ 4/3π(33 - 23) ​ + 2+2p 1 ​ + 2+2q 1 ​ 2+2r 1 The material required to make the ball = 4/3π(19 ) ⇒ 76/3π. The material required to make the ball is 76 /3π.",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 57,
+      "section": "quant",
+      "text": "4 men and 6 women can complete a work in 8 days, while 3 men and 7 women can complete it in 10 days. In how many days will 10 women complete it?",
+      "options": {
+        "a": "44",
+        "b": "40",
+        "c": "15",
+        "d": "16"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Given: 4m + 6w = 8 days ----(1) 3m + 7w = 10 days ----(2) Formula used: Total work = Efficiency × days Calculations: By solving equations (1) and (2) ⇒ (4m + 6w) × 8 = (3m + 7w) × 10 ⇒ 16m + 24w = 15m + 35w ⇒ 16m - 15m = 35w - 24w ⇒ m = 11w ⇒ m/w = 11/1 ⇒ Total work = (4 × 11 + 6) × 8 ⇒ Total work = 400 unit ⇒ Time taken by 10 woman = 400/10 ⇒ Time taken by 10 woman = 40 days ∴ 10 women can complete the work in 40 days.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 58,
+      "section": "quant",
+      "text": "The given chart shows the marks scored by a class X student in different subjects. If the total marks are 1800, then find the marks in social science.",
+      "options": {
+        "a": "360",
+        "b": "72",
+        "c": "350",
+        "d": "306"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given Total marks are 1800. Calculation The marks in social science = 72° ⇒ 360° → 1800 ⇒ 72° → (1800 × 72)/360 ⇒ 72° → 360 The marks in social science is 360.",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 59,
+      "section": "quant",
+      "text": "If acot θ = b, then what will be the value of ?",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "b2 + a2",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "0"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Given a cot θ = b Calculation Dividing the whole equation by cosθ, we get: ​ bcosθ+asinθ bcosθ−asinθ ⇒ (b - asinθ/cosθ)/(b + asin θ/cosθ) ⇒ (b - atanθ)/(b + atan θ) ⇒ (b - a × a/b)/(b + a × a/b) ⇒ (b2 - a2)/(b2 + a2 ) The value of the expression is (b2 - a2)/(b2 + a2 ) .",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 60,
+      "section": "quant",
+      "text": "The time required for a sum of money to amount to three times itself at 8% simple interest p.a. will be:",
+      "options": {
+        "a": "35 years",
+        "b": "25 years",
+        "c": "30 years",
+        "d": "20 years"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given: Rate = 8% Concept: In simple interest, if a sum is Y and it becomes X times in a given year then interest = (X - 1) × Y Formula used: I = (P × R × T)/100 (Where, P = Principle, R = Rate, T = Times, and I = Simple interest) Calculation: Let's assume the principle is X then interest became at 8% is 2X, and time is T. ⇒ 2X = (X × 8 × T)/100 ⇒ T = (2 × 100)/8 = 25 years ∴ Their required result will be 25 years.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 61,
+      "section": "quant",
+      "text": "Simplify: 220 + 80 ÷ [63 - {7 × 8 + (13 - 2 × 4)}] ​ bcosθ+asinθ bcosθ−asinθ ​ b −a 2 2 b +a 2 2 ​ b +a 2 2 b −a 2 2",
+      "options": {
+        "a": "260",
+        "b": "270",
+        "c": "240",
+        "d": "250"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given : 220 + 80 ÷ [63 - {7 × 8 + (13 - 2 × 4)}] BODMAS Rule: Calculation : 220 + 80 ÷ [63 - {7 × 8 + (13 - 2 × 4)}] ⇒ 220 + 80 ÷ [63 - {56 + 5}] ⇒ 220 + 80 ÷ [2 ] ⇒ 220 +40 ⇒ 260 ∴ The answer is 260.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 62,
+      "section": "quant",
+      "text": "A boat covers a distance of 80 km downstream in 8 h while it takes 10 h to cover the same distance upstream. What is the speed (in km/h) of the boat in still water?",
+      "options": {
+        "a": "18",
+        "b": "12",
+        "c": "9",
+        "d": "16"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given: The boat covers 80 km downstream distance in 8 hours The boat covers 80 km upstream distance in 10 hours Formula Used: Speed = Distance / Time Upstream speed = (x – y) downstream speed = (x + y) Where x and y are the speed of the boat and the speed of the stream Calculation: Let the speed of the boat be x km / hr Speed of the boat upstream = 80 / 10 km / hr = 8 km / hr Speed of the boat downstream = 80/8 = 10 km / hr ⇒ x – y = 8 ...(1) ⇒ x + y = 10 ....(2) Solving both we get: ⇒ 2x = 18 ⇒",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 63,
+      "section": "quant",
+      "text": "Simplify the given expression.",
+      "options": {
+        "a": "3",
+        "b": "4",
+        "c": "2",
+        "d": "1"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Given: Formula used: Sin2 θ = (1 - cos2 θ) Cos2 θ = (1 - sin2 θ) (a - b)2 = a2 + b2 - 2ab Calculation: ⇒ (1 + sin4 θ + cos 4 θ)/(cos2 θ + sin4 θ) ⇒ {1 + sin4 θ + (1 - sin2 θ)2}/(cos2 θ + sin4 θ) ⇒ {1 + sin4 θ + 1 + sin4 θ - 2 sin2 θ)}/(cos2 θ + sin4 θ) ⇒ {2 + 2 sin 4 θ - 2 × (1 - cos2 θ)}/(cos2 θ + sin4 θ) ⇒ {2 + 2 sin 4 θ - 2 + 2cos2 θ}/(cos2 θ + sin4 θ) ⇒ {2 sin 4 θ + 2cos2 θ}/(cos2 θ + sin4 θ) ⇒ 2 × {sin 4 θ + cos2 θ}(cos2 θ + sin4 θ) ⇒ 2 ∴ The correct answer is 2. Calculaton: Shortcut Trick ",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 64,
+      "section": "quant",
+      "text": "Dharmendra can row 80 km upstream and 110 km downstream in 13 hours. Also, he can row 60 km upstream and 88 km downstream in 10 hours. What is the speed (in km/h) of the current? ​ cos θ+sin θ 2 4 1+sin θ+cos θ 4 4",
+      "options": {
+        "a": "10",
+        "b": "6",
+        "c": "16",
+        "d": "12"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given ∶ Dharmendra can row 80 km upstream and 110 km downstream in 13 hours. He can row 60 km upstream and 88 km downstream in 10 hours. Formula used∶ Let u and v be the speed of the boat in still water and the speed of the stream respectively. Speed upstream = (u - v) Speed downstream = (u + v) Calculations ∶ Let the speed of the boat upstream be U and the speed of the boat downstream be D Time taken to travel 80 km upstream and 110 km downstream = 80/(u - v) + 110/(u + v) ⇒ 80/ U + 110/ D = 13",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 65,
+      "section": "quant",
+      "text": "In an examination a candidate had to sit for three papers A, B, and C. The candidate secured 75% marks in Paper A, 80% marks in Paper B, and 60% marks in Paper C. If the weightage assigned to Papers A, B, and C were 40%, 50% and 10%, respectively, then find the weighted percentage of marks obtained by the candidate, when all the three papers were taken together.",
+      "options": {
+        "a": "77%",
+        "b": "74%",
+        "c": "72%",
+        "d": "76%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Given The candidate secured 75% marks in Paper A, 80% marks in Paper B, and 60% marks in Paper C Formula The weighted average of values is the sum of the weight times values divided by the sum of the weights. Calculation Let the maximum mark on each paper be 100. Marks in Paper A = 75% of 100 = 75 Marks in Paper B = 80% of 100 = 80 Marks in Paper C = 60% of 100 = 60 Weightage of Paper A = 40% of 75 = 30 Weightage of Paper B = 50 % of 80 = 40 Weightage of Paper C = 10 % of 60 = 6 The weighted per",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 66,
+      "section": "quant",
+      "text": "Study the given pie-chart carefully and answer the following question. What is the total amount (in Rs.) used by the school for the payment?",
+      "options": {
+        "a": "1,20,000",
+        "b": "3,10,000",
+        "c": "1,10,000",
+        "d": "2,10,000"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Data Interpretation — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Calculation The total amount used by the school for the payment = 11% of 1000000 ⇒ 11/100 * 1000000 ⇒ 110000 The total amount used by the school for the payment is 110000.",
+      "lucent_reference": "Data Interpretation — Lucent Maths"
+    },
+    {
+      "id": 67,
+      "section": "quant",
+      "text": "If (4y - ) = 13, find the value of (y2 + ).",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Given (4y - 4/y) = 13 Concept used If (y - 1/y) = k (y2 - 1/y2) = K2 + 2 Calculation (4y - ) = 13 Dividing the whole equation by 4. ⇒ (y - 1/y ) = 13/4 Squaring both side ⇒ (y2 + 1/y2 ) - 2 = 169/16 ⇒ (y2 + 1/y2 ) = 169/16 + 2 ​y 4 ⇒ (y2 + 1/y2 ) = (169 + 3 2)/16 ⇒ (y2 + 1/y2 ) = 201 /16 ⇒ (y2 + 1/y2 ) = 12(9/16) The value of the expression is 12(9/16).",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 68,
+      "section": "quant",
+      "text": "In the given figure, chords XY and PQ intersect each other at point L. Find the length of XY (in cm). ​y 4 ​ y2 1 12 ​ 16 11 10 ​ 16 9 12 ​ 16 9 8 ​ 16 9",
+      "options": {
+        "a": "21",
+        "b": "20",
+        "c": "22",
+        "d": "23"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Calculation By the theorem, LQ × LP = LY × LX Let the length of OD be x. ⇒ 5 × 15 = 3 × (3 + x) ⇒ 25 = x + 3 ⇒ x = 22 The length of XY is 22.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 69,
+      "section": "quant",
+      "text": "A person marks his goods x% above the cost price and allows a discount of 12% on the marked price. If his profit is 10%, then the difference between x% and the profit percentage is:",
+      "options": {
+        "a": "15%",
+        "b": "18%",
+        "c": "13%",
+        "d": "10%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given: Discount = 12% Profit = 10% MP is x% above the CP Formula Used: P = SP – CP D = MP – SP SP = {(100 + P%)/100} × CP SP = {(100 – D%)/100} × MP Where P is Profit, CP is cost price, SP is selling price, MP is maximum retail price and D is discount. Calculation: SP = {(100 + 10)/100} × CP ⇒ SP = (110/100) × CP MP = {(100 + x)/100} × CP SP = 88% of MP ⇒ SP = 88/100 × {(100 + x)/100} × CP ⇒ (110/100) × CP = 88/100 × {(100 + x)/100} × CP ⇒ 110 = 88 × (100 + x)/100 ⇒ 1000 = 8 × (100 + x) ⇒ 125 = ",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 70,
+      "section": "quant",
+      "text": "Two equal circles of radius 18 cm intersect each other, such that each passes through the centre of the other. The length of the common chord is _________. cm cm cm",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "a",
+      "explanation": "Given: The radius of the circles is 18 cm Calculation: According to the diagram, AD = DB O1O2 = 18 Again O1A = O2A = 18 [Radius of the circle] ∠ADO1 = 90° O1D = O2D = 9 AD = √(324 - 81) ⇒ (9√3) AB = 2 × ( 9√3) = 18√3 = 6√27 ∴ The length of the common chord is 6√27 cm.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 71,
+      "section": "quant",
+      "text": "In the given ΔABC, DE ∥ BC. If BC = 8 cm, DE = 6 cm and area of ΔADE = 90 cm2, then what is the area of ΔABC (in cm2)? 6 ​ 27 ​3 9 ​ 27 3 ​3",
+      "options": {
+        "a": "140",
+        "b": "120",
+        "c": "160",
+        "d": "190"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "c",
+      "explanation": "Calculation: ΔABC ~ ΔADE so, (AB/AD)2 = (BC/DE)2 = (AC/AE)2 = (area of ΔABC/area of ΔADE) ⇒ (8/6)2 = area of ΔABC/90 ⇒ Area of ΔABC = 90 * 16/9 ⇒ Area of ΔABC = 160 The area of ΔABC is 160.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 72,
+      "section": "quant",
+      "text": "Rima spends 35% of her monthly income on food articles and 15% of the remaining on clothes. She saves 40% of the remaining income. If her monthly salary is Rs. 27,500, how much does she save (in Rs.) every month?",
+      "options": {
+        "a": "6077.5",
+        "b": "6170.5",
+        "c": "6277.5",
+        "d": "6370.5"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "GIVEN: Expenditure on food articles = 35% Expenditure on Buying clothes = 15% Savings = 40% Salary = Rs. 27500 FORMULA USED: Monthly income = Remaining amount / remaining percentage CALCULATION: Expenditure on food articles = 35 % * 27500 = 9625 Expenditure on Buying clothes = 15 % * (27500 - 9625) = 2681.25 Savings = 40% * (27500 - 9625 - 2681.2 5) = 6077.5 The amount she saves (in Rs.) every month is 6077.5",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 73,
+      "section": "quant",
+      "text": "A pole is 9030 cm long. It is colored saffron, white and green in the ratio of 6 : 7 : 8. Find the length of the green part of the pole.",
+      "options": {
+        "a": "2580 cm",
+        "b": "3010 cm",
+        "c": "3440 cm",
+        "d": "3480 cm"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Calculation The length of the green part of the pole = 9030 * (8/21) ⇒ 430 * 8 ⇒ 3440 cm The length of the green part of the pole is 3440 cm",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 74,
+      "section": "quant",
+      "text": "If X +  = 9, then find X4 + . ​x 1 ​ x4 1",
+      "options": {
+        "a": "5431",
+        "b": "6561",
+        "c": "6156",
+        "d": "6239"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Given (x + 1/x) = 9 Concept used If (a + 1/a) = k (a2 + 1/a2) = K2 - 2 Calculation (a2 + 1/a2 ) = K2 - 2 ⇒ (x2 + 1/x2 ) = 92 - 2 ⇒ (x2 + 1/x2 ) = 79 ⇒ (x4 + 1/x4 ) = 792 - 2 ⇒ (x4 + 1/x4 ) = 6241 - 2 ⇒ 6239 The value of the expression is 6239.",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 75,
+      "section": "quant",
+      "text": "Find the value of k if 13 - [10 - {16 + 8 ÷ (k - 2)} + 2] = 20. ​ 3 14 ​ 3 31 ​ 13 23 ​ 13 40",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "a",
+      "explanation": "Given: 13 - [10 - {16 + 8 ÷ (k - 2)} + 2] = 20 Concept used: Calculation: 13 - [10 - {16 + 8 ÷ (k - 2)} + 2] = 20 ⇒ - [10 - {16 + 8 ÷ (k - 2)} + 2] = 20 - 13 ⇒ - [10 - {16 + 8 × 1/(k - 2)} + 2] = 7 ⇒ - [10 - {16(k - 2) + 8}/(k - 2) + 2] = 7 ⇒ - [{10(k - 2)} - {16 (k - 2) + 8} + {2(k - 2)}] = 7(k - 2) ⇒ - [10k - 20 -16 k + 32 - 8 + 2k - 4] = 7k - 14 ⇒ 4k = 7k - 14 ⇒ 3k = 14 ⇒ k = 14/3 ∴ The correct answer is 14/3.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 76,
+      "section": "english",
+      "text": "Select the grammatically correct sentence. cave. the cave. cave. cave.",
+      "options": {
+        "a": "The warrior was waiting for an right time to attack the lion hiding in a",
+        "b": "The warrior was waiting for the right time to attack the lion hiding in",
+        "c": "An warrior was waiting for a right time to attack the lion hiding in the",
+        "d": "The warrior was waiting for a right time to attack an lion hiding in the"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The correct answer is: The warrior was waiting for the right time to attack the lion hiding in the cave. Key Points The sentence uses the correct article 'the' before 'warrior' and 'lion'. The adjective 'right' is used correctly to modify 'time'. The preposition 'in' is correctly used to show the location of the lion. The sentence follows the subject-verb-object structure. The sentence is grammatically correct and conveys a clear meaning. Thus, option 2 is the correct answer. Additional Informat",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 77,
+      "section": "english",
+      "text": "Select the most appropriate synonym for the underlined word in the given sentence. The hot sun enervated the labourer to the extent that he collapsed.",
+      "options": {
+        "a": "weaken",
+        "b": "alleviate",
+        "c": "energise",
+        "d": "elevate"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct answer is: Weaken Key Points Enervated means to weaken or exhaust. (कमज़ोर या ख़त्म करना) Example: After the intense workout, he felt enervated, his energy completely drained. The correct synonym for enervated is weaken. Weaken means to reduce the strength, power, or effectiveness of something, making it less robust or potent. (ताकत, शक्ति या प्रभावशीलता को कम करें) Example: The prolonged illness began to weaken her immune system, making her susceptible to infections. In this sentenc",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 78,
+      "section": "english",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph arranged on a thin spindle, and transmit the motion of the same to a large disc and so derive considerable 'power'. impulse which later dominated me - to harness the energies of nature to the service of man. they had no sense to stop and continued whirling for hours and hours and the hotter it was the harder they worked. called in America - which were a veritable pest in that country and sometimes broke the branches of trees by the sheer weight of their bodies.",
+      "options": {
+        "a": "BACD",
+        "b": "ACBD",
+        "c": "BDAC",
+        "d": "DACB"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The correct answer is: BDAC Key Points Sentence B: This sentence sets the stage by introducing the author's initial motivation and the overarching theme of harnessing natural energies. Sentence D: Here, the author provides specific details about the method employed, involving May-bugs, explaining their prevalence and impact. Sentence A: This sentence elaborates on the process, describing how the bugs were utilized to create power by attaching them to a crosspiece and transmitting motion to a lar",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 79,
+      "section": "english",
+      "text": "Select the INCORRECTLY spelt word.",
+      "options": {
+        "a": "Hoarse",
+        "b": "Imprint",
+        "c": "Precious",
+        "d": "Visious"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is: Visious Key Points The correct spelling of the word is \"vicious\". Vicious means showing a disposition to do evil, morally reprehensible, or cruel. (बुरा, नैतिक रूप से निंदनीय या क्रूूर कार्य करने का स्वभाव दिखाना) Example: The dog's vicious behaviour, growling and lunging at strangers, raised concerns about its aggression. The incorrect spelling has \"s\" in the place of \"c\" The correct spelling of a word is important for effective communication. Therefore, the correct answe",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 80,
+      "section": "english",
+      "text": "Select the option that can be used as a one-word substitute for the given group of words. To move or travel back and forth frequently",
+      "options": {
+        "a": "Grapple",
+        "b": "Shuttle",
+        "c": "Rupture",
+        "d": "Foster"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is: Shuttle. Key Points Shuttle means to travel back and forth regularly between two points. (दो बिंदुओं के बीच नियमित रूप से आगे-पीछे यात्रा करना) Example: The airport shuttle transports passengers from the hotel to the airport and back. Shuttle can be used as a one-word substitute for \"to move or travel back and forth frequently.\" The grammatical point here is the use of a verb to describe the action of moving back and forth, which is then replaced by a noun (shuttle) that r",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 81,
+      "section": "english",
+      "text": "Select the most appropriate ANTONYM of the underlined word. My complaint is that the gardener dozes off during work.",
+      "options": {
+        "a": "Challenge",
+        "b": "Carp",
+        "c": "Praise",
+        "d": "Demur"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct answer is: Praise Key Points The word \"complaint\" means expressing dissatisfaction or criticism. (असंतोष या आलोचना व्यक्त करना) Example: The customer filed a complaint with the company after receiving a damaged product in the mail. The antonym of this would be a positive sentiment like \"praise\". Marked option Praise means expressing approval, admiration, or compliments for someone's achievements, qualities, or actions. (किसी की उपलब्धियों, गुणों या कार्यों के लिए अनुमोदन, प्रशंसा या ",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 82,
+      "section": "english",
+      "text": "Select the most appropriate option that can substitute the underlined segment in the given sentence. You can always dependent on me.",
+      "options": {
+        "a": "depend over me",
+        "b": "depend for me",
+        "c": "depend at me",
+        "d": "depend on me"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct answer is: \"Depend on me\" Key Points The original sentence contains an error with the word \"dependent.\" Dependent is an adjective, while \"depend\" is the verb that should be used in this context. The phrase \"depend on\" means to rely on or trust someone or something. The preposition \"on\" is the correct one to use in this context. The correct sentence should convey the idea that the person can rely on or trust the speaker, making \"depend\" the appropriate choice. The corrected sentence, ",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 83,
+      "section": "english",
+      "text": "Select the option that can be used as a one-word substitute for the given group of words. Willing to take risks and try new ideas.",
+      "options": {
+        "a": "Resolute",
+        "b": "Desperate",
+        "c": "Adventurous",
+        "d": "Mythical"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct answer is: Adventurous Key Points The word 'adventurous' is an adjective that means willing to take risks and try new things. (साहसिक) It comes from the noun 'adventure', which refers to an exciting or unusual experience. Other synonyms for 'adventurous' include daring, bold, and fearless. Example: She was feeling adventurous and decided to try the spicy food. Therefore, the correct answer is option 3. Additional Information Resolute means determined and unwavering in one's beliefs o",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 84,
+      "section": "english",
+      "text": "Select the most appropriate synonym of the given word. Exuberance",
+      "options": {
+        "a": "Vibrancy",
+        "b": "Laziness",
+        "c": "Sympathy",
+        "d": "Impartiality"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The correct answer is: Vibrancy. Key Points Exuberance means overflowing energy and enthusiasm. (भरपूर ऊर्जा और उत्साह) Example: The exuberance of the crowd at the concert was infectious, with everyone dancing and singing along with the music. Vibrancy is a synonym of exuberance, meaning liveliness and energy. (जीवंतता और ऊर्जा) Example: The city's vibrant street markets, filled with colourful stalls and lively music, showcase the vibrancy of its diverse culture. Therefore, the correct answer is",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 85,
+      "section": "english",
+      "text": "Select the option that expresses the given sentence in passive voice. Rakesh will win the lottery.",
+      "options": {
+        "a": "The lottery is won by Rakesh.",
+        "b": "The lottery will have won by Rakesh.",
+        "c": "The lottery will be won by Rakesh.",
+        "d": "The lottery was won by Rakesh."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The correct answer is: \"The lottery will be won by Rakesh.\" Key Points In passive voice, the object of the active sentence becomes the subject of the passive sentence. The passive sentence is formed using a form of \"be\" + past participle of the main verb. The subject of the active sentence becomes the object of the preposition \"by\" in the passive sentence. In this case, \"Rakesh\" (the subject of the active sentence) becomes the object of the preposition \"by\" in the passive sentence. Therefore, th",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 86,
+      "section": "english",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. for his friend and charioteer, Lord Krishna, to deliver a discourse on dharma. Indian epic, the 'Mahabharata'.",
+      "options": {
+        "a": "DCBA",
+        "b": "CDBA",
+        "c": "ABDC",
+        "d": "BADC"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The correct answer is: CDBA Key Points Sentence C introduces the main character, Arjuna, and his background. Sentence D provides additional information about Arjuna, specifically about his skills and heritage. Sentence B explains the context of the discourse delivered by Lord Krishna. Sentence A concludes the paragraph by identifying the discourse as the Bhagavadgita. Thus, option 2 is the correct answer.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 87,
+      "section": "english",
+      "text": "Select the INCORRECTLY spelt word.",
+      "options": {
+        "a": "Entrance",
+        "b": "Brief",
+        "c": "Thunder",
+        "d": "Statinary"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is: Statinary Key Points The correct spelling of the word is 'stationary', which means not moving or still. (हिल नहीं रहा है या स्थिर ) The incorrect spelling 'statinary' is a common mistake due to the similarity in pronunciation. The correct spelling can be remembered by associating it with the word 'stationery', which refers to writing materials. (लेखन सामग्री) The root word 'station' in both 'stationary' and 'stationery' can help in remembering the correct spelling. Thus, o",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 88,
+      "section": "english",
+      "text": "Select the option that expresses the given sentence in passive voice. Authorities denied his simple request.",
+      "options": {
+        "a": "His simple request has been denied by authorities.",
+        "b": "His simple request is denied by authorities.",
+        "c": "His simple request had been denied by authorities.",
+        "d": "His simple request was denied by authorities."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct answer is: \"His simple request was denied by authorities.\" Key Points In passive voice, the object of the active sentence becomes the subject of the passive sentence. The verb is changed to its past participle form and \"by\" is added before the agent (the one performing the action). \"Denied\" is the past participle form of the verb \"deny.\" The Active sentence structure is: Subject + Verb + Object The Passive sentence structure is: Object + was + V3+ by + Subject Therefore the correct p",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 89,
+      "section": "english",
+      "text": "Select the most appropriate phrasal verb to fill in the blank. The details were ___________ from one person to the other within no time.",
+      "options": {
+        "a": "passed away",
+        "b": "passed in",
+        "c": "passed down",
+        "d": "passed out"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Reading Comprehension — daily RC practice",
+      "correct_answer": "c",
+      "explanation": "The correct answer is: Passed down. Key Points Passed down means to transfer something (such as information or an object) to someone else, usually to a younger generation or someone who comes after you. (किसी चीज़ (जैसे सूचना या वस्तु) को किसी और को हस्तांतरित करना, आमतौर पर युवा पीढ़ी को या आपके बाद आने वाले किसी व्यक्ति को) Example: The tradition of storytelling has been passed down through generations in our family. In this context, the details were transferred or relayed from one person to a",
+      "lucent_reference": "English Comprehension — Lucent English section"
+    },
+    {
+      "id": 90,
+      "section": "english",
+      "text": "Select the most appropriate option to fill in the blank. The room was very ___________.",
+      "options": {
+        "a": "quit",
+        "b": "quilt",
+        "c": "quiet",
+        "d": "quite"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Reading Comprehension — daily RC practice",
+      "correct_answer": "c",
+      "explanation": "The correct answer is: quiet. Key Points The word 'quiet' means making little or no noise; silent. (बहुत कम या बिल्कुल शोर नहीं करना; चुपचाप) Example: In the library, everyone was expected to be quiet, so the only sound was the gentle rustling of pages as people turned them. In the given sentence, the room was very quiet, which means it was calm and peaceful. Thus, option 3 is the correct answer. Complete sentence: The room was very quiet. Additional Information Quit: This word means to leave or",
+      "lucent_reference": "English Comprehension — Lucent English section"
+    },
+    {
+      "id": 91,
+      "section": "english",
+      "text": "Select the correct idiom to replace the underlined segment in the given sentence. Harry always speaks his eye but he is not always very diplomatic!",
+      "options": {
+        "a": "speaks his tongue",
+        "b": "reads his heart",
+        "c": "speaks his mind",
+        "d": "listens his ear"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The correct answer is: speaks his mind. Key Points The idiom \"speaks his mind\" means to express one's honest and direct opinions or thoughts. (किसी की ईमानदार और सीधी राय या विचार व्यक्त करना) Example: Even in a room full of dissenting voices, John always speaks his mind, never hesitating to share his honest and straightforward opinions on any topic. This idiom is often used to describe someone who is frank and straightforward in their communication. In the given sentence, the phrase \"speaks his",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 92,
+      "section": "english",
+      "text": "Select the most appropriate meaning of the given idiom. Pass the buck",
+      "options": {
+        "a": "Providing essential services",
+        "b": "Trying to calm down",
+        "c": "Blaming another person",
+        "d": "Saying something unpleasant"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct answer is: Blaming another person. Key Points The idiom \"pass the buck\" means to shift responsibility or blame to someone else. (जिम्मेदारी या दोष किसी और पर डालना) Example: When the project's failure was discussed, everyone tried to pass the buck and blame someone else for the mistakes. It is often used in situations where someone is trying to avoid taking responsibility for a problem or mistake. The origin of the phrase comes from a game called poker, where a marker or \"buck\" was p",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 93,
+      "section": "english",
+      "text": "Select the most appropriate ANTONYM of the underlined word in the given sentence. The lizard's light brown skin acts as camouflage in the desert sand.",
+      "options": {
+        "a": "clothed",
+        "b": "mask",
+        "c": "reveal",
+        "d": "vanishing"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The correct answer is: Reveal Key Points Camouflage means to hide or disguise by blending in with the surroundings. (परिवेश के साथ घुलमिलकर छिपना) Example: The soldier used natural foliage to camouflage himself in the dense forest. Marked option Reveal means to make something known or visible. (किसी चीज़ को ज्ञात या दृश्यमान बनाना) Example: The magician dramatically pulled back the curtain to reveal a stunning illusion. The sentence suggests that the lizard's skin helps it blend in with the dese",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 94,
+      "section": "english",
+      "text": "Select the most appropriate meaning of the underlined word in the given sentence. We have always been told retaliation is not the key to resolving problems.",
+      "options": {
+        "a": "revenge",
+        "b": "outcome",
+        "c": "realisation",
+        "d": "pamper"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct answer is: Revenge Key Points Retaliation means an act of revenge or reprisal. (प्रतिशोध या बदला लेने की क्रिया) Example: Sarah decided on a subtle retaliation by playing a harmless prank on her mischievous colleague. In the given sentence, the author is saying that revenge is not the solution to problems. The word \"retaliation\" is often used in the context of conflicts or disputes. Therefore, option 1 is the correct answer. Additional Information Outcome: Result or consequence. (परि",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 95,
+      "section": "english",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A) There is a general belief that these medicines heal ailments safely. B) The 'safe healing' is actually that which doesn't have any side effects. C) Positive healing without any unwanted effect on the body drives the trend. D) Herbal medicines are a new trend these days.",
+      "options": {
+        "a": "ADCB",
+        "b": "DACB",
+        "c": "DABC",
+        "d": "ACDB"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The correct answer is: DABC Key Points D: The paragraph begins by introducing the topic, stating that herbal medicines are a contemporary trend. A: Following this, the general belief that these medicines safely heal ailments is mentioned. B: To clarify what is meant by \"safe healing,\" the paragraph then explains that it refers to healing without any side effects. C: Finally, it concludes by emphasizing that the trend is driven by the positive healing aspect without unwanted effects on the body. ",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 96,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The structure of human psyche, as postulated by Sigmund Freud, (1) ________ of the ego, the super ego, and the id. The ego forms the part of our conscious mind which we work with and are most (2) ________  of. The super ego forms our conscience in the form of the unconscious and works on the (3) ________ of social and cultural influences. The id represents our subconscious which contains all (4) ________ thoughts, desires, and dreams. Dreams work as a free pathway into the subconscious, which is an inaccessible zone in general. It can also contain (5) ________ scenes or images that apparently have no relation to anything related to the person. Select the most appropriate option to fill in blank number 1.",
+      "options": {
+        "a": "desires",
+        "b": "lacks",
+        "c": "grapples",
+        "d": "consists"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is: Consists Key Points Consists means to be made up or composed of something. (किसी चीज से बना या बना हुआ होना) Example: The vibrant painting consists of bold colours and dynamic brushstrokes. The sentence suggests that we need to fill a blank with a verb that describes what something is made up of. Hence, 'consists' is the appropriate word for this blank, Therefore, the correct answer is option 4. Additional Information Desires means strong feelings of wanting or wishing for",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 97,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The structure of human psyche, as postulated by Sigmund Freud, (1) ________ of the ego, the super ego, and the id. The ego forms the part of our conscious mind which we work with and are most (2) ________  of. The super ego forms our conscience in the form of the unconscious and works on the (3) ________ of social and cultural influences. The id represents our subconscious which contains all (4) ________ thoughts, desires, and dreams. Dreams work as a free pathway into the subconscious, which is an inaccessible zone in general. It can also contain (5) ________ scenes or images that apparently have no relation to anything related to the person. Select the most appropriate option to fill in blank number 2.",
+      "options": {
+        "a": "afraid",
+        "b": "dependent",
+        "c": "aware",
+        "d": "resistant"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct answer is: Aware Key Points The word \"aware\" means having knowledge or perception of a situation or fact. (किसी स्थिति या तथ्य का ज्ञान या बोध होना) It is the most appropriate option to fill in the blank as it fits the context of the sentence. Grammatically, it is an adjective that modifies the subject of the sentence. Example: She was aware of the danger and took precautions. Therefore, option 3 is the correct answer. Additional Information Afraid means feeling fear or apprehension.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 98,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The structure of human psyche, as postulated by Sigmund Freud, (1) ________ of the ego, the super ego, and the id. The ego forms the part of our conscious mind which we work with and are most (2) ________  of. The super ego forms our conscience in the form of the unconscious and works on the (3) ________ of social and cultural influences. The id represents our subconscious which contains all (4) ________ thoughts, desires, and dreams. Dreams work as a free pathway into the subconscious, which is an inaccessible zone in general. It can also contain (5) ________ scenes or images that apparently have no relation to anything related to the person. Select the most appropriate option to fill in blank number 3.",
+      "options": {
+        "a": "love",
+        "b": "counter",
+        "c": "understanding",
+        "d": "basis"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is: Basis Key Points Basis means the foundation or fundamental principle on which something is built or established. (आधार या मौलिक सिद्धांांत) Example: The success of the project depends on a solid basis of thorough planning and strategic execution. The sentence requires a noun that can fit logically into the blank. Basis is the most appropriate option in this context as it completes the sentence meaningfully. Therefore, the correct answer is option 4. Additional Information ",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 99,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The structure of human psyche, as postulated by Sigmund Freud, (1) ________ of the ego, the super ego, and the id. The ego forms the part of our conscious mind which we work with and are most (2) ________  of. The super ego forms our conscience in the form of the unconscious and works on the (3) ________ of social and cultural influences. The id represents our subconscious which contains all (4) ________ thoughts, desires, and dreams. Dreams work as a free pathway into the subconscious, which is an inaccessible zone in general. It can also contain (5) ________ scenes or images that apparently have no relation to anything related to the person. Select the most appropriate option to fill in blank number 4.",
+      "options": {
+        "a": "repressed",
+        "b": "heavy",
+        "c": "legal",
+        "d": "sanctioned"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The correct answer is: Repressed Key Points Repressed means to suppress or restrain something, often emotions or desires. (किसी चीज़ को दबाना या रोकना) The word is in past participle form, indicating that something has already been repressed. Example: She repressed her anger and remained calm throughout the argument. Therefore, the correct answer is option 1. Additional Information Heavy is an adjective that means having great weight or density. (बहुत अधिक वजन या घनत्व होना) Legal refers to some",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 100,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The structure of human psyche, as postulated by Sigmund Freud, (1) ________ of the ego, the super ego, and the id. The ego forms the part of our conscious mind which we work with and are most (2) ________  of. The super ego forms our conscience in the form of the unconscious and works on the (3) ________ of social and cultural influences. The id represents our subconscious which contains all (4) ________ thoughts, desires, and dreams. Dreams work as a free pathway into the subconscious, which is an inaccessible zone in general. It can also contain (5) ________ scenes or images that apparently have no relation to anything related to the person. Select the most appropriate option to fill in blank number 5. Answers",
+      "options": {
+        "a": "parallel",
+        "b": "constricted",
+        "c": "concurrent",
+        "d": "bizarre"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is: Bizarre Key Points Bizarre means very strange or unusual. (बहुत अजीब या असामान्य) Example: The movie had a bizarre plot twist that left the audience both puzzled and intrigued. It is the most appropriate option to fill in the blank because the other options do not fit the context of the sentence. Therefore, the correct answer is option 4. Additional Information Parallel means two lines or objects that are always the same distance apart and never meet. (समानांतर) Constricte",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    }
+  ],
+  "pdf_path": "question_papers/2023/2023-07-24_shift-4_english.pdf"
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instructions — SSC CGL Tier I</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-row">
+            <div class="brand-block">
+                <img src="{{ url_for('static', filename='img/ssc-logo.webp') }}" alt="SSC">
+                <div class="brand-text">
+                    <h1>SSC ONLINE MOCK TEST</h1>
+                    <p>Combined Graduate Level Examination — Tier I</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <span style="font-size:11px;">Candidate: <strong>{{ name }}</strong></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-main">
+        <div class="panel">
+            <div class="panel-head">General Instructions</div>
+            <div class="panel-body" style="font-size:12px;">
+                <div class="paper-info">
+                    <strong>Paper:</strong> {{ paper.label }}<br>
+                    <strong>Duration:</strong> {{ paper.duration_minutes }} min |
+                    <strong>Marks:</strong> {{ paper.total_marks }} |
+                    <strong>Questions:</strong> {{ paper.total_questions }}
+                </div>
+
+                <ol style="padding-left:20px;line-height:1.7;margin:10px 0;">
+                    <li>The test has <strong>100 MCQs</strong> in 4 parts (PART-A to PART-D), 25 questions each.</li>
+                    <li>Total duration is <strong>60 minutes</strong>. Timer is shown at top-right.</li>
+                    <li>Each correct answer: <strong>+2 marks</strong>. Each wrong answer: <strong>-0.5 marks</strong>.</li>
+                    <li>PART-A: General Intelligence &amp; Reasoning | PART-B: General Awareness</li>
+                    <li>PART-C: Quantitative Aptitude | PART-D: English Comprehension</li>
+                    <li>Click an option to select. Use <strong>Save &amp; Next</strong> to save and proceed.</li>
+                    <li>Use <strong>Mark for Review</strong> to flag a question. Answered + marked questions are evaluated.</li>
+                    <li><strong>Clear Response</strong> deselects your chosen answer.</li>
+                    <li>Test auto-submits when time expires.</li>
+                </ol>
+
+                <div style="background:#fff8e1;border:1px solid #ccc;padding:8px 10px;margin:10px 0;">
+                    <label style="display:flex;gap:8px;cursor:pointer;font-size:11px;">
+                        <input type="checkbox" id="agreeCheck" style="margin-top:2px;">
+                        I have read and understood the instructions. I declare that I am not in possession of any prohibited material.
+                    </label>
+                </div>
+
+                <div class="form-actions" style="display:flex;gap:8px;justify-content:flex-end;">
+                    <a href="/" class="btn-outline">Back</a>
+                    <a href="/exam?name={{ name | urlencode }}&paper_id={{ paper.id }}"
+                       class="btn-primary" id="proceedBtn" style="pointer-events:none;opacity:0.5;text-decoration:none;">
+                        Proceed to Exam
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        document.getElementById('agreeCheck').addEventListener('change', function () {
+            const btn = document.getElementById('proceedBtn');
+            btn.style.pointerEvents = this.checked ? 'auto' : 'none';
+            btn.style.opacity = this.checked ? '1' : '0.5';
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,1745 @@
+{
+  "id": "2024_2024-09-09_shift-2_english",
+  "year": "2024",
+  "date": "2024-09-09",
+  "shift": 2,
+  "language": "english",
+  "label": "SSC CGL 2024 Tier-I (2024-09-09) Shift 2",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": "reasoning",
+      "text": "How many triangles are there in the given figure?",
+      "options": {
+        "a": "5",
+        "b": "3",
+        "c": "4",
+        "d": "6"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "To count the triangles, consider all possible combinations of smaller and larger triangles within the figure. Detailed analysis of overlapping triangles shows there are 4 in total.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 2,
+      "section": "reasoning",
+      "text": "What will come in the place of ‘?’ in the following equation, if ‘+’ and ‘−’ are interchanged and ‘×’ and ‘÷’ are interchanged? 4 ÷ 6 + 91 × 7 − 5 = ?",
+      "options": {
+        "a": "21",
+        "b": "16",
+        "c": "12",
+        "d": "17"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Given: 4 ÷ 6 + 91 × 7 − 5 = ? According to the question, after ‘+’ and ‘−‘ are interchanged and ‘×’ and ‘÷’ are interchanged: 4 ÷ 6 + 91 × 7 − 5 = ? ⇒ 4 × 6 − 91 ÷ 7 + 5 = ? ⇒ 4 × 6 − 13 + 5 = ? ⇒ 24 + 5 − 13 = ? ⇒ 29 − 13 = ? ⇒ 16 = ? Hence, \"Option 2\" is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 3,
+      "section": "reasoning",
+      "text": "Three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which is the letter-cluster pair that does NOT belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their positions in the letter-cluster.)",
+      "options": {
+        "a": "EJ - OT",
+        "b": "PF - OI",
+        "c": "KP - UZ",
+        "d": "CH - MR"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Odd One Out Puzzle Three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which is the letter-cluster pair that does NOT belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their positions in the letter-cluster.) EJ - OT PF - OI KP - UZ CH - MR Solution To identify the odd one out, we analyze the differences in alphabetical positions between corresponding letters in each pair: EJ - OT: Difference = +10 for bo",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 4,
+      "section": "reasoning",
+      "text": "In this question, three statements are given, followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All fans are brown. Some brown are chairs. Some chairs are plastic. Conclusions: I. Some brown are fans. II. Some chairs are brown. III. No chair is plastic.",
+      "options": {
+        "a": "Only conclusions II and III follow.",
+        "b": "None of the conclusions follows.",
+        "c": "Only conclusions I and II follow.",
+        "d": "Only conclusion III follows."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Syllogism — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Analyzing the logical relationships: From the statements, some brown being fans and some chairs being brown logically follow. Conclusion III contradicts the third statement and does not follow.",
+      "lucent_reference": "Syllogism — Lucent: Reasoning"
+    },
+    {
+      "id": 5,
+      "section": "reasoning",
+      "text": "What will come in place of the question mark (?) in the following equation, if ‘+’ and ‘−’ are interchanged and ‘×’ and ‘÷’ are interchanged? 1604 × 4 − 525 ÷ 5 + 73 = ?",
+      "options": {
+        "a": "2395",
+        "b": "2935",
+        "c": "2953",
+        "d": "2539"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Given: 1604 × 4 − 525 ÷ 5 + 73 = ? According to the question, after ‘+’ and ‘−‘ are interchanged and ‘×’ and ‘÷’ are interchanged: 1604 × 4 − 525 ÷ 5 + 73 = ? ⇒ 1604 ÷ 4 + 525 × 5 − 73 = ? ⇒ 1604 ÷ 4 + 525 × 5 − 73 = ? ⇒ 401 + 525 × 5 − 73 = ? ⇒ 401 + 2625 − 73 = ? ⇒ 3026 − 73 = ? ⇒ 2953 = ? Hence, \"Option 3\" is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 6,
+      "section": "reasoning",
+      "text": "The position of how many letters will change, if each of the letters in the word ‘SYSTEM’ is arranged in the English alphabetical order?",
+      "options": {
+        "a": "Five",
+        "b": "Six",
+        "c": "Three",
+        "d": "Four"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "Alphabetical Order Given word: 'SYSTEM' After arranged in alphabetical order: Alphabets S Y S T E M Alphabetical order E M S S T Y Now, there is One alphabet \"S\" that will remain unchanged if each of the letters in the word 'SYSTEM' is arranged in English alphabetical order. And, 'Five' letters will change. Hence, the correct answer is \"Option 1\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 7,
+      "section": "reasoning",
+      "text": "Select the number from among the given options that can replace the question mark (?) in the following series: 99, 123, 150, 180, 213, ?",
+      "options": {
+        "a": "259",
+        "b": "258",
+        "c": "248",
+        "d": "249"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The differences between consecutive numbers are: 24, 27, 30, 33. The next difference is 36. Adding 36 to 213 gives 249.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 8,
+      "section": "reasoning",
+      "text": "Select the option that can replace the question mark (?) in the following series: VO39, TM35, RK31, PI27, ?",
+      "options": {
+        "a": "OH24",
+        "b": "NG23",
+        "c": "MH24",
+        "d": "MG22"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Given series: VO39, TM35, RK31, PI27, ? Step 1: Observe the pattern in the first letters First letters: V, T, R, P Each letter decreases by 2 in the reverse alphabetical order: V → T → R → P → ? The next letter after P (decreasing by 2) is N. Step 2: Observe the pattern in the second letters Second letters: O, M, K, I Each letter also decreases by 2 in the reverse alphabetical order: O → M → K → I → ? The next letter after I (decreasing by 2) is G. Step 3: Observe the numbers Numbers: 39, 35, 31",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 9,
+      "section": "reasoning",
+      "text": "Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusion(s) logically follow(s) from the given statements. Statements: No river is a mountain. Some rivers are animals. Some birds are mountains. Conclusions: I. No animal is a mountain. II. No river is a bird.",
+      "options": {
+        "a": "Only conclusion (II) follows",
+        "b": "Neither conclusion (I) nor (II) follows",
+        "c": "Both conclusions (I) and (II) follow",
+        "d": "Only conclusion (I) follows"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Syllogism — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "From the statements, no river is a mountain, and some rivers are animals do not imply either conclusion directly. Additionally, no information connects rivers and birds. Hence, neither conclusion follows.",
+      "lucent_reference": "Syllogism — Lucent: Reasoning"
+    },
+    {
+      "id": 10,
+      "section": "reasoning",
+      "text": "Select the figure from among the given options that can replace the question mark (?) and logically complete the series:",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "11. Answer: b Explanation: Given Information: 'let it go' is coded as 'vc nt ap'. 'this is it' is coded as 'mq vc lh'. We need to find the code for 'it'. 1. Identify the common word: The word 'it' is present in both phrases. 2. The common code in the two coded outputs ('vc nt ap' and 'mq vc lh') is 'vc'. Since 'it' is the only common word, its code must be the common code 'vc'.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 11,
+      "section": "reasoning",
+      "text": "In a certain code language, ‘let it go’ is coded as ‘vc nt ap’ and ‘this is it’ is coded as ‘mq vc lh’. What is the code for ‘it’ in that language?",
+      "options": {
+        "a": "mq",
+        "b": "vc",
+        "c": "lh",
+        "d": "nt"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "",
+      "explanation": "",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 12,
+      "section": "reasoning",
+      "text": "Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below: Egypt : Nile",
+      "options": {
+        "a": "Russia : Mississippi",
+        "b": "South Korea : Mekong",
+        "c": "Brazil : Colorado",
+        "d": "Myanmar : Irrawaddy"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "d",
+      "explanation": "1. Russia : Mississippi Incorrect. The Mississippi River is in the USA, not Russia. 2. South Korea : Mekong Incorrect. The Mekong River is in Southeast Asia, not South Korea. 3. Brazil : Colorado Incorrect. The Colorado River is in the USA, not Brazil. 4. Myanmar : Irrawaddy Correct. The Irrawaddy River is the major river flowing through Myanmar. Answer: 4. Myanmar : Irrawaddy",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 13,
+      "section": "reasoning",
+      "text": "In a certain code language, ‘It’s your life’ is written as ‘Ao Bo Co’ and ‘It’s your food’ is written as ‘Ba Co Bo’. How will ‘food’ be written in that language?",
+      "options": {
+        "a": "Bo",
+        "b": "Co",
+        "c": "Ba",
+        "d": "Ao"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "1. Identify the common words and their codes: The word \"It’s\" appears in both phrases, so its code must be \"Co\". The word \"your\" appears in both phrases, so its code must be \"Bo\". 2. Match the remaining codes with unique words: In the first phrase, \"life\" is the only remaining word, so its code must be \"Ao\". In the second phrase, \"food\" is the only remaining word, so its code must be \"Ba\". Answer: The code for \"food\" is \"Ba\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 14,
+      "section": "reasoning",
+      "text": "Select the option that represents the letters that when placed from left to right in the blanks below will complete the given letter series: N _ B A N A _ A _ A N A N A B _ N A N A B A _ A N A",
+      "options": {
+        "a": "ANANB",
+        "b": "NANAB",
+        "c": "ANABN",
+        "d": "ANBAN"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "N_ B A N A _ A _ A N A N A B _ N A N A B A _ A N A Option 1) ANANB → → (It doesn't follow any pattern) Option 2) NANAB → → (It doesn't follow any pattern) Option 3) ANABN → → (It doesn't follow any pattern) Option 4) ANBAN → → (It follows the pattern) Hence, \"Option 4\" is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 15,
+      "section": "reasoning",
+      "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "16. Answer: a Explanation: Solution requires the provided figure and options to determine the correct mirror image. If the images are available, the correct answer can be derived by applying mirror symmetry rules.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 16,
+      "section": "reasoning",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "",
+      "explanation": "",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 17,
+      "section": "reasoning",
+      "text": "Select the letter-cluster from among the given options that can replace the question mark (?) to complete the given series: BVTO, DTVM, ?, HPZI, JNBG",
+      "options": {
+        "a": "RXFK",
+        "b": "RFXK",
+        "c": "FKXR",
+        "d": "FRXK"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The first letters follow the sequence B, D, ?, H, J (moving +2 each time). The second letters follow V, T, ?, P, N (moving −2). The third letters follow T, V, ?, Z, B (moving +2), and the fourth letters follow O, M, ?, I, G (moving −2). Thus, the missing cluster is FRXK.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 18,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/deleting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (18, 378, 7) (14, 210, 5)",
+      "options": {
+        "a": "(15, 405, 9)",
+        "b": "(23, 230, 5)",
+        "c": "(17, 204, 6)",
+        "d": "(17, 272, 8)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "a",
+      "explanation": "Step-by-Step Solution: Analyze the given set: (18, 378, 7) Relationship between the numbers: If we divide the second number (378) by the third number (7), we get: 378 ÷ 7 = 54 Then, check if 18 relates to 54: 18 × 3 = 54 Pattern: The first number multiplied by 3 gives the result of dividing the second number by the third number. Verify the options: Option 1: (15, 405, 9) Check if: 405 ÷ 9 = 45 Check if: 15 × 3 = 45 This matches the pattern. Option 2: (23, 230, 5) Check if: 230 ÷ 5 = 46 Check if:",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 19,
+      "section": "reasoning",
+      "text": "Select the triad in which the numbers are related in the same way as are the numbers of the following triads. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g., 13 – Operations on 13 such as adding/deleting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (2, 3, 17) (5, 2, 21)",
+      "options": {
+        "a": "(3, 4, 23)",
+        "b": "(5, 6, 72)",
+        "c": "(1, 4, 17)",
+        "d": "(2, 5, 42)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "a",
+      "explanation": "In the given triads, the last number is derived by adding the square of the second number to the first number: For (2, 3, 17), 2 + 3² = 17. For (3, 4, 23), 3 + 4² = 23. The other options do not follow this pattern.",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 20,
+      "section": "reasoning",
+      "text": "Identify the figure given in the options which when put in place of the question mark (?) will logically complete the series.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "21. Answer: a Explanation:",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 21,
+      "section": "reasoning",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "",
+      "explanation": "",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 22,
+      "section": "reasoning",
+      "text": "The same operation(s) are followed in all the given number pairs except one. Find that odd number pair. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/deleting/multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (12 : 39), (15 : 48), (11 : 35), (13 : 42)",
+      "options": {
+        "a": "12 : 39",
+        "b": "15 : 48",
+        "c": "11 : 35",
+        "d": "13 : 42"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "c",
+      "explanation": "The logic followed here is: Option 1) 12 : 39 12 × 3 + 3 = 39 36 + 3 = 39 39 = 39 (LHS = RHS) Option 2) 15 : 48 15 × 3 + 3 = 48 45 + 3 = 48 48 = 48 (LHS = RHS) Option 3) 11 : 35 11 × 3 + 3 = 35 33 + 3 = 35 36 ≠ 35 (LHS ≠ RHS) Option 4) 13 : 42 13 × 3 + 3 = 42 39 + 3 = 42 42 = 42 (LHS = RHS) Thus, out of all the options, '11 : 35' is the odd one out. Hence, \"Option 3\" is the correct answer.",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 23,
+      "section": "reasoning",
+      "text": "A square sheet of paper is folded along the dotted lines successively in the directions shown and is then punched in the last. How would the paper look when unfolded?",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The solution involves reversing the folding steps and mapping the punch marks symmetrically. Visualization is required to match the unfolded pattern with the given options.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 24,
+      "section": "reasoning",
+      "text": "Select the triad in which the numbers are related in the same way as are the numbers of the given triads. (16, 33, 67), (19, 39, 79) (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/deleting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+      "options": {
+        "a": "(22, 45, 91)",
+        "b": "(21, 45, 90)",
+        "c": "(18, 36, 80)",
+        "d": "(14, 27, 53)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "a",
+      "explanation": "Step-by-Step Solution Analyze the first triad: (16, 33, 67) Observe the pattern between the numbers: The difference between the first and second numbers is: 33 − 16 = 17 The difference between the second and third numbers is: 67 − 33 = 34 Pattern: The second number is obtained by adding 17 to the first number, and the third number is obtained by adding 34 to the second number. Thus: Second number = First number + 17 Third number = Second number + 34 Analyze the second triad: (19, 39, 79) Apply t",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 25,
+      "section": "reasoning",
+      "text": "In a certain code language: R + T means ‘R is the sister of T’. R − T means ‘R is the father of T’. R × T means ‘R is the wife of T’. R ÷ T means ‘R is the mother of T’. Based on the above, how is F related to C if ‘A + B − C ÷ D × E − F ÷ G’?",
+      "options": {
+        "a": "Daughter’s daughter",
+        "b": "Wife",
+        "c": "Daughter",
+        "d": "Mother"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "Breaking the relationship step-by-step: A + B implies A is the sister of B, B − C implies B is the father of C, C ÷ D implies C is the mother of D, and so on. The final relation shows F is the daughter’s daughter (granddaughter) of C.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 26,
+      "section": "gk",
+      "text": "Which condition, also known as icterus, causes a yellowing of your skin and the whites of your eyes?",
+      "options": {
+        "a": "Ichthyosis",
+        "b": "Jaundice",
+        "c": "Eczema",
+        "d": "Pemphigus"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "Jaundice, also known as icterus, is characterized by a yellowing of the skin and eyes due to elevated bilirubin levels. It can result from liver disorders, bile duct obstruction, or hemolysis.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 27,
+      "section": "gk",
+      "text": "Under the leadership of which of the following revolutionaries was Chittagong Armoury Raid conducted?",
+      "options": {
+        "a": "Rash Behari Bose",
+        "b": "Badal Gupta",
+        "c": "Hemu Kalani",
+        "d": "Surya Sen"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The Chittagong Armoury Raid (1930) was led by revolutionary leader Surya Sen, aiming to disrupt British rule by seizing control of weapons and ammunition.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 28,
+      "section": "gk",
+      "text": "In which of the following states is Govindji Nartanalaya located?",
+      "options": {
+        "a": "Manipur",
+        "b": "Assam",
+        "c": "Nagaland",
+        "d": "Tripura"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "Govindji Nartanalaya is located in Manipur, a state known for its rich cultural heritage and traditional dance forms like Manipuri.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 29,
+      "section": "gk",
+      "text": "Which of the following celebrations is dedicated to Sun God and his wife Usha to thank them for sustaining life on earth and for granting wishes?",
+      "options": {
+        "a": "Madai Festival",
+        "b": "Chhath Puja",
+        "c": "Vishwakarma Puja",
+        "d": "Sorath Sabha"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "Chhath Puja is a Hindu festival dedicated to the Sun God (Surya) and his wife Usha. It is celebrated primarily in Bihar, Jharkhand, and Uttar Pradesh to express gratitude for sustaining life and granting blessings.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 30,
+      "section": "gk",
+      "text": "Which of the following inscriptions of Rudradaman happened to be the first royal inscription of early India composed in chaste Sanskrit?",
+      "options": {
+        "a": "Prayag",
+        "b": "Girnar",
+        "c": "Chirand",
+        "d": "Mehrauli"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The Girnar inscription of Rudradaman I (150 CE) is the first royal inscription in chaste Sanskrit. It highlights his achievements and the repairs of Sudarshana Lake.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 31,
+      "section": "gk",
+      "text": "The first southern campaign of Alauddin Khilji in 1307–08 AD was led to which of the following regions?",
+      "options": {
+        "a": "Devagiri",
+        "b": "Warangal",
+        "c": "Dwar Samudra",
+        "d": "Madura"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The first southern campaign of Alauddin Khilji was directed towards Devagiri (present-day Maharashtra), and it was led by Malik Kafur to subdue and expand the Sultanate's influence.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 32,
+      "section": "gk",
+      "text": "What is the IUPAC name of tertiary butyl alcohol?",
+      "options": {
+        "a": "2-Methylpropan-2-ol",
+        "b": "1-propylpropan-3-ol",
+        "c": "1-Methylpropan-3-ol",
+        "d": "1-ethylpropan-3-ol"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The IUPAC name of tertiary butyl alcohol is 2-Methylpropan-2-ol. It has a central carbon atom bonded to three methyl groups and one hydroxyl group.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 33,
+      "section": "gk",
+      "text": "What is the relationship between interest rate and demand for money?",
+      "options": {
+        "a": "No relationship exists",
+        "b": "Inverse",
+        "c": "Direct",
+        "d": "Proportionate"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The relationship between the interest rate and the demand for money is inverse. Higher interest rates reduce the demand for money as people prefer saving, while lower rates increase money demand for transactions and investments.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 34,
+      "section": "gk",
+      "text": "When electricity is passed through water, what kind of chemical reaction occurs?",
+      "options": {
+        "a": "Decomposition",
+        "b": "Displacement",
+        "c": "Double displacement",
+        "d": "Combination"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Science — Lucent GK Chapter 1-3",
+      "correct_answer": "a",
+      "explanation": "When electricity passes through water, it undergoes electrolysis, which is a decomposition reaction. Water (H2O) splits into hydrogen and oxygen gases: 2H2O → 2H2 + O2.",
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+    },
+    {
+      "id": 35,
+      "section": "gk",
+      "text": "Which music-composer duo was honoured with the National Lata Mangeshkar Award for the year 2020?",
+      "options": {
+        "a": "Sachin–Jigar",
+        "b": "Jatin-Lalit",
+        "c": "Salim–Sulaiman",
+        "d": "Anand-Milind"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "Anand-Milind, the popular music-composer duo, received the National Lata Mangeshkar Award for 2020 for their significant contributions to Indian music.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 36,
+      "section": "gk",
+      "text": "Which of the following can be represented as a functional unit of nature?",
+      "options": {
+        "a": "Vehicles",
+        "b": "Ecosystem",
+        "c": "Humans",
+        "d": "Plants"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "An ecosystem is considered a functional unit of nature as it consists of living organisms (biotic) and their physical environment (abiotic) interacting as a system.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 37,
+      "section": "gk",
+      "text": "In which state of India is Kund or Tanka used for water harvesting?",
+      "options": {
+        "a": "Rajasthan",
+        "b": "Andhra Pradesh",
+        "c": "Uttar Pradesh",
+        "d": "Punjab"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "Kund or Tanka is a traditional water harvesting method widely used in Rajasthan to collect and store rainwater in arid and semi-arid regions.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 38,
+      "section": "gk",
+      "text": "The inaugural match of the Women Premier League 2023 cricket was played in which of the following venues?",
+      "options": {
+        "a": "Delhi",
+        "b": "Mumbai",
+        "c": "Chennai",
+        "d": "Kolkata"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The inaugural match of the Women's Premier League (WPL) 2023 cricket tournament was played in Mumbai at the DY Patil Stadium.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 39,
+      "section": "gk",
+      "text": "Which of the following is NOT correct about Directive Principles of State Policy?",
+      "options": {
+        "a": "They ensure social and economic development.",
+        "b": "They are justiciable in nature.",
+        "c": "They provide guidelines for the governance of the country.",
+        "d": "They are morally binding on the government."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "b",
+      "explanation": "The Directive Principles of State Policy (DPSPs) in the Indian Constitution are non- justiciable, meaning they cannot be enforced in a court of law, but they are fundamental in governance and policymaking.",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 40,
+      "section": "gk",
+      "text": "At what latitude does the easterly jet stream blow over peninsular India during the summer months?",
+      "options": {
+        "a": "24°N",
+        "b": "30°N",
+        "c": "14°N",
+        "d": "28°N"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Geography — Lucent GK Chapter 9-12",
+      "correct_answer": "c",
+      "explanation": "The easterly jet stream blows over peninsular India at approximately 14°N latitude during the summer months, influencing the monsoon system.",
+      "lucent_reference": "Geography — Lucent GK Chapter 9-12"
+    },
+    {
+      "id": 41,
+      "section": "gk",
+      "text": "According to Census of India 2011, in rural India, which state has the maximum female workforce participation rate?",
+      "options": {
+        "a": "Himachal Pradesh",
+        "b": "Uttar Pradesh",
+        "c": "Arunachal Pradesh",
+        "d": "Andhra Pradesh"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "As per Census 2011, Himachal Pradesh recorded the highest female workforce participation rate in rural India, attributed to the state's socio-cultural dynamics.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 42,
+      "section": "gk",
+      "text": "In 2021, in which of the following states did the Prime Minister lay the foundation stone for the Raja Mahendra Pratap Singh State University?",
+      "options": {
+        "a": "Uttar Pradesh",
+        "b": "Gujarat",
+        "c": "Himachal Pradesh",
+        "d": "Nagaland"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "In 2021, the Prime Minister of India laid the foundation stone for the Raja Mahendra Pratap Singh State University in Uttar Pradesh to honor the contributions of the freedom fighter and educationist Raja Mahendra Pratap Singh.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 43,
+      "section": "gk",
+      "text": "When was a Madrasa opened in Kolkata to promote the study of Arabic, Persian, and Islamic law?",
+      "options": {
+        "a": "1772 C.E.",
+        "b": "1783 C.E.",
+        "c": "1781 C.E.",
+        "d": "1774 C.E."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "A Madrasa was opened in Kolkata in 1781 C.E. to encourage the study of Arabic, Persian, and Islamic law during the British colonial period.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 44,
+      "section": "gk",
+      "text": "Which Article of the Constitution explains that the executive power of every state shall be so exercised as not to impede or prejudice the exercise of the executive power of the Union, and the executive power of the Union shall extend to the giving of such directions to a state as may appear to the Government of India to be necessary for that purpose?",
+      "options": {
+        "a": "Article 261",
+        "b": "Article 247",
+        "c": "Article 257",
+        "d": "Article 123"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "c",
+      "explanation": "Article 257 of the Indian Constitution ensures that the executive power of the states is exercised in a manner that does not impede the Union's executive powers, maintaining the federal balance.",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 45,
+      "section": "gk",
+      "text": "Which of the following statements correctly defines the Green Revolution? wheat and rice.",
+      "options": {
+        "a": "It is a new strategy in agriculture to produce food grains, especially",
+        "b": "It is a new strategy to increase the share of the forest.",
+        "c": "It is a new strategy to use green color for all purposes.",
+        "d": "It is a new strategy to use only herbal products."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The Green Revolution refers to the agricultural strategy introduced in the mid-20th century to increase food grain production, particularly wheat and rice, through the use of high-yield varieties, fertilizers, and irrigation.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 46,
+      "section": "gk",
+      "text": "In the year 1952, who among the following lent his voice for the film ‘Amar Bhupali’, which was being produced in two languages simultaneously, and he sang in both Bengali and Marathi?",
+      "options": {
+        "a": "Kishore Kumar",
+        "b": "Manna Dey",
+        "c": "Debabrata Biswas",
+        "d": "Hemanta Mukherjee"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "Manna Dey, a celebrated Indian playback singer and composer, lent his voice to the film 'Amar Bhupali' in 1952, singing in both Bengali and Marathi languages.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 47,
+      "section": "gk",
+      "text": "In which part of India does the hot wind ‘Loo’ blow?",
+      "options": {
+        "a": "West and Southwestern",
+        "b": "North and Northwestern",
+        "c": "East and Northeastern",
+        "d": "South and Southwestern"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The ‘Loo’ is a hot and dry summer wind that blows over the North and Northwestern parts of India, particularly in the states of Rajasthan, Haryana, and Uttar Pradesh.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 48,
+      "section": "gk",
+      "text": "The government of which of the following states created a draft policy in 2022 for senior citizens on the basis of Article 41, which aims to form a directorate for the welfare of senior citizens?",
+      "options": {
+        "a": "Tamil Nadu",
+        "b": "Telangana",
+        "c": "Karnataka",
+        "d": "Kerala"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "a",
+      "explanation": "The Tamil Nadu government created a draft policy in 2022 for the welfare of senior citizens. Article 41 of the Indian Constitution emphasizes providing public assistance to citizens in cases of old age, sickness, and other conditions.",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 49,
+      "section": "gk",
+      "text": "When was the High Court and Supreme Court Judges (Salaries and Conditions of Service) Amendment Bill, 2021 introduced in Lok Sabha?",
+      "options": {
+        "a": "27 September 2021",
+        "b": "30 November 2021",
+        "c": "29 March 2021",
+        "d": "28 April 2021"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The High Court and Supreme Court Judges (Salaries and Conditions of Service) Amendment Bill, 2021, was introduced in the Lok Sabha on 30 November 2021 to amend laws related to salaries and service conditions.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 50,
+      "section": "gk",
+      "text": "At which Olympics did Gagan Narang win a bronze medal?",
+      "options": {
+        "a": "London 2012",
+        "b": "Rio 2016",
+        "c": "Athens 2004",
+        "d": "Beijing 2008"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "Gagan Narang, an Indian shooter, won the bronze medal at the London 2012 Olympics in the 10-meter air rifle event, marking a significant achievement for Indian sports.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 51,
+      "section": "quant",
+      "text": "Madhav purchased an item for ₹42,000 and sold it at a loss of 20%. With that amount, he purchased another item and sold it at a gain of 30%. What is the overall gain (in ₹)?",
+      "options": {
+        "a": "1680",
+        "b": "4200",
+        "c": "6720",
+        "d": "2520"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Cost price of the first item = ₹42,000. Selling price after 20% loss = ₹42,000 × (1 - 0.20) = ₹33,600. This amount is used to buy the second item. Selling price of the second item after 30% gain = ₹33,600 × (1 + 0.30) = ₹43,680. Overall gain = ₹43,680 - ₹42,000 = ₹1,680.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 52,
+      "section": "quant",
+      "text": "What is the volume (in cm3) of a cylinder if the radius of the cylinder is 8 cm and the height is 14 cm? (Take π = 22⁄7)",
+      "options": {
+        "a": "2688",
+        "b": "2816",
+        "c": "2784",
+        "d": "2456"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "b",
+      "explanation": "The formula for the volume of a cylinder is given by: Volume = π × r2 × h, where r is the radius and h is the height of the cylinder. Given r = 8 cm and h = 14 cm, and taking π = 22⁄7: Volume = (22⁄7) × 82 × 14 = (22⁄7) × 64 × 14 = (22⁄7) × 896 = 2816 cm3.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 53,
+      "section": "quant",
+      "text": "Seven years ago, Prachi was four times as old as her daughter was at that time. Four years from now, Prachi will be two-and-a-half times as old as her daughter would then be. Find the sum of the present ages (in years) of Prachi and her daughter.",
+      "options": {
+        "a": "77",
+        "b": "69",
+        "c": "49",
+        "d": "72"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Given: Seven years ago, Prachi was four times as old as her daughter was at that time. Four years from now, Prachi will be two-and-a-half times as old as her daughter would then be. Formula Used: Let Prachi's present age be P years. Let her daughter's present age be D years. Seven years ago, Prachi's age = P − 7 Seven years ago, Daughter's age = D − 7 Given: P − 7 = 4(D − 7) Four years from now, Prachi's age = P + 4 Four years from now, Daughter's age = D + 4 Given: P + 4 = 2.5(D + 4) Calculatio",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 54,
+      "section": "quant",
+      "text": "From a circle with the radius of 15.75 cm, a sector with the arc length of 11 cm is cut off. Find the area (in cm2) of this sector.",
+      "options": {
+        "a": "86.525",
+        "b": "86.875",
+        "c": "86.625",
+        "d": "86.125"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "c",
+      "explanation": "Given: Radius of the circle = 15.75 cm Arc length of the sector = 11 cm Formula Used: Area of sector = (1/2) × r × l Calculation: Radius (r) = 15.75 cm Arc length (l) = 11 cm Using the formula for the area of the sector: Area = (1/2) × r × l ⇒ Area = (1/2) × 15.75 × 11 ⇒ Area = (1/2) × 173.25 ⇒ Area = 86.625 cm² The area of the sector is 86.625 cm².",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 55,
+      "section": "quant",
+      "text": "Simplify:",
+      "options": {
+        "a": "30.2",
+        "b": "23.6",
+        "c": "28.7",
+        "d": "25.5"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "The numerator simplifies using the identity for (a + b + c)3. Denominator uses (a + b + c)2. Adding a = 8.3, b = 9.2, c = 6.1 gives a + b + c = 23.6.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 56,
+      "section": "quant",
+      "text": "What is the value of sec(t), if tan(t) = 1⁄3?",
+      "options": {
+        "a": "2√2⁄3",
+        "b": "√10⁄9",
+        "c": "√10⁄3",
+        "d": "√3⁄3"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given tan(t) = 1⁄3, use sec2(t) = 1 + tan2(t). tan2(t) = (1⁄3)2 = 1⁄9. sec2(t) = 1 + 1⁄9 = 10⁄9. Thus, sec(t) = √10⁄3.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 57,
+      "section": "quant",
+      "text": "The points P and S are on the same side of the line segment QR, such that ∠PQR = 90°, ∠SRQ = 90° and PQ = SR. Select the correct statement.",
+      "options": {
+        "a": "ΔPQR ≅ ΔSRQ by RHS",
+        "b": "ΔPQR ≅ ΔSQR by SAS",
+        "c": "ΔPQR ≅ ΔSQR by RHS",
+        "d": "ΔPQR ≅ ΔSRQ by SAS"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "To prove ΔPQR ≅ ΔSRQ by SAS: PQ = SR (given), ∠PQR = ∠SRQ = 90°, and QR is common. By SAS (Side-Angle-Side), ΔPQR ≅ ΔSRQ.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 58,
+      "section": "quant",
+      "text": "The marked price of an article is 26% more than its cost price. If a discount of 32% is given, what will be the loss percentage?",
+      "options": {
+        "a": "14.32%",
+        "b": "15.25%",
+        "c": "12.26%",
+        "d": "18.64%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Formula Used: Loss % = [(CP − SP) / CP] × 100 SP = MP × (1 − Discount %) Calculation: Let CP = 100 (Assumed for simplicity) MP = CP + 26% of CP MP = 100 + 26 MP = 126 Discount = 32% of MP SP = MP × (1 − 0.32) SP = 126 × 0.68 SP = 85.68 Loss = CP − SP Loss = 100 − 85.68 Loss = 14.32 Loss % = (Loss / CP) × 100 Loss % = (14.32 / 100) × 100 Loss % = 14.32% The correct answer is option 1 (14.32%).",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 59,
+      "section": "quant",
+      "text": "Simplify the following: sin3A − cos3A⁄sinA − cosA, where A is an acute angle.",
+      "options": {
+        "a": "1 + sinA cosA",
+        "b": "1 − 3 sinA",
+        "c": "3 cosA − 1",
+        "d": "sinA + cosA"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Use the identity a3 - b3 = (a - b)(a2 + ab + b2). Substituting: sin3A - cos3A = (sinA - cosA)(sin2A + sinA cosA + cos2A). Denominator cancels: 1 + sinA cosA.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 60,
+      "section": "quant",
+      "text": "The given chart shows the production of different types of cars in the year 2021. Study the given chart and answer the question that follows. If the total production in the year 2021 was 2,00,00,000, then what will be the central angle of the sector representing the production of type D cars in 2021?",
+      "options": {
+        "a": "50°",
+        "b": "72°",
+        "c": "42°",
+        "d": "36°"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "The Correct answer is Option 2.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 61,
+      "section": "quant",
+      "text": "A right-angled isosceles triangle has an area of 50 square units. Its hypotenuse is (in units):",
+      "options": {
+        "a": "10√3",
+        "b": "20",
+        "c": "10√2",
+        "d": "5√2"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "c",
+      "explanation": "In a right-angled isosceles triangle, area = (1 ÷ 2) × a × a, where 'a' is the length of the equal sides. Equating: 50 = (1 ÷ 2) × a2. Solving gives a = 10. Hypotenuse = a√2 = 10√2.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 62,
+      "section": "quant",
+      "text": "The pie chart given below shows the expenditure (in percentage) of Aditya. The monthly income of Aditya is ₹54,000. How much does he spend (in ₹) on Food?",
+      "options": {
+        "a": "₹12,420",
+        "b": "₹13,420",
+        "c": "₹11,240",
+        "d": "₹12,240"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Monthly income of Aditya = ₹54,000 Percentage spent on Food = 23% Formula used: Amount spent on Food = (Percentage on Food × Total Income) / 100 Calculations: Amount spent on Food = (23 × 54000) / 100 ⇒ Amount spent on Food = 1242000 / 100 ⇒ Amount spent on Food = ₹12,420 ∴ Aditya spends ₹12,420 on Food.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 63,
+      "section": "quant",
+      "text": "A person earns ₹16,000 per month and spends 80% of his income and saves the remaining amount. If his income increases by 20% and expenditure by 10%, find the percentage of increase in his savings.",
+      "options": {
+        "a": "140%",
+        "b": "90%",
+        "c": "120%",
+        "d": "60%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Original income = ₹16,000; savings = ₹16,000 × (1 - 0.80) = ₹3,200. New income = ₹16,000 × 1.20 = ₹19,200. New expenditure = ₹16,000 × 0.80 × 1.10 = ₹14,080. New savings = ₹19,200 - ₹14,080 = ₹5,120. Percentage increase in savings = ((₹5,120 - ₹3,200) ÷ ₹3,200) × 100 = 60%.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 64,
+      "section": "quant",
+      "text": "Without doing the actual division, find the remainder when 28735429 is divided by 9.",
+      "options": {
+        "a": "4",
+        "b": "2",
+        "c": "8",
+        "d": "9"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "a",
+      "explanation": "Using the divisibility rule for 9, the remainder is the sum of the digits modulo 9. Sum of digits = 2 + 8 + 7 + 3 + 5 + 4 + 2 + 9 = 40. Remainder = 40 ÷ 9 = 4.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 65,
+      "section": "quant",
+      "text": "The angles of a triangle are such that one is the average of the other two. Then the angles are:",
+      "options": {
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "4"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "a",
+      "explanation": "Given: The angles of a triangle are such that one angle is the average of the other two. Formula used: The sum of angles in a triangle = π radians For an angle to be the average of the other two: angle = (angle1 + angle2) / 2 Calculation: Checking each option: Option 1: π/6, π/3, π/2 Sum of angles = π/6 + π/3 + π/2 = π Checking if one angle is the average of the other two: (π/6 + π/2) / 2 = π/3 This satisfies both conditions. Option 2: π/3, π/3, π/2 Sum of angles = π/3 + π/3 + π/2 ≠ π Does not s",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 66,
+      "section": "quant",
+      "text": "Let C be a circle with centre O and P be an external point to C. Let PA and PB be two tangents to C with A and B being the points of tangency, respectively. If PA and PB are inclined to each other at an angle of 60°, then find ∠POA.",
+      "options": {
+        "a": "40°",
+        "b": "30°",
+        "c": "80°",
+        "d": "60°"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "d",
+      "explanation": "By angle sum property of a triangle, In ΔOAP: ∠A + ∠POA + ∠OPA = 180° OA ⊥ AP (The tangent at any point of a circle is perpendicular to the radius through the point of contact.) Therefore, ∠A = 90° 90° + ∠POA + 30° = 180° 120° + ∠POA = 180° ∠POA = 180° - 120° ∠POA = 60° Therefore, Option (2) i.e 60° is the correct answer.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 67,
+      "section": "quant",
+      "text": "At present, A is thrice as old as B. C is 5 years elder than B. The sum of the ages of A, B, and C is 75 years. The ratio of the age of B five years ago to the age of A three years from now is:",
+      "options": {
+        "a": "2 : 3",
+        "b": "1 : 4",
+        "c": "1 : 5",
+        "d": "4 : 7"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given: At present, A is thrice as old as B. C is 5 years older than B. The sum of the ages of A, B, and C is 75 years. Formula Used: Let the present age of B be B years. The present age of A = 3B years. The present age of C = B + 5 years. Sum of the ages of A, B, and C = 75 years. Age of B five years ago = B − 5 years. Age of A three years from now = 3B + 3 years. Ratio = (Age of B five years ago) / (Age of A three years from now) Calculation: Let the present age of B be B years. The present age",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 68,
+      "section": "quant",
+      "text": "The monthly wages (in ₹) of three mess workers, Rahul, Sunil, and Vipin, of a boy’s hostel for three months are given in the following table. Study the table carefully and answer the question given below. In November, the wages of Sunil is what percentage of the wages of Rahul? (Correct up to two decimal places.)",
+      "options": {
+        "a": "90.23%",
+        "b": "91.30%",
+        "c": "88.23%",
+        "d": "89.30%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Wages of Rahul in November = ₹11500 Wages of Sunil in November = ₹10500 Formula used: Percentage = (Wages of Sunil / Wages of Rahul) × 100 Calculation: ⇒ Percentage = (10500 / 11500) × 100 ⇒ Percentage = (10500 × 100) / 11500 ⇒ Percentage = 91.30% ∴ Sunil's wages in November are 91.30% of Rahul's wages in November.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 69,
+      "section": "quant",
+      "text": "If x varies inversely as y and x = 2 when y = 6, then the value of y when x = 3 is:",
+      "options": {
+        "a": "2",
+        "b": "3",
+        "c": "4",
+        "d": "6"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Inverse variation implies x × y = k (a constant). When x = 2, y = 6, k = 2 × 6 = 12. For x = 3, y = k ÷ x = 12 ÷ 3 = 4.",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 70,
+      "section": "quant",
+      "text": "If a sum of ₹5,000 is taken at a simple rate of interest of 15% per annum for 3 years and another sum of ₹8,000 is taken at a simple interest of 12% per annum for 4 years, the positive difference of the interests paid is:",
+      "options": {
+        "a": "₹1,643",
+        "b": "₹1,590",
+        "c": "₹1,286",
+        "d": "₹1,378"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Interest on ₹5,000 at 15% for 3 years = (₹5,000 × 15 × 3) ÷ 100 = ₹2,250. Interest on ₹8,000 at 12% for 4 years = (₹8,000 × 12 × 4) ÷ 100 = ₹3,840. Difference = ₹3,840 - ₹2,250 = ₹1,590.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 71,
+      "section": "quant",
+      "text": "Varun and Sandeep started for a car race from the same point, in the same direction and at the same time on a circular track of length 1635 m with the speeds of 90 km/h and 108 km/h, respectively. After how much time (in s) will they meet again for the first time?",
+      "options": {
+        "a": "324",
+        "b": "325",
+        "c": "327",
+        "d": "326"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Relative speed = 108 - 90 = 18 km/h = (18 × 1000) ÷ 3600 = 5 m/s. Time to meet = track length ÷ relative speed = 1635 ÷ 5 = 327 seconds.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 72,
+      "section": "quant",
+      "text": "Pipes M, N, and S can fill a tank in 25, 50, and 100 minutes, respectively. Initially, pipes N and S are kept open for 10 minutes, and then pipe N is shut while pipe M is opened. Pipe S is closed 15 minutes before the tank overflows. How much time (in minutes) will it take to fill the tank if the three pipes work in this pattern?",
+      "options": {
+        "a": "30",
+        "b": "33",
+        "c": "27",
+        "d": "42"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Remaining work = 1 - 3/10 = 7/10 Let the total time taken to fill the tank be T minutes. Pipe S is closed 15 minutes before the tank overflows: Time for which pipe S is open after the initial 10 minutes = T - 25 minutes Work done by pipes M and S together in (T - 25) minutes: Work by M in (T - 25) minutes = (T - 25) × (1/25) Work by S in (T - 25) minutes = (T - 25) × (1/100) Total work by M and S in (T - 25) minutes = (T - 25) / 25 + (T - 25) / 100 = 4(T - 25) / 100 + (T - 25) / 100 = 5(T - 25) ",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 73,
+      "section": "quant",
+      "text": "Simplify the following: 21 − 4.9 ÷ 7 + 3.9 × 0.4 + 0.9",
+      "options": {
+        "a": "18.23",
+        "b": "24.12",
+        "c": "26.32",
+        "d": "22.76"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "Using BODMAS: 4.9 ÷ 7 = 0.7; 3.9 × 0.4 = 1.56. Substituting: 21 - 0.7 + 1.56 + 0.9 = 22.76.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 74,
+      "section": "quant",
+      "text": "The given bar graph shows the number of students enrolled in Institutes A and B during 5 years (2018 to 2022). What is the ratio of the total students enrolled in Institute B in 2019, 2020, and 2022 to that of the total students enrolled in Institute A in 2018, 2020, and 2021?",
+      "options": {
+        "a": "28 : 37",
+        "b": "11 : 28",
+        "c": "28 : 11",
+        "d": "37 : 28"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Given: Students enrolled in Institute B in 2019 = 350 Students enrolled in Institute B in 2020 = 375 Students enrolled in Institute B in 2022 = 200 Total students enrolled in Institute A in 2018 = 150 Total students enrolled in Institute A in 2020 = 300 Total students enrolled in Institute A in 2021 = 250 Formula used: Ratio = Total students in Institute B (2019, 2020, 2022) / Total students in Institute A (2018, 2020, 2021) Calculations: Total students in Institute B (2019, 2020, 2022) = 350 + ",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 75,
+      "section": "quant",
+      "text": "The average temperature of a city for the first sixteen days of January is 22°C, and the average temperature for the last sixteen days of the same month is 26°C. If the average temperature for the entire month is 24°C, what is the temperature on the sixteenth day?",
+      "options": {
+        "a": "24°C",
+        "b": "25°C",
+        "c": "23°C",
+        "d": "22°C"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "a",
+      "explanation": "Let the temperature on the 16th day be T. Total temperature for 31 days = 24 × 31 = 744. Total for the first 15 and last 15 days = 22 × 15 + 26 × 15 = 330 + 390 = 720. Adding T gives: 720 + T = 744. Solving gives T = 24°C.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 76,
+      "section": "english",
+      "text": "Select the most appropriate synonym of the given word: Abundant",
+      "options": {
+        "a": "Ample",
+        "b": "Scarce",
+        "c": "Barren",
+        "d": "Difficult"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The synonym of \"Abundant\" (existing in large quantities) is \"Ample\" (sufficient or plentiful). The other options do not convey similar meanings.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 77,
+      "section": "english",
+      "text": "Select the option that can be used as a one-word substitute for the given group of words: One who does not show response to good or bad",
+      "options": {
+        "a": "Stoic",
+        "b": "Sceptic",
+        "c": "Cynic",
+        "d": "Phobic"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The correct answer is \"Stoic,\" which refers to a person who remains indifferent to pleasure or pain. The other options describe different traits unrelated to the context.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 78,
+      "section": "english",
+      "text": "Select the most appropriate antonym of the underlined word: If you want to be a good detective, it helps to have an inquisitive nature.",
+      "options": {
+        "a": "Comprehensive",
+        "b": "Itemised",
+        "c": "Intrusive",
+        "d": "Disinterested"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The antonym of \"inquisitive\" (curious or eager to learn) is \"disinterested\" (not interested or indifferent). The other options do not convey the opposite meaning.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 79,
+      "section": "english",
+      "text": "Select the option that expresses the given sentence in active voice: The meal was not prepared by us.",
+      "options": {
+        "a": "We had not prepare the meal.",
+        "b": "We did not prepare the meal.",
+        "c": "We did not preparing the meal.",
+        "d": "We did prepare the meal."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The active voice for \"The meal was not prepared by us\" is \"We did not prepare the meal.\" Option 2 uses the correct verb form and structure.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 80,
+      "section": "english",
+      "text": "Select the option that expresses the given sentence in active voice: The homework must be done by you.",
+      "options": {
+        "a": "You should have done the homework.",
+        "b": "You do the homework.",
+        "c": "You will do the homework.",
+        "d": "You must do the homework."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The active voice for \"The homework must be done by you\" is \"You must do the homework.\" This maintains the modal verb \"must\" and the meaning of the original sentence.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 81,
+      "section": "english",
+      "text": "Select the correctly spelled sentence:",
+      "options": {
+        "a": "I will definitely attend the conference.",
+        "b": "I will definitly attend the conference.",
+        "c": "I will definetely attend the conference.",
+        "d": "I will definately attend the conference."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct spelling is \"definitely.\" The other options have incorrect spellings of the word.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 82,
+      "section": "english",
+      "text": "Select the most appropriate synonym of the underlined word: I would love to organise the farewell party at my house.",
+      "options": {
+        "a": "Derange",
+        "b": "Disorder",
+        "c": "Arrange",
+        "d": "Confuse"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The synonym of \"organise\" (to arrange systematically) is \"arrange.\" The other options convey opposite or unrelated meanings.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 83,
+      "section": "english",
+      "text": "Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence: (O) as it was the last one of the evening (P) the city bus was overcrowded (Q) and this gave an opportunity (R) to the pickpockets (S) to try their skill",
+      "options": {
+        "a": "SRPOQ",
+        "b": "PSORQ",
+        "c": "POQRS",
+        "d": "SROPQ"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The correct sequence is POQRS: \"The city bus was overcrowded as it was the last one of the evening, and this gave an opportunity to the pickpockets to try their skill.\"",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 84,
+      "section": "english",
+      "text": "Parts of the following sentence have been given as options. Select the option that contains an error: Every students in the hostel decided to travel to Delhi to witness the Republic Day parade.",
+      "options": {
+        "a": "Republic Day Parade.",
+        "b": "to witness the",
+        "c": "decided to travel to Delhi",
+        "d": "Every students in the hostel"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The error is in \"Every students in the hostel.\" The correct phrase should be \"Every student in the hostel\" since \"Every\" is followed by a singular noun.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 85,
+      "section": "english",
+      "text": "Select the most appropriate meaning of the given idiom: Break a leg",
+      "options": {
+        "a": "Give advice on maintaining physical health.",
+        "b": "Encourage someone to engage in risky activities.",
+        "c": "Suggest taking a short break during work.",
+        "d": "Wish someone good luck before a performance."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The idiom \"Break a leg\" is used to wish someone good luck, especially before a performance. It is a common saying in the performing arts.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 86,
+      "section": "english",
+      "text": "Given below are four jumbled sentences. Select the option that gives their correct logical sequence:",
+      "options": {
+        "a": "BCDA",
+        "b": "DCBA",
+        "c": "ACDB",
+        "d": "CBDA"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct sequence is BCDA: \"Observatories are places to study space. They are mostly built on mountain tops. Telescopes are placed in the dome-shaped roof of the building. These can turn around to track stars with the rotation of Earth.\"",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 87,
+      "section": "english",
+      "text": "Select the incorrectly spelt word:",
+      "options": {
+        "a": "Allocation",
+        "b": "Abismal",
+        "c": "Allegation",
+        "d": "Aversion"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct spelling is \"Abysmal,\" meaning extremely bad. \"Abismal\" is incorrectly spelt.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 88,
+      "section": "english",
+      "text": "Select the most appropriate option to substitute the underlined segment in the given sentence: Raju’s job as a clerk seemed to be bad at first because of the low salary, but resulted in something good happening later because it saved him from being unemployed.",
+      "options": {
+        "a": "a boon in disguise",
+        "b": "a blessing in disguise",
+        "c": "a jolt in disguise",
+        "d": "a gift in disguise"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The correct phrase is \"a blessing in disguise,\" which means something that seems bad initially but turns out to be good in the end.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 89,
+      "section": "english",
+      "text": "Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence: (a) the use of animal research (b) throughout the past century (c) and it continues to be used to understand many diseases (d) has been of considerable importance (e) in the field of scientific and medical advancements",
+      "options": {
+        "a": "aecdb",
+        "b": "ecdba",
+        "c": "adebc",
+        "d": "edcba"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The correct sequence is adebc: \"The use of animal research has been of considerable importance throughout the past century, and it continues to be used to understand many diseases in the field of scientific and medical advancements.\"",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 90,
+      "section": "english",
+      "text": "Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select ‘No substitution’: Spreading awareness about the rights of the consumers and the relief open to them in case they did not get their money’s worth of goods and service has rightly been identified as the first priority.",
+      "options": {
+        "a": "were unable to get their money’s worth",
+        "b": "No substitution",
+        "c": "did not getting their money’s worth",
+        "d": "will not get their money’s worth"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct phrase would be \"were unable to get their money’s worth\" to correctly indicate the situation where the consumers did not receive the expected value for the goods or services purchased. Hence, the correct answer is option 1.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 91,
+      "section": "english",
+      "text": "Select the most appropriate option to substitute the underlined word in the given sentence: Pollution levels have increased so largely that they are almost killing us.",
+      "options": {
+        "a": "highly",
+        "b": "slowly",
+        "c": "primarily",
+        "d": "chiefly"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct substitution is \"highly,\" as it better describes the extent to which pollution levels have increased.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 92,
+      "section": "english",
+      "text": "Identify the most appropriate antonym of the given word: Scary",
+      "options": {
+        "a": "bright",
+        "b": "Pristine",
+        "c": "awful",
+        "d": "comforting"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The antonym of \"scary\" (causing fear) is \"comforting\" (reassuring and calming). Other options do not convey the opposite meaning.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 93,
+      "section": "english",
+      "text": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error: By this time next year / I will had graduated from college / and starting my first job / in the field of marketing.",
+      "options": {
+        "a": "in the field of marketing",
+        "b": "and starting my first job",
+        "c": "By this time next year",
+        "d": "I will had graduated from college"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The error is in \"I will had graduated from college.\" The correct phrase is \"I will have graduated from college,\" as \"will\" is followed by \"have\" in future perfect tense.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 94,
+      "section": "english",
+      "text": "Select the most appropriate antonym of the word in bold: Elisabeth stood at the piano, which did nothing to allay his anxiety.",
+      "options": {
+        "a": "mitigate",
+        "b": "simplify",
+        "c": "mollify",
+        "d": "aggravate"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The antonym of \"allay\" (to relieve or reduce) is \"aggravate\" (to worsen). The other options are synonyms or unrelated words.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 95,
+      "section": "english",
+      "text": "Select the most appropriate synonym of the given word: Berserk",
+      "options": {
+        "a": "Demented",
+        "b": "Absurd",
+        "c": "Stubborn",
+        "d": "Lazy"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The synonym of \"berserk\" (wild or frenzied) is \"demented\" (insane or mad). The other options do not convey a similar meaning.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 96,
+      "section": "english",
+      "text": "From the beginning (1)_________ the eighteenth century, the ladies of European cities covered (2)_______ faces in layers of paint and powder. This particular fashion was largely brought (3) __________ by the urgent need to disguise the ravages of smallpox, (4)_________ left their faces pitted and scarred. During this same period, the ‘beauty spot’ was introduced to cover (5) __________ a facial defect. Select the most appropriate option to fill in blank number 1 in the following passage:",
+      "options": {
+        "a": "in",
+        "b": "on",
+        "c": "of",
+        "d": "about"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Reading Comprehension — daily RC practice",
+      "correct_answer": "c",
+      "explanation": "The correct preposition is \"of,\" as the phrase \"from the beginning of the eighteenth century\" is the standard construction.",
+      "lucent_reference": "English Comprehension — Lucent English section"
+    },
+    {
+      "id": 97,
+      "section": "english",
+      "text": "From the beginning (1)_________ the eighteenth century, the ladies of European cities covered (2)_______ faces in layers of paint and powder. This particular fashion was largely brought (3) __________ by the urgent need to disguise the ravages of smallpox, (4)_________ left their faces pitted and scarred. During this same period, the ‘beauty spot’ was introduced to cover (5) __________ a facial defect. Select the most appropriate option to fill in blank number 2 in the following passage:",
+      "options": {
+        "a": "their",
+        "b": "there",
+        "c": "them",
+        "d": "they’re"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Reading Comprehension — daily RC practice",
+      "correct_answer": "a",
+      "explanation": "The correct word is \"their,\" as it refers to possession: \"their faces.\"",
+      "lucent_reference": "English Comprehension — Lucent English section"
+    },
+    {
+      "id": 98,
+      "section": "english",
+      "text": "From the beginning (1)_________ the eighteenth century, the ladies of European cities covered (2)_______ faces in layers of paint and powder. This particular fashion was largely brought (3) __________ by the urgent need to disguise the ravages of smallpox, (4)_________ left their faces pitted and scarred. During this same period, the ‘beauty spot’ was introduced to cover (5) __________ a facial defect. Select the most appropriate option to fill in blank number 3 in the following passage:",
+      "options": {
+        "a": "within",
+        "b": "around",
+        "c": "about",
+        "d": "to"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Reading Comprehension — daily RC practice",
+      "correct_answer": "d",
+      "explanation": "The correct word is \"to,\" as \"brought to\" is the correct phrase indicating cause or effect.",
+      "lucent_reference": "English Comprehension — Lucent English section"
+    },
+    {
+      "id": 99,
+      "section": "english",
+      "text": "From the beginning (1)_________ the eighteenth century, the ladies of European cities covered (2)_______ faces in layers of paint and powder. This particular fashion was largely brought (3) __________ by the urgent need to disguise the ravages of smallpox, (4)_________ left their faces pitted and scarred. During this same period, the ‘beauty spot’ was introduced to cover (5) __________ a facial defect. Select the most appropriate option to fill in blank number 4 in the following passage.",
+      "options": {
+        "a": "that",
+        "b": "which",
+        "c": "when",
+        "d": "who"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Reading Comprehension — daily RC practice",
+      "correct_answer": "b",
+      "explanation": "The correct word is \"which,\" as it refers to the antecedent \"smallpox\" and describes the effect of the disease.",
+      "lucent_reference": "English Comprehension — Lucent English section"
+    },
+    {
+      "id": 100,
+      "section": "english",
+      "text": "From the beginning (1)_________ the eighteenth century, the ladies of European cities covered (2)_______ faces in layers of paint and powder. This particular fashion was largely brought (3) __________ by the urgent need to disguise the ravages of smallpox, (4)_________ left their faces pitted and scarred. During this same period, the ‘beauty spot’ was introduced to cover (5) __________ a facial defect. Select the most appropriate option to fill in blank number 5 in the following passage. Answers",
+      "options": {
+        "a": "on",
+        "b": "to",
+        "c": "for",
+        "d": "up"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Reading Comprehension — daily RC practice",
+      "correct_answer": "d",
+      "explanation": "The correct word is \"up,\" as \"cover up\" is a phrasal verb meaning to conceal.",
+      "lucent_reference": "English Comprehension — Lucent English section"
+    }
+  ],
+  "pdf_path": "question_papers/2024/2024-09-09_shift-2_english.pdf"
+}

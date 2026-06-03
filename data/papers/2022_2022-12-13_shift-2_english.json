@@ -1,0 +1,44 @@
+{
+  "id": "2022_2022-12-13_shift-2_english",
+  "year": "2022",
+  "date": "2022-12-13",
+  "shift": 2,
+  "language": "english",
+  "label": "SSC CGL 2022 Tier-I (2022-12-13) Shift 2",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [],
+  "pdf_path": "question_papers/2022/2022-12-13_shift-2_english.pdf"
+}

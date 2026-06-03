@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Performance Report — SSC CGL PYQ</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/result.css') }}">
+</head>
+<body class="result-body">
+    <header class="site-header">
+        <div class="header-row">
+            <div class="brand-block">
+                <img src="{{ url_for('static', filename='img/ssc-logo.webp') }}" alt="SSC">
+                <div class="brand-text"><h1>Performance Report</h1></div>
+            </div>
+            <a href="/" class="btn-outline">Home</a>
+        </div>
+    </header>
+    <main class="result-main">
+        <div class="perf-search-page">
+            <input type="text" id="perfNameInput" placeholder="Enter candidate name">
+            <button type="button" id="loadPerfBtn" class="btn-primary">View Report</button>
+        </div>
+        <div id="perfResults"></div>
+    </main>
+    <script src="{{ url_for('static', filename='js/performance.js') }}"></script>
+</body>
+</html>

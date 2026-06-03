@@ -1,0 +1,62 @@
+{
+  "id": "2021_2022-04-12_shift-2_english",
+  "year": "2021",
+  "date": "2022-04-12",
+  "shift": 2,
+  "language": "english",
+  "label": "SSC CGL 2021 Tier-I (2022-04-12) Shift 2",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 4,
+      "section": "reasoning",
+      "text": "The door is opened by him for his mother. Question ID : 65497844462 Status : Answered Chosen Option : 1 Q.5 Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. choose. on it. time of opening the account. Ans",
+      "options": {
+        "a": "The interest rates offered depends on the bank, deposit amount and the tenure you",
+        "b": "It not only helps you to save money but also helps you to earn a substantial interest",
+        "c": "One of the best ways to secure your money is by investing in fixed deposits.",
+        "d": "Under the fixed deposit scheme, the depositor deposits the money only once at the"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "",
+      "explanation": "",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    }
+  ],
+  "pdf_path": "question_papers/2021/2022-04-12_shift-2_english.pdf"
+}

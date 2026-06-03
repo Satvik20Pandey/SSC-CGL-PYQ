@@ -1,0 +1,1711 @@
+{
+  "id": "2024_2024-09-12_shift-3_english",
+  "year": "2024",
+  "date": "2024-09-12",
+  "shift": 3,
+  "language": "english",
+  "label": "SSC CGL 2024 Tier-I (2024-09-12) Shift 3",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": "reasoning",
+      "text": "In a certain code language, ‘RIVAL’ is coded as ‘PKTCJ’ and ‘TEXTS’ is coded as ‘RGVVQ’. How will ‘POINT’ be coded in the given language?",
+      "options": {
+        "a": "NRGOR",
+        "b": "OQGPO",
+        "c": "NQGPR",
+        "d": "OQGOQ"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The letters are coded by shifting two positions backward for consonants and one position forward for vowels. Following this rule for 'POINT': For coding: Odd-position letters: Shift backward by 2. Even-position letters: Shift forward by 2. POINT → P → N (odd, -2) O → Q (even, +2) I → G (odd, -2) N → P (even, +2) T → R (odd, -2) POINT → NQGPR.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 2,
+      "section": "reasoning",
+      "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "When the paper is unfolded, the cut patterns appear symmetrically mirrored. Option 2 correctly shows this symmetry.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 3,
+      "section": "reasoning",
+      "text": "Three statements are given, followed by three conclusions numbered I, II, and III. Assuming the statements to be true, decide which of the conclusions logically follow(s): Statements: No lotus is a daisy. All lotuses are tulips. All tulips are sunflowers. Conclusions: I. All daisies are tulips. II. Some sunflowers are daisies. III. No sunflower is a daisy.",
+      "options": {
+        "a": "Only conclusion II follows.",
+        "b": "Either conclusion II or III follows.",
+        "c": "Only conclusion I follows.",
+        "d": "Only conclusion III follows."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Syllogism — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "From the statements, there is ambiguity regarding the relationship between sunflowers and daisies. Thus, either \"Some sunflowers are daisies\" or \"No sunflower is a daisy\" logically follows.",
+      "lucent_reference": "Syllogism — Lucent: Reasoning"
+    },
+    {
+      "id": 4,
+      "section": "reasoning",
+      "text": "Which of the following interchanges of numbers (not digits) would make the given equation correct? and 4",
+      "options": {
+        "a": "2",
+        "b": "56 and 57",
+        "c": "57 and 64",
+        "d": "33 and 44"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Step 1: Starting Equation 2^57−33+11×13-2+3^64 - 56 + 8 × 4 - 44 = 35 Step 2: Simplify Multiplications 11×13=143 8×4=32 Updated equation: 2^57−33+143−2+3^64−56+32−44=35 Step 3: Interchange 33 and 44 Replace 33 with 44 and 44 with 33: Updated equation: 2^57−33+143−2+3^64−56+32−33=35 Step 4: Simplify Constants Simplify the terms: −44+143−2−56+32−33=35 By interchanging 33 and 44, the equation becomes correct as the arithmetic operations balance out to 35.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 5,
+      "section": "reasoning",
+      "text": "Which letter cluster can replace the question mark (?) to complete the series? AZFX, EWHW, ?, MQLU, QNNT",
+      "options": {
+        "a": "IJTV",
+        "b": "JITV",
+        "c": "ITJV",
+        "d": "JTIV"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The series shifts letters systematically by specific positions in the alphabet. The correct answer is ITJV.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 6,
+      "section": "reasoning",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The mirror image reverses the figure horizontally along the MN axis. Option 3 is the correct mirror image.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 7,
+      "section": "reasoning",
+      "text": "In a certain code language, 'MUTUAL' is written as '12121202113', 'MARKET' is written as '2051118113'. How will 'MODULE' be written in that language?",
+      "options": {
+        "a": "1315421125",
+        "b": "5122141513",
+        "c": "5122141613",
+        "d": "14122361522"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The coding involves assigning positional values to letters with a specific arithmetic rule. For 'MODULE', the code is 5122141513.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 8,
+      "section": "reasoning",
+      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first and the fourth letter- cluster is related to the third. ALW: NYJ :: CNY: PAL :: DEP: ?",
+      "options": {
+        "a": "QRD",
+        "b": "QRC",
+        "c": "SRC",
+        "d": "SRD"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The relationship between the letter clusters involves shifting letters systematically. For DEP, the correct related cluster is QRC.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 9,
+      "section": "reasoning",
+      "text": "Which number will come in the place of the question mark (?) in the following equation if ‘+’ and ‘−’ are interchanged and ‘×’ and ‘÷’ are interchanged? 49 × 7 − 6 ÷ 2 + 15 = ?",
+      "options": {
+        "a": "2",
+        "b": "5",
+        "c": "8",
+        "d": "4"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Given that ‘+’ and ‘−’ are interchanged and ‘×’ and ‘÷’ are interchanged, the equation becomes: 49 ÷ 7 + 6 × 2 − 15 Step-by-step calculation: 49 ÷ 7 = 7 6 × 2 = 12 Substitute back: 7 + 12 − 15 Simplify: 7 + 12 = 19, and 19 − 15 = 4 Thus, the correct answer is 4.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 10,
+      "section": "reasoning",
+      "text": "How many triangles are there in the given figure?",
+      "options": {
+        "a": "13",
+        "b": "12",
+        "c": "15",
+        "d": "14"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "To count the triangles in the given figure: 1. Count all small triangles formed by intersecting lines. 2. Identify medium-sized triangles formed by combining two small triangles. 3. Count large triangles covering the entire figure. After systematically counting all triangles, the total is 14.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 11,
+      "section": "reasoning",
+      "text": "Three of the following four are alike in a certain way and thus form a group. Which is the one that does NOT belong to that group? (The odd one out is not based on the number of consonants/vowels or their position in the letter cluster.)",
+      "options": {
+        "a": "JOR",
+        "b": "AFI",
+        "c": "MRU",
+        "d": "LQS"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Clusters JOR, MRU, and AFI share a logical relationship as their letters appear sequentially in a structured way based on positions in the alphabet. However, LQS does not follow the same structured sequence, making it the odd one out.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 12,
+      "section": "reasoning",
+      "text": "All of the letters in the word ‘FROWNED’ are arranged in alphabetical order. How many letters are there in the English alphabetical series between the letter which is fourth from the left end and the one which is second from the right end in the new letter-cluster thus formed?",
+      "options": {
+        "a": "Five",
+        "b": "Two",
+        "c": "Three",
+        "d": "Four"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Step 1: Arrange the letters of ‘FROWNED’ in alphabetical order: D, E, F, N, O, R, W. Step 2: Identify the letters: Fourth letter from the left: N Second letter from the right: R Step 3: Count the letters between ‘N’ and ‘R’ in the alphabetical series: O, P, Q. Thus, there are three letters between N and R.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 13,
+      "section": "reasoning",
+      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Analyze the given series of figures: Each figure contains a hexagon with internal lines rotated or added in a specific sequence. In each step, the line pattern shifts clockwise or adds new lines incrementally. Based on this pattern, option 2 is the correct figure to replace the question mark.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 14,
+      "section": "reasoning",
+      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first and the fourth letter- cluster is related to the third: FISH : DKQJ :: POND : NQLF :: SIZE : ?",
+      "options": {
+        "a": "QGXG",
+        "b": "UGXC",
+        "c": "UKXC",
+        "d": "QKXG"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "For each pair, the letters are shifted alternately backward and forward in the alphabet: FISH to DKQJ: F → D (−2), I → K (+2), S → Q (−2), H → J (+2) POND to NQLF: P → N (−2), O → Q (+2), N → L (−2), D → F (+2) Following the same logic for SIZE: S → Q (−2) I → K (+2) Z → X (−2) E → G (+2) The correct answer is QKXG.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 15,
+      "section": "reasoning",
+      "text": "Identify the figure from among the given options which, when put in place of the question mark (?), will logically complete the series:",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Each figure in the series progressively adds a dot or line in a structured manner: The positions of dots shift in a specific order, either horizontally or vertically. Based on this progression, Figure 3 logically completes the series.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 16,
+      "section": "reasoning",
+      "text": "Three of the following number-pairs are alike in some manner and hence form a group. Which number-pair does NOT belong to that group? (Note: Operations should be performed on whole numbers, without breaking them into digits.)",
+      "options": {
+        "a": "14 – 121",
+        "b": "21 – 361",
+        "c": "18 – 256",
+        "d": "11 – 81"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The pairs are related as follows: Pair 1: 14–121: Square root of 121 = 11. There is no clear relation between 14 and 11. Pair 2: 21–361: Square root of 361 = 19. Here, 21 is close to 19+2. Pair 3: 18–256: Square root of 256 = 16. Here, 18 is close to 16+2. Pair 4: 11–81: Square root of 81 = 9. Here, 11 is close to 9+2. Option 1 (14 - 121) is the odd one out because it does not follow the pattern where the first number is +2 more than the square root of the second number.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 17,
+      "section": "reasoning",
+      "text": "A cube is constructed by folding the given sheet along the lines shown. In the cube so formed, what would be the symbol on the opposite side of ‘#’?",
+      "options": {
+        "a": "@",
+        "b": "∞",
+        "c": "€",
+        "d": "%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "When the sheet is folded into a cube, the placement of symbols on opposite faces is determined: The face with ‘#’ is opposite the face with ‘€’ based on their relative positions in the unfolded sheet. Thus, the symbol opposite to ‘#’ is €.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 18,
+      "section": "reasoning",
+      "text": "Select the option that represents the letters which, when sequentially placed from left to right in the blanks below, will complete the letter series: f d _ e _ e f _ d d _ d _ f f _ d _ d _ f",
+      "options": {
+        "a": "d d f e e d e d",
+        "b": "d d f e f d e e",
+        "c": "d d f d e d e f",
+        "d": "d d f e e d e e"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "To identify the missing letters: The series repeats a pattern: d d f e e d e e. By sequentially filling in the blanks with this pattern, the series is completed correctly. Thus, the correct answer is 4.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 19,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following set: 3 — 5 — 30 2 — 4 — 16 (Note: Operations should be performed on whole numbers, without breaking them into constituent digits.)",
+      "options": {
+        "a": "5 — 5 — 45",
+        "b": "6 — 6 — 72",
+        "c": "9 — 5 — 27",
+        "d": "9 — 4 — 7"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "b",
+      "explanation": "To determine the relationship between the numbers in the given sets: For 3 — 5 — 30 (3 × 5 × 2 = 30) For 2 — 4 — 16 (2 × 4 × 2 = 16) The relationship is: First number × Second number × 2 = Third number. Checking the options: Option 2: (6 × 6 × 2 = 72) — Correct. Therefore, the correct answer is 2.",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 20,
+      "section": "reasoning",
+      "text": "In a certain code language: A + B means “A is the mother of B.” A − B means “A is the husband of B.” A × B means “A is the father of B.” A ÷ B means “A is the daughter of B.” Based on the above, how is K related to O if: K ÷ L − M + N × O",
+      "options": {
+        "a": "Sister’s daughter",
+        "b": "Father’s sister",
+        "c": "Mother’s sister",
+        "d": "Father’s mother"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Coding-Decoding — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Step-by-step decoding of the expression K ÷ L − M + N × O: 1. K ÷ L: K is the daughter of L. 2. L − M: L is the husband of M (so M is K’s mother). 3. M + N: M is the mother of N (N is K's sibling). 4. N × O: N is the father of O. Thus, K is the sister of N and, being the sister of O's father (N), K is O’s Father’s sister (aunt). The correct answer is Option 2.",
+      "lucent_reference": "Coding-Decoding — Lucent: Reasoning"
+    },
+    {
+      "id": 21,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following set: ( (34, 17, 27) ) ( (42, 21, 31) ) (Note: Operations should be performed on whole numbers, without breaking them into constituent digits.)",
+      "options": {
+        "a": "(38, 16, 36)",
+        "b": "(46, 23, 35)",
+        "c": "(54, 27, 37)",
+        "d": "(64, 34, 54)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "c",
+      "explanation": "Analyzing the relationship between the numbers in the sets: In the set (54, 27, 37): 1. 54 ÷ 27 = 2 → First number is twice the second number. 2. 37 = 27 + 10 → Third number is second number plus 10. Final Answer: (54, 27, 37).",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 22,
+      "section": "reasoning",
+      "text": "44 is related to 1936 by certain logic. Following the same logic, 59 is related to 3481. To which of the following is 77 related, following the same logic? (Note: Operations should be performed on whole numbers, without breaking them into constituent digits.)",
+      "options": {
+        "a": "5824",
+        "b": "5929",
+        "c": "7642",
+        "d": "4469"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The logic here is that the second number is the square of the first number: 44 × 44 = 1936 59 × 59 = 3481 77 × 77 = 5929 Therefore, the correct answer is 5929 (Option 2).",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 23,
+      "section": "reasoning",
+      "text": "Which of the following numbers will replace the question mark (?) in the given series? 7, 13, ?, 145, 721, 4321 24. 25.",
+      "options": {
+        "a": "6",
+        "b": "1",
+        "c": "3",
+        "d": "2"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The pattern in the series involves multiplying the previous term by an incrementally increasing number and adding a constant: 7 × 2 - 1 = 13 13 × 2 - 1 = 25 25 × 6 - 5 = 145 145 × 5 - 4 = 721 721 × 6 - 5 = 4321 Thus, the missing term is 37 (Option 4).",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 26,
+      "section": "gk",
+      "text": "What was Antoine-Laurent Lavoisier's most important contribution to chemistry in 1789?",
+      "options": {
+        "a": "Law of Conservation of Mass",
+        "b": "Law of Multiple Proportions",
+        "c": "Law of Definite Proportions",
+        "d": "Law of Conservation of Energy"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "Antoine-Laurent Lavoisier is considered the \"Father of Modern Chemistry.\" In 1789, he formulated the Law of Conservation of Mass, which states that \"mass can neither be created nor destroyed in a chemical reaction.\" This law laid the foundation for modern chemistry.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 27,
+      "section": "gk",
+      "text": "An electric iron requires a ________ fuse to prevent short circuiting.",
+      "options": {
+        "a": "4 A",
+        "b": "3 A",
+        "c": "2 A",
+        "d": "5 A"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The appropriate fuse rating for an electric iron is 5 A. Fuses are designed based on the current drawn by the appliance. A fuse with too low a rating will blow unnecessarily, while a higher rating might fail to protect the appliance during a short circuit.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 28,
+      "section": "gk",
+      "text": "Who among the following is primarily connected to the World’s Parliament of Religions convened in Chicago, 1893?",
+      "options": {
+        "a": "Dayanand Saraswati",
+        "b": "Swami Vivekananda",
+        "c": "Raja Ram Mohan Roy",
+        "d": "Ramakrishna Paramhansa"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "b",
+      "explanation": "Swami Vivekananda represented India and Hinduism at the World’s Parliament of Religions in Chicago in 1893. His famous speech began with \"Sisters and Brothers of America\" and showcased India's spiritual legacy to the Western world.",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 29,
+      "section": "gk",
+      "text": "Khuallam is a famous dance of:",
+      "options": {
+        "a": "Bihar",
+        "b": "Andhra Pradesh",
+        "c": "Mizoram",
+        "d": "Uttar Pradesh"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "Khuallam is a traditional dance of the Mizo people in Mizoram. It is performed during festivals and community gatherings, symbolizing social unity and celebration.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 30,
+      "section": "gk",
+      "text": "The concept of Public Interest Litigation originated in _______________.",
+      "options": {
+        "a": "Switzerland",
+        "b": "Iceland",
+        "c": "USA",
+        "d": "New Zealand"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The concept of Public Interest Litigation (PIL) originated in the USA in the 1960s. It allows individuals or organizations to file petitions for public causes, especially where rights are violated or social justice is hindered.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 31,
+      "section": "gk",
+      "text": "Thrissur Pooram is one of the famous temple festivals celebrated in _______.",
+      "options": {
+        "a": "Andhra Pradesh",
+        "b": "Kerala",
+        "c": "Karnataka",
+        "d": "Tamil Nadu"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "Thrissur Pooram is a grand temple festival celebrated in Kerala. It is held at the Vadakkunnathan Temple in Thrissur and features elaborate processions of decorated elephants and traditional music performances.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 32,
+      "section": "gk",
+      "text": "Identify the group of districts that are NOT an example of industrial districts of India. 33. 2, b- 1, c- 3, d- 4",
+      "options": {
+        "a": "a-",
+        "b": "a-3, b-1, c-2, d-4",
+        "c": "a-3, b-4, c-1, d-2",
+        "d": "a-4, b-3, c-2, d-1"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "Alwar and Bhiwani are not classified as major industrial districts. They are known more for administrative importance and tourism than industrial output, unlike Kanpur, Agra, or Kota.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 33,
+      "section": "english",
+      "text": "Answer: c Explanation: Correct matching: the year (4) Thus, the correct answer is Option 3.",
+      "options": {
+        "a": "Gross national product → Money value of the national output (3)",
+        "b": "Net national product → Annual income received by production (1)",
+        "c": "Personal income → After the tax of personal income (2)",
+        "d": "Disposable personal income → Net production of goods and services during"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Comprehension — Lucent English section",
+      "correct_answer": "c",
+      "explanation": "Correct matching: a. Gross national product → Money value of the national output (3) b. Net national product → Annual income received by production (1) c. Personal income → After the tax of personal income (2) d. Disposable personal income → Net production of goods and services during the year (4) Thus, the correct answer is Option 3.",
+      "lucent_reference": "English Comprehension — Lucent English section"
+    },
+    {
+      "id": 34,
+      "section": "gk",
+      "text": "Ustad Zia Mohiuddin Dagar was a ___________ player of profound depth, favouring sparse and slow realizations of ragas.",
+      "options": {
+        "a": "Sitar",
+        "b": "Violin",
+        "c": "Flute",
+        "d": "Rudra veena"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "Ustad Zia Mohiuddin Dagar was a renowned player of the Rudra veena, an ancient Indian classical string instrument known for its deep and meditative tones.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 35,
+      "section": "gk",
+      "text": "The headquarters of the second Green Revolution cell was in ________.",
+      "options": {
+        "a": "Raipur",
+        "b": "Patna",
+        "c": "Kolkata",
+        "d": "Bhubaneswar"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Science — Lucent GK Chapter 1-3",
+      "correct_answer": "b",
+      "explanation": "The headquarters of the Second Green Revolution cell was established in Patna to promote agricultural advancements and ensure food security in eastern India.",
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+    },
+    {
+      "id": 36,
+      "section": "gk",
+      "text": "Who was the Viceroy of India when Mahatma Gandhi started Dandi March on 12 March 1930?",
+      "options": {
+        "a": "Lord Chelmsford",
+        "b": "Lord Minto II",
+        "c": "Lord Irwin",
+        "d": "Lord Willingdon"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "Mahatma Gandhi started the Dandi March as part of the Civil Disobedience Movement against the British salt tax on 12 March 1930. At that time, Lord Irwin was the Viceroy of India.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 37,
+      "section": "gk",
+      "text": "Who is the world’s most popular leader as per Global Leader Approval Ratings released by US-based Morning Consult in February 2023?",
+      "options": {
+        "a": "Xi Jinping",
+        "b": "Vladimir Putin",
+        "c": "Joe Biden",
+        "d": "Narendra Modi"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "According to the Global Leader Approval Ratings released by Morning Consult in February 2023, Indian Prime Minister Narendra Modi was ranked as the world’s most popular leader with the highest approval ratings.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 38,
+      "section": "gk",
+      "text": "In which year was Smart Cities Mission launched?",
+      "options": {
+        "a": "2015",
+        "b": "2013",
+        "c": "2019",
+        "d": "2018"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Current Affairs — Lucent + monthly CA",
+      "correct_answer": "a",
+      "explanation": "The Smart Cities Mission was launched by the Government of India on 25 June 2015 to promote sustainable and inclusive cities through technology and urban development initiatives.",
+      "lucent_reference": "Current Affairs — Lucent + monthly CA"
+    },
+    {
+      "id": 39,
+      "section": "gk",
+      "text": "Which of the following nations won the seven times women’s Asia Cup cricket Championship?",
+      "options": {
+        "a": "Pakistan",
+        "b": "Bangladesh",
+        "c": "India",
+        "d": "Sri Lanka"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The Indian women’s cricket team has won the Asia Cup a record seven times. This achievement reflects India’s dominance in women’s cricket in Asia.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 40,
+      "section": "gk",
+      "text": "Which Article of the Indian Constitution provides that the State must secure a social order to promote the welfare of people?",
+      "options": {
+        "a": "Article 37",
+        "b": "Article 38",
+        "c": "Article 39",
+        "d": "Article 36"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "b",
+      "explanation": "As per Article 38 of the Indian Constitution, the State shall strive to promote the welfare of the people by securing and protecting a social order that ensures justice, social, economic, and political.",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 41,
+      "section": "gk",
+      "text": "Identify a water-harvesting system found in Jaisalmer.",
+      "options": {
+        "a": "Guls",
+        "b": "Johads",
+        "c": "Khadins",
+        "d": "Kuls"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "Khadins are traditional water-harvesting systems found in Jaisalmer, Rajasthan. These structures store rainwater for agricultural purposes in arid regions.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 42,
+      "section": "gk",
+      "text": "The _________ were tributary chiefs of the Gupta dynasty. They established an independent kingdom in western India. Dhruvasena II was the most important ruler of this kingdom.",
+      "options": {
+        "a": "Maitrakas",
+        "b": "Maukharis",
+        "c": "Pushyabhutis",
+        "d": "Gurjara Pratiharas"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The Maitrakas were tributary chiefs under the Gupta dynasty who later established an independent kingdom in western India. Dhruvasena II Baladitya was one of their most prominent rulers.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 43,
+      "section": "gk",
+      "text": "As of 31 May 2021, only 47% of total routes and 39% of airports (unserved and underserved) have been operationalised under UDAN, according to ICRA. What is the full form of UDAN?",
+      "options": {
+        "a": "Udtha Desh Ka Aam Nayak",
+        "b": "Ude Desh Ka Aam Naagrik",
+        "c": "Unnath Desh Ka Aam Naagrik",
+        "d": "Ujwal Desh Ka Aam Naagrik"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "UDAN stands for “Ude Desh Ka Aam Naagrik.” It is a regional connectivity scheme launched by the Government of India to make air travel affordable and accessible to the common citizen.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 44,
+      "section": "gk",
+      "text": "Which of the following options is the most appropriate cause for unemployment in India?",
+      "options": {
+        "a": "Over population",
+        "b": "Environment conditions",
+        "c": "High educational systems",
+        "d": "Lack of labour force"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "Overpopulation is a significant cause of unemployment in India. The rapid increase in population leads to an imbalance between job opportunities and the available workforce.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 45,
+      "section": "gk",
+      "text": "As of June 2021, how many biosphere reserves are established in India?",
+      "options": {
+        "a": "18",
+        "b": "20",
+        "c": "26",
+        "d": "15"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "As of June 2021, there are a total of 18 biosphere reserves in India. These reserves aim to conserve biodiversity, promote research, and maintain ecological balance.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 46,
+      "section": "gk",
+      "text": "In which of the following battles did Muhammad of Ghor defeat Jayachandra of Gahadavala dynasty in 1194 AD?",
+      "options": {
+        "a": "First battle of Tarain",
+        "b": "Battle of Chandawar",
+        "c": "Battle of Anhilwara",
+        "d": "Second battle of Tarain"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The Battle of Chandawar in 1194 AD was fought between Muhammad of Ghor and Jayachandra of the Gahadavala dynasty. Muhammad of Ghor defeated Jayachandra, further consolidating his power in northern India.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 47,
+      "section": "gk",
+      "text": "The growth form of a plant, comprising its size, shape, and orientation is known as:",
+      "options": {
+        "a": "Habit",
+        "b": "Environment",
+        "c": "Habitat",
+        "d": "Growth pattern"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The term habit in botany refers to the growth form of a plant, including its size, shape, and orientation. Examples include trees, shrubs, and climbers, which describe the general physical characteristics of plants.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 48,
+      "section": "gk",
+      "text": "When and where did India win its first World Championships medal in Athletics?",
+      "options": {
+        "a": "2009, Germany",
+        "b": "2005, Finland",
+        "c": "2007, Japan",
+        "d": "2003, France"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "India won its first medal in the World Athletics Championships in 2003 in Paris, France. Anju Bobby George secured the bronze medal in the women’s long jump event, marking a historic achievement for India in athletics.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 49,
+      "section": "gk",
+      "text": "Tabla maestro, Bickram Ghosh, was awarded with which of the following awards in 2023 in the Contemporary Category?",
+      "options": {
+        "a": "Padma Shri",
+        "b": "Padma Bhushan",
+        "c": "Sangeet Natak Akademi",
+        "d": "Sangeet Kalanidhi"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "In 2023, renowned Tabla maestro Bickram Ghosh was honored with the Sangeet Natak Akademi Award in the Contemporary Category for his outstanding contributions to Indian classical and fusion music.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 50,
+      "section": "gk",
+      "text": "According to the Census of India 2011, the percentage of adolescent population (10-19 years) from the total population is how much?",
+      "options": {
+        "a": "22.9%",
+        "b": "21.9%",
+        "c": "20.9%",
+        "d": "19.9%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "As per the Census of India 2011, the percentage of adolescent population (10-19 years) in India was recorded as 20.9% of the total population. This reflects the significant presence of youth in India’s demographic structure.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 51,
+      "section": "quant",
+      "text": "A pair of straight lines from an external point F intersects a circle at A and B (FA < FB), and touches the circle at C. O is the centre of the circle. Given that ∠ACF = 50° and ∠AFC = 30°, find ∠AOB.",
+      "options": {
+        "a": "80°",
+        "b": "90°",
+        "c": "100°",
+        "d": "40°"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "c",
+      "explanation": "The angle at the center of a circle is twice the angle formed at the circumference or tangent: Given ∠ACF = 50° (angle between the tangent and the chord AC). From the tangent-chord theorem, ∠ACB = 50° (angle at the circumference). The angle subtended by the chord AB at the center (∠AOB) is twice the angle at the circumference: ∠AOB = 2 × 50° = 100°. Thus, the correct answer is 100°.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 52,
+      "section": "quant",
+      "text": "The difference between a discount of 25% and two successive discounts of 15% and 20% on a certain bill was ₹28. Find the amount of the bill.",
+      "options": {
+        "a": "₹500",
+        "b": "₹400",
+        "c": "₹450",
+        "d": "₹550"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Step 1: For a single discount of 25%, the price paid is: 75% of the bill = 0.75 × Bill Amount. Step 2: For two successive discounts of 15% and 20%: After 15% discount: Remaining = 85% = 0.85 × Bill Amount. After 20% discount: Remaining = 80% of 85% = 0.80 × 0.85 = 0.68 × Bill Amount. Step 3: Difference between the two payments: 0.75 - 0.68 = 0.07 (7% of the bill). Given that 7% of the bill is ₹28: Bill Amount = ₹28 × 100 ÷ 7 = ₹400. Thus, the correct answer is ₹400.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 53,
+      "section": "quant",
+      "text": "Which of the following numbers is divisible by 2, 5, 10, and 11?",
+      "options": {
+        "a": "203467",
+        "b": "830942",
+        "c": "589270",
+        "d": "1234560"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Number System — Lucent Maths Ch. 1-3",
+      "correct_answer": "c",
+      "explanation": "To check divisibility for 2, 5, 10, and 11: Divisibility by 2: The number must end in an even digit (0, 2, 4, 6, 8). Divisibility by 5: The number must end in 0 or 5. Divisibility by 10: The number must end in 0. Divisibility by 11: The alternating sum of its digits must be divisible by 11. Thus, the correct answer is 589270.",
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+    },
+    {
+      "id": 54,
+      "section": "quant",
+      "text": "Which of the following is the sum of the values of a and b if the equations ( 2x + y = a ) and ( 8x + by = 12) have infinite solutions?",
+      "options": {
+        "a": "16",
+        "b": "9",
+        "c": "7",
+        "d": "18"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "To solve for aaa and bbb such that the equations have infinite solutions, the two equations must represent the same line. This occurs when the coefficients of xxx, yyy, and the constants are proportional. The equations are: 1. 2x+y=a2x + y = a2x+y=a 2. 8x+by=128x + by = 128x+by=12 Step 1: Write the proportionality condition For the equations to have infinite solutions, the ratios of the coefficients of xxx, yyy, and the constants must be equal: 2/8=1b=a/12 Step 2: Solve for bbb 2/8=1/b Simplify ",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 55,
+      "section": "quant",
+      "text": "How much simple interest will ₹6,700 earn in 13 months at a 12% interest rate per annum?",
+      "options": {
+        "a": "₹871",
+        "b": "₹889",
+        "c": "₹821",
+        "d": "₹813"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Simple Interest (SI) is calculated as: SI = (P × R × T) ÷ 100 Where: Principal ( P = ₹6,700 ) Rate ( R = 12% ) per annum Time ( T = 13/12 ) years (13 months). Substitute the values: SI = (6,700 × 12 × 13) ÷ (100 × 12) Simplify: SI = (6,700 × 13) ÷ 100 = ₹871. Thus, the correct answer is ₹871.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 56,
+      "section": "quant",
+      "text": "If tan⁡θ⋅tan⁡4θ.tan6θ=1 where 6θ is an acute angle, then find the value of cot⁡5θ.",
+      "options": {
+        "a": "Square root of 3",
+        "b": "- Square root of 3",
+        "c": "1",
+        "d": "-1"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Step-by-Step Solution: Given Equation: tanθ⋅tan4θ⋅tan6θ=1 Key Trigonometric Identity: For three angles A,B,C, if: tanA⋅ tanB⋅ tanC=1, it implies: A+B+C= π /2 Applying the Identity: Here, the angles are: A=θ,B=4θ,C=6θ. So : θ+4θ+6θ= π/2 Solve for θ: 11𝜃 = 𝜋/2 𝜃= 𝜋/22 Find 5𝜃 : 5𝜃 = =5⋅ π/22 = 5π/22 Value of cot5θ: To compute cot5𝜃 note: cot5θ= 1/ tan5θ Since tan⁡5θ is well-defined (acute angle), we leave cot⁡5θ to evaluate based on specific trigonometric tables if needed. However, as tan⁡5θ=1 in ",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 57,
+      "section": "quant",
+      "text": "Study the given chart and answer the question that follows. The following chart shows the production of textbooks (in thousands) in the years 2018, 2020, and 2022 from the print houses A, B, and C, respectively. The ratio of textbooks produced by Print house B in the year 2018 to the textbooks produced by Print house C in the year 2020 is _____. 5 4 3 3",
+      "options": {
+        "a": "4 :",
+        "b": "3 :",
+        "c": "2 :",
+        "d": "4 :"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "To find the ratio, we consider the number of textbooks produced: Textbooks produced by Print house B in 2018: 40,000. Textbooks produced by Print house C in 2020: 30,000. The ratio is: 40,000 : 30,000 = 4 : 3. Thus, the correct answer is 4 : 3.",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 58,
+      "section": "quant",
+      "text": "In △ABD and △FEC: ∠BAD= 60° l(BD)=l(EC), ∠ABD=∠FCE=90°  l(AB)=l(FE). Find the ratio of △ABD to △FCE.",
+      "options": {
+        "a": "2 : 3",
+        "b": "1 : 2",
+        "c": "2 : 5",
+        "d": "2 :1"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "In the problem, the triangle's configurations might involve overlapping or shared regions that effectively double the area of one triangle relative to the other. The given answer of 2:1 there is a factor contributing to one triangle having double the area of the other. then the area ratio becomes: 2:1",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 59,
+      "section": "quant",
+      "text": "The following pie chart shows the percentage distribution of a total of 1600 employees in different departments of a company. The table shows the ratio of male to female employees in different departments. Study the information and answer the question that follows. What is the percentage of the number of employees in production department to the number of female employees of all the departments taken together? (correct to one decimal place)",
+      "options": {
+        "a": "59.1%",
+        "b": "50.7%",
+        "c": "64.3%",
+        "d": "44.9%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Step 1: Determine the number of employees in the production department (from the pie chart). Step 2: Use the male-to-female ratio for each department (from the table) to calculate the total number of female employees across all departments. Step 3: The percentage is calculated as: Percentage=(Employees in Production/Total Female Employees)×100 Production employees = 30% of 1600=480 Total female employees: HR: 80 IT: 144, Accounts: 280, Marketing: 128, Production: 180 Total = 80+144+280+128+180=8",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 60,
+      "section": "quant",
+      "text": "Find the smallest value that must be assigned to number ‘a’ in order for 91876a2 to be divisible by 8.",
+      "options": {
+        "a": "3",
+        "b": "0",
+        "c": "1",
+        "d": "2"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Number System — Lucent Maths Ch. 1-3",
+      "correct_answer": "a",
+      "explanation": "76a2 can be expressed as 7602mod8=2. For divisibility by 8, 2+10amod8=0. 10mod8=2, so 2+2amod8=0. Simplify: 2amod8=6, or a≡3mod4. a=3.",
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+    },
+    {
+      "id": 61,
+      "section": "quant",
+      "text": "Two pipes A and B can fill a tank in 1⅓ hours and 2 hours, respectively. If both pipes are opened simultaneously, in how much time will the tank be filled?",
+      "options": {
+        "a": "48 minutes",
+        "b": "55 minutes",
+        "c": "1¼ hours",
+        "d": "1⅔ hours"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Solution: Convert time into fractions: Pipe A can fill the tank in 1⅓ hours = 4/3 hours Pipe B can fill the tank in 2 hours. Calculate the rates of filling: Pipe A fills 1/4/3=3/4 of the tank per hour. Pipe B fills 1/2​ of the tank per hour. Combined rate=3​/4 + ½​=3​/4+2/4​=5/4​(tank per hour). Calculate the total time to fill the tank: The tank is filled at the rate of 5/4 per hour. Therefore, the time to fill the tank is: 1. Time=1/Rate=1/(5/4)=4/5 hours. Convert the time to minutes: 48 minut",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 62,
+      "section": "quant",
+      "text": "If ( a^2 + b^2 + c^2 = 2(a + c - 1) ), then the value of ( a^3 + b^3 + c^3 ) is:",
+      "options": {
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "4"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "a 2+b2+c2−2a−2c+2=0 Group terms involving a, 𝑏 and 𝑐 : 𝑎2−2𝑎+𝑐2−2𝑐+𝑏2+2=0 Complete the square for a and c: (a−1)2−1+(c−1)2−1+b2+2=0 Since squares of real numbers are non-negative, the only solution is: (a−1)2=0,(c−1)2=0,b2=0 a=1,c=1,b=0 Calculate a3+b3+c3 Substitute a=1 b=0 c=1 a3+b3+c3 = 1+0+1=2",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 63,
+      "section": "quant",
+      "text": "A boatman goes 2 km against the current of the stream in 1 hour and goes 1 km along with the current in 10 minutes. How long will it take to go 6 km in stationary water?",
+      "options": {
+        "a": "1 hr 15 min",
+        "b": "1 hr 30 min",
+        "c": "2 hr 30 min",
+        "d": "1 hr 45 min"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Given: Against the current: b−s=2km/h, With the current: b+s=6km/h. Solve for b: Add the equations: 2b=8⟹b=4km/h. Time in stationary water: In stationary water, speed b=4km/h. To travel 6 km: Time =Distance / Speed = 6/4=1.5 1.5hours=1hour+30minutes.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 64,
+      "section": "quant",
+      "text": "Find the values of , , and , so as to satisfy the equations given below:",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Solving the three linear equations simultaneously: 1. 2. 3. Using substitution or elimination, we get , , and .",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 65,
+      "section": "quant",
+      "text": "In 2010, a company’s total expenditure was categorised under different expense heads, and their percentage distribution is illustrated in the bar graph given below. The total amount of expenditure of the company is ______ times that of expenditure on R & D.",
+      "options": {
+        "a": "20",
+        "b": "38",
+        "c": "32",
+        "d": "28"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "5x −3y + 7z = 22 3x −5y −2z = −46 2x −2y + 5z = 24 x = −5 y = 3 z = 8 Step 1: Data extracted from the graph Percentage of total expenditure on R&D = 5%. Total expenditure of the company = 100%. The ratio of Total Expenditure to R&D Expenditure is calculated as: {Ratio} = fraction of {Total Expenditure}{Expenditure on R&D}= {100}{5}. From the bar graph, the expenditure ratio of the company to R & D is calculated to be 28 times.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 66,
+      "section": "quant",
+      "text": "The circumference of the base of a conical tent of height 8 m is 32 m. Find its curved surface area. x y z 5x −3y + 7z = 22; 3x −5y −2z = −46; 2x −2y + 5z = 24 x = −5, y = 3, z = −8 x = 5, y = −8, z = 3 x = −5, y = 3, z = 8 x = −5, y = −3, z = 8",
+      "options": {
+        "a": "128√5 m2",
+        "b": "162√3 m2",
+        "c": "132√3 m2",
+        "d": "164√5 m2"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "The radius of the base is obtained from the circumference formula , so . The slant height is calculated using . Substitute and to find the curved surface area , resulting in .",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 67,
+      "section": "quant",
+      "text": "Find the exact value of .",
+      "options": {
+        "a": "1.5",
+        "b": "0.5",
+        "c": "0.75",
+        "d": "-0.5"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": ".",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 68,
+      "section": "quant",
+      "text": "The mean proportional of 2 and 32 is ______.",
+      "options": {
+        "a": "16",
+        "b": "8",
+        "c": "12",
+        "d": "6"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "The mean proportional between two numbers and satisfies . Here, . r 2πr = 32 r = ​ = 2π 32 ​ π 16 l l = ​ r + h 2 2 r h = 8 πrl 128 ​ m 5 2 sin 150 = ∘ sin(180 − ∘ 30 ) = ∘ sin 30 = ∘ 0.5 x a b x = 2 a × b x = 2 2 × 32 = 64 ⇒x = ​ = 64 8",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 69,
+      "section": "quant",
+      "text": "The profit gained on selling a certain product is 320% of the cost. If the cost increases by 10% but the selling price remains constant, then what percentage of the selling price is the profit (correct to one decimal place)? sin 150∘",
+      "options": {
+        "a": "70.2%",
+        "b": "73.8%",
+        "c": "75.7%",
+        "d": "63.8%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Let cost price (CP) = , selling price (SP) = (since profit is 320% of CP). If CP increases by 10%, new CP = . Profit = . Percentage profit = .",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 70,
+      "section": "quant",
+      "text": "A circular arc whose radius is 12 cm makes an angle of 30° at the centre. Find the perimeter (in cm) of the sector formed. (Use π = 3.14)",
+      "options": {
+        "a": "30.28",
+        "b": "32.38",
+        "c": "28.64",
+        "d": "26.24"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "The perimeter of the sector = . Arc length = . Perimeter = .",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 71,
+      "section": "quant",
+      "text": "A merchant mixes two varieties of sugar of 5 kg and 3 kg, which costs him ₹4 and ₹6 per kg, respectively. What is the cost price (in ₹) of the mixture per kg?",
+      "options": {
+        "a": "4.35",
+        "b": "4.45",
+        "c": "4.75",
+        "d": "4.21"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "We use the weighted average formula for the cost of the mixture:",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 72,
+      "section": "quant",
+      "text": "The proportion of Suresh’s spending to saving is 3 : 1. His salary rises by 25%. What percentage of his expenditure will increase if his saving grows by 10%?",
+      "options": {
+        "a": "40%",
+        "b": "20%",
+        "c": "10%",
+        "d": "30%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Let Suresh’s initial income be units. Spending = , Saving = . After a 25% increase, income = . If saving increases by 10%, new saving = 100 420 110 420 −110 = 310 ​ × 420 310 100 ≈73.8% 2r + arc length ​ × 360 θ 2πr = ​ × 360 30 2 × 3.14 × 12 ≈6.28 cm 2 × 12 + 6.28 = 30.28 cm Cost price per kg = ​ = 5 + 3 (5 × 4) + (3 × 6) ​ = 8 20 + 18 ​ = 8 38 4.75 per kg. 100 75 25 125 25 × . Remaining for expenditure = . Increase in expenditure = , which is .",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 73,
+      "section": "quant",
+      "text": "The table below shows the production of three types of cars (A, B, and C) manufactured (in thousands) by an automobile company over the years. The average number of A-type cars produced by the company during 2012 to 2014 is what percent (rounded off to 1 decimal place) less than the combined average number of B-type and C-type cars produced by the company from 2013 to 2015?",
+      "options": {
+        "a": "36.6 %",
+        "b": "25.5 %",
+        "c": "26.6 %",
+        "d": "28.4 %"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Average of A-type cars (2012-2014) = . Average of B-type cars (2013-2015) = . Average of C-type cars (2013-2015) = . Combined average of B and C = . Percentage difference = .",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 74,
+      "section": "quant",
+      "text": "If ( 7 cos A = 6 ), then the numerical value of (Cosec A + cot A) / (Cosec A - cot A) is:",
+      "options": {
+        "a": "1",
+        "b": "0",
+        "c": "13",
+        "d": "−13"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given . Using , we find . Now, and . Thus, . C0scA−cotA / cosecA+cotA​= sqrrt13/sqrrt 1/13 = 13",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 75,
+      "section": "quant",
+      "text": "If the sectorial angle with radius 9.6 units is 75°, what is the length of the arc?",
+      "options": {
+        "a": "2π",
+        "b": "3π",
+        "c": "π",
+        "d": "4π"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "The length of the arc = , where and : 1.1 = 27.5 125 −27.5 = 97.5 97.5 −75 = 22.5 ​ × 75 22.5 100 = 30% ​ = 3 1750+1800+1950 1833.33 ​ = 3 2950+3100+3240 3096.67 ​ = 3 2070+3150+3290 2836.67 ​ = 2 3096.67+2836.67 2966.67 ​ × 2966.67 2966.67−1833.33 100 ≈26.6% 7 cos A = 6 ⇒cos A = ​7 6 sin A + 2 cos A = 2 1 sin A = ​ = 7 ​ 49−36 ​ 7 ​ 13 cosec A = ​ = sin A 1 ​ ​ 13 7 cot A = = sin A cos A ​ ​ 13 6 cosec A + cot A = ​ + ​ 13 7 ​ = ​ 13 6 ​ = ​ 13 13 ​ 13 ​ × 360 θ 2πr θ = 75∘ r = 9.6",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 76,
+      "section": "english",
+      "text": "Select the option that correctly expresses the given sentence in passive voice. I will never overlook this creativity.",
+      "options": {
+        "a": "This creativity will never be overlooked by me.",
+        "b": "This creativity will be overlooked by me.",
+        "c": "This creativity will being overlooked by me.",
+        "d": "This creativity will not never be overlooked by me."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "To convert an active voice sentence to passive voice: - Identify the subject (I), object (this creativity), and verb (will overlook). - Rearrange as: \"Object + helping verb + past participle + by + subject\". Thus, the correct answer is This creativity will never be overlooked by me.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 77,
+      "section": "english",
+      "text": "Select the option that can be used as a one-word substitute for the given group of words. A place where birds are kept.",
+      "options": {
+        "a": "Zoo",
+        "b": "Aviary",
+        "c": "Sanctuary",
+        "d": "Hive"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "An Aviary is a large enclosure for keeping birds. It is the correct one-word substitute for a place where birds are kept.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 78,
+      "section": "english",
+      "text": "Select the most appropriate ANTONYM of the given word. Catastrophe",
+      "options": {
+        "a": "Success",
+        "b": "Nurture",
+        "c": "Immaculate",
+        "d": "Disaster"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The word Catastrophe means \"a disaster or a terrible event\". The antonym of catastrophe is Success, which means \"a favorable outcome\".",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 79,
+      "section": "english",
+      "text": "Select the most appropriate option that can substitute the underlined segment in the given sentence. \"Beyond skills, experience, and training, companies search for applicants who display excitement — whom they believe will carry out allocated responsibilities cheerfully and cooperatively.\"",
+      "options": {
+        "a": "shall take up any designated obligations",
+        "b": "will execute assigned duties",
+        "c": "will demonstrate non-biased work",
+        "d": "should pick up all skills and works"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "Arc length = ​ × 360 75 2 × π × 9.6 = 4π units. The correct substitution for the underlined segment is will execute assigned duties. It matches the context of performing responsibilities cheerfully and cooperatively.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 80,
+      "section": "english",
+      "text": "Select the most appropriate option to fill in the blank. After years of fights with his neighbour Ram, Shekhar decided to hold out the _______ and invited Ram for tea.",
+      "options": {
+        "a": "poker face",
+        "b": "comparing apples to oranges",
+        "c": "chip on shoulder",
+        "d": "olive branch"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Reading Comprehension — daily RC practice",
+      "correct_answer": "d",
+      "explanation": "The idiom hold out the olive branch means \"to make a gesture of peace or reconciliation.\" Hence, it is the correct option in this context.",
+      "lucent_reference": "English Comprehension — Lucent English section"
+    },
+    {
+      "id": 81,
+      "section": "english",
+      "text": "Select the INCORRECTLY spelt word.",
+      "options": {
+        "a": "Centenary",
+        "b": "Consumerist",
+        "c": "Capitalist",
+        "d": "Countemptible"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct spelling is Contemptible. The word \"Countemptible\" is incorrectly spelt.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 82,
+      "section": "english",
+      "text": "Select the most appropriate ANTONYM of the underlined word in the given sentence. One must be very strong to lift this box of glass jars.",
+      "options": {
+        "a": "Mighty",
+        "b": "Weak",
+        "c": "Complicated",
+        "d": "Rugged"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The antonym of the word strong is Weak, which means \"lacking physical strength\".",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 83,
+      "section": "english",
+      "text": "Select the most appropriate meaning of the underlined idiom. Anand personally believes in the motto, “When life gives you lemons, make lemonade.”",
+      "options": {
+        "a": "Earn the maximum out of business",
+        "b": "Nourish health",
+        "c": "Enjoy the most when the season is favourable",
+        "d": "Make the best out of difficult situations"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The idiom When life gives you lemons, make lemonade means \"to make the best out of difficult situations.\"",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 84,
+      "section": "english",
+      "text": "Select the most appropriate ANTONYM of the given word. Monotonous",
+      "options": {
+        "a": "Tiresome",
+        "b": "Tedious",
+        "c": "Engrossing",
+        "d": "Rational"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The word Monotonous means \"dull, repetitive, or boring.\" The antonym is Engrossing, which means \"captivating or highly interesting.\"",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 85,
+      "section": "english",
+      "text": "Identify the INCORRECTLY spelt word in the following sentence. You need to be concious enough to listen to the question.",
+      "options": {
+        "a": "concious",
+        "b": "enough",
+        "c": "question",
+        "d": "listen"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct spelling is conscious. The word \"concious\" is incorrectly spelt.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 86,
+      "section": "english",
+      "text": "Select the most appropriate synonym to replace the underlined word in the given sentence. How did we end up in this rapturous situation?",
+      "options": {
+        "a": "ecstatic",
+        "b": "terrifying",
+        "c": "misleading",
+        "d": "disastrous"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The word rapturous means \"showing great joy or delight.\" The synonym for rapturous is ecstatic, which also means extremely happy or joyful. Thus, Option 1 is correct.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 87,
+      "section": "english",
+      "text": "Select the most appropriate option that can substitute the underlined segment in the given sentence. The mother asked the child, “Will you tell me who did accompany you to the airport?”",
+      "options": {
+        "a": "who accompanies you",
+        "b": "who does accompany you",
+        "c": "who accompanied you",
+        "d": "who must be accompanied you"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The sentence is in past tense, so the correct substitution is who accompanied you. \"Did accompany\" is unnecessarily complicated and not grammatically ideal here. Thus, Option 3 is correct.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 88,
+      "section": "english",
+      "text": "Sentences of a paragraph are given below in jumbled order. Select the option that arranges the sentences in the correct sequence to form a meaningful and coherent paragraph. A) This past summer, my dream finally came true. B) Strange lands, exciting places, and new cultures have always fascinated me. C) Ever since I was a little girl, I dreamed about travelling overseas. D) I got to travel to England, France, Switzerland, and Germany.",
+      "options": {
+        "a": "DCBA",
+        "b": "CBAD",
+        "c": "ABCD",
+        "d": "BADC"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The correct sequence is CBAD because it logically flows as: 1. C) The dream starts during childhood. 2. B) The fascination with strange lands. 3. A) The dream finally comes true. 4. D) The description of places visited. Thus, Option 2 is correct.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 89,
+      "section": "english",
+      "text": "Select the most appropriate synonym of the given word. Rectify",
+      "options": {
+        "a": "mar",
+        "b": "amend",
+        "c": "corrupt",
+        "d": "upset"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The word Rectify means \"to correct or make something right.\" The synonym for rectify is amend, which means to improve or correct. Thus, Option 2 is correct.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 90,
+      "section": "english",
+      "text": "Select the most appropriate option to fill in the blank. To __________ the ticket, Amith had to visit the travel agency many times.",
+      "options": {
+        "a": "contract",
+        "b": "confirm",
+        "c": "conform",
+        "d": "convention"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Reading Comprehension — daily RC practice",
+      "correct_answer": "b",
+      "explanation": "The correct word is confirm, as it means \"to verify or ensure something is accurate or accepted.\" In this context, Amith is verifying the ticket. Thus, Option 2 is correct.",
+      "lucent_reference": "English Comprehension — Lucent English section"
+    },
+    {
+      "id": 91,
+      "section": "english",
+      "text": "The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. My brother received / his MBA degree into / the university last year.",
+      "options": {
+        "a": "the university last year",
+        "b": "his MBA degree into",
+        "c": "No error",
+        "d": "My brother received"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The phrase \"his MBA degree into\" is incorrect because \"into\" should be replaced with \"from\" to indicate the institution where the degree was received. The corrected sentence is: \"My brother received his MBA degree from the university last year.\"",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 92,
+      "section": "english",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. world.",
+      "options": {
+        "a": "ABCD",
+        "b": "DACB",
+        "c": "CABD",
+        "d": "ACDB"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct sequence is ACDB: 1. D: Today, it is very affordable and available to everyone. 2. A: Mobile phones or smartphones are becoming popular all over the world. 3. C: It is the most widely used means of communication today. 4. B: But at the same time, it also harms us in many ways. This order creates a coherent and logical paragraph. Thus, Option 2 is correct.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 93,
+      "section": "english",
+      "text": "Select the option that can be used as a one-word substitute for the given phrase. Incapable of being defeated",
+      "options": {
+        "a": "Invisible",
+        "b": "Unavoidable",
+        "c": "Invincible",
+        "d": "Ineluctable"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The word Invincible means \"incapable of being defeated or conquered.\" It perfectly matches the given phrase. Thus, Option 3 is correct.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 94,
+      "section": "english",
+      "text": "Select the option that correctly expresses the following sentence in passive voice. Who invited you to this party?",
+      "options": {
+        "a": "By whom you are invited to this party?",
+        "b": "By whom are you invited to this party?",
+        "c": "By whom you were invited to this party?",
+        "d": "By whom were you invited to this party?"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "To convert a question into passive voice, follow these steps: - Identify the subject, verb, and object. - Change the structure: \"Who invited you?\" becomes \"By whom were you invited?\" The correct sentence is: By whom were you invited to this party? Thus, Option 4 is correct.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 95,
+      "section": "english",
+      "text": "The following sentence has been divided into four segments. Identify the segment that contains an error in the usage of the interjection. He replied / in a dry tone, / “Ouch! I will not work / for you anymore.”",
+      "options": {
+        "a": "in a dry tone,",
+        "b": "He replied",
+        "c": "for you anymore.”",
+        "d": "“Ouch! I will not work"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The interjection \"Ouch!\" is incorrectly used here as it does not logically fit into the context of the sentence. Interjections like \"Ouch!\" express sudden pain, while the sentence context refers to refusal, not pain. Thus, Option 4 is correct.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 96,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Gandhi, (1)_________ father of the Indian nation, practiced ‘ahimsa’ in his personal and political life. He firmly believed that non- violence is not meant merely for monks, saints and priests; it is for commoners too. If violence is the law of the (2)_______-beasts, non-violence is the law of the civilised human species. ‘The spirit of the brute is inactive and so he knows no law; he knows only physical might. The dignity of man requires obedience to a higher law, to strength of the spirit,’ Gandhi said. Ahimsa, to Gandhiji, meant that one should love all; even (3)________ enemies. And the expression of love, ahimsa, should be in such a manner that it impresses itself indelibly upon the so-called enemy, and then the enemy must return that love. It is a practically (4)________ philosophy. Gandhi was realistic; he believed that non-violence provides the fullest protection to one’s self-respect and sense of humour. It won’t work in the defence of (5)_______ gains and immoral acts. He called his marches off when people indulged in violence during protests for India’s freedom. His faith in ‘ahimsa’ played an influential role in enabling the creation of an independent India in 1947, with minimum bloodshed, breaking the shackles framed by the British. Gandhi, (1) _______ father of the Indian nation, practiced ‘ahimsa’ in his personal and political life.",
+      "options": {
+        "a": "an",
+        "b": "for",
+        "c": "the",
+        "d": "a"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The sentence refers to a specific person, Gandhi, who is well known as the father of the Indian nation. The correct article to use is \"the\" because it is used for unique nouns. Thus, the correct answer is Option 3: the.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 97,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Gandhi, (1)_________ father of the Indian nation, practiced ‘ahimsa’ in his personal and political life. He firmly believed that non- violence is not meant merely for monks, saints and priests; it is for commoners too. If violence is the law of the (2)_______-beasts, non-violence is the law of the civilised human species. ‘The spirit of the brute is inactive and so he knows no law; he knows only physical might. The dignity of man requires obedience to a higher law, to strength of the spirit,’ Gandhi said. Ahimsa, to Gandhiji, meant that one should love all; even (3)________ enemies. And the expression of love, ahimsa, should be in such a manner that it impresses itself indelibly upon the so-called enemy, and then the enemy must return that love. It is a practically (4)________ philosophy. Gandhi was realistic; he believed that non-violence provides the fullest protection to one’s self-respect and sense of humour. It won’t work in the defence of (5)_______ gains and immoral acts. He called his marches off when people indulged in violence during protests for India’s freedom. His faith in ‘ahimsa’ played an influential role in enabling the creation of an independent India in 1947, with minimum bloodshed, breaking the shackles framed by the British. If violence is the law of the (2) _______-beasts, non-violence is the law of the civilised human species.",
+      "options": {
+        "a": "forest-living",
+        "b": "life",
+        "c": "forest-lived",
+        "d": "alive"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The phrase describes beasts and the \"law of life,\" contrasting violent instincts with civilized human behavior. The word that best completes the sentence is life. Thus, Option 2 is correct.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 98,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Gandhi, (1)_________ father of the Indian nation, practiced ‘ahimsa’ in his personal and political life. He firmly believed that non- violence is not meant merely for monks, saints and priests; it is for commoners too. If violence is the law of the (2)_______-beasts, non-violence is the law of the civilised human species. ‘The spirit of the brute is inactive and so he knows no law; he knows only physical might. The dignity of man requires obedience to a higher law, to strength of the spirit,’ Gandhi said. Ahimsa, to Gandhiji, meant that one should love all; even (3)________ enemies. And the expression of love, ahimsa, should be in such a manner that it impresses itself indelibly upon the so-called enemy, and then the enemy must return that love. It is a practically (4)________ philosophy. Gandhi was realistic; he believed that non-violence provides the fullest protection to one’s self-respect and sense of humour. It won’t work in the defence of (5)_______ gains and immoral acts. He called his marches off when people indulged in violence during protests for India’s freedom. His faith in ‘ahimsa’ played an influential role in enabling the creation of an independent India in 1947, with minimum bloodshed, breaking the shackles framed by the British. Ahimsa, to Gandhiji, meant that one should love all; even (3) _______ enemies.",
+      "options": {
+        "a": "her",
+        "b": "its",
+        "c": "one’s",
+        "d": "one"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The possessive pronoun \"one’s\" is the correct choice to match the general tone of the sentence. It refers to a person in a general sense and fits naturally in the sentence. Thus, Option 3 is correct.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 99,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Gandhi, (1)_________ father of the Indian nation, practiced ‘ahimsa’ in his personal and political life. He firmly believed that non- violence is not meant merely for monks, saints and priests; it is for commoners too. If violence is the law of the (2)_______-beasts, non-violence is the law of the civilised human species. ‘The spirit of the brute is inactive and so he knows no law; he knows only physical might. The dignity of man requires obedience to a higher law, to strength of the spirit,’ Gandhi said. Ahimsa, to Gandhiji, meant that one should love all; even (3)________ enemies. And the expression of love, ahimsa, should be in such a manner that it impresses itself indelibly upon the so-called enemy, and then the enemy must return that love. It is a practically (4)________ philosophy. Gandhi was realistic; he believed that non-violence provides the fullest protection to one’s self-respect and sense of humour. It won’t work in the defence of (5)_______ gains and immoral acts. He called his marches off when people indulged in violence during protests for India’s freedom. His faith in ‘ahimsa’ played an influential role in enabling the creation of an independent India in 1947, with minimum bloodshed, breaking the shackles framed by the British. And the expression of love, ahimsa, should be in such a manner that it impresses itself indelibly upon the so-called enemy, and then the enemy must return that love. It is a practically (4) _______ philosophy.",
+      "options": {
+        "a": "prove",
+        "b": "approved",
+        "c": "proven",
+        "d": "proving"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct word is \"proven\", which means something that is established or demonstrated to be true. The phrase \"practically proven philosophy\" conveys that Gandhi's philosophy of ahimsa has been demonstrated to work effectively. Thus, Option 3 is correct.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 100,
+      "section": "english",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Gandhi, (1)_________ father of the Indian nation, practiced ‘ahimsa’ in his personal and political life. He firmly believed that non- violence is not meant merely for monks, saints and priests; it is for commoners too. If violence is the law of the (2)_______-beasts, non-violence is the law of the civilised human species. ‘The spirit of the brute is inactive and so he knows no law; he knows only physical might. The dignity of man requires obedience to a higher law, to strength of the spirit,’ Gandhi said. Ahimsa, to Gandhiji, meant that one should love all; even (3)________ enemies. And the expression of love, ahimsa, should be in such a manner that it impresses itself indelibly upon the so-called enemy, and then the enemy must return that love. It is a practically (4)________ philosophy. Gandhi was realistic; he believed that non-violence provides the fullest protection to one’s self-respect and sense of humour. It won’t work in the defence of (5)_______ gains and immoral acts. He called his marches off when people indulged in violence during protests for India’s freedom. His faith in ‘ahimsa’ played an influential role in enabling the creation of an independent India in 1947, with minimum bloodshed, breaking the shackles framed by the British. It won’t work in the defence of (5) _______ gains and immoral acts. Answers",
+      "options": {
+        "a": "relevant",
+        "b": "ill-gotten",
+        "c": "ill-will",
+        "d": "moral"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The term \"ill-gotten\" refers to something that is acquired in a dishonest or immoral way. The sentence implies that non-violence cannot defend immoral or dishonest gains. Thus, Option 2 is correct.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    }
+  ],
+  "pdf_path": "question_papers/2024/2024-09-12_shift-3_english.pdf"
+}

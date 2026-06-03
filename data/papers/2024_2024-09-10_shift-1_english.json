@@ -1,0 +1,1745 @@
+{
+  "id": "2024_2024-09-10_shift-1_english",
+  "year": "2024",
+  "date": "2024-09-10",
+  "shift": 1,
+  "language": "english",
+  "label": "SSC CGL 2024 Tier-I (2024-09-10) Shift 1",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": "reasoning",
+      "text": "Six letters S, T, M, P, R and C are written on different faces of a dice. Two positions of this dice are shown in the figures below. Find the letter on the face opposite to M.",
+      "options": {
+        "a": "R",
+        "b": "P",
+        "c": "C",
+        "d": "S"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "To determine the letter on the face opposite to M We analyze the two positions of the dice provided in the problem: Position 1: The visible letters are S, T, and M. Position 2: The visible letters are T, P, and R. Step 1: Observing the common letter In the two positions, T is visible in both views. This tells us that T is not on the opposite faces of S, M, P, or R. Step 2: Determining adjacency In Position 1, S and M are adjacent to T. In Position 2, P and R are adjacent to T. Therefore, S, M, P",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 2,
+      "section": "reasoning",
+      "text": "Identify the figure given in the options which when put in place of the question mark (?) will logically complete the series.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Identify the logical progression in the sequence of figures by analyzing geometric or rotational patterns. Replace the missing figure with the one that matches this sequence. In this type of question we compare 2 with 3rd figure and 4th with 5th, so what so ever pattern you going to find in 2nd and 3rd just apply that on 4th and 5th.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 3,
+      "section": "reasoning",
+      "text": "‘Blossom’ is related to ‘Wither’ in the same way as ‘Stagnate’ is related to ‘________’. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.)",
+      "options": {
+        "a": "Stand",
+        "b": "Rest",
+        "c": "Languish",
+        "d": "Flow"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "d",
+      "explanation": "The relationship involves opposites. 'Blossom' (to bloom) is the opposite of 'Wither' (to fade). Similarly, 'Stagnate' (to remain still) is opposite to 'Flow' (to move or progress).",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 4,
+      "section": "reasoning",
+      "text": "Which two signs should be interchanged to make the following equation correct? 18 − 23 × 455 ÷ 7 + 28 = 377",
+      "options": {
+        "a": "+ and ×",
+        "b": "− and ×",
+        "c": "− and +",
+        "d": "÷ and −"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Interchanging − and × gives the modified equation: 18 × 23 − 455 ÷ 7 + 28 = 377. Solve step-by-step: First, calculate 18 × 23 = 414. Then, 455 ÷ 7 = 65. Subtract 65 from 414 to get 349, and finally add 28 to get 377.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 5,
+      "section": "reasoning",
+      "text": "What will come in place of the question mark (?) in the following equation if ‘+’ and ‘÷’ are interchanged and ‘×’ and ‘–’ are interchanged? 4 − 12 + 3 ÷ 12 × 6 = ?",
+      "options": {
+        "a": "13",
+        "b": "46",
+        "c": "11",
+        "d": "22"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "Given Equation The original equation is: 4 − 12 + 3 ÷ 12 × 6 = ? Operations are interchanged as follows: + is replaced by ÷ ÷ is replaced by + × is replaced by − − is replaced by × Step 1: Substitute the New Operations The rewritten equation becomes: 4 × 12 ÷ 3 + 12 − 6 Step 2: Follow the BODMAS Rule We solve step by step: 1. Division first: 12 ÷ 3 = 4 2. Substitute: 4 × 4 + 12 − 6 3. Multiplication: 4 × 4 = 16 4. Addition: 16 + 12 = 28 5. Subtraction: 28 − 6 = 22 Final Answer The result of the ",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 6,
+      "section": "reasoning",
+      "text": "The position of how many letters will remain unchanged if each of the letters in the word ‘PRANKED’ is arranged in the English alphabetical order?",
+      "options": {
+        "a": "One",
+        "b": "Three",
+        "c": "None",
+        "d": "Two"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Step 1: Write the Word in Alphabetical Order The word \"PRANKED\" has the following letters: P, R, A, N, K, E, D. Arranging these letters in alphabetical order gives: A, D, E, K, N, P, R. Step 2: Compare the Positions Original: P, R, A, N, K, E, D Alphabetical: A, D, E, K, N, P, R Step 3: Check for Unchanged Positions Compare the letters at each position: The first letter in the original (P) becomes A , so it changes. The second letter ( R) becomes D, so it changes. The third letter (A ) becomes E",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 7,
+      "section": "reasoning",
+      "text": "10 is related to 15 following certain logic. Following the same logic, 42 is related to 63. To which of the following numbers is 22 related, following the same logic? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+      "options": {
+        "a": "28",
+        "b": "30",
+        "c": "33",
+        "d": "31"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Step 1: Analyze the Relationship Observe the given examples: 10 → 15 42 → 63 The second number is obtained by multiplying the first number by 1.5: 10 × 1.5 = 15 42 × 1.5 = 63 Step 2: Apply the Same Logic to 22 Using the same relationship: 22 × 1.5 = 33",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 8,
+      "section": "reasoning",
+      "text": "How many squares are there in the given figure?",
+      "options": {
+        "a": "14",
+        "b": "12",
+        "c": "15",
+        "d": "13"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Count all the squares in the figure, including smaller squares, larger composite squares, and overlapping squares. The total is 14.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 9,
+      "section": "reasoning",
+      "text": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters, consonants, or vowels in the word.) Temerity: Shyness :: Pique: ?",
+      "options": {
+        "a": "Resentment",
+        "b": "Anger",
+        "c": "Delight",
+        "d": "Offence"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Step 1: Understand the Relationship The relationship between \"Temerity\" and \"Shyness\" is one of opposites: Temerity: Boldness or excessive confidence. Shyness: The opposite of temerity. Step 2: Apply the Same Logic to \"Pique\" Pique means a feeling of irritation or resentment. The opposite of Pique is Delight, which implies pleasure or satisfaction. Final Answer Option 3: Delight",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 10,
+      "section": "reasoning",
+      "text": "Select the option that represents the letters that when placed from left to right in the blanks below will complete the given letter series. L M B A _ H O L M B A C _ O L M _ A C H O L _ B A C H O L _",
+      "options": {
+        "a": "CHMBM",
+        "b": "CMHBM",
+        "c": "CHBMM",
+        "d": "CHMMB"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "Step 1: Identify the Repeating Segment Observe the existing sequence: LMBA_ HOLMBAC_ OLM_ ACHOL_ BACHOL_ The repeating structure seems to be based on the sequence: LMBACHO. Step 2: Fill in the Blanks Using the repeating sequence LMBACHO: The 5th blank should be C. The 12th blank should be H. The 17th blank should be B. The 23rd blank should be M. The 30th blank should be M. Final Answer The letters are C, H, B, M, M, corresponding to Option 3: CHBMM.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 11,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following set: (7, 9, 48) (6, 8, 42). (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/deleting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+      "options": {
+        "a": "(8, 10, 47)",
+        "b": "(9, 11, 56)",
+        "c": "(11, 13, 72)",
+        "d": "(10, 12, 54)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "d",
+      "explanation": "Analyze the Given Example Set 1: (7, 9, 48) Observe the first two numbers: 7 and 9. The third number, 48, is derived as: 7 × 9 − (7 + 9) = 63 − 15 = 48 Set 2: (6, 8, 42) Using the same logic: 6 × 8 − (6 + 8) = 48 − 12 = 42 Apply the Logic to the Options Option 1: (8, 10, 47) 8 × 10 − (8 + 10) = 80 − 18 = 62 ≠ 47 Option 2: (9, 11, 56) 9 × 11 − (9 + 11) = 99 − 20 = 79 ≠ 56 Option 3: (11, 13, 72) 11 × 13 − (11 + 13) = 143 − 26 = 72 Option 4: (10, 12, 54) 10 × 12 − (10 + 12) = 120 − 22 = 98 ≠ 54 Fin",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 12,
+      "section": "reasoning",
+      "text": "Three of the following four options are alike in a certain way and thus form a group. Which is the option that does NOT belong to that group? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed).",
+      "options": {
+        "a": "2 – 4 – 8",
+        "b": "2 – 2 – 4",
+        "c": "3 – 2 – 5",
+        "d": "1 – 3 – 3"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Explanation The pattern among the options involves checking if the last number in each set is the product of the first two numbers: Option 1: 2 - 4 - 8 2 × 4 = 8 (Follows the pattern) Option 2: 2 - 2 - 4 2 × 2 = 4 (Follows the pattern) Option 3: 3 - 2 - 5 3 × 2 = 6 ≠ 5 (Does NOT follow the pattern) Option 4: 1 - 3 - 3 1 × 3 = 3 (Follows the pattern) Conclusion Option 3: 3 - 2 - 5 is the odd one out.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 13,
+      "section": "reasoning",
+      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: Some boxes are cartons. All cartons are papers. Some cartons are utensils. Conclusion (I): No box is a utensil. Conclusion (II): Some papers are utensils.",
+      "options": {
+        "a": "Both conclusions (I) and (II) follow",
+        "b": "Neither conclusion (I) nor (II) follows",
+        "c": "Only conclusion (II) follows",
+        "d": "Only conclusion (I) follows"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Syllogism — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Based on the statements: ‘Some cartons are utensils’ implies ‘Some papers are utensils’ because all cartons are papers. There is no direct information linking boxes to utensils, so conclusion (I) does not follow. Conclusion (II) logically follows.",
+      "lucent_reference": "Syllogism — Lucent: Reasoning"
+    },
+    {
+      "id": 14,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (79, 58, 62) (54, 33, 37) (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/deleting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.",
+      "options": {
+        "a": "(59, 33, 43)",
+        "b": "(47, 36, 41)",
+        "c": "(66, 45, 49)",
+        "d": "(43, 25, 30)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "c",
+      "explanation": "The relationship is: (First number − Second number) + Third number = 79 in the first set. Similarly, in the third option: (66 − 45) + 49 = 79.",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 15,
+      "section": "reasoning",
+      "text": "In a certain code language, ‘sit on chair’ is coded as 'sk mi cn' and ‘the chair broke’ is coded as ‘gm fr mi’. How is ‘chair’ coded in the given language?",
+      "options": {
+        "a": "sk",
+        "b": "cn",
+        "c": "mi",
+        "d": "gm"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The word ‘chair’ appears in both phrases, and its code ‘mi’ is common to both sets of codes. Therefore, ‘chair’ is coded as ‘mi’.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 16,
+      "section": "reasoning",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The correct mirror image can be identified by reflecting the given figure across the line MN. The positions of the elements and their orientation will flip horizontally.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 17,
+      "section": "reasoning",
+      "text": "Which figure should replace the question mark (?) if the following series were to be continued?",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Observe the pattern in the given series, such as rotation, addition of new elements, or transformations. Choose the option that aligns with this progression.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 18,
+      "section": "reasoning",
+      "text": "In a certain code language, 'BELL' is written as 'MKFA' and 'BOND' is written as 'EMPA'. How will 'BLEW’ be written in that language?",
+      "options": {
+        "a": "XMDA",
+        "b": "XMAD",
+        "c": "XDAM",
+        "d": "XDMA"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Hence, XDMA is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 19,
+      "section": "reasoning",
+      "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Unfold the paper logically based on the cuts shown in the folded diagram. The resulting figure will exhibit symmetry corresponding to the folding pattern.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 20,
+      "section": "reasoning",
+      "text": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the one that is different. The odd one out is not based on the number of consonants/vowels or their position in the letter cluster.",
+      "options": {
+        "a": "LQV",
+        "b": "DIN",
+        "c": "PTX",
+        "d": "AFK"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "b",
+      "explanation": "Examine the Patterns in the Given Letter Clusters LQV: The positions of the letters in the alphabet are: L = 12, Q = 17, V = 22 The difference between consecutive letters is +5 ( 12 → 17 → 22). DIN: The positions of the letters are: D = 4, I = 9, N = 14 The difference between consecutive letters is +5 ( 4 → 9 → 14). PTX: The positions of the letters are: P = 16, T = 20, X = 24 The difference between consecutive letters is +4 ( 16 → 20 → 24). AFK: The positions of the letters are: A = 1, F = 6, K",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 21,
+      "section": "reasoning",
+      "text": "Which letter-cluster will replace the question mark (?) to complete the given series? ZVRN, VSPM, RPNL, ?, JJJJ",
+      "options": {
+        "a": "RMLN",
+        "b": "RNLL",
+        "c": "RNLK",
+        "d": "NMLK"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The pattern involves decreasing the first letter by 4 alphabetically (Z → V → R → N → J), the second letter by 3 (V → S → P → M → J), the third letter by 2 (R → P → N → L → J), and the fourth letter by 1 (N → M → L → K → J). Thus, the missing cluster is NMLK.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 22,
+      "section": "reasoning",
+      "text": "Select the number from among the given options that can replace the question mark (?) in the following series: 23, 27, 43, 79, 143, ?",
+      "options": {
+        "a": "240",
+        "b": "243",
+        "c": "250",
+        "d": "200"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The series increases progressively based on a pattern: 22, 42, 62, 82, 102 difference between them is measured here so next will be 243.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 23,
+      "section": "reasoning",
+      "text": "In a certain code language, A # B means A is the sister of B, A @ B means A is the son of B, A & B means A is the wife of B, and A % B means A is the father of B. How is Q related to R if P & Q % L # R & K?",
+      "options": {
+        "a": "Sister",
+        "b": "Wife",
+        "c": "Father",
+        "d": "Mother"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Expression: P & Q % L # R & K P & Q: P is the wife of Q. Q % L: Q is the father of L. L # R: L is the sister of R. R & K: R is the wife of K. Determine Q's Relationship to R From the analysis: Q is the father of L. L is the sister of R. Therefore, Q is also the father of R. Final Answer Option 3: Father",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 24,
+      "section": "reasoning",
+      "text": "Select the option that can replace the question mark (?) in the following series: FM61, EK58, DI55, CG52, ?",
+      "options": {
+        "a": "BE49",
+        "b": "CE46",
+        "c": "CD44",
+        "d": "BF48"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The pattern involves decreasing the first letter by 1 (F → E → D → C → B), the second letter by 1 (M → K → I → G → E), and subtracting 3 from the number (61 → 58 → 55 → 52 → 49). Thus, the missing term is BE49.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 25,
+      "section": "reasoning",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The correct mirror image can be determined by reflecting the given figure along the line MN. The orientation of all elements flips horizontally, maintaining symmetry.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 26,
+      "section": "gk",
+      "text": "In which of the following cities of Manipur is the Jawaharlal Nehru Manipur Dance Academy located?",
+      "options": {
+        "a": "Imphal",
+        "b": "Ukhrul",
+        "c": "Chandel",
+        "d": "Thoubal"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The Jawaharlal Nehru Manipur Dance Academy, a premier institution for Manipuri dance, is located in Imphal, the capital city of Manipur.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 27,
+      "section": "gk",
+      "text": "By which of the following state governments is the Tansen Music Festival organised?",
+      "options": {
+        "a": "Maharashtra Government",
+        "b": "Madhya Pradesh Government",
+        "c": "Rajasthan Government",
+        "d": "Uttar Pradesh Government"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The Tansen Music Festival is organized by the Government of Madhya Pradesh annually in Gwalior to honor the memory of Tansen, the legendary musician.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 28,
+      "section": "gk",
+      "text": "Which of the following places is related to Gandhi’s Satyagraha of the year 1917?",
+      "options": {
+        "a": "Kheda",
+        "b": "Ahmedabad",
+        "c": "Champaran",
+        "d": "Bardoli"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "Champaran in Bihar was the site of Gandhi’s first Satyagraha in 1917, aimed at addressing the plight of indigo farmers.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 29,
+      "section": "gk",
+      "text": "Hubbardia heptaneuron, which has become endangered, is a species of which of the following?",
+      "options": {
+        "a": "Grass",
+        "b": "Bamboo",
+        "c": "Tiger",
+        "d": "Crane"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "Hubbardia heptaneuron is an endangered species of grass native to certain regions and known for its ecological importance.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 30,
+      "section": "gk",
+      "text": "Which of the following is in geographical proximity to Sri Lanka?",
+      "options": {
+        "a": "Only Karaikal",
+        "b": "Karaikal and Yanam",
+        "c": "Mahe",
+        "d": "Only Yanam"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "Karaikal, located on the Coromandel Coast, is geographically closer to Sri Lanka compared to the other options.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 31,
+      "section": "gk",
+      "text": "Which Five-Year Plan primarily focused on the 'Garibi Hatao' initiative?",
+      "options": {
+        "a": "Sixth Five-Year Plan",
+        "b": "Fourth Five-Year Plan",
+        "c": "Fifth Five-Year Plan",
+        "d": "Third Five-Year Plan"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The Fifth Five-Year Plan (1974–1979) emphasized the \"Garibi Hatao\" (Eradicate Poverty) initiative as a core objective under the leadership of Indira Gandhi to address poverty and inequality in India.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 32,
+      "section": "gk",
+      "text": "Which of the following statements is INCORRECT about the Directive Principles of State Policy? individualistic. country.",
+      "options": {
+        "a": "They promote welfare of individuals. Hence, they are personal and",
+        "b": "These have moral and political sanctions.",
+        "c": "They aim at establishing social and economic democracy in the",
+        "d": "They are positive, as they require the State to do certain things."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "c",
+      "explanation": "The Directive Principles of State Policy are not personal or individualistic; they are aimed at promoting the collective welfare of society. The statement in Option 1 is incorrect.",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 33,
+      "section": "gk",
+      "text": "After the death of Humayun, the 13-year-old Akbar was coronated in 1556 at Kalanaur in ________.",
+      "options": {
+        "a": "Rajasthan",
+        "b": "Gujarat",
+        "c": "Bengal",
+        "d": "Punjab"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "Akbar was crowned as the Mughal emperor at Kalanaur in Punjab in 1556, following the death of his father, Humayun.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 34,
+      "section": "gk",
+      "text": "The climate of a place is NOT affected by which of the following?",
+      "options": {
+        "a": "Relief",
+        "b": "Type of soil",
+        "c": "Location",
+        "d": "Distance from the sea"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Geography — Lucent GK Chapter 9-12",
+      "correct_answer": "b",
+      "explanation": "While relief, location, and distance from the sea significantly affect the climate of a place, the type of soil has minimal or no direct impact on climatic conditions.",
+      "lucent_reference": "Geography — Lucent GK Chapter 9-12"
+    },
+    {
+      "id": 35,
+      "section": "gk",
+      "text": "In which musical note did Newland put the metals Co and Ni with halogens?",
+      "options": {
+        "a": "Fa",
+        "b": "Do",
+        "c": "Re",
+        "d": "Mi"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "Newlands’ Law of Octaves organized elements by their increasing atomic weights and aligned them with musical notes. In this arrangement, cobalt (Co) and nickel (Ni) were grouped with halogens (fluorine, chlorine, etc.) under the musical note \"Do.\"",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 36,
+      "section": "gk",
+      "text": "Which of the following is NOT correct with regards to the history of calculating National Income (NI) in India? primary sector and secondary sector.",
+      "options": {
+        "a": "First attempt to compute NI was made by Dadabhai Naoroji.",
+        "b": "First official attempt to compute NI was made by PC Mahalanobis.",
+        "c": "Dadabhai Naoroji divided the Indian economy into two parts:",
+        "d": "First scientific method to compute NI was used by Dr VKRV Rao."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian History — Lucent GK Chapter 4-8",
+      "correct_answer": "c",
+      "explanation": "Dadabhai Naoroji was the first to estimate National Income for India in his book Poverty and Un-British Rule in India in the 19th century. Dadabhai Naoroji did not divide the economy into primary and secondary sectors. This classification was a later development in economic studies, introduced by more systematic national income accounting methods.",
+      "lucent_reference": "Indian History — Lucent GK Chapter 4-8"
+    },
+    {
+      "id": 37,
+      "section": "gk",
+      "text": "According to the Indian Railways (2019-2020), which state has the largest railway track in India?",
+      "options": {
+        "a": "Punjab",
+        "b": "Haryana",
+        "c": "Madhya Pradesh",
+        "d": "Uttar Pradesh"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "Uttar Pradesh has the largest railway track network in India as of the 2019-2020 report by Indian Railways.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 38,
+      "section": "gk",
+      "text": "Which government honoured a distinguished percussionist named Pandit Anindo Chatterjee with the Banga Vibhushan Award in 2022?",
+      "options": {
+        "a": "Assam",
+        "b": "Tripura",
+        "c": "West Bengal",
+        "d": "Jharkhand"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The Banga Vibhushan Award, the highest civilian honor in West Bengal, was given to Pandit Anindo Chatterjee in 2022 for his contribution to music.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 39,
+      "section": "gk",
+      "text": "Which of the following festivals is celebrated as the birth anniversary of Guru Nanak Dev?",
+      "options": {
+        "a": "Hola Mohalla",
+        "b": "Baisakhi",
+        "c": "Gurpurab",
+        "d": "Chappar Mela"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "Gurpurab, also known as Guru Nanak Jayanti, is celebrated as the birth anniversary of Guru Nanak Dev, the founder of Sikhism.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 40,
+      "section": "gk",
+      "text": "Who was appointed as India’s 28th Controller General of Accounts (CGA) in March 2023?",
+      "options": {
+        "a": "Arun Goel",
+        "b": "Praveen Sharma",
+        "c": "Vikram Devdutt",
+        "d": "SS Dubey"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "SS Dubey was appointed as India’s 28th Controller General of Accounts (CGA) in March 2023.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 41,
+      "section": "gk",
+      "text": "The Parliament passed the Marine Aids to Navigation Bill, 2021 to repeal and replace which of the following Acts?",
+      "options": {
+        "a": "The Dangerous Machines (Regulation) Act, 1983",
+        "b": "The Personal Injuries (Emergency Provisions) Act, 1962",
+        "c": "The Lighthouse Act, 1927",
+        "d": "The Dourine Act, 1910"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "b",
+      "explanation": "The Marine Aids to Navigation Bill, 2021 was enacted to modernize marine navigation and replace the Lighthouse Act of 1927.",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 42,
+      "section": "gk",
+      "text": "Which of the following is a non-perishable food?",
+      "options": {
+        "a": "Pulses",
+        "b": "Meat",
+        "c": "Curds",
+        "d": "Milk"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "Non-perishable foods are those that do not spoil easily and have a long shelf life. Pulses fall under this category, while meat, curds, and milk are perishable items.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 43,
+      "section": "gk",
+      "text": "How many awards were presented at the National Sports and Adventure Awards-2022 ceremony held at Rashtrapati Bhavan on 30 November 2022?",
+      "options": {
+        "a": "32",
+        "b": "44",
+        "c": "52",
+        "d": "28"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "A total of 44 awards were presented at the National Sports and Adventure Awards- 2022 ceremony held at Rashtrapati Bhavan on 30 November 2022, including various categories such as Khel Ratna and Arjuna Awards.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 44,
+      "section": "gk",
+      "text": "Which Governor-General of British India helped Raja Ram Mohan Roy legally abolish the sati practice?",
+      "options": {
+        "a": "Lord Ripon",
+        "b": "Lord Curzon",
+        "c": "Lord Cornwallis",
+        "d": "Lord William Bentinck"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian History — Lucent GK Chapter 4-8",
+      "correct_answer": "c",
+      "explanation": "Lord William Bentinck played a significant role in abolishing the practice of sati in British India, with support from social reformers like Raja Ram Mohan Roy.",
+      "lucent_reference": "Indian History — Lucent GK Chapter 4-8"
+    },
+    {
+      "id": 45,
+      "section": "gk",
+      "text": "When was the 1st Asian Kabaddi Championship held?",
+      "options": {
+        "a": "1970",
+        "b": "1985",
+        "c": "1980",
+        "d": "1975"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The 1st Asian Kabaddi Championship was held in 1980, marking the formal recognition of the sport in the Asian region.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 46,
+      "section": "gk",
+      "text": "The decomposition of gaseous Ammonia on a hot platinum surface is a _______________ order reaction at high pressure.",
+      "options": {
+        "a": "Two",
+        "b": "Zero",
+        "c": "Three",
+        "d": "One"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "At high pressure, the decomposition of gaseous ammonia on a hot platinum surface follows zero-order kinetics because the reaction rate becomes independent of the concentration of ammonia.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 47,
+      "section": "gk",
+      "text": "Which of the following was the mascot of the FIH men’s Hockey World Cup – 2023?",
+      "options": {
+        "a": "Jitu",
+        "b": "Bheema",
+        "c": "Olly",
+        "d": "Asha"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The mascot of the FIH Men’s Hockey World Cup 2023 was \"Olly,\" representing the Olive Ridley turtles to spread awareness about their conservation in Odisha.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 48,
+      "section": "gk",
+      "text": "The Indian Constitution has established _________.",
+      "options": {
+        "a": "Partial judicial system",
+        "b": "Dual judicial system",
+        "c": "Independent judicial system",
+        "d": "Plural judicial system"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "c",
+      "explanation": "The Indian Constitution has established an independent judicial system with the Supreme Court at the apex to ensure impartial justice and uphold the rule of law.",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 49,
+      "section": "gk",
+      "text": "Which organisms are classified as Aves?",
+      "options": {
+        "a": "Fishes",
+        "b": "Frogs",
+        "c": "Snakes",
+        "d": "Birds"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "Aves is the taxonomic class comprising birds, characterized by feathers, beaks, and laying hard-shelled eggs.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 50,
+      "section": "gk",
+      "text": "Mahabalipuram emerged as an important centre of temple architecture under which of the following kingdoms of South India?",
+      "options": {
+        "a": "Pallava",
+        "b": "Chola",
+        "c": "Chera",
+        "d": "Chalukya"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The Pallava dynasty is credited with developing Mahabalipuram as a significant centre for temple architecture, including rock-cut and monolithic structures.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 51,
+      "section": "quant",
+      "text": "The ages of two friends, Ram and Ravi, differ by 7 years. Ram’s mother Mayadevi is three times as old as Ram, and Ravi is four times as old as his brother Soham. The ages of Mayadevi and Soham differ by 65 years. Find the age of Mayadevi (in years).",
+      "options": {
+        "a": "69",
+        "b": "36",
+        "c": "85",
+        "d": "45"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Given Relationships Ram and Ravi's ages differ by 7 years: Ram's age - Ravi's age = 7 or Ravi's age - Ram's age = 7 Ram's mother Mayadevi is three times as old as Ram: Mayadevi's age = 3 × Ram's age Ravi is four times as old as his brother Soham: Ravi's age = 4 × Soham's age The ages of Mayadevi and Soham differ by 65 years: Mayadevi's age - Soham's age = 65 Let Variables Represent Ages Let Ram's age = R. Then Ravi's age = R - 7 (since Ram is older by 7 years). Mayadevi's age: 3R. Soham's age: (",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 52,
+      "section": "quant",
+      "text": "The following table represents the total number of research scholars and the respective number of female research scholars in various departments of a university. Study the table carefully and answer the question that follows. Department Total number of research scholars Number of female research scholars Physics 35 12 Chemistry 40 28 Mathematics 18 4 Statistics 12 3 What is the ratio of male research scholars in Mathematics to Statistics?",
+      "options": {
+        "a": "14 : 9",
+        "b": "7 : 6",
+        "c": "6 : 7",
+        "d": "9 : 14"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "To find the number of male research scholars, subtract the number of female scholars from the total number of scholars for each department. In Mathematics: 18 − 4 = 14. In Statistics: 12 − 3 = 9. The ratio is 14 : 9.",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 53,
+      "section": "quant",
+      "text": "What is the value of D, if A : C = B : D in the given table?",
+      "options": {
+        "a": "56",
+        "b": "48",
+        "c": "45",
+        "d": "42"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Data Interpretation — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "The ratio A : C = B : D implies that A/C = B/D. Substituting the given values: 25/30 = 40/D. Simplify to find D = (40 × 30) / 25 = 48.",
+      "lucent_reference": "Data Interpretation — Lucent Maths"
+    },
+    {
+      "id": 54,
+      "section": "quant",
+      "text": "By applying which of the following criteria can two triangles NOT be proved congruent?",
+      "options": {
+        "a": "Angle-Side-Angle",
+        "b": "Angle-Angle-Angle",
+        "c": "Side-Side-Side",
+        "d": "Side-Angle-Side"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "d",
+      "explanation": "The Angle-Angle-Angle (AAA) criterion does not prove congruence but only similarity because it does not account for the size of the triangles.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 55,
+      "section": "quant",
+      "text": "Two circles of radii 18 cm and 12 cm touch each other externally. Find the length (in cm) of their direct common tangent.",
+      "options": {
+        "a": "15√6",
+        "b": "10√6",
+        "c": "12√6",
+        "d": "18√6"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "b",
+      "explanation": "Step 1: Identify Given Values Radius of the larger circle ( ) = 18 cm Radius of the smaller circle ( ) = 12 cm Since the circles touch each other externally, the distance between their centers ( ) is: Step 2: Apply the Formula The formula for the length of the direct common tangent is: r ​1 r ​2 d d = r ​ + 1 r ​ = 2 18 + 12 = 30 cm Length = √(d² - (r₁ - r₂)²) Substitute the values: Length = √(30² - (18 - 12)²) Length = √(900 - 6²) Length = √(900 - 36) Length = √864 Step 3: Simplify Simplify the",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 56,
+      "section": "quant",
+      "text": "2 + tan2 A + cot2 A⁄sec 2A · cosec 2A is equal to _______.",
+      "options": {
+        "a": "sec 2A + tan 2A",
+        "b": "sec 2A + cosec 2A",
+        "c": "cot 2A − cosec 2A",
+        "d": "sec 2A − cosec 2A"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Simplify the given expression step by step: The numerator is 2 + tan2 A + cot2 A. Using the identities tan2 A + 1 = sec2 A and cot2 A + 1 = cosec2 A: Numerator = sec2 A + cosec2 A. Denominator = sec 2A · cosec 2A. Divide each term in the numerator by the denominator to simplify to sec 2A − cosec 2A.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 57,
+      "section": "quant",
+      "text": "Kiran lent ₹4,000 to two persons such that one part of it at the rate of 8% per annum and the remaining part at the rate of 10% per annum. He got an annual simple interest of ₹352. Then the sum lent at 10% is:",
+      "options": {
+        "a": "₹1,800",
+        "b": "₹2,200",
+        "c": "₹2,400",
+        "d": "₹1,600"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Step 1: Define Variables Amount lent at 8%: x (in ₹) Amount lent at 10%: 4000 - x (in ₹) The total interest for one year is: Total Interest = (x × 8/100) + ((4000 - x) × 10/100) Substitute the total interest value (₹352): (8x / 100) + (10(4000 - x) / 100) = 352 Step 2: Simplify the Equation Multiply through by 100 to eliminate denominators: 8x + 10(4000 - x) = 35200 Expand and simplify: 8x + 40000 - 10x = 35200 -2x + 40000 = 35200 -2x = 35200 - 40000 -2x = -4800 x = 2400 Step 3: Calculate the Am",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 58,
+      "section": "quant",
+      "text": "X, Y, and Z are three points on a plane with XY = 11 cm, YZ = 13 cm, and XZ = 24 cm. The number of circles that travel through points X, Y, and Z is:",
+      "options": {
+        "a": "0",
+        "b": "2",
+        "c": "1",
+        "d": "3"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "d",
+      "explanation": "For three points to lie on the same circle, they must form a triangle. Here, the sum of two sides (XY + YZ = 24) equals the third side (XZ = 24), so the points are collinear. Thus, only one circle, the degenerate case, can pass through them.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 59,
+      "section": "quant",
+      "text": "The value of 15 ÷ 3 of 2 × 2 + 9 ÷ 18 of 2 × 4 − 4 ÷ 8 × 2 is:",
+      "options": {
+        "a": "8",
+        "b": "5",
+        "c": "23⁄4",
+        "d": "73⁄4"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Simplify step by step using the BODMAS rule: 15 ÷ 3 = 5; 5 of 2 = 5 × 2 = 10; 10 × 2 = 20; 9 ÷ 18 = 0.5; 0.5 of 2 × 4 = 4; 20 + 4 = 24; 4 ÷ 8 = 0.5; 0.5 × 2 = 1; 24 − 1 = 23. Thus, the correct answer is 5.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 60,
+      "section": "quant",
+      "text": "If, on a marked price, the difference between selling prices with a discount of 65% and with two successive discounts of 30% and 40% is ₹105, then the marked price (in ₹) is:",
+      "options": {
+        "a": "1,650",
+        "b": "1,050",
+        "c": "1,500",
+        "d": "1,320"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Let the marked price be ₹x. Selling price with 65% discount is 0.35x. Selling price with successive discounts of 30% and 40% is 0.7 × 0.6x = 0.42x. The difference is 0.42x − 0.35x = ₹105. Solve to find x = ₹1,500.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 61,
+      "section": "quant",
+      "text": "A pole 10 m long rests slantly against a vertical wall AB making an angle 30° with the horizontal (ground). Find how far the foot of the pole is from the wall (in metres).",
+      "options": {
+        "a": "15",
+        "b": "5⁄√3",
+        "c": "10",
+        "d": "5√3"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Step 1: Define the Distance Let the distance of the foot of the pole from the wall be x. This is the base of the right triangle. Using the trigonometric relation for cosine: cos(θ) = Adjacent (base) / Hypotenuse Substitute the values for : cos(30°) = x / 10 Step 2: Solve for x The value of cos(30°) is . Substituting: √3 / 2 = x / 10 Multiply through by 10: x = 10 × (√3 / 2) Simplify: x = 5√3 Final Answer The distance of the foot of the pole from the wall is 5√3 m.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 62,
+      "section": "quant",
+      "text": "The bar graph given below shows the sales of books from six schools during two consecutive years, 2013 and 2014. What percentage of the average sales of the schools A, B, and C in 2014 is the average sales of schools A, C, and F in 2013?",
+      "options": {
+        "a": "81.08%",
+        "b": "81%",
+        "c": "80%",
+        "d": "80.08%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Calculate the average sales of schools A, B, and C in 2014 and schools A, C, and F in 2013 from the bar graph. cos(30 ) ∘ ​/2 3 Then, use the formula: (Average sales in 2013 / Average sales in 2014) × 100 to get 81.08%.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 63,
+      "section": "quant",
+      "text": "A money bag contains one rupee, five rupee, and ten rupee coins in the ratio of 3 : 5 : 7, respectively. If the total amount in the bag is ₹980, then find the number of coins of ₹10.",
+      "options": {
+        "a": "69",
+        "b": "70",
+        "c": "71",
+        "d": "68"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Let the numbers of ₹1, ₹5, and ₹10 coins be 3x, 5x, and 7x, respectively. The total value is 3x + 25x + 70x = ₹980. Simplify to get x = 10. The number of ₹10 coins is 7x = 70.",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 64,
+      "section": "quant",
+      "text": "Which of the following is the largest 5-digit number divisible by 47?",
+      "options": {
+        "a": "99,999",
+        "b": "98,888",
+        "c": "99,969",
+        "d": "10,000"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Number System — Lucent Maths Ch. 1-3",
+      "correct_answer": "c",
+      "explanation": "The largest 5-digit number is 99,999. Dividing it by 47 gives a remainder of 30. Subtracting the remainder from 99,999 gives 99,969, which is divisible by 47.",
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+    },
+    {
+      "id": 65,
+      "section": "quant",
+      "text": "If a right circular cone of height 24 cm has a volume of 1232 cm3, then the total surface area of the cone is (use π = 22/7):",
+      "options": {
+        "a": "806 cm2",
+        "b": "704 cm2",
+        "c": "904 cm2",
+        "d": "608 cm2"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "a",
+      "explanation": "The area of a triangle is given by (1/2) × base × height. Substituting the values: (1/2) × 28 × 32 = 704 cm2.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 66,
+      "section": "quant",
+      "text": "Let 0° < t < 90°. Then which of the followings is true?",
+      "options": {
+        "a": "sin t > cos t",
+        "b": "sin t = cos t",
+        "c": "sin t < cos t",
+        "d": "sin t + cos t = 1"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "Trigonometric Definitions: sin t is the ratio of the opposite side to the hypotenuse in a right triangle. cos t is the ratio of the adjacent side to the hypotenuse. Observation: As t increases from 0° to 90°: sin t increases from 0 to 1. cos t decreases from 1 to 0. Key Range: In the range 0° < t < 45°: cos t > sin t. At t = 45°: sin t = cos t. For 45° < t < 90°: sin t > cos t. Conclusion: Since the question specifies 0° < t < 90°, the only guaranteed inequality across the entire range is: sin t",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 67,
+      "section": "quant",
+      "text": "Ramesh purchased some items from a dealer on 19 November 2019. The bill generated was for ₹5,480. He had also purchased some items on 10 November 2019 having the bill value of ₹9,800. He cleared both the bills this time and paid the total amount in cash. If the dealer gives a scheme of 2% discount on the payments done within 10 days and 5% for the payments made in cash at the time of purchase, then find the amount paid by Ramesh on 19 November 2019.",
+      "options": {
+        "a": "₹14,850",
+        "b": "₹14,810",
+        "c": "₹14,890",
+        "d": "₹14,950"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Step 1: Calculate Discounts for Bill 1 Since the payment for Bill 1 is not made within 10 days, only the 5% cash payment discount applies: Discount for Bill 1 = 9,800 × 5/100 = 490 Amount paid for Bill 1: Amount = 9,800 - 490 = 9,310 Step 2: Calculate Discounts for Bill 2 Since the payment for Bill 2 is made on the same day, both discounts (2% and 5%) apply: 2% discount: 2% of 5,480 = 5,480 × 2/100 = 109.6 5% discount: 5% of 5,480 = 5,480 × 5/100 = 274 Total discount for Bill 2: Total Discount =",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 68,
+      "section": "quant",
+      "text": "Find the gain percentage, given that Priya sold her scooter for ₹42,564 gaining 1⁄6 of the selling price.",
+      "options": {
+        "a": "30%",
+        "b": "20%",
+        "c": "15%",
+        "d": "40%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Let the selling price (SP) be ₹42,564. Gain = 1⁄6 of SP = ₹42,564 × 1⁄6 = ₹7,094. The cost price (CP) is SP − Gain = ₹42,564 − ₹7,094 = ₹35,470. Gain percentage = (Gain / CP) × 100 = (7,094 / 35,470) × 100 = 20%.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 69,
+      "section": "quant",
+      "text": "If a + 1⁄a = 12, then find the value of a2 + 1⁄a2.",
+      "options": {
+        "a": "144",
+        "b": "146",
+        "c": "142",
+        "d": "140"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "a",
+      "explanation": "Given a + 1⁄a = 12, squaring both sides gives: (a + 1⁄a)2 = 122 a2 + 1⁄a2 + 2 = 144. Rearranging gives a2 + 1⁄a2 = 144 − 2 = 142.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 70,
+      "section": "quant",
+      "text": "The side of an equilateral triangle is 28 cm. Taking each vertex as the centre, a circle is described with a radius equal to half the length of the side of the triangle. Find the area of that part of the triangle which is not included in the circles (use π = 22/7).",
+      "options": {
+        "a": "30.89 cm2",
+        "b": "38.08 cm2",
+        "c": "31.08 cm2",
+        "d": "39.08 cm2"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Step 1: Find the Area of the Equilateral Triangle The formula for the area of an equilateral triangle is: Area of Triangle = (√3 / 4) × s² Substitute : Area of Triangle = (√3 / 4) × 28² = (√3 / 4) × 784 = 196√3 Using : s = 28 √3 ≈1.732 Area of Triangle = 196 × 1.732 = 339.47 cm² Step 2: Calculate the Area of One Circle The formula for the area of a circle is: Area of Circle = πr² Substitute : Area of Circle = π × 14² = π × 196 Using : Area of Circle = 3.1416 × 196 = 615.75 cm² Step 3: Total Area",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 71,
+      "section": "quant",
+      "text": "Study the Given Table and Answer the Question The given table shows the production of three types of cars (A, B, and C) manufactured (in thousands) by an automobile company over the years. Year A B C 2015 840 680 890 2016 900 750 960 2017 760 620 1000 2018 800 540 1200 For all the years from 2015 to 2018, the average production of B-type cars is how much less (in thousands) than that of the combined average production of A-type and C-type cars?",
+      "options": {
+        "a": "238.5",
+        "b": "271.25",
+        "c": "314.75",
+        "d": "284.55"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Data Interpretation — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "The total production of B-type cars over the years is 680 + 750 + 620 + 540 = 2590 (in thousands). The average production is 2590 / 4 = 647.5 (in thousands). The total production of A-type and C-type cars combined is (840 + 900 + 760 + 800) + (890 + 960 + 1000 + 1200) = 7350 (in thousands). The combined average is 7350 / 4 = 1837.5 (in thousands). The difference between the averages is 1837.5 − 647.5 = 1190 (in thousands).",
+      "lucent_reference": "Data Interpretation — Lucent Maths"
+    },
+    {
+      "id": 72,
+      "section": "quant",
+      "text": "In a circular race of 750 m, X and Y start from the same point and at the same time with speeds of 9 km/h and 13.5 km/h, respectively. If they are running in the same direction then, when will they meet again for the first time on the track?",
+      "options": {
+        "a": "750 seconds",
+        "b": "900 seconds",
+        "c": "500 seconds",
+        "d": "600 seconds"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Relative speed = (13.5 − 9) km/h = 4.5 km/h = 4.5 × (1000/3600) m/s = 1.25 m/s. Time to meet again = Total distance / Relative speed = 750 / 1.25 = 600 seconds.",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 73,
+      "section": "quant",
+      "text": "A bus travels 1/4 of the distance initially at a speed of 40 km/h, the next 1/4 of the distance at 50 km/h, and the final 1/2 of the distance at 60 km/h. Find the average speed of the bus for the entire journey (rounded off to two decimal places).",
+      "options": {
+        "a": "51.06 km/h",
+        "b": "51.43 km/h",
+        "c": "54.13 km/h",
+        "d": "46.85 km/h"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Average Speed Calculation Problem A bus travels 1/4 of the distance initially at a speed of 40 km/h, the next 1/4 of the distance at 50 km/h, and the final 1/2 of the distance at 60 km/h. Find the average speed of the bus for the entire journey. Solution Step 1: Definitions Let the total distance of the journey be D. First segment: 1/4 of D at 40 km/h Second segment: 1/4 of D at 50 km/h Third segment: 1/2 of D at 60 km/h Step 2: Time for each segment Using the formula: Time = Distance / Speed Fi",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 74,
+      "section": "quant",
+      "text": "Three pipes P, Q, and R can fill a cistern in 40 minutes, 80 minutes, and 120 minutes, respectively. Initially, all the pipes are opened. After how much time (in minutes) should the pipes Q and R be turned off so that the cistern will be completely filled in just half an hour?",
+      "options": {
+        "a": "14",
+        "b": "10",
+        "c": "16",
+        "d": "12"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "Step 1: Rates of Work for Each Pipe Pipe P: Can fill the cistern in 40 minutes, so its rate of work is: 1/40 cisterns per minute. Pipe Q: Can fill the cistern in 80 minutes, so its rate of work is: 1/80 cisterns per minute. Pipe R: Can fill the cistern in 120 minutes, so its rate of work is: 1/120 cisterns per minute. Step 2: Total Work The total work required to fill the cistern is 1 cistern. Step 3: Work Done by All Pipes All three pipes work together for t minutes, and only Pipe P works for t",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 75,
+      "section": "quant",
+      "text": "If the sum of three numbers is 18 and the sum of their squares is 36, then find the difference between the sum of their cubes and three times their product.",
+      "options": {
+        "a": "1,449",
+        "b": "−1,944",
+        "c": "−1,494",
+        "d": "4,149"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Step 1: Use the Identity for the Sum of Cubes The formula for the sum of the cubes of three numbers is: a³ + b³ + c³ = (a + b + c)(a² + b² + c² - ab - bc - ca) + 3abc Step 2: Substitute Known Values a + b + c = 18 a² + b² + c² = 36 Let the product of the numbers be abc, and the sum of their pairwise products be S₂ = ab + bc + ca. From the square-sum expansion: a² + b² + c² = (a + b + c)² - 2(ab + bc + ca) Substitute the values: 36 = 18² - 2S₂ 36 = 324 - 2S₂ 2S₂ = 324 - 36 = 288 S₂ = 144 Step 3: ",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 76,
+      "section": "english",
+      "text": "Identify the most appropriate antonym of the given word. Timid",
+      "options": {
+        "a": "Meek",
+        "b": "Anxious",
+        "c": "Daring",
+        "d": "Spooky"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The word \"timid\" means lacking courage. Its antonym is \"daring,\" which means bold or courageous.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 77,
+      "section": "english",
+      "text": "Select the most appropriate meaning of the given idiom. On the ball",
+      "options": {
+        "a": "Unaware of any changes or developments and lazy to react to them",
+        "b": "Aware of any changes or developments but slow to react to them",
+        "c": "Aware of any changes or developments and quick to react to them",
+        "d": "Aware of any changes or developments but doing nothing"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The idiom \"on the ball\" means being aware and quick to react to changes or developments.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 78,
+      "section": "english",
+      "text": "Select the most appropriate option to substitute the underlined segment in the given sentence. I have been living in Hyderabad since I am born.",
+      "options": {
+        "a": "since I have born",
+        "b": "since I will be born",
+        "c": "since I born",
+        "d": "since I was born"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The correct phrase is \"since I was born\" as it refers to an event in the past.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 79,
+      "section": "english",
+      "text": "Select the option that can be used as a one-word substitute for the given group of words. A person who sells and arranges cut flowers.",
+      "options": {
+        "a": "Horticulturist",
+        "b": "Botanist",
+        "c": "Gardener",
+        "d": "Florist"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct one-word substitute is \"Florist,\" which refers to a person who sells and arranges cut flowers.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 80,
+      "section": "english",
+      "text": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. After the concert was over, / they go to a restaurant, / had dinner together / and talked until midnight.",
+      "options": {
+        "a": "had dinner together",
+        "b": "they go to a restaurant,",
+        "c": "After the concert was over,",
+        "d": "and talked until midnight"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The error lies in \"they go to a restaurant,\" as it should be \"they went to a restaurant\" to maintain consistency in past tense.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 81,
+      "section": "english",
+      "text": "Select the option that can be used as a one-word substitute for the given group of words. A small group of people who spend their time together and do not welcome other people into that group.",
+      "options": {
+        "a": "Squad",
+        "b": "Clique",
+        "c": "Employees",
+        "d": "Lobby"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The correct one-word substitute is \"Clique,\" which refers to a small, exclusive group of people who often exclude others.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 82,
+      "section": "english",
+      "text": "The following sentence contains a word with a spelling error. Rectify the sentence by selecting the correct spelling of the identified word from the given options. He has to be conscious of his public manners as he is a decendent of a reputed family in this region.",
+      "options": {
+        "a": "Dicsendent",
+        "b": "Descendant",
+        "c": "Discendent",
+        "d": "Decendant"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The correct spelling is \"Descendant,\" which refers to a person who is descended from a specific ancestor.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 83,
+      "section": "english",
+      "text": "Select the most appropriate synonym of the underlined word in the given sentence. The Morbi bridge mishap has left Gujarat in a deplorable state.",
+      "options": {
+        "a": "Jubilation",
+        "b": "Despicable",
+        "c": "Complaining",
+        "d": "Rejoicing"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The synonym of \"deplorable\" is \"Despicable,\" which means deserving strong condemnation.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 84,
+      "section": "english",
+      "text": "Select the most appropriate synonym of the underlined word. He was trembling with fear.",
+      "options": {
+        "a": "Shivering",
+        "b": "Weeping",
+        "c": "Running",
+        "d": "Intrepid"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The synonym of \"trembling\" is \"Shivering,\" which means shaking slightly due to fear or cold.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 85,
+      "section": "english",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. children today are out of school than any time in the past. not the result but the cause of the high birth rate. are also more illiterates than ever before.",
+      "options": {
+        "a": "ABCD",
+        "b": "CBAD",
+        "c": "DABC",
+        "d": "BADC"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct sequence is DABC. It starts by describing the current state of literacy, then moves to the paradox, reasons, and a conclusion about the cause-effect relationship.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 86,
+      "section": "english",
+      "text": "Select the most appropriate synonym of the bold word in the following sentence. He tried to alleviate the sufferings of his neighbours.",
+      "options": {
+        "a": "Swell",
+        "b": "Add",
+        "c": "Intensify",
+        "d": "Relieve"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The word \"alleviate\" means to relieve or reduce suffering. Hence, the correct synonym is \"Relieve.\"",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 87,
+      "section": "english",
+      "text": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. Renewable energy / sources like solar and wind power / will replaced traditional fossil fuels / and help reduce carbon emissions.",
+      "options": {
+        "a": "and help reduce carbon emissions",
+        "b": "Renewable energy",
+        "c": "will replaced traditional fossil fuels",
+        "d": "sources like solar and wind power"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The error lies in \"will replaced,\" which should be \"will replace\" to match the correct tense.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 88,
+      "section": "english",
+      "text": "Identify from the given options the word which is similar in meaning to the following word. Equivocal",
+      "options": {
+        "a": "Clear",
+        "b": "Ambiguous",
+        "c": "Representative",
+        "d": "Balanced"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The word \"equivocal\" means ambiguous or unclear, making \"Ambiguous\" the correct answer.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 89,
+      "section": "english",
+      "text": "Select the most appropriate antonym of the underlined word. She was elated about her promotion, but her colleague felt quite disheartened.",
+      "options": {
+        "a": "Cheerful",
+        "b": "Proud",
+        "c": "Discouraged",
+        "d": "Delighted"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The antonym of \"disheartened\" is \"discouraged,\" which means lacking courage or confidence.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 90,
+      "section": "english",
+      "text": "Select the option that expresses the given sentence in active voice. The contract was grabbed by the biggest telecom company in India.",
+      "options": {
+        "a": "The biggest telecom company in India grabbed the contract.",
+        "b": "The biggest telecom company in India grabs the contract.",
+        "c": "The biggest telecom company in India will grab the contract.",
+        "d": "The biggest telecom company in India has grabbed the contract."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The active voice of the sentence is \"The biggest telecom company in India grabbed the contract,\" which follows the subject-verb-object structure.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 91,
+      "section": "english",
+      "text": "Select the most appropriate idiom to fill in the blank. I'm _______________ about whether to accept the job offer or continue freelancing. Both options have their advantages.",
+      "options": {
+        "a": "on the fence",
+        "b": "cutting corners",
+        "c": "left out in cold",
+        "d": "up in arms"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Reading Comprehension — daily RC practice",
+      "correct_answer": "a",
+      "explanation": "The idiom \"on the fence\" means being undecided or unable to choose between two options. Hence, it fits the blank correctly.",
+      "lucent_reference": "English Comprehension — Lucent English section"
+    },
+    {
+      "id": 92,
+      "section": "english",
+      "text": "Select the correctly spelt word.",
+      "options": {
+        "a": "Conscensus",
+        "b": "Entrepreneurship",
+        "c": "Collaegue",
+        "d": "Bizzaire"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correctly spelt word is \"Entrepreneurship,\" which refers to the activity of setting up a business or businesses.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 93,
+      "section": "english",
+      "text": "Select the option that expresses the given sentence in active voice. By whom was grammar taught to you?",
+      "options": {
+        "a": "Did he teach you grammar?",
+        "b": "Who had taught you grammar?",
+        "c": "You were taught grammar by whom?",
+        "d": "Who taught you grammar?"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The active voice of the sentence is \"Who taught you grammar?\" as it correctly places the subject before the verb.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 94,
+      "section": "english",
+      "text": "Select the option that can be used as a one-word substitute for the given group of words. A place where fruit trees are grown.",
+      "options": {
+        "a": "Orchard",
+        "b": "Garden",
+        "c": "Quay",
+        "d": "Museum"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The correct one-word substitute is \"Orchard,\" which refers to a piece of land where fruit trees are cultivated.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 95,
+      "section": "english",
+      "text": "Select the option that can be used as a one-word substitute for the given group of words. A government by the officials.",
+      "options": {
+        "a": "Autocracy",
+        "b": "Bureaucracy",
+        "c": "Monarchy",
+        "d": "Plutocracy"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct one-word substitute is \"Bureaucracy,\" which refers to a system of government in which most decisions are made by state officials rather than by elected representatives.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 96,
+      "section": "english",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The third National Wildlife Action Plan for 2017- 2031, underlying India’s plan for wildlife conservation, was unveiled (1)______ the Global Wildlife Programme conference. The plan recognises (2)________ addresses concerns pertaining to climate changes and its impact on wildlife . The plan details the importance of ecosystems for food production, health and other aspects of (3)______ survival and sustainable development. It also emphasises preservation of genetic (4)_______ and sustainable utilisation of species and ecosystems which has direct bearing on our scientific advancements and support to millions of rural communities. The plan underscores rehabilitation of threatened wildlife species (5)_______ inland aquatic, coastal and marine ecosystems while conserving their habitats. Select the most appropriate option to fill in blank number 1.",
+      "options": {
+        "a": "at",
+        "b": "for",
+        "c": "in",
+        "d": "to"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The correct preposition is \"at,\" which is used to specify the location of the unveiling event.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 97,
+      "section": "english",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The third National Wildlife Action Plan for 2017- 2031, underlying India’s plan for wildlife conservation, was unveiled (1)______ the Global Wildlife Programme conference. The plan recognises (2)________ addresses concerns pertaining to climate changes and its impact on wildlife . The plan details the importance of ecosystems for food production, health and other aspects of (3)______ survival and sustainable development. It also emphasises preservation of genetic (4)_______ and sustainable utilisation of species and ecosystems which has direct bearing on our scientific advancements and support to millions of rural communities. The plan underscores rehabilitation of threatened wildlife species (5)_______ inland aquatic, coastal and marine ecosystems while conserving their habitats. Select the most appropriate option to fill in blank number 2.",
+      "options": {
+        "a": "to",
+        "b": "and",
+        "c": "in",
+        "d": "for"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct conjunction is \"and,\" which connects the two related ideas in the sentence.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 98,
+      "section": "english",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The third National Wildlife Action Plan for 2017- 2031, underlying India’s plan for wildlife conservation, was unveiled (1)______ the Global Wildlife Programme conference. The plan recognises (2)________ addresses concerns pertaining to climate changes and its impact on wildlife . The plan details the importance of ecosystems for food production, health and other aspects of (3)______ survival and sustainable development. It also emphasises preservation of genetic (4)_______ and sustainable utilisation of species and ecosystems which has direct bearing on our scientific advancements and support to millions of rural communities. The plan underscores rehabilitation of threatened wildlife species (5)_______ inland aquatic, coastal and marine ecosystems while conserving their habitats. Select the most appropriate option to fill in blank number 3.",
+      "options": {
+        "a": "group",
+        "b": "human",
+        "c": "species",
+        "d": "breed"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct word is \"human,\" which refers to the aspects critical for human survival and sustainable development.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 99,
+      "section": "english",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The third National Wildlife Action Plan for 2017- 2031, underlying India’s plan for wildlife conservation, was unveiled (1)______ the Global Wildlife Programme conference. The plan recognises (2)________ addresses concerns pertaining to climate changes and its impact on wildlife . The plan details the importance of ecosystems for food production, health and other aspects of (3)______ survival and sustainable development. It also emphasises preservation of genetic (4)_______ and sustainable utilisation of species and ecosystems which has direct bearing on our scientific advancements and support to millions of rural communities. The plan underscores rehabilitation of threatened wildlife species (5)_______ inland aquatic, coastal and marine ecosystems while conserving their habitats. Select the most appropriate option to fill in blank number 4.",
+      "options": {
+        "a": "conflict",
+        "b": "diversity",
+        "c": "focus",
+        "d": "rejection"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct word is \"diversity,\" which refers to the variety of genes within a species or ecosystem.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 100,
+      "section": "english",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The third National Wildlife Action Plan for 2017- 2031, underlying India’s plan for wildlife conservation, was unveiled (1)______ the Global Wildlife Programme conference. The plan recognises (2)________ addresses concerns pertaining to climate changes and its impact on wildlife . The plan details the importance of ecosystems for food production, health and other aspects of (3)______ survival and sustainable development. It also emphasises preservation of genetic (4)_______ and sustainable utilisation of species and ecosystems which has direct bearing on our scientific advancements and support to millions of rural communities. The plan underscores rehabilitation of threatened wildlife species (5)_______ inland aquatic, coastal and marine ecosystems while conserving their habitats. Select the most appropriate option to fill in blank number 5. Answers",
+      "options": {
+        "a": "including",
+        "b": "gathering",
+        "c": "counting",
+        "d": "mixing"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The correct word is \"including,\" which specifies that these ecosystems are part of the conservation efforts.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    }
+  ],
+  "pdf_path": "question_papers/2024/2024-09-10_shift-1_english.pdf"
+}

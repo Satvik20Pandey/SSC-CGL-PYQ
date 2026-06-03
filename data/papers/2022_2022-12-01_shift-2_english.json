@@ -1,0 +1,1728 @@
+{
+  "id": "2022_2022-12-01_shift-2_english",
+  "year": "2022",
+  "date": "2022-12-01",
+  "shift": 2,
+  "language": "english",
+  "label": "SSC CGL 2022 Tier-I (2022-12-01) Shift 2",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": "reasoning",
+      "text": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Given: The image must not to be rotated Hence, the correct answer is \"Option - (2)\" .",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 2,
+      "section": "reasoning",
+      "text": "If '+' means '÷', '-' means '+', '×' means '-' and '÷' means ' × ', what will be the value of the following expression? [{(38 × 23) - (4 ÷ 3)} + (6 - 3)] ÷ 2",
+      "options": {
+        "a": "6",
+        "b": "3",
+        "c": "8",
+        "d": "12"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "Given :[{(38 × 23) - (4 ÷ 3)} + (6 - 3)] ÷ 2 Given signs + - × ÷ Means ÷ + - × So, after interchanging the signs : ⇒[{(38 - 23) + (4×3)} ÷ (6 + 3)] × 2 ⇒[{15 + 12} ÷ (6 + 3)] × 2 ⇒[27 ÷ 9] × 2 ⇒3 × 2 ⇒ 6 Hence, \"6\" is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 3,
+      "section": "reasoning",
+      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. GAVE ∶ AGEV ∶∶ KEPT ∶  EKTP ∶∶ ACID ∶ ?",
+      "options": {
+        "a": "CIAD",
+        "b": "CAID",
+        "c": "ACDI",
+        "d": "CADI"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The logic followed here is : First letter interchanged position with second letter. Third letter interchanged position with fourth letter. So, GAVE ∶ AGEV And, KEPT ∶ EKTP Similarly, ACID ∶ Hence, \"CADI\" is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 4,
+      "section": "reasoning",
+      "text": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing '2'.",
+      "options": {
+        "a": "4",
+        "b": "5",
+        "c": "1",
+        "d": "3"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The logic followed here is :- From the given three different cubes taking figure 2 and figure 3 ,the adjacent sides are as shown below : As 4 is common on both figure 2 and figure 3 , it is clear that 1, 3, 5 and 6 are adjacent to it and remaining number i.e., 2 will be opposite to it. Opposite pairs: 1 → 3 2 → 4 5 → 6 So, the opposite side of \"2\" will be side \"4\". Hence, the correct answer is \"4\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 5,
+      "section": "reasoning",
+      "text": "Select the option that is related to the third number in the same way as the second number is related to the first number and the sixth number is related to the fifth number. 12 ∶ 16  ∶∶ 18  ∶ ?∶∶ 24 : 64",
+      "options": {
+        "a": "26",
+        "b": "32",
+        "c": "28",
+        "d": "36"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Logic : (Square root of 2nd number) × 3 = 1st number So, 12 ∶ 16 × 3 = 12 4 × 3 = 12 12 = 12 (LHS = RHS) And, 24 ∶ 64 × 3 = 24 8 × 3 = 24 24 = 24 (LHS = RHS) Similarly, 18 ∶ ? × 3 = 18 = 18 ÷ 3 = 6 = = 36 ​ 16 ​ 64 ​x ​x ​x x (6)2 x Hence, \"36\" is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 6,
+      "section": "reasoning",
+      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For small arrow : It rotating in the anti-clockwise direction. 2) For big arrow : It ro tating in the clockwise direction. Final series is : Hence, ‘option - (3)’ is the correct answer.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 7,
+      "section": "reasoning",
+      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For ' ' element - Increasing odd number of ' ' are positioned subsequently. 2) For ' ' element - Rotating right 90 °subsequenlty. 3) For ' ' and ' ' element - Neither shifting nor rotating but are positioned alternately at the same position. 4) For ' ' element - Number of lines are increasing subsequently. Final series is : Hence, ‘option - (1)’ is the correct answer.",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 8,
+      "section": "reasoning",
+      "text": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. NMQR, NQYD, NUGP, NYOB, ?",
+      "options": {
+        "a": "NQRC",
+        "b": "NMWN",
+        "c": "NCWN",
+        "d": "NWRQ"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Logic : 1. First letter → No change 2. Second letter → (4) is added to the position value according to English alphabetic series. 3. Third letter → (8) is added to the position value according to English alphabetic series. 4. Fourth letter → (14) is subtracted from the position value according to English alphabetic series. So, Hence, \"NCWN\" is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 9,
+      "section": "reasoning",
+      "text": "Three of the following letter-clusters are alike in some manner and hence form a group. Which letter-cluster does not belong to that group?",
+      "options": {
+        "a": "TVR",
+        "b": "DFB",
+        "c": "QSO",
+        "d": "KGI"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "Logic : 1. Difference between the position value of first and second letter = 2 2. Difference between the position value of second letter and third letter = 4 So, Option - (1) : TVR Option - (2) : DFB Option - (3) : QSO Option - (4) : KGI Hence, \"KGI\" is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 10,
+      "section": "reasoning",
+      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. JUMPED ∶ LWORGF ∶∶ QUICKS ∶ SWKEMU ∶∶ FUZING ∶ ?",
+      "options": {
+        "a": "HKWIPB",
+        "b": "IPKBWH",
+        "c": "HWBKPI",
+        "d": "HWKBPI"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The logic followed here is :- (2) is added to position valueaccording to English alphabetic series . So, JUMPED ∶ LWORGF And, QUICKS ∶ SWKEMU Similarly, FUZING ∶ Hence, the correct answer is \"HWBKPI\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 11,
+      "section": "reasoning",
+      "text": "Which of the following letter-clusters will replace the question mark (?) and complete the following letter-cluster series? DW, FU, GT, IR, JQ, ?",
+      "options": {
+        "a": "LN",
+        "b": "LO",
+        "c": "MO",
+        "d": "LP"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The logic is followed here: Hence, the correct answer is \"LO\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 12,
+      "section": "reasoning",
+      "text": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements: I. All K are H. II. No S is K. Conclusion: I. No K is S. II. All H are K.",
+      "options": {
+        "a": "Only conclusion II follows",
+        "b": "Only conclusion I follows",
+        "c": "Neither conclusion follows",
+        "d": "Both conclusions I and II follows"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Syllogism — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The least possible Venn diagram for the given statements is as shown below : Conclusions: I. No K is S → F ollow (As no S is K . So, it is definitely true) II. All H are K → Does not f ollow (As all K are H . So, it is possible but not definitely true therefore it is definitely false) ∴ Here, Only conclusion I follows . Hence, the correct answer is \"Only conclusion I follows\".",
+      "lucent_reference": "Syllogism — Lucent: Reasoning"
+    },
+    {
+      "id": 13,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following set. ( NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (240, 55, 65) (320, 85, 75)",
+      "options": {
+        "a": "(140, 35, 25)",
+        "b": "(220, 90, 15)",
+        "c": "(160, 35, 45)",
+        "d": "(200, 5, 105)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "c",
+      "explanation": "Logic : (2nd number + 3rd number) × 2 = 1st number Given : (240, 55, 65) (55 + 65) × 2 = 240 120 × 2= 240 240 = 240 (LHS = RHS) (320, 85, 75) (85 + 75) × 2 = 320 160 × 2= 320 320 = 320 (LHS = RHS) So, Option - (1) : (140, 35, 25) (35 + 25) × 2 = 140 60 × 2= 140 120 ≠ 140 (LHS ≠ RHS) Option - (2) : (220, 90, 15) (90 + 15) × 2 = 220 105 × 2 = 220 210 ≠ 220 (LHS ≠ RHS) Option - (3) : (160, 35, 45) (35 + 45) × 2 = 160 80 × 2 = 160 160 = 160 (LHS = RHS) Option - (4) : (200, 5, 105) (5 + 105) × 2 = 20",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 14,
+      "section": "reasoning",
+      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: Some doctors are painters. Some doctors are labours. All the labours are athletes. Conclusions: I. Some labours are painters. II. Some athletes are doctors. III. All the doctors are athletes. IV. Some athletes are painters.",
+      "options": {
+        "a": "Only conclusions II and III follow",
+        "b": "Only conclusion II follows",
+        "c": "Only conclusion III follows",
+        "d": "Only conclusions I and II follow"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Syllogism — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The least possible Venn diagram for the given statements is as shown below : Conclusions: I. Some labours are painters → Does not f ollow (As s ome doctors are painters, some doctors are labours . So, as there is no direct relation it is possible but not definitely true) II. Some athletes are doctors → F ollow (As some doctors are labours, all the labours are athletes . So, it is definitely true) III. All the doctors are athletes → Does not f ollow ( As some doctors are labours, all the labours ",
+      "lucent_reference": "Syllogism — Lucent: Reasoning"
+    },
+    {
+      "id": 15,
+      "section": "reasoning",
+      "text": "Select the option in which the given figure is embedded (rotation is NOT allowed).",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Given: The image must not to be rotated Hence, the correct answer is \"Option - (3)\" .",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 16,
+      "section": "reasoning",
+      "text": "Select the odd group of numbers. ( NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g.13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+      "options": {
+        "a": "(153 - 151 - 147)",
+        "b": "(171 - 169 - 167)",
+        "c": "(183 - 181 - 179)",
+        "d": "(201 - 199 - 197)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "a",
+      "explanation": "The logic is followed here: (First number - Second number) = (Second number - third number) = 2 Option (1): (153 - 151 - 147) - Logic does not follow. Option (2): (171 - 169 - 167) - Logic follows Option (3): (183 - 181 - 179) - Logic follows Option (4): (201 - 199 - 197) - Logic follows Therefore (153 - 151 - 147) is different from other options. Hence, the correct answer is \"option (1)\".",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 17,
+      "section": "reasoning",
+      "text": "Which two signs and two numbers should be interchanged in the following equation to make it correct? 150 × 15 + 14 - 9 ÷ 2 = 6",
+      "options": {
+        "a": "9, 2, -, ×",
+        "b": "9, 2, ÷, ×",
+        "c": "150, 2, ÷, -",
+        "d": "15, 9, +, ÷"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Given :150 × 15 + 14 - 9 ÷ 2 = 6 So, after interchanging two signs and two numbers : Option - (1) : 9, 2, -, × 150 - 15 + 14 × 2 ÷ 9 = 6 150 - 15 +14 × 0.22 = 6 150 + 3.08- 15 = 6 153.08 - 15= 6 138.08 ≠ 6 (LHS ≠ RHS) Option - (2) : 9, 2, ÷, × 150 ÷ 15+ 14 - 2 × 9 = 6 10 + 14 -2 × 9 = 6 10 + 14- 18 = 6 24 - 18= 6 6 = 6 (LHS = RHS) Option - (3) : 150, 2, ÷, - 2 × 15 +14 ÷ 9- 150 = 6 2 × 15+ 1.55 - 150 = 6 30 + 1.55- 150 = 6 31.55 - 150= 6 118 ≠ 6 (LHS ≠ RHS) Option - (4) : 15, 9, +, ÷ 150 ×9 ÷ 14",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 18,
+      "section": "reasoning",
+      "text": "In a certain code language, 'CYTOSKELETON' is written as 'TYCKSOELENOT', 'MALNUTRITION' is written as 'LAMTUNTIRNOI'. How will 'ALLITERATION' be written in that language?",
+      "options": {
+        "a": "LLAETITARNOI",
+        "b": "LLAETIATRNOI",
+        "c": "LLEATITARNOI",
+        "d": "LLAETITRANOI"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The logic followed here is :- So, 'CYTOSKELETON' is written as 'TYCKSOELENOT' And, 'MALNUTRITION' is written as 'LAMTUNTIRNOI' Similarly, 'ALLITERATION' is written as Hence, the correct answer is \"LLAETITARNOI\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 19,
+      "section": "reasoning",
+      "text": "In a certain code language, ' PSYCHIC ' is written as ' YSPCCIH ' and 'CITIZEN' is written as 'TICINEZ'. How will 'MAHATMA' be written in that language?",
+      "options": {
+        "a": "HAMAATM",
+        "b": "AHMAAMT",
+        "c": "HAMAAMT",
+        "d": "HAMAMAT"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The logic followed here is :- So, ' PSYCHIC ' is written as ' YSPCCIH ' And, 'CITIZEN' is written as 'TICINEZ' Similarly, 'MAHATMA'is written as : Hence, the correct answer is\" HAMAAMT\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 21,
+      "section": "reasoning",
+      "text": "If A × B means that A is the father of B, A + B means that A is the mother of B, A ÷ B means that A is the brother of B then which of the following expression shows that Q is the son of P?",
+      "options": {
+        "a": "Q + P × R",
+        "b": "P + Q × R",
+        "c": "R × Q + P",
+        "d": "P + Q + R"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Given : A is Symbol × + ÷ Meaning Father Mother Brother to B So, Option - (1) : Q + P × R → Q is the mother of P who is the father of R. Here, Q is the mother of P. Option - (2) : P + Q × R → P is the mother of Q who is the father of R. Here, Q is the son of P. Option - (3) : R × Q + P → R is the father of Q who is the mother of P. Here, Q is the mother of P. Option - (4) : P + Q + R → P is the mother of Q who is the mother of R. Here, Q is the daughter of P. Thus, only option - (2), ' P + Q × R",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 22,
+      "section": "reasoning",
+      "text": "Which of the following interchange of numbers and mathematical signs would make the given equation correct? 30 ÷ 6 × 4 + 15 - 35 = 25",
+      "options": {
+        "a": "25 and 30, × and -",
+        "b": "4 and 6, + and -",
+        "c": "25 and 35, × and ÷",
+        "d": "30 and 35, - and ÷"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Given :30 ÷ 6 × 4 + 15 - 35 = 25 So, after interchanging two signs and two numbers : Option - (1) : 25 and 30, × and - 25 ÷ 6- 4 + 15 × 35 = 30 4.16 - 4 +15 × 35= 30 4.16 + 525- 4 = 30 529.16 - 4= 30 525.16 ≠ 30 (LHS ≠ RHS) Option - (2) : 4 and 6, + and - 30 ÷ 4 × 6 - 15 + 35 = 25 7.5 × 6 - 15 + 35 = 25 45 + 35- 15 = 25 80 - 15= 25 65 ≠ 25 (LHS ≠ RHS) Option - (3) : 25 and 35, × and ÷ 30 ×6 ÷ 4+ 15 - 25 = 35 30 × 1.5+ 15 - 25 = 35 45 + 15- 25 = 35 60 - 25= 35 35 = 35 (LHS = RHS) Option - (4) : 3",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 23,
+      "section": "reasoning",
+      "text": "A @ B means 'A is the sister of B'. A & B means 'A is the brother of B'. A # B means 'A is the wife of B'. A ^ B means 'A is the mother of B' A + B means 'A is the father of B'. If A + G & I + R @ S @ T # U & V, then which of the following statements is NOT correct?",
+      "options": {
+        "a": "I is the father-in-law of U.",
+        "b": "A is the maternal grandfather of T.",
+        "c": "G is the brother of I.",
+        "d": "R is the paternal granddaughter of A."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Given : A is Symbol @ & # ^ + Meaning Sister Brother Wife Mother Father to B Statement : A + G & I + R @ S @ T # U & V So, according to the given symbols : A + G → A is the father of G. G & I → G is the brother of I. I + R → I is father of R. R @ S → R is he sister of S. S @ T → S is the sister of T. T # U → T is the wife of U. U & V → U is the brother of V. Thus, according to the final family tree : Option - (1) : I is the father-in-law of U → Correct Option - (2) : A is the maternal grandfathe",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 24,
+      "section": "reasoning",
+      "text": "Select the option that is related to the fourth term in the same way as the first term is related to the second term and the fifth term is related to the sixth term. 35 ∶ 21 ∶∶ ? ∶ 36 ∶∶ 40 ∶ 24",
+      "options": {
+        "a": "65",
+        "b": "50",
+        "c": "60",
+        "d": "55"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Logic : (1st number ÷ 5 ) = (2nd number ÷ 3) So, 35 ∶ 21 35 ÷ 5 = 21 ÷ 3 7 = 7 (LHS = RHS) And, 40 ∶ 24 40 ÷ 5 = 24 ÷ 3 8 = 8 (LHS = RHS) Similarly, ? ∶ 36 ÷ 5 = 36 ÷ 3 =12 × 5 = 60 Hence, \"60\" is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 25,
+      "section": "reasoning",
+      "text": "Which of the following numbers will replace the question mark (?) in the given series? 4, 6, 12, 14, 28, 30, ?",
+      "options": {
+        "a": "62",
+        "b": "60",
+        "c": "54",
+        "d": "52"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The logic followed here is : Alternate addition of (2) and Multiplication by (2). ⇒4 + 2 = 6 ⇒6 × 2 = 12 ⇒12 + 2 = 14 ⇒14 × 2 = 28 x x x ⇒28 + 2 = 30 ⇒30 × 2 = 60 Hence, \"60\" is the correct answer.",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 26,
+      "section": "gk",
+      "text": "Which of the given sectors is largely driven by considerations of social welfare?",
+      "options": {
+        "a": "Foreign",
+        "b": "Co-operative",
+        "c": "Public",
+        "d": "Private"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Public Key Points The general definition of the public sector includes government ownership or control rather than mere function and thereby includes, for example, the exercise of public authority or the implementation of public policy. PSUs (Public Sector Undertakings ) are government-owned corporations in India, in which 51% or more than 51% of the paid-up share capital is owned by the government of India. However, it can be only the central government or only state gover",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 27,
+      "section": "gk",
+      "text": "The Hindu college was established in 1791 at _______.",
+      "options": {
+        "a": "Calcutta",
+        "b": "Dacca",
+        "c": "Surat",
+        "d": "Banaras"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Banaras. Key Points The Hindu college was established in 1791 to encourage the study of ancient Sanskrit texts. Sri Jonathan Duncan and Governor General Lord Cornwallis established the Sanskrit college. Jonathan Duncan suggested establishing a Sanskrit college to develop and preserve Sanskrit Vangmaya to demonstrate British support for Indian education . The Governor of Uttar Pradesh is the chancellor of the College. Chancellor - Anandiben Patel Vice Chairman - Hare Ram Tri",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 28,
+      "section": "gk",
+      "text": "In which of the following languages did Jyotiba Phule write 'Gulamgiri' in 1873?",
+      "options": {
+        "a": "English",
+        "b": "Marathi",
+        "c": "Hindi",
+        "d": "Gujarati"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Marathi Key Points The Gulamgiri by Mahatma Jyotiba Phule is regarded as one of the earliest tracts opposing the caste system. It was written in 1873 in Marathi language In 1885 , it was published. It uses a 16-part essay and four lyrical pieces to criticise the caste system . It is written as a conversation between a character named Dhondiba and Jotiba. Additional Information Jyotiba Phule (11 April 1827 – 28 November 1890) was a Maharashtra-born Indian social reformer, wr",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 29,
+      "section": "gk",
+      "text": "Which of the following are Rabi crops only?",
+      "options": {
+        "a": "Maize and peas",
+        "b": "Barley and gram",
+        "c": "Paddy and cotton",
+        "d": "Wheat and jowar"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Barley and gram Key Points Rabi crops are winter-planted crops that are harvested in the spring. Rabi crops are sown in winter from October to December and harvested in summer from April to June. Wheat, barley, gram, peas, and lentils are among them. A warm climate is required for seed germination and a cold climate for the growth of crops. Additional Information Kharif crop : Crops that are sown during the southwest monsoon season are called Kharif or monsoon crops. These ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 30,
+      "section": "gk",
+      "text": "Identify an example of organisms that are free-swimming and bottom- dwelling forms.",
+      "options": {
+        "a": "Phytoplankton",
+        "b": "Zooplankton",
+        "c": "Fungi",
+        "d": "Mushroom"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Zooplankton Key Points Zooplankton: Zooplankton is the common name given to many small species of animals found in fresh and marine waters throughout the world. The word zooplankton, derived from Greek, means \"wandering animals.\" They float in the water column and drift with the currents. Most of these animals are so minute they are visible only with a microscope , although some species can reach lengths of eight feet. Two general groups of zooplankton exist those that rema",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 31,
+      "section": "gk",
+      "text": "Which of the following cities hosted the 2019 Military World Games organised by the International Military Sports Council?",
+      "options": {
+        "a": "Rio de Janeiro, Brazil",
+        "b": "Bogota, Colombia",
+        "c": "Wuhan, China",
+        "d": "Mungyeong, South Korea"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Wuhan, China. Key Points The 7th CISM World Games, 2019 were held in Wuhan ,China . The military games were played from 18 to 27 October 2019 under the motto Military Glory, World Peace . It was the first International military multi-sport game held in China, This event occurs once in four years. The standing was topped by China and the rank of India was 27 . Additional Information CISM MILITARY WORLD GAMES The Military World Games are a multi-sports event organized by the ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 32,
+      "section": "gk",
+      "text": "Abdul Karim Khan was the exponent of which school of Hindustani Music?",
+      "options": {
+        "a": "Jaipur Gharana",
+        "b": "Gwalior Gharana",
+        "c": "Delhi Gharana",
+        "d": "Kirana Gharana"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Kirana Gharana. Key Points Abdul Karim Khan was the founder of the Kirana Gharana of classical music . Kirana Gharana is one of the most prominent Indian classical khayal gharanas and is associated mostly with the perfect intonation of notes. The Gharana style was further evolved and was established as one of the important styles in modern Indian classical music in the late 19th /early 20th centuries by the musicians Abdul Karim Khan and Abdul Wahid Khan. The name of this s",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 33,
+      "section": "gk",
+      "text": "Who has taken oath as Bihar Chief Minister for 8 th time?",
+      "options": {
+        "a": "Tejaswi Prasad Yadav",
+        "b": "Pramod Sawant",
+        "c": "Anugrah Narayan",
+        "d": "Nitish Kumar"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Nitish Kumar. Key Points Nitish Kumar on 10 August 2022 took oath as the Bihar chief minister for the eighth time. Nitish Kumar has earlier served as the Union Minister under PM Atal Bihari Vajpayee. Tejashwi Yadav was also administered the oath of office as deputy CM in a ceremony at Raj Bhawan. Additional Information Bihar: Capital: Patna Governor: Rajendra Vishwanath Arlekar Lok Sabha seats - 40. Rajya Sabha seats - 16. State Animal - Gaur. State Bird - House sparrow. Na",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 34,
+      "section": "gk",
+      "text": "Which of the following statements about cell cycle is FALSE?",
+      "options": {
+        "a": "Preparation of mitosis takes place in G2 phase.",
+        "b": "In M phase, the cell grows physically larger and copies organelles.",
+        "c": "In S phase, replication of DNA takes place.",
+        "d": "In G1 phase, the cell grows physically larger and copies organelles."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Science — Lucent GK Chapter 1-3",
+      "correct_answer": "b",
+      "explanation": "The correct answer is In the M phase, the cell grows physically larger and copies organelles. Key Points The ordered sequence of events that occur in a cell in preparation for cell division is called the cell cycle. The cell cycle is divided into two phases: Interphase M Phase The M Phase represents the phase when the actual cell division occurs. The Interphase represents the phase between two successive M phases. Additional Information The Interphase is divided into three further phases; G1 Pha",
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+    },
+    {
+      "id": 35,
+      "section": "gk",
+      "text": "Shyamji Krishna Varma established India House at _______ in 1905.",
+      "options": {
+        "a": "New York",
+        "b": "Bombay",
+        "c": "Paris",
+        "d": "London"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is London. Key Points Shyamji Krishna Varma started the India house in London, in 1905. India House was a student residence at Cromwell Avenue in Highgate, North London. Shyamji Krishna Varma is an Indian patriot, lawyer, and, journalist. Founder of the Indian Home Rule Society , India House, and The Indian Sociologist in London. He founded the India House and The Indian Sociologist In 1905. The Indian Sociologist was an Indian nationalist journal. Shyamji inaugurated a new or",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 36,
+      "section": "gk",
+      "text": "'Indira Gandhi Shehri Rozgar Guarantee Yojana 2022' has been implemented by which state government?",
+      "options": {
+        "a": "Rajasthan",
+        "b": "Himachal Pradesh",
+        "c": "Maharashtra",
+        "d": "Uttar Pradesh"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Rajasthan. Key Points The Rajasthan government has come up with the job description under its much-touted Indira Gandhi Shahri Rozgar Guarantee Yojana. Announcing the employment scheme for urban areas on the lines of MGNREGA for rural areas in the budget speech While MGNREGA assists people in rural areas, there is no such scheme for street vendors, as well as those working at dhabas and restaurants in urban areas. Additional Information Indira Gandhi Shahri Rozgar Guarantee",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 37,
+      "section": "gk",
+      "text": "Choose the correct pair from the following options.",
+      "options": {
+        "a": "Third Five-year Plan - Rapid industrialisation and basic industries",
+        "b": "Fourth Five-year Plan - Family planning programme",
+        "c": "First Five-year Plan - Mahalanobis model",
+        "d": "Second Five-year Plan - Focus on agriculture"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer isFourth Five-year Plan - Family planning programme Key Points Fourth Five-Year Plan (1969-1974) The fourth Five Year Plan was the first plan launched by the Indira Gandhi government amid the pressure of drought, devaluation, and inflationary recession. The country was fighting with population explosion, increased unemployment, poverty, and a shackling economy. In addition, the situation in East Pakistan (now independent Bangladesh) was becoming dire as the Indo-Pakistani War ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 38,
+      "section": "gk",
+      "text": "Fundamental Duties were added in the Constitution of India under the leadership of which Prime Minister of India?",
+      "options": {
+        "a": "Narsimha Rao",
+        "b": "Charan Singh",
+        "c": "Indira Gandhi",
+        "d": "Lal Bahadur Shastri"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Indira Gandhi. Key Points It was added to the Constitution of India under the leadership of Indira Gandhi . The Fundamental Duties of citizens were added to the Constitution by the 42nd Amendment in 1976 , upon the recommendations of the Swaran Singh Committee that was constituted by the Government. When the Constitution was adopted in the year 1949, there were no provisions regarding Fundamental Duties to the Citizens though there was a Part III for Fundamental Rights. The",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 39,
+      "section": "gk",
+      "text": "Which of the following festivals is celebrated in the month of August- September?",
+      "options": {
+        "a": "Makar Sankranti",
+        "b": "Kite Festival",
+        "c": "Bikaner Festival",
+        "d": "Onam"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Onam. Key Points Onam is related to Kerala state. Onam is the largest and official festival in Kerala, an Indian state known as God’s Own Country. Malayali people celebrate the Onam festivals as annual harvesting. The Onam festival is celebrated in Keralabetween August and September. Additional Information Festival Month Makar Sankranti January Bikaner Festival January",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 40,
+      "section": "gk",
+      "text": "'Mission Kushal Karmi' was launched to upgrade the skills of construction workers. This programme was launched by the government of ______.",
+      "options": {
+        "a": "Gujarat",
+        "b": "Haryana",
+        "c": "Punjab",
+        "d": "Delhi"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Current Affairs — Lucent + monthly CA",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Delhi. Key Points Delhi government on 6 July 2022 launched the ‘Mission Kushal Karmi’ programme to upgrade the skills of construction workers. The programme was launched by Delhi Deputy Chief Minister Manish Sisodia. The objective of this programme is to provide on-the-job skill development training to construction workers. Delhi govt aims to train 2 lakh workers in a year under this programme. Additional Information The Delhi government has decided to replace the word 'Har",
+      "lucent_reference": "Current Affairs — Lucent + monthly CA"
+    },
+    {
+      "id": 41,
+      "section": "gk",
+      "text": "First edition of the Youth Olympic Games was held at _________",
+      "options": {
+        "a": "Lausanne",
+        "b": "Singapore",
+        "c": "Nanjing",
+        "d": "Innsbruck"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Singapore. Key Points The 1st Summer YOG was held in Singapore , in August 2010. The youth Olympic Games (YOG) is an international multi-sport event for athletes between 15 and 18 years old The YOG was created at the initiative of the former President of the International Olympic Committee (IOC), Jacques Rogge . The 1st Winter YOG was held in Innsbruck, in January 2012. Additional Information The 2020 Winter Youth Olympic Games were held in Lausanne . The 2024 Winter Youth ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 42,
+      "section": "gk",
+      "text": "Thorny bushes are found in _____ region.",
+      "options": {
+        "a": "mediterranean",
+        "b": "polar",
+        "c": "dry desert",
+        "d": "high rainfall"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is dry desert. Key Points Thorny bushes are found in a hot and dry desert climate with seasonal rainfall averaging 250 to 500 millimetres or less than 50-70 cm. Thorny forests are found in the semi-arid areas of Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Uttar Pradesh, and Haryana. Acacias, palms, euphorbias, and cacti are the main plants found in these forests. The stems are succulent to conserve water. The bushes shed their leaves seasonally to avoid loss of water. Le",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 43,
+      "section": "gk",
+      "text": "Which of the following folk dance forms does NOT belong to the state of Gujarat?",
+      "options": {
+        "a": "Garba",
+        "b": "Dandiya Raas",
+        "c": "Bidesiya",
+        "d": "Vinchhudo"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Bidesiya. Key Points Bidesiya is an important style of song that are sung in Baghelkhand . Bidesiya's songs are related to the theme of love , separation, and reunion with the beloved. The Bidesiya song implores the loved ones to return early . Baghelkhand is a region that covers the northeastern regions of Madhya Pradesh and a small area of southeastern Uttar Pradesh. Bagelkhand is surrounded by the Indo-Gangetic plains in the north and east, Bundelkhand in the west, and t",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 44,
+      "section": "gk",
+      "text": "Who among the following classical dancers was rewarded with the Padma Vibhushan Award in 2003?",
+      "options": {
+        "a": "Sonal Mansingh",
+        "b": "Kumudini Lakhia",
+        "c": "Shovana Narayan",
+        "d": "Sunayana Hazarilal"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Sonal Mansingh. Key Points Sonal Mansingh is a prominent Indian classical dancer who specializes in Bharatnatyam and Odissi. In 2003, Sonal became the first Indian women dancer to be awarded Padma Vibhushan. She was the youngest recipient of Padma Bhushan in 1992. Additional Information Kumudini Lakhia: She is an Indian Kathak dancer. She is a recipient of the Padma Shri, Padma Bhushan, and Sangeet Natak Akademi Awards. Shovana Narayan: She is a famous Indian Kathak dancer.",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 45,
+      "section": "gk",
+      "text": "The SI unit of acceleration is ________.",
+      "options": {
+        "a": "m2/s",
+        "b": "m2/s2",
+        "c": "m/s",
+        "d": "m/s2"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is m/s 2 Key Points The international System of Units (SI), commonly known as the metric system, is the international standard for measurement. We can drive units of other quantities by using fundamental units: velocity = Velocity is defined as the rate of change in distance unit of velocity = unit of length/unit of time = metre/sec Acceleration = rate of change of the velocity Unit of acceleration = unit of velocity/ unit of time = metre/sec/sec = metre/sec 2 Additional Infor",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 46,
+      "section": "gk",
+      "text": "The Tamil word 'muvendar' mentioned in the Sangam poems means ________.",
+      "options": {
+        "a": "dhamma mahamatta",
+        "b": "Headmen",
+        "c": "Rich",
+        "d": "three chiefs"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is three chiefs. Key Points The Sangam poems mentioned the Muvendar . This is a Tamil word meaning three chiefs , used for the needs of three ruling families, The Cholas, Cheras and Pandyas who became powerful in south India around 2300 years ago. Many poets whose compositions are found in the Sangam collection composed poems in praise of chiefs who often rewarded them with precious stones, gold, horses, elephants, chariots and fine cloth. Additional Information Dhamma mahamat",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 47,
+      "section": "gk",
+      "text": "The Vice President of India is elected for a period of _________ years.",
+      "options": {
+        "a": "6",
+        "b": "5",
+        "c": "2",
+        "d": "3"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "b",
+      "explanation": "The correct answer is5. Key Points The Vice-President of India is the second highest constitutional office in the country. He serves for a five-year term but can continue to be in office, irrespective of the expiry of the term, until the successor assumes office. The Vice-President is the ex-officio Chairperson of the Council of States (Rajya Sabha) and does not hold any other office of profit. During any period when the Vice-President acts as or discharges the functions of the President, he doe",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 48,
+      "section": "gk",
+      "text": "Which of the following is highest quality coal?",
+      "options": {
+        "a": "Lignite",
+        "b": "Bituminous",
+        "c": "Peat",
+        "d": "Anthracite"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Anthracite. Key Points Anthracite is the highest quality of hard coal. Anthracite is the most highly metamorphosed form of coal. It contains around 86% fixed carbon and 14% volatile matter. Anthracite considered the least plentiful form of coal. Coal is considered the most abundantly available fossil fuel. It provides a substantial part of the nation’s energy needs. Coal is formed due to the compression of plant material over a long period of time. Additional Information Li",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 49,
+      "section": "gk",
+      "text": "What are the three parts of bacterial flagellum?",
+      "options": {
+        "a": "Head, tail and lower body",
+        "b": "Filament, tail and hook",
+        "c": "Basal body, tail and filament",
+        "d": "Filament, hook and basal body"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Filament, hook and basal body. Key Points Bacterium Flagella Bacterial flagella are made of the protein flagellin and are a coiled, thread-like structure with a sharp bend and a rotary motor at the base . It gives bacteria the ability to swim freely through a binary compound of aqueous, also known as motility or self-propulsion . It is composed of three major structural elements; Basal body It is joined to the cytoplasmic membrane and cell membrane . It is made up of rings ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 50,
+      "section": "gk",
+      "text": "Common name of the compound CaOCl 2 is ________.",
+      "options": {
+        "a": "bleaching powder",
+        "b": "washing soda",
+        "c": "baking soda",
+        "d": "gypsum"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is bleaching powder. Key Points Bleaching powder: The chlorine produced on passing electricity through brine solution undergoes a reaction with dry slaked lime [Ca (OH) 2] to produce Bleaching powder. The reaction is as follows: Ca(OH) 2 + Cl 2 → CaOCl 2 + H 2O where, Ca(OH) 2 is calcium hydroxide or dry-slaked lime. Cl 2 is chlorine gas CaOCl 2 is a bleaching powder or calcioxychlorate. Additional Information Bleaching powder is used for several purposes: As a bleaching agent",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 51,
+      "section": "quant",
+      "text": "k is a negative number, such that, k + k -1 = -2, then what is the value of ?",
+      "options": {
+        "a": "7",
+        "b": "1",
+        "c": "-7",
+        "d": "-1"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Given: k is a negative number such that k + k -1 = -2. Concept used: (a + b) 2 = a 2 + 2ab + b 2 Calculation: k + k -1 = -2 ⇒ k 2 + 1 = -2k ⇒ k 2 + 2k + 1 = 0 ⇒ (k + 1) 2 = 0 So, k = -1 Now, ⇒ (Putting k = -1) ⇒ ​ k +k−5 2 k +4k−2 2 ​ (−1) +(−1)−5 2 (−1) +4×(−1)−2 2 ​ 1−1−5 1−4−2 ⇒ ⇒ 1 ∴ The required value is 1.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 52,
+      "section": "quant",
+      "text": "If , then what is the value of (x 4 + x -4 )?",
+      "options": {
+        "a": "2542",
+        "b": "2650",
+        "c": "2452",
+        "d": "2302"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Given: Concept used: Calculation: ⇒ ⇒ ⇒ ⇒ ⇒ ∴ The required value of is 2302.",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 53,
+      "section": "quant",
+      "text": "A man rows a boat a certain distance downstream in 9 hours, while it takes 18 hours to row the same distance upstream. How many hours will it take him to row three-fifth of the same distance in still water? ​ k +k−5 2 k +4k−2 2 x + ​ = ( x 1) 5 ​2",
+      "options": {
+        "a": "9.5",
+        "b": "7.2",
+        "c": "10",
+        "d": "12"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "​ −5 −5 x + ​ = ( x 1) 5 ​2 (a + ​) = a 1 2 a + 2 ​ + a21 2 x + ​ = ( x 1) 5 ​2 x + ​ = ( x 1) 2 (5 ​) 2 2 x + 2 ​ + x21 2 = 50 (x + ​) = 2 x21 2 482 (x + ​ + 2) = 4 x41 2304 (x + ​) = 4 x41 2302 (x + ​) 4 x41 Given: A man rows a boat a certain distance downstream in 9 hours, while it takes 18 hours to row the same distance upstream. Concept used: 1. Distance = Speed × Time 2. While rowing upstream, the upstream speed is the difference between the speed of the boat in still water and the speed o",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 54,
+      "section": "quant",
+      "text": "Study the given chart and answer the following question. What is the central angle corresponding to the production steel by Kerala?",
+      "options": {
+        "a": "82°",
+        "b": "65.8°",
+        "c": "75.2°",
+        "d": "72°"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Calculation: Percentage of Kerala in total production = = 20% We know that 100% of the pie chart represents 360°. Now, the 20% pie chart represents = = 72° ∴ The central angle corresponding to the production of steel by Kerala is 72°.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 55,
+      "section": "quant",
+      "text": "A shopkeeper makes a net profit of 44% on selling an article at successive discounts of 10% and 20%. Find the net profit percentage, if the shopkeeper sells the same article at a discount of 15%.",
+      "options": {
+        "a": "50%",
+        "b": "70%",
+        "c": "30%",
+        "d": "40%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given: A shopkeeper makes a net profit of 44% on selling an article at successive discounts of 10% and 20%. Concept used: 1. Selling Price = Marked Price × (1 - Discount%) 2. Selling Price = Cost Price × (1 + Gain%) Calculation: Final discount% = = 28% 36R × ​ ÷ 5 3 3R ​ × 220+240+180+160+200 200 100% ​ 100 360×20 10 + 20 − ​ 100 10×20 Let the marked and cost price be = = 28% respectively. According to the question, MP(1 - 28%) = CP(1 + 44%) ⇒ 0.72 × MP = 1.44 × CP ⇒ MP = 2CP If a 15% discount i",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 56,
+      "section": "quant",
+      "text": "What will be the value of ?",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "√2",
+        "c": "1",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Given: Concept used: Sin α = Cos (90° - α) Calculation: ⇒ 10 + 20 − ​ 100 10×20 ​ × CP 1.7CP−CP 100% ​ cos 30 cos 40 cos 50 cos 60 ∘ ∘ ∘ ∘ sin 30 sin 40 sin 50 sin 60 ∘ ∘ ∘ ∘ ​ cos 30 cos 40 cos 50 cos 60 ∘ ∘ ∘ ∘ sin 30 sin 40 sin 50 sin 60 ∘ ∘ ∘ ∘ ​ cos 30 cos 40 cos 50 cos 60 ∘ ∘ ∘ ∘ cos(90−30) cos(90−40) cos(90−50) cos(90−60) ∘ ∘ ∘ ∘ ⇒ ⇒ 1 ∴ The required value is 1.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 57,
+      "section": "quant",
+      "text": "What is the ratio between the HCF and LCM of the numbers whose LCM is 48 and the product of the numbers is 384?",
+      "options": {
+        "a": "1 ∶ 4",
+        "b": "1  ∶  6",
+        "c": "1  ∶  3",
+        "d": "2  ∶  5"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given: LCM = 48 Product of the numbers = 384 Concept used: LCM × HCF = The Product of two numbers Calculation: According to the concept, HCF = 384/48 = 8 HCF : LCM = 8 : 48 = 1 : 6 ∴ The ratio between the HCF and LCM is 1 : 6.",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 58,
+      "section": "quant",
+      "text": "The price of a scooter increases successively by 10%, 5% and 15%. What is the total percentage increase in price of scooter? ​ cos 30 cos 40 cos 50 cos 60 ∘ ∘ ∘ ∘ sin 30 sin 40 sin 50 sin 60 ∘ ∘ ∘ ∘ ​ ​2 1 ​ ​3 1 32 ​% 40 33 34 ​% 40 21 30 ​% 40 11",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given: The price of a scooter increases successively by 10%, 5% and 15%. ​ cos 30 cos 40 cos 50 cos 60 ∘ ∘ ∘ ∘ cos 60 cos 50 cos 40 cos 30 ∘ ∘ ∘ ∘ Concept used: Final percentage change after two successive increments of A% and B% = Calculation: Resultant increment% = 10 + 5 + (10 × 5)/100 = 15.5% Final increment% = 15.5 + 15 + (15.5 × 15)/100 = ∴ The total percentage increase in the price of the scooter is .",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 59,
+      "section": "quant",
+      "text": "If areas of similar triangles ΔABC and Δ DEF are x 2 cm 2 and y 2  cm 2 respectively, and EF = a cm, then BC (in cm ) is:",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given: Areas of similar triangles ΔABC and Δ DEF are x 2 cm 2 and y 2 cm 2 respectively EF = a cm Concept used: If two triangles are similar, then the ratio of the area of both triangles is proportional to the square of the ratio of their corresponding sides. Calculation: As ΔABC ∼ Δ DEF So, (BC/EF) 2= Area of ΔABC/Area of ΔDEF ⇒ BC 2/a 2 = x 2/y 2 ⇒ BC/a = x/y ⇒ BC = ax/y (A + B + ​)% 100 AB 32 ​% 40 33 32 ​% 40 33 ∴ BC (in cm) is .",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 60,
+      "section": "quant",
+      "text": "The average of the marks of 25 students in a class, in an examination was calculated to be 19. Later, the teacher realized that the marks of two students were taken as 18 and 19 respectively, instead of 14 and 15. Find the new actual average marks of the class.",
+      "options": {
+        "a": "17.43",
+        "b": "16.56",
+        "c": "18.68",
+        "d": "17.65"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Given: The average of the marks of 25 students in a class, in an examination was calculated to be 19. Wrong marks are 18 and 19 Correct marks are 14 and 15 Concept used: Average = Sum of elements/Number of elements Calculation: Total markes of 25 students with wrong numbers = 25 × 19 ⇒ 475 Correct total = 475 - (18 + 19) + 14 + 15 ⇒ 475 - 37 + 29 ⇒ 467 So, new average = 467/25 ⇒ 18.68 ∴ T he new actual average marks of the class is 18.68. ​ y ax",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 61,
+      "section": "quant",
+      "text": "Simplify x 9× x 5× x -4 × x 0× x -6 . 36 ​% 40 31 ​ a x 2 2 y2 ​ ax y ​ y ax ​ y2 a x 2 2",
+      "options": {
+        "a": "x4",
+        "b": "x-4",
+        "c": "x-6",
+        "d": "x6"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given: x 9 × x 5 × x -4 × x 0 × x -6 Concept used: x a × x b= x (a + b) x a ÷ x b = x (a - b) Calculation: x 9 × x 5 × x -4 × x 0 × x -6 ⇒ x 9 × x 5 × 1/x 4 × 1 × 1/x 6 ⇒ x 9 × x × 1/x 6 ⇒ x 9 × 1/x 5 ⇒ x 4 ∴ The required answer is x 4.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 62,
+      "section": "quant",
+      "text": "The value of (sin 30 ° cos 60 °  - cos 30 °  sin 60 °) is equal to:",
+      "options": {
+        "a": "-cos 30 °",
+        "b": "-sin 30 °",
+        "c": "cos 30 °",
+        "d": "sin 30 °"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given: (sin 30 ° cos 60 ° - cos 30 ° sin 60 °) Concept used: Calculation: (sin 30 ° cos 60 ° - cos 30 ° sin 60 °) ⇒ (1/2 × 1/2 - √3/2 × √3/2) ⇒ (1/4 - 3/4) ⇒ - 2/4 ⇒ - 1/2 = -sin 30 ° ∴ The required answer is -sin 30 °.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 63,
+      "section": "quant",
+      "text": "What is the ratio of the mean proportional between 1.6 and 3.6 and the third proportional of 5 and 8?",
+      "options": {
+        "a": "2 ∶ 15",
+        "b": "5  ∶  16",
+        "c": "3  ∶  16",
+        "d": "4  ∶  15"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Formula Used: For 2 numbers a,b, Mean proportion = √ab Third proportion = b 2/a Calculation: Mean proportion of 1.6 and 3.6 = √(1.6 × 3.6) ⇒ 2.4 The third proportion of 5 and 8, 64/5 Required ratio = (2.4 : 64/5) = 12 : 64 ⇒ 3 : 16 ∴ The required answer is 3 : 16.",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 64,
+      "section": "quant",
+      "text": "The difference between the cost price and selling price of a pair of shoes is Rs. 1,200. If the profit is 15% the selling price is:",
+      "options": {
+        "a": "Rs. 8,200",
+        "b": "Rs. 9,200",
+        "c": "Rs. 8,000",
+        "d": "Rs. 9,000"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given: The difference between the cost price and selling price of a pair of shoes is Rs. 1,200 Profit % = 15% Concept used: Selling price = Cost price × (100 + profit)% Calculation: Let the cost price of the pair of shoes be 100a So, selling price = 100a × 115% ⇒ 115a According to the question, 115a - 100a = 1200 ⇒ 15a = 1200 ⇒ a = 80 So, selling price = 115 × 80 ⇒ 9200 ∴ The selling price is Rs. 9200.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 65,
+      "section": "quant",
+      "text": "A person lent certain sum of money at the annual rate of 25 percent on simple interest. In 6 years the interest amounted to Rs. 360 more than the sum lent. What is the sum lent?",
+      "options": {
+        "a": "Rs. 600",
+        "b": "Rs. 360",
+        "c": "Rs. 720",
+        "d": "Rs. 540"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given: Rate = 25% Time = 6 Formula used: SI =(PRT)/100 Here, P = Sum R = rate T = time Calculation: Let the amount lent be Rs. y According to the question, 360 + y = (y × 6 × 25)/100 ⇒ 360 + y = 1.5y ⇒ 360 = 1.5y - y ⇒ 360 = 0.5y ⇒ y = 720 ∴ The sum lent is Rs. 720.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 66,
+      "section": "quant",
+      "text": "The side of an equilateral triangle is 12 cm. What is the radius of the circle circumscribing this equilateral triangle?",
+      "options": {
+        "a": "6√3 cm",
+        "b": "4√3 cm",
+        "c": "9√3 cm",
+        "d": "5√3 cm"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "b",
+      "explanation": "Given: The side of an equilateral triangle is 12 cm. Concept used: Radius of a circle circumscribing equilateral triangle = side/√3 Calculation: According to the concept, Radius of the circle = 12/√3 ⇒ 12√3/( √3) 2 ⇒ 12√3/3 ⇒ 4√3 ∴ The radius of the circle circumscribing this equilateral triangle is 4√3 cm.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 67,
+      "section": "quant",
+      "text": "The following table shows the number of different items in different shops and their respective selling prices per unit. Shops Total No. of Items AC ∶ Cooler  ∶  Fan Selling Price per unit Cooler AC Fan A 5000 4  ∶  5  ∶  1 8000 25000 8500 B 1800 3  ∶  2  ∶  4 10000 20000 16000 C 3400 6  ∶  4  ∶  7 6000 42000 15000 D 3600 4  ∶  2  ∶  3 12000 32000 8000 E 4000 5  ∶  1  ∶  4 8000 26500 12200 F 1210 2  ∶  4  ∶  5 11000 28000 11100 Find the percentage of total revenue which comes from Cooler from shop E, considering all given items are being sold from shop E and from all the given shops only given three items are being sold. (Rounded off to three decimal places)",
+      "options": {
+        "a": "4.226%",
+        "b": "3.516%",
+        "c": "10.45%",
+        "d": "8.910%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Calculation: Total cooler sold by shop E = 4000 × (1/10) ⇒ 400 Selling price of 400 coolers = 400 × 8000 ⇒ 3200000 Total ACs sold by shop E = 4000 × (5/10) ⇒ 2000 Selling price of 2000 ACs = 2000 × 26500 ⇒ 53000000 Total Fans sold by shop E = 4000 × (4/10) ⇒ 1600 Selling price of 1600 Fans = 1600 × 12200 ⇒ 19520000 Now, Required % = [ 3200000 /( 3200000 + 53000000 + 19520000)] × 100 ⇒ [ 3200000 /( 75720000 )] × 100 ⇒ 4.226 ≈ 4.23% ∴ The required answer is 4.23%.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 68,
+      "section": "quant",
+      "text": "The following table shows the marks (in percentages) obtained by six students in four different subjects in an examination. Maximum marks in each subject are 100. Student SUBJECT SST PHYSICS CHEMISTRY MATHS A 92 90 90 80 B 90 80 85 85 C 80 80 65 70 D 85 80 82 75 E 80 75 75 85 F 90 90 90 85 Answer the following question based on the table: What is the number of students whose overall percentage obtained is 80% and above?",
+      "options": {
+        "a": "4",
+        "b": "5",
+        "c": "2",
+        "d": "3"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Calculation: Overall percentage obtained by A = (92 + 90 + 90 + 80)/400 × 100% = 88% Overall percentage obtained by B = (90 + 80 + 85 + 85)/400 × 100% = 85% Overall percentage obtained by C = (80 + 80 + 65 + 70)/400 × 100% = 73.75% Overall percentage obtained by D = (85 + 80 + 82 + 75)/400 × 100% = 80.5% Overall percentage obtained by E = (80 + 75 + 75 + 85)/400 × 100% = 78.75% Overall percentage obtained by F = (90 + 90 + 90 + 85)/400 × 100% = 88.75% Here, A, B, D, and F have obtained more than",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 69,
+      "section": "quant",
+      "text": "The table given below shows the number of persons participating in a survey from 6 different states. States Persons S1 100 S2 200 S3 400 S4 500 S5 600 S6 800 What is the ratio of number of person participating in a survey from state S3 to the number of person participating in a survey from state S4?",
+      "options": {
+        "a": "3 ∶ 5",
+        "b": "5  ∶  4",
+        "c": "4  ∶  3",
+        "d": "4 ∶ 5"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Calculation: Now, the ratio of number of person participating in a survey from state S3 to the number of person participating in a survey from state S4 ⇒ 400 : 500 = 4 : 5 ∴ The ratio of number of person participating in a survey from state S3 to the number of person participating in a survey from state S4 is 4 : 5.",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 70,
+      "section": "quant",
+      "text": "What is the remainder when 8127 is divided by 8?",
+      "options": {
+        "a": "5",
+        "b": "7",
+        "c": "4",
+        "d": "6"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "Calculation: 8127 ⇒ 8000 + 120 + 7 Here, both 8000 and 120 are divisible by 8. Now, the remainder when 8127 is divided by 8 is 7 ∴ Th e remainder when 8127 is divided by 8 is 7.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 71,
+      "section": "quant",
+      "text": "A, B and C can complete a piece of work separately in 10, 20 and 40 days, respectively. In how many days will the work be completed if A is assisted by both B and C every third day?",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "9",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "6"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "a",
+      "explanation": "Given: A, B and C can complete a piece of work separately in 10, 20 and 40 days, respectively. A is assisted by both B and C every third day to complete the work. Concept used: Total work = Efficiency (Work done per day) × Total time taken Calculation: LCM (10, 20, 40) = 40 Let the total work be 40 units. Efficiency of A = 40/10 = 4 units Efficiency of B = 40/20 = 2 units Efficiency of C = 40/40 = 1 unit In a set of 3 days, total work done = 4 × 2 + (4 + 2 + 1) = 15 units In such two sets of 3 d",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 72,
+      "section": "quant",
+      "text": "What is sin α - sin β?",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Calculation: The formula of sin α - sin β is given by ∴ The correct answer is Option 1.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 73,
+      "section": "quant",
+      "text": "A hemisphere of lead of radius 4 cm is cast into a right circular cone of height 72 cm. What is the radius of the base of the cone? 8 ​7 2 10 ​3 2 2 cos sin ​ 2 α+β 2 α−β 2 sin ​ sin ​ 2 α+β 2 α−β 2 cos ​ sin ​ 2 α−β 2 α+β 2 cos cos ​ 2 α+β 2 α−β",
+      "options": {
+        "a": "1.63 cm",
+        "b": "1.35  cm",
+        "c": "1.33  cm",
+        "d": "1.45  cm"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given: A hemisphere of lead of radius 4 cm is cast into a right circular cone of height 72 cm. Concept used: 1. Volume of hemisphere = 2. Volume of a cone = 3. The volume of the hemisphere must be equal to the volume of the cone. Calculation: ​ 4+2+1 40−38 8 ​7 2 8 ​7 2 2 sin ​ cos ​ 2 α−β 2 α+β ​ 3 2π×Radius3 ​ 3 π×Radius ×Height 2 The volume of the hemisphere = = cm 3 Let the radius of the base of the right circular cone be R cm. According to the concept, = ⇒ R 2 = 16/9 ⇒ R = 4/3 ⇒ R ≈ 1.3 3 ∴",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 74,
+      "section": "quant",
+      "text": "If the angles of a triangle are (x - 46) degrees, (x + 96) degrees and 8x degrees, then what is the value of 2x?",
+      "options": {
+        "a": "15 degrees",
+        "b": "24 degrees",
+        "c": "26 degrees",
+        "d": "13 degrees"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given: T he angles of a triangle are (x - 46) degrees, (x + 96) degrees and 8x degrees. Concept used: All internal angles of a triangle add up to 180°. Calculation: According to the concept, (x - 46) + (x + 96) + 8x = 180 ⇒ 10x + 50 = 180 ⇒ 10x = 130 ⇒ x = 13 ​ 3 2π×43 ​ 3 128π ​ 3 128π ​ 3 π×R ×72 2 ⇒ 2x = 26 ∴ The value of 2x is 26 degrees.",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 75,
+      "section": "quant",
+      "text": "O is the centre of this circle. Tangent drawn from a point P, touches the circle at Q. If PQ = 24 cm and OQ = 10 cm, then what is the value of OP?",
+      "options": {
+        "a": "26  cm",
+        "b": "52  cm",
+        "c": "13  cm",
+        "d": "15  cm"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "a",
+      "explanation": "Given: O is the centre of this circle. Tangent drawn from a point P, touches the circle at Q. PQ = 24 cm and OQ = 10 cm Concept used: 1. If a tangent is drawn on a circle from an external point, then at the point of tangency, it is perpendicular to the radius. 2. In a right-angled triangle, Hypotenuse 2 = Base 2 + Height 2 Calculation: According to the concept, ∠OQP = 90° Hence, OP is the hypotenuse of ΔOQP which is a right-angled triangle. Now, OP = = 26 cm ∴ The value of OP is 26 cm. ​ 24 + 10",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 76,
+      "section": "quant",
+      "text": "Select the option that expresses the given sentence in passive voice. Priya washes her clothes in the evening.",
+      "options": {
+        "a": "The clothes was washed by Priya in the evening.",
+        "b": "The clothes is washed by Priya in the evening.",
+        "c": "The clothes are washed by Priya in the evening.",
+        "d": "The clothes were washed by Priya in the evening."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is: The clothes are washed by Priya in the evening. Key Points The given sentence is in the active form and we need to change it to the passive form. The given sentence is written in the simple present tense . The simple present tense in the active voice has the following structure: Subject + V1+s/es+ object The simple present tense in the passive voice has the following structure: Object+ is/am/are+ V3+ by + subject Example - Active voice -He reads a novel. Passive voice -A n",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 77,
+      "section": "quant",
+      "text": "Select the option that contains a grammatical error in the underlined portion. It would be impossible for them to continue living in this world if each of them knew exactly what fate had it store for them. of them knew exactly what fate had it store for them. of them knew exactly what fate had it store for them of them knew exactly what fate had it store for them. of them knew exactly what fate had it store for them.",
+      "options": {
+        "a": "It would be impossible for them to continue living in this world if each",
+        "b": "It would be impossible for them to continue living in this world if each",
+        "c": "It would be impossible for them to continue living in this world if each",
+        "d": "It would be impossible for them to continue living in this world if each"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is: option 4 Key Points The last portion of the given sentence contains an error. Replace \" it \" with \" in \" to correct the sentence. Fate has in store (phrase): To have something awaiting one or prepared for one. Example -Fate has plenty in store, try not to worry about it too much. Therefore, the correct answer is option 4 . Corrected sentence:It would be impossible for them to continue living in this world if each of them knew exactly what fate had in store for them .",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 78,
+      "section": "quant",
+      "text": "Select the most appropriate option to fill in the blank. The doctor directed the nurse to administer an ______ medicine to the patient.",
+      "options": {
+        "a": "Official",
+        "b": "Eminent",
+        "c": "Alternative",
+        "d": "Insightful"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is: Alternative Key Points Let's look at the meaning of the given words. Official: a person holding public office or having official duties, especially as a representative of an organization or government department. (अधिकारी) Eminent: Noticeable or worth remarking on, or very great. (प्रसिद्ध) Alternative: One or more things available as another possibility or choice. (वैकल्पिक) Insightful:Showing a clear and usually original understanding of a complicated problem or situatio",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 79,
+      "section": "quant",
+      "text": "Select the option that can be used as a one-word substitute for the given group of words. A piece of living tissue or plant that is transplanted surgically",
+      "options": {
+        "a": "Gratis",
+        "b": "Gourmet",
+        "c": "Gracious",
+        "d": "Graft"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is: Graft Key Points Graft: A shoot or bud of one plant that is inserted into or joined to the stem, branch, or root of another plant so that the two grow together as a single plant. (जीवित ऊतक का एक टुकड़ा जिसे शल्य चिकित्सा द्वारा प्रत्यारोपित किया जाता है) So, it is clear that 'Graft' can be used as a one-word substitute for 'A piece of living tissue or plant that is transplanted surgically ' Therefore, the correct answer is option 4 . Additional Information Gratis: When so",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 80,
+      "section": "quant",
+      "text": "Select the correct active form of the given sentence. The clothes will be delivered by the shop on Monday.",
+      "options": {
+        "a": "The shop will be delivering the clothes on Monday.",
+        "b": "The shop will deliver the clothes on Monday.",
+        "c": "The shop would be delivering the clothes on Monday.",
+        "d": "The shop would deliver the clothes on Monday."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is: The shop will deliver the clothes on Monday. Key Points The given sentence is in the passive form and we need to change it into the active form. The given sentence is written in the passive form of the Future Simple Tense . The Future Simple Tense in the passive voice has the following structure: Object+ will+ be +V3+ by + subject The Future Simple Tense in the active voice has the following structure: Subject + will+ v1+ object Example - Passive voice -The bag will be sew",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 81,
+      "section": "quant",
+      "text": "Select the most appropriate ANTONYM of the underlined word. Failure to carry a hall ticket to the exam is considered as a trivial issue.",
+      "options": {
+        "a": "underrated",
+        "b": "kind",
+        "c": "problematic",
+        "d": "serious"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is: serious Key Points Trivial : Something of little value or importance. (नगण्य) Example - Huge fines were imposed for trivial offenses. S erious: Demanding or characterized by careful consideration or application. (गंभीर) Example - Crime is a serious problem in this neighborhood . It is clear that ' Trivial ' and ' Serious' are opposite in meaning. Therefore the correct answer is option 4. Correct sentence: Failure to carry a hall ticket to the exam is considered as a seriou",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 82,
+      "section": "quant",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. of food and shelter. had run away through the window by then. was sleeping, who suddenly woke up and realized that the beast was roaming around his bed. and hid in a closet.",
+      "options": {
+        "a": "ABDC",
+        "b": "BDCA",
+        "c": "ACDB",
+        "d": "D C A B"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Data Interpretation — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"ACDB\" Key Points Let's look at the correct sequence of the passage. Statement A is the opening sentence of the passage which explains that yesterday, a panther reportedly broke inside a residence in search of food and refuge. Statement C is the second sentence of the passage which explains that it crouched stealthily into a room where a young guy named Johnny was fast asleep. Johnny abruptly awoke to see the beast prowling around his bed. Statement D is the third sentence ",
+      "lucent_reference": "Data Interpretation — Lucent Maths"
+    },
+    {
+      "id": 83,
+      "section": "quant",
+      "text": "Select the INCORRECTLY spelt word.",
+      "options": {
+        "a": "Peircing",
+        "b": "Sleek",
+        "c": "Pie",
+        "d": "Itch"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is: Peircing Key Points The correct spelling should be \"Piercing\" Piercing means a small hole in a part of the body, typically other than the ears, made so as to insert a ring, stud, or other piece of jewellery. (शरीर के एक हिस्से में एक छोटा छेद, आमतौर पर कानों के अलावा, एक अंगूठी, स्टड या आभूषण के अन्य टुकड़े को सम्मिलित करने के लिए बनाया जाता है) Therefore, the correct answer is option 1 , which is incorrectly spelt. Additional Information Sleek means having a smooth bright",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 84,
+      "section": "quant",
+      "text": "Select the most appropriate option to fill in the blank. If you try to do something every day you will ______ progress.",
+      "options": {
+        "a": "hold",
+        "b": "get",
+        "c": "make",
+        "d": "catch"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is: make Key Points Let us look at the meaning and proper use of the given words. Hold : An act or manner of grasping something; a grip. (किसी वस्तु को पकड़ने की क्रिया या ढंग; एक पकड़) Get : To obtain, buy, or earn something. (कुछ प्राप्त करना, खरीदना या अर्जित करना) Make : To create, to force, or to cause to happen. (बनाने के लिए, मजबूर करने के लिए, या होने का कारण) Catch : To take or get hold of a moving object, or to hold and prevent someone from getting away. (किसी चलती ह",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 85,
+      "section": "quant",
+      "text": "Select the most appropriate synonym of the given word. Competent",
+      "options": {
+        "a": "Complex",
+        "b": "Poor",
+        "c": "Capable",
+        "d": "Beginner"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is: Capable Key Points Competentmeans having suitable or sufficient skill, knowledge, experience, etc for some purpose; properly qualified. (किसी उद्देश्य के लिए उपयुक्त या पर्याप्त कौशल, ज्ञान, अनुभव आदि होना; ठीक से योग्य) Example - He is perfectly competent to manage the bank branch. Marked option Capable means having the ability, fitness, or quality necessary to do or achieve a specified thing. (किसी निर्दिष्ट चीज़ को करने या प्राप्त करने के लिए आवश्यक क्षमता, फिटनेस या गु",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 86,
+      "section": "quant",
+      "text": "Choose the correct meaning of the given idiom. In weal and woe",
+      "options": {
+        "a": "In sad and gloomy days",
+        "b": "In happiness and good times",
+        "c": "In prosperity and adversity",
+        "d": "In despair and failure"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is: In prosperity and adversity Key Points The idiom \"In weal and woe\" means both in times of happiness and success and in times of sadness and difficulty. (खुशी और सफलता दोनों के समय में और दुख और कठिनाई के समय में) Example - Dean is a devoted friend, you can count on him to be there in weal and woe. So, it is clear that the most appropriate meaning of the given idiom \"In weal and woe\" is \"In prosperity and adversity\" Hence, the correct answer is option 3.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 87,
+      "section": "quant",
+      "text": "Select the most appropriate synonym of the given word. Announce",
+      "options": {
+        "a": "Denounce",
+        "b": "Secret",
+        "c": "Hide",
+        "d": "Advertise"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is: Advertise Key Points Announce means to make something known or tell people about something officially. (कुछ ज्ञात करने के लिए या लोगों को आधिकारिक रूप से कुछ बताने के लिए) Example - They announced the death of their mother in the local paper. Marked option Advertise means to make something known generally or in public, especially in order to sell it. (आम तौर पर या सार्वजनिक रूप से कुछ ज्ञात करने के लिए, विशेष रूप से इसे बेचने के लिए) Example - He advertises his business on",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 88,
+      "section": "quant",
+      "text": "Rearrange the parts of the sentence in the correct order. While physical movement P. activities may not require physical Q. is important for children, all learning R. the part of teachers and students S. movement and facial expressions on",
+      "options": {
+        "a": "PRQS",
+        "b": "RSPQ",
+        "c": "QSRP",
+        "d": "QPSR"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"QPSR\" Key Points Let's look at the correct sequence of the sentence. According to the meaning of the whole sentence ' Q' should come at first. Then ' P' should be in the second position . 'S' should be in third position. 'R' should come at the last to form the sentence with proper meaning. Hence, the correct sequence is Q, P, S, R The correct answer is option 4. The correct order is: While physical movement Q. is important for children, all learning P. activities may not r",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 89,
+      "section": "quant",
+      "text": "Select the most appropriate meaning of the given idiom. A greenhorn",
+      "options": {
+        "a": "Uneducated person",
+        "b": "Inexperienced person",
+        "c": "Clever person",
+        "d": "Skilled person"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is: Inexperienced person Key Points The idiom \"A greenhorn\" means a person who is not experienced, a novice, a beginner, or a newcomer. Example - It was tough when I moved to Iceland. I was such a greenhorn that I didn't even know the polite way to order coffee! So, it is clear that the most appropriate meaning of the given idiom \"A greenhorn\" is \"Inexperienced person\" Hence, the correct answer is option 2.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 90,
+      "section": "quant",
+      "text": "Select the correct direct form of the given sentence. He said that something might be missing in there.",
+      "options": {
+        "a": "He said, \"Something may be missing in here.\"",
+        "b": "He said, \"Something had to be missing in there.\"",
+        "c": "He said, \"Something is been missing in here.\"",
+        "d": "He said, \"Something could be missing in here.\""
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "The correct answer is: He said, \"Something may be missing in here.\" Key Points The given sentence is in indirect speech and we need to convert it to direct speech. When we change an indirect speech to direct speech, we must follow these rules: The reported verb ' said ' remains unchanged in the reporting speech part. The conjunction ' that ' is replaced with inverted commas (\"...\") to show the direct speech part. A comma (,) is added after the direct speech part. The first word of the direct spe",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 91,
+      "section": "quant",
+      "text": "Select the sentences that contain no spelling errors. positions have been dissenfranchised. positions have been dysenfranchised. positions have been dysenfrenchized. positions have been disenfranchised.",
+      "options": {
+        "a": "Many communities in the world still feel that their voices and",
+        "b": "Many communities in the world still feel that their voices and",
+        "c": "Many communities in the world still feel that their voices and",
+        "d": "Many communities in the world still feel that their voices and"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is: Many communities in the world still feel that their voices and positions have been disenfranchised. Key Points The error here lies in the spelling of \" Disenfranchised\" In option 1 it is written as \" Dissenfranchised\" In option 2 it is written as \" Dysenfranchised\" In option 3 it is written as \" Dysenfrenchized\" In option 4 it is written as \" Disenfranchised \" which is the correct spelling. Disenfranchise means to take away power or opportunities, especially the right to v",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 92,
+      "section": "quant",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. Scythia.",
+      "options": {
+        "a": "BCDA",
+        "b": "CBDA",
+        "c": "ABCD",
+        "d": "DCBA"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Data Interpretation — Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"DCBA\" Key Points Let's look at the correct sequence of the passage. Statement D is the opening sentence of the passage which explains that the south of modern-day Ukraine was known as Scythia in the fifth and fourth centuries BC. Statement C is the second sentence of the passage which explains that it was known for having expert riders and archers. Statement B is the third sentence of the passage which explains that they dressed in leather boots and tucked-in pants. Statem",
+      "lucent_reference": "Data Interpretation — Lucent Maths"
+    },
+    {
+      "id": 93,
+      "section": "quant",
+      "text": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. He used to reply / that the only place / for which he went / was the town library.",
+      "options": {
+        "a": "was the town library",
+        "b": "for which he went",
+        "c": "He used to reply",
+        "d": "that the only place"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "The erroneous part of the sentence is: for which he went Key Points Replace the preposition \" for \" with \" to \" to correct the sentence. For is used to talk about a purpose or a reason for something. Example -I'm going for some breakfast. To is used to indicate the direction or destination of a particular place or something. Example -We're going to Liverpool next week. In the given sentence \" to \" should be used because a destination place is mentioned, that is the \" town library .\" ' Which ' is",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 94,
+      "section": "quant",
+      "text": "Select the most appropriate synonym of the underlined word in the given sentence. The sporadic instructions of the invigilators distracted the examinee.",
+      "options": {
+        "a": "Continuous",
+        "b": "Indirect",
+        "c": "Repetitive",
+        "d": "Occasional"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is: Occasional Key Points Sporadic means not happening or appearing in a pattern; not continuous or regular. (एक पैटर्न में नहीं हो रहा है या दिखाई नहीं दे रहा है; निरंतर या नियमित नहीं) Example - She makes sporadic trips to Europe. Marked option Occasional means occurring, appearing, or done infrequently and irregularly. (घटित होना, प्रकट होना, या बार-बार और अनियमित रूप से किया जाना) Example - I play the occasional game of tennis. It is clear that ' Sporadic ' and 'Occasional",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 95,
+      "section": "quant",
+      "text": "Select the most appropriate option that can substitute the underlined segment in the given sentence. Rajan is having three brothers and three sisters.",
+      "options": {
+        "a": "Rajan has been having",
+        "b": "Rajan has",
+        "c": "Rajan was having",
+        "d": "Rajan having"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is: Ranjan has Key Points Replace \"Ranjan is having\" with \"Ranjan has\" to correct the sentence. Both have and has can indicate possession. 'Have' is used with the pronouns I, you, we, and they. 'Has' is used with he, she, and it. (third person) 'Having' is the gerund or present participle form of \"have\", it is only used in the continuous tenses. In this given sentence \" Ranjan \" is the third person singular subject, for that reason \" has \" should be used. Therefore, the correc",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 96,
+      "section": "quant",
+      "text": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. The modern-day student is extremely (1)_______ with technology. They do read quite a bit because of social media. While their writing skills may not be top-notch, they do write, courtesy (2) _____ affinity to various platforms on the internet. However, one skill that has been (3)______ affected is listening skills. They are extremely poor (4)_______ listeners. If this issue is not addressed, what we may be heading to in the future is a huge chunk of people across the globe, with poor skills of listening, and a huge number of passive listeners. Researchers say that listening is the prime ingredient for empathy and the world will be in extreme poverty in terms of the number of (5)_____ on the planet. Select the most appropriate option to fill in blank number 1.",
+      "options": {
+        "a": "Hindered",
+        "b": "Disconnected",
+        "c": "Dreary",
+        "d": "Savvy"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is: Savvy Key Points Let's look at the meaning of the given words. Hindered: Make it difficult for someone to do something or for something to happen. (किसी के लिए कुछ करना या कुछ होना मुश्किल बना देना) Disconnected: Not connected and therefore separated. (जुड़ा नहीं है और इसलिए अलग हो गया है) Dreary: Unattractive and having nothing of any interest. (अनाकर्षक और बिना किसी रुचि के) Savvy: Shrewd and knowledgeable; having common sense and good judgement. (चतुर और जानकार; सामान्य",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 97,
+      "section": "quant",
+      "text": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. The modern-day student is extremely (1)_______ with technology. They do read quite a bit because of social media. While their writing skills may not be top-notch, they do write, courtesy (2) _____ affinity to various platforms on the internet. However, one skill that has been (3)______ affected is listening skills. They are extremely poor (4)_______ listeners. If this issue is not addressed, what we may be heading to in the future is a huge chunk of people across the globe, with poor skills of listening, and a huge number of passive listeners. Researchers say that listening is the prime ingredient for empathy and the world will be in extreme poverty in terms of the number of (5)_____ on the planet. Select the most appropriate option to fill in blank number 2.",
+      "options": {
+        "a": "Their",
+        "b": "They're",
+        "c": "Dare",
+        "d": "There"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is: Their Key Points Let's look at the meaning of the given words. Their : Belonging to or associated with the people or things previously mentioned or easily identified. They're : An apostrophe is a small punctuation mark ( ' ) placed after a noun or pronoun to show that the noun or pronoun owns something. \"They are\" can be also written as \"they're.\" Dare : A challenge, especially to prove courage. There : In, at, or to that place or position. So, as per the meaning of the gi",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 98,
+      "section": "quant",
+      "text": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. The modern-day student is extremely (1)_______ with technology. They do read quite a bit because of social media. While their writing skills may not be top-notch, they do write, courtesy (2) _____ affinity to various platforms on the internet. However, one skill that has been (3)______ affected is listening skills. They are extremely poor (4)_______ listeners. If this issue is not addressed, what we may be heading to in the future is a huge chunk of people across the globe, with poor skills of listening, and a huge number of passive listeners. Researchers say that listening is the prime ingredient for empathy and the world will be in extreme poverty in terms of the number of (5)_____ on the planet. Select the most appropriate option to fill in blank number 3.",
+      "options": {
+        "a": "Thoroughly",
+        "b": "Through",
+        "c": "Holistically",
+        "d": "Daily"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is: Thoroughly Key Points Let's look at the meaning of the given words. Thoroughly: Completely; in a way that includes many details. (पूरी तरह; एक तरह से जिसमें कई विवरण शामिल हैं) Through: Expressing movement into one side and out of the other side of an opening, channel, or location. (एक उद्घाटन, चैनल, या स्थान के एक तरफ और दूसरी तरफ आंदोलन व्यक्त करना) Holistically: In a way, that deals with or treats the whole of something or someone and not just a part. (एक तरह से, जो किस",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 99,
+      "section": "quant",
+      "text": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. The modern-day student is extremely (1)_______ with technology. They do read quite a bit because of social media. While their writing skills may not be top-notch, they do write, courtesy (2) _____ affinity to various platforms on the internet. However, one skill that has been (3)______ affected is listening skills. They are extremely poor (4)_______ listeners. If this issue is not addressed, what we may be heading to in the future is a huge chunk of people across the globe, with poor skills of listening, and a huge number of passive listeners. Researchers say that listening is the prime ingredient for empathy and the world will be in extreme poverty in terms of the number of (5)_____ on the planet. Select the most appropriate option to fill in blank number 4.",
+      "options": {
+        "a": "Passive",
+        "b": "Active",
+        "c": "Distinctive",
+        "d": "Demonstrative"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is: Active Key Points Let's look at the meaning of the given words. Passive: Not participating readily or actively. (आसानी से या सक्रिय रूप से भाग नहीं लेना) Active: Engaging or ready to engage in physically energetic pursuits. (आकर्षक या शारीरिक रूप से ऊर्जावान गतिविधियों में संलग्न होने के लिए तैयार) Distinctive: Easy to recognize because it is different from other things. (पहचानना आसान है क्योंकि यह अन्य चीजों से अलग है) Demonstrative: Characterized by or given to open exhi",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 100,
+      "section": "quant",
+      "text": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. The modern-day student is extremely (1)_______ with technology. They do read quite a bit because of social media. While their writing skills may not be top-notch, they do write, courtesy (2) _____ affinity to various platforms on the internet. However, one skill that has been (3)______ affected is listening skills. They are extremely poor (4)_______ listeners. If this issue is not addressed, what we may be heading to in the future is a huge chunk of people across the globe, with poor skills of listening, and a huge number of passive listeners. Researchers say that listening is the prime ingredient for empathy and the world will be in extreme poverty in terms of the number of (5)_____ on the planet. Select the most appropriate option to fill in blank number 5. Answers",
+      "options": {
+        "a": "Sympathizers",
+        "b": "Empathizers",
+        "c": "Donors",
+        "d": "Characters"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is: Empathizers Key Points Let's look at the meaning of the given words. Sympathizers: A person who agrees with or supports a sentiment, opinion, or ideology. (एक व्यक्ति जो किसी भावना, राय या विचारधारा से सहमत या समर्थन करता है) Empathizers: To be able to understand how someone else feels. (यह समझने में सक्षम होने के लिए कि कोई और कैसा महसूस करता है) Donors: A person who donates something, especially money to charity. (एक व्यक्ति जो कुछ दान करता है, विशेष रूप से दान के लिए धन",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    }
+  ],
+  "pdf_path": "question_papers/2022/2022-12-01_shift-2_english.pdf"
+}

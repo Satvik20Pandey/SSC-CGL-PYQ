@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSC CGL Tier I — Examination</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/exam.css') }}">
+</head>
+<body class="exam-body" oncontextmenu="return false;">
+    <div class="exam-shell" id="examShell">
+        <!-- Header -->
+        <header class="exam-header">
+            <div class="header-left">
+                <img src="{{ url_for('static', filename='img/ssc-logo.webp') }}" alt="SSC" class="ssc-logo-img">
+                <span class="header-brand">SSC-Mock Test</span>
+            </div>
+            <div class="header-center">
+                <div class="zoom-btns">
+                    <button type="button" class="btn-zoom" id="zoomIn">Zoom (+)</button>
+                    <button type="button" class="btn-zoom" id="zoomOut">Zoom (-)</button>
+                </div>
+                <h1 class="exam-main-title">SSC ONLINE MOCK TEST</h1>
+                <p class="roll-line">Roll No : <span id="rollNo">--------</span> [<span id="headerName">{{ name }}</span>]</p>
+            </div>
+            <div class="header-right">
+                <div class="time-block">
+                    <span class="time-label">Time Left</span>
+                    <span class="timer-display" id="timerDisplay">60 : 00</span>
+                </div>
+                <div class="user-icons">
+                    <span class="user-icon"></span>
+                    <span class="user-icon"></span>
+                </div>
+            </div>
+        </header>
+
+        <div class="notice-bar">
+            <a href="#" class="nav-link" id="symbolsLink">SYMBOLS</a>
+            <span class="nav-sep">|</span>
+            <a href="/instructions?name={{ name | urlencode }}&paper_id={{ paper.id }}" class="nav-link">INSTRUCTIONS</a>
+            <p class="notice-text">Please note that this is only a mock test designed for practice purposes. Some of the questions may be repeated or similar.</p>
+        </div>
+
+        <div class="exam-body-row">
+            <!-- Left Sidebar -->
+            <aside class="sidebar">
+                <div class="part-tabs" id="sectionTabs">
+                    {% for sec in paper.sections %}
+                    <button type="button" class="part-tab {% if loop.first %}active{% endif %}"
+                            data-section="{{ sec.key }}" data-start="{{ sec.start }}" data-end="{{ sec.end }}"
+                            data-part="PART-{{ ['A','B','C','D'][loop.index0] }}">
+                        PART-{{ ['A','B','C','D'][loop.index0] }}
+                    </button>
+                    {% endfor %}
+                </div>
+                <div class="section-title" id="sectionTitle">{{ paper.sections[0].name }}</div>
+                <div class="palette-grid" id="paletteGrid"></div>
+                <div class="part-analysis">
+                    <div class="analysis-title" id="analysisTitle">PART-A Analysis</div>
+                    <table class="analysis-table">
+                        <tr><td>Answered</td><td class="count-val" id="partAnswered">0</td></tr>
+                        <tr><td>Not Answered</td><td class="count-val" id="partNotAnswered">25</td></tr>
+                    </table>
+                </div>
+                <button type="button" class="btn-submit" id="submitExamBtn">Submit</button>
+            </aside>
+
+            <!-- Main Question Panel -->
+            <main class="main-panel">
+                <div class="question-toolbar">
+                    <span class="q-label">Question : <strong id="currentQNum">1</strong></span>
+                    <div class="toolbar-btns">
+                        <button type="button" class="btn-action" id="markReviewBtn">Mark for Review</button>
+                        <button type="button" class="btn-action" id="saveNextBtn">Save &amp; Next</button>
+                    </div>
+                    <span class="total-answered">Total Questions answered: <strong id="answeredCount">0</strong></span>
+                </div>
+
+                <div class="lang-row">
+                    <label for="langSelect">Select Language:</label>
+                    <select id="langSelect" disabled>
+                        <option>English</option>
+                    </select>
+                </div>
+
+                <div class="question-box">
+                    <div class="question-text" id="questionText"></div>
+                </div>
+
+                <div class="options-container" id="optionsContainer"></div>
+
+                <div class="bottom-actions">
+                    <button type="button" class="btn-action btn-secondary-action" id="clearResponseBtn">Clear Response</button>
+                    <button type="button" class="btn-action btn-secondary-action" id="backBtn">Previous</button>
+                    <span class="marking-info">Marks: +2 | Negative: -0.5</span>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Symbols Modal -->
+    <div class="modal-overlay" id="symbolsModal" hidden>
+        <div class="modal-box">
+            <h3>Question Status Symbols</h3>
+            <table class="symbols-table">
+                <tr><td><span class="sym-box sym-white"></span></td><td>Not Visited</td></tr>
+                <tr><td><span class="sym-box sym-red"></span></td><td>Not Answered</td></tr>
+                <tr><td><span class="sym-box sym-green"></span></td><td>Answered</td></tr>
+                <tr><td><span class="sym-box sym-purple"></span></td><td>Marked for Review</td></tr>
+                <tr><td><span class="sym-box sym-purple-green"></span></td><td>Answered &amp; Marked for Review</td></tr>
+            </table>
+            <button type="button" class="btn-action" id="closeSymbols">Close</button>
+        </div>
+    </div>
+
+    <!-- Submit Modal -->
+    <div class="modal-overlay" id="submitModal" hidden>
+        <div class="modal-box">
+            <h3>Submit Examination</h3>
+            <div id="submitSummary"></div>
+            <div class="modal-btns">
+                <button type="button" class="btn-action btn-secondary-action" id="cancelSubmit">Continue Exam</button>
+                <button type="button" class="btn-action" id="confirmSubmit">Submit</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="timeUpModal" hidden>
+        <div class="modal-box">
+            <h3>Time's Up</h3>
+            <p>Your exam is being auto-submitted...</p>
+        </div>
+    </div>
+
+    <script>
+        const EXAM_DATA = {{ paper | tojson }};
+        const CANDIDATE_NAME = {{ name | tojson }};
+    </script>
+    <script src="{{ url_for('static', filename='js/exam.js') }}"></script>
+</body>
+</html>

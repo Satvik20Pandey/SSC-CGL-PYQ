@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+data/performance.db
+*.log
+.cursor/
+agent-tools/
+Thumbs.db
+.DS_Store
+
+# Large PDF files — JSON question banks are committed instead
+question_papers/
+*.pdf
+
+# Keep images and JSON data for deployment
+!data/papers/
+!data/papers_manifest.json
+!static/img/

@@ -1,0 +1,1728 @@
+{
+  "id": "2023_2023-07-27_shift-1_english",
+  "year": "2023",
+  "date": "2023-07-27",
+  "shift": 1,
+  "language": "english",
+  "label": "SSC CGL 2023 Tier-I (2023-07-27) Shift 1",
+  "total_questions": 100,
+  "total_marks": 200,
+  "duration_minutes": 60,
+  "cutoff": 160,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "General Intelligence and Reasoning",
+      "start": 1,
+      "end": 25,
+      "marks": 50
+    },
+    {
+      "key": "gk",
+      "name": "General Awareness",
+      "start": 26,
+      "end": 50,
+      "marks": 50
+    },
+    {
+      "key": "quant",
+      "name": "Quantitative Aptitude",
+      "start": 51,
+      "end": 75,
+      "marks": 50
+    },
+    {
+      "key": "english",
+      "name": "English Comprehension",
+      "start": 76,
+      "end": 100,
+      "marks": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section": "reasoning",
+      "text": "Looking at the family picture, Sneha said, \"She is my brother's wife's son's father's mother-in-law's only daughter.' How is the girl in the photo related to Sneha?",
+      "options": {
+        "a": "Daughter-in-law",
+        "b": "Sister",
+        "c": "Brother's wife",
+        "d": "Mother"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "Preparing the family tree using the following symbol: Family Tree :- ∴ Here, Girl in the photograph is brother's wife of Sneha. Hence, the correct answer is \"Brother's wife\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 2,
+      "section": "reasoning",
+      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. GPK ∶ MSI ∶∶ RHT ∶ VKT ∶∶ IDW ∶ ?",
+      "options": {
+        "a": "YGK",
+        "b": "ZHL",
+        "c": "KGY",
+        "d": "YIK"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The logic followed here is :- GPK ∶ MSI and RHT ∶ VKT Similarly, IDW ∶ ? Hence, the correct answer is \"YGK\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 3,
+      "section": "reasoning",
+      "text": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure:",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The correct mirror image of the given combination when the mirror is placed at right side is as shown below :- Hence, the correct answer is \"Option 3\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 4,
+      "section": "reasoning",
+      "text": "In a certain code language, 'DUST' is coded as 16 and 'EARTH' is coded as 25 . How will 'MAN' be coded in the same language?",
+      "options": {
+        "a": "12",
+        "b": "9",
+        "c": "6",
+        "d": "36"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The logic followed here is :- Number of alphabets in given word2. 'DUST' is coded as 16. Number of alphabets in word DUST = 4 → 42 = 16 and 'EARTH' is coded as 25 . Number of alphabets in word EARTH = 5 → 52 = 25 Similarly, 'MAN' will be coded as : Number of alphabets in word MAN = 3 → 32 = 9 Hence, the correct answer is \"9\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 6,
+      "section": "reasoning",
+      "text": "Diagram",
+      "options": {
+        "a": "6, 2, 4, 1, 5, 3",
+        "b": "6, 4, 2, 1, 5, 3",
+        "c": "4, 2, 6, 5, 1, 3",
+        "d": "6, 4, 2, 5, 1, 3"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "a",
+      "explanation": "The logic followed here is :- Hence, the correct answer is \"GVJV\".",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 7,
+      "section": "reasoning",
+      "text": "In a certain code language, 'BOOK' is written as '325', 'READ' is written as '400'. How will 'ABLE' be written in that language?",
+      "options": {
+        "a": "445",
+        "b": "440",
+        "c": "438",
+        "d": "442"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The logic followed here is :- Sum of opposite alphabetical positional value × 5 'BOOK' is written as '325'. = (25 + 12 + 12 + 16) × 5 = 65 × 5 = 325 and 'READ' is written as '400'. = (9 + 22 + 26 + 23) × 5 = 80 × 5 = 400 Similarly, 'ABLE' will be written as : = (26 + 25 + 15 + 22) × 5 = 88 × 5 = 440 Hence, the correct answer is \"440\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 8,
+      "section": "reasoning",
+      "text": "Select the option that represents the letters that, when placed from left to right in the following blanks, will complete the letter-series. G _ A R E G L _ R _ G _ C _ E G L _ _ E",
+      "options": {
+        "a": "K B E L R D R",
+        "b": "L B E L R D R",
+        "c": "L A E L R E R",
+        "d": "K B E L R E R"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "Given :- G _ A R E G L _ R _ G _ C _ E G L _ _ E By checking options and substituting accordingly. 1) K B E L R D R → G K A R E - G L B R E - G L C R E - G L D R E 2) L B E L R D R → G L A R E - G L B R E - G L C R E - G L D R E Here is repeated 3) L A E L R E R → G L A R E - G L A R E - G L C R E - G L E R E 4) K B E L R E R → G K A R E - G L B R E - G L C R E - G L E R E Option (2) gives the pattern of :- G L A R E - G L B R E - G L C R E - G L D R E Hence, the correct answer is \"L B E L R D R",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 9,
+      "section": "reasoning",
+      "text": "Three of the following four letter-clusters are alike in a certain way and one is different. Pick the odd one out.",
+      "options": {
+        "a": "IMR",
+        "b": "KNP",
+        "c": "CGX",
+        "d": "FJU"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "b",
+      "explanation": "The logic followed here is :- 1) FJU 2) KNP 3) CGX 4) IMR ∴ Here, 'KNP' is different from other three alternatives. Hence, the correct answer is \"KNP\".",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 10,
+      "section": "reasoning",
+      "text": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. (4, 2, 6) (9, 3, 9) (24, 6, ?) (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+      "options": {
+        "a": "10",
+        "b": "15",
+        "c": "12",
+        "d": "8"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The logic followed here is :- (First number × 3) ÷ Second number (4, 2, 6) → (4 × 3) ÷ 2 = 12 ÷ 2 = 6 and (9, 3, 9) → (9 × 3) ÷ 3 = 27 ÷ 3 = 9 Similarly, (24, 6, ?) → ( 24 × 3) ÷ 6 = 72 ÷ 6 = 12 Hence, the correct answer is \"12\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 11,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (17, 26, 37) (170, 197, 226)",
+      "options": {
+        "a": "(45, 52, 105)",
+        "b": "(52, 65, 83)",
+        "c": "(16, 28, 36)",
+        "d": "(48, 63, 80)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "d",
+      "explanation": "The logic followed here is :- ((First number + Third number) ÷ 2) - 1 (17, 26, 37) → ((17 + 37) ÷ 2 ) - 1 = (54 ÷ 2) - 1 = 27 - 1 = 26 and (170, 197, 226) → ((170 + 226) ÷ 2) - 1 = (396 ÷ 2) - 1 = 198 - 1 = 197 Similarly, (48, 63, 80) → ((48 + 80) ÷ 2) - 1 = (128 ÷ 2) - 1 = 64 - 1 = 63 Hence, the correct answer is \"(48, 63, 80)\".",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 12,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (38, 29, 67) (43, 36, 79)",
+      "options": {
+        "a": "(51, 39, 70)",
+        "b": "(59, 28, 77)",
+        "c": "(47, 35, 82)",
+        "d": "(34, 47, 83)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "c",
+      "explanation": "The logic followed here is :- (Second number × 2) - First number = (Second number × 3) - Third number (38, 29, 67) ⇒ (29 × 2) - 38 = (29 × 3) - 67 ⇒ 58 - 38 = 87 - 67 ⇒ 20 = 20 and (43, 36, 79) ⇒ (36 × 2) - 43 = (36 × 3) - 79 ⇒ 72 - 43 = 108 - 79 ⇒ 29 = 29 Similarly, (47, 35, 82) ⇒ (35 × 2) - 47 = (35 × 3) - 82 ⇒ 70 - 47 = 105 - 82 ⇒ 23 = 23 Hence, te correct answer is \"(47, 35, 82)\".",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 13,
+      "section": "reasoning",
+      "text": "Select the Venn diagram that best represents the relationship between the following classes. Snakes, Crocodiles, Reptiles",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "a",
+      "explanation": "The least possible Venn diagram for the given relation is as shown below : Snakes and Crocodiles are called as reptiles. Hence, the correct answer is \"Option 1\".",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 14,
+      "section": "reasoning",
+      "text": "The second number in the given number-pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) is/are followed in all the number-pairs, except one. Find that odd number-pair.",
+      "options": {
+        "a": "(1826, 1472)",
+        "b": "(1984, 1505)",
+        "c": "(1805, 1326)",
+        "d": "(2136 ,1657)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "a",
+      "explanation": "The logic followed here is :- First number - Second number. 1) (1826, 1472) → 1826 - 1472 = 354 2) (1984, 1505) → 1984 - 1505 = 479 3) (1805, 1326) → 1805 - 1326 = 479 4) (2136 ,1657) → 2136 - 1657 = 479 ∴ Here, '(1826, 1472)' is different from other three alternatives. Hence, the correct answer is \"(1826, 1472)\".",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 15,
+      "section": "reasoning",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (39, 65), (63, 105)",
+      "options": {
+        "a": "(66, 165)",
+        "b": "(96, 160)",
+        "c": "(72, 180)",
+        "d": "(84, 155)"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "b",
+      "explanation": "The logic followed here is: (Number × 3, Number × 5 ) Now, Option 1) (66, 165) 22 × 3 = 66 22 × 5 = 110 Option 2) (96, 160) 32 × 3 = 96 32 × 5 = 160 Option 3) (72, 180) 24 × 3 = 72 24 × 5 = 120 Option 4) (84, 155) 28 × 3 = 84 28 × = 140 So, (96, 160) follows the logic. Hence, the correct answer is 'Option 2'.",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 16,
+      "section": "reasoning",
+      "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "After unfolding the given paper the image formed is as shown below : Hence, the correct answer is \"Option 1\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 17,
+      "section": "reasoning",
+      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Pens, Books, Erasers",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Intelligence — Lucent Reasoning section",
+      "correct_answer": "c",
+      "explanation": "The least possible Venn diagram for the given relations is as shown below : There is no relation between Pens, Books, Erasers. Hence, the correct answer is \"Option 3\".",
+      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+    },
+    {
+      "id": 18,
+      "section": "reasoning",
+      "text": "Which of the following interchanges of signs would make the given equation correct? 110 ÷ 20 + 5 × 13 - 9 = 153",
+      "options": {
+        "a": "× and ÷",
+        "b": "÷ and +",
+        "c": "+and ×",
+        "d": "+ and -"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The logic followed here is :- By using BODMAS RULE : Option 1) : × and ÷ Given equation is : 110 ÷ 20 + 5 × 13 - 9 = 153 After interchanging the two signs the equation is as follows : 110 × 20 + 5 ÷ 13 - 9 = 153 ⇒ 110 × 20 + 5 ÷ 13 - 9 = 153 ⇒ 110 × 20 + 0.3846 - 9 = 153 ⇒ 2200 + 0.3846 - 9 = 153 ⇒ 2200.3846 - 9 = 153 ⇒ 2191.3846 ≠ 153 LHS ≠ RHS Option 2) : ÷ and + Given equation is : 110 ÷ 20 + 5 × 13 - 9 = 153 After interchanging the two signs the equation is as follows : 110 + 20 ÷ 5 × 13 - 9",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 19,
+      "section": "reasoning",
+      "text": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Ringworm ∶ Skin ∶∶ Tapeworm ∶ ?",
+      "options": {
+        "a": "Intestine",
+        "b": "Blood",
+        "c": "Lungs",
+        "d": "Heart"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The logic followed here is :- Ringworm is a fungal infection caused on skin. Similarly, Tapeworm is a fungal infection caused on intestine. Hence, the correct answer is \"Intestine\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 20,
+      "section": "reasoning",
+      "text": "Select the correct mirror image from the following options, when the mirror is placed on the right side of the given figure.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "a",
+      "explanation": "The correct mirror image from the following options, when the mirror MN is placed on the right side of the given figure : Hence, the correct answer is \"Option 1\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 21,
+      "section": "reasoning",
+      "text": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "No. Options Question Answer 1. Not Embedded 2. Not Embedded 3. Not Embedded 4. Embedded Hence, the correct answer is \"Option 4\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 22,
+      "section": "reasoning",
+      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "c",
+      "explanation": "The image that can replace the question mark (?) in the following series is as shown below : Here, 'Triangle\" is inverted and shift one step clockwise from figure to figure. The 'Arrow' rotated 90 degrees clockwise in same position from figure to figure. The =, +, o is shifter one step clockwise from figure to figure. Hence, the correct answer is \"Option 3\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 23,
+      "section": "reasoning",
+      "text": "Which of the following numbers will replace the question mark (?) in the given series?",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "b",
+      "explanation": "The logic followed here is :- The whole fraction is multiplied by 2. Hence, the correct answer is \" \" ​ 44] [1",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 24,
+      "section": "reasoning",
+      "text": "If '+' means 'division', '-' means 'multiplication', '÷' means 'subtraction' and '×' means 'addition', then what is the value of the following expression? 805 + 23 ÷ 4 - 6 × 2",
+      "options": {
+        "a": "32",
+        "b": "25",
+        "c": "29",
+        "d": "13"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The logic followed here is :- By using BODMAS RULE : Symbols + - ÷ × Means ÷ × - + Given expression is : 805 + 23 ÷ 4 - 6 × 2 After replacing operators in place of alphabets the expression is as follows : 805 ÷ 23 - 4 × 6 + 2 = 805 ÷ 23 - 4 × 6 + 2 = 35 - 4 × 6 + 2 = 35 - 24 + 2 = 37 - 24 = 13 Hence, the correct answer is \"13\".",
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+    },
+    {
+      "id": 25,
+      "section": "reasoning",
+      "text": "Select the figure that will come next in the following figure series. ​ , ​ , ?, ​ , ​ [ 176 1 ] [ 88 1 ] [ 22 1 ] [ 11 1 ] ​ [ 32 1 ] ​ [ 44 1 ] ​ [ 48 1 ] ​ [ 42 1 ]",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mirror/D water Image — Lucent: Reasoning",
+      "correct_answer": "d",
+      "explanation": "The figure that will come next in the following figure series is as shown below : The 'Triangle' is rotated 90 degrees clockwise from figure to figure. The 'Rectangle' box unshaded in first figure shaded in second figure and repeats alternately. Hence, the correct answer is \"Option 4\".",
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+    },
+    {
+      "id": 26,
+      "section": "gk",
+      "text": "Which actinide, discovered by Glenn T Seaborg in 1940, is used as a heat source for sensitive electrical components in satellites as well as a power source for satellites?",
+      "options": {
+        "a": "Nobelium",
+        "b": "Curium",
+        "c": "Americium",
+        "d": "Plutonium"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Plutonium. Key Points Plutonium was discovered by Glenn T Seaborg in 1940. It is a silvery-gray actinide metal that oxidizes to a dull covering and tarnishes when exposed to air. The element typically manifests in four oxidation states and six allotropes. Plutonium-238 is used as a heat source for sensitive electrical components in satellites as well as a power source for satellites. Additional Information Curium is a radioactive metallic element and is used in the producti",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 27,
+      "section": "gk",
+      "text": "The Jagannath Temple in Puri depicts which Indian classical dance form?",
+      "options": {
+        "a": "Kuchipudi",
+        "b": "Bharatanatyam",
+        "c": "Kathak",
+        "d": "Odissi"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Odissi. Key Points Odissi is a classical dance form that originated in the state of Odisha in eastern India. The Jagannath Temple in Puri is one of the most famous pilgrimage sites for Hindus and is dedicated to Lord Jagannath, an incarnation of Lord Vishnu. The temple is known for its annual Rath Yatra festival. Odissi dance is an integral part of the rituals and traditions of the Jagannath Temple. The temple has a dedicated dance hall called the Natamandira, where Odissi ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 28,
+      "section": "gk",
+      "text": "Who among the following IPS officers in 2023 is one of the first women officers to become the Director General of police in Punjab?",
+      "options": {
+        "a": "Meera Chadha Borwankar",
+        "b": "Aparajita Rai",
+        "c": "Shashi Prabha Dwivedi",
+        "d": "Ruveda Salam"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Shashi Prabha Dwivedi. Key Points Shashi Prabha Dwivedi became the Director General of police in Punjab in 2023. She is one of the first women IPS officers to achieve this position, making her a trailblazer for women in law enforcement in India. Senior IPS officer Shashi Prabha is from the 1993 batch. Additional Information Meera Chadha Borwankar is also a retired IPS officer who served as the Director General of the Bureau of Police Research and Development. She has been w",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 29,
+      "section": "gk",
+      "text": "A natural process of mechanical disintegration and or chemical decomposition of the rocks of the crust of the Earth by certain physical and chemical agencies of the atmosphere is known as:",
+      "options": {
+        "a": "solidification of rocks",
+        "b": "weathering",
+        "c": "mew rock formation",
+        "d": "watering of rocks"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Science — Lucent GK Chapter 1-3",
+      "correct_answer": "b",
+      "explanation": "The correct answer is weathering. Key Points Weathering is the natural process of mechanical disintegration and/or chemical decomposition of rocks due to physical and chemical agents of the atmosphere. Weathering can be caused by various factors such as temperature changes, water, wind, and living organisms. Weathering can lead to the formation of soil, sedimentary rocks, and mineral deposits. Additional Information Solidification of rocks: This refers to the process of molten rocks cooling and ",
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+    },
+    {
+      "id": 30,
+      "section": "gk",
+      "text": "In T20 cricket matches, a bowler can bowl a maximum of _______.",
+      "options": {
+        "a": "6 overs",
+        "b": "4 overs",
+        "c": "5 overs",
+        "d": "7 overs"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is 4 overs. Key Points The maximum limit of overs per bowler has been set at 4 overs to maintain the balance between the bat and ball and to ensure that the game remains exciting and unpredictable. If a bowler exceeds his limit of 4 overs, then it is considered as an illegal delivery, and the batting team is awarded a run penalty. In addition to T20 cricket matches, this rule also applies to other limited-overs cricket formats, such as ODI (One Day International) matches. Addi",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 31,
+      "section": "gk",
+      "text": "Who among the following served the shortest tenure as the Prime Minister of India?",
+      "options": {
+        "a": "HD Deva Gowda",
+        "b": "VP Singh",
+        "c": "Chandra Shekhar",
+        "d": "IK Gujral"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Chandra Shekhar. Key Points Chandra Shekhar served as the Prime Minister of India for a brief period of 7 months from November 1990 to June 1991. Chandra Shekhar was a prominent Indian politician who served as the 8th Prime Minister of India. He was a member of the Indian National Congress party before he formed his own political party, the Janata Dal, in 1988. Additional Information HD Deva Gowda served as the Prime Minister of India from June 1996 to April 1997 for a dura",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 32,
+      "section": "gk",
+      "text": "In which year India won gold in men's hockey in the Olympic games?",
+      "options": {
+        "a": "1984",
+        "b": "1992",
+        "c": "1980",
+        "d": "1988"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is 1980. Key Points India won the gold medal in men's hockey at the 1980 Olympic Games held in Moscow, USSR. This was the eighth time that India had won a gold medal in men's hockey in the Olympic Games. India defeated Spain in the final by 4-3 to win the gold medal. The Indian team was led by Vasudevan Baskaran and had legendary players like Zafar Iqbal, Mohammed Shahid, and Merwyn Fernandes. Additional Information Hockey India is in charge of the men's national field hockey ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 33,
+      "section": "gk",
+      "text": "Name the longest highway single-tube tunnel that reduces the travel time and overall distance between Manali and Keylong.",
+      "options": {
+        "a": "Atal Tunnel",
+        "b": "Natuwadi Tunnel",
+        "c": "Karbude Tunnel",
+        "d": "Jawahar Tunnel"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Atal Tunnel. Key Points Atal Tunnel is the longest highway single-tube tunnel in the world and is located in the Rohtang Pass of the Himalayas in Himachal Pradesh, India. It reduces the travel distance between Manali and Keylong by 46 km and the travel time by around 4-5 hours. The tunnel is named after former Indian Prime Minister Atal Bihari Vajpayee, who initiated the project in 2002. The construction of the tunnel was a challenging task due to the tough terrain and adve",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 34,
+      "section": "gk",
+      "text": "Which institution launched the Self-Help Group - Bank Linkage Programme in 1992-93?",
+      "options": {
+        "a": "NABARD",
+        "b": "IDBI",
+        "c": "SIDBI",
+        "d": "SBI"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Economics — Lucent GK Chapter 17-18",
+      "correct_answer": "a",
+      "explanation": "The correct answer is NABARD. Key Points NABARD (National Bank for Agriculture and Rural Development) is a development financial institution in India that was established in 1982. It was set up to promote rural development and agriculture in the country. The Self-Help Group - Bank Linkage Programme was launched by NABARD in 1992-93 to provide financial assistance to self-help groups (SHGs) in rural areas. Additional Information SBI (State Bank of India) is a government-owned banking and financia",
+      "lucent_reference": "Economics — Lucent GK Chapter 17-18"
+    },
+    {
+      "id": 35,
+      "section": "gk",
+      "text": "In February 2022, West Bengal government launched an open-air classroom programme for students from Class 1 to 7, by the name ___________.",
+      "options": {
+        "a": "SHREYAS",
+        "b": "Shiksha Abhiyan",
+        "c": "Paray Shikshalaya",
+        "d": "Samagra Shiksha"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Current Affairs — Lucent + monthly CA",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Paray Shikshalaya. Key Points Paray Shikshalaya is an open-air classroom programme launched by the West Bengal government in February 2022. The programme is aimed at providing education to students from Class 1 to 7 in an outdoor environment. The initiative is a part of the state government's efforts to promote outdoor learning and reduce the impact of the COVID-19 pandemic on education. Under the Paray Shikshalaya programme, schools will be set up in open spaces such as pa",
+      "lucent_reference": "Current Affairs — Lucent + monthly CA"
+    },
+    {
+      "id": 36,
+      "section": "gk",
+      "text": "Ricky Kej won his third Grammy award in 2023 for which of the following albums?",
+      "options": {
+        "a": "Divine Tides",
+        "b": "Mann Mein Aman",
+        "c": "Winds of Samsara",
+        "d": "Ballad of Maya"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Divine Tides. Key Points Ricky Kej won his third Grammy award in 2023 for the album \"Divine Tides\". \"Divine Tides\" is a collaborative album between Ricky Kej and several other artists, including Lonnie Park, Wouter Kellerman, and others. Ricky Kej's previous Grammy wins were for his albums \"Winds of Samsara\" (2015) and \"Ballad of Maya\" (2019). Additional Information \"Winds of Samsara\" is a collaboration between Ricky Kej and South African flutist Wouter Kellerman, and featu",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 37,
+      "section": "gk",
+      "text": "The Gulf of Khambhat, the Gulf of Kutch and Sundarbans region provide ideal conditions for utilising _______ energy in India.",
+      "options": {
+        "a": "thermal",
+        "b": "tidal",
+        "c": "wind",
+        "d": "solar"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is tidal. Key Points Tidal energy is the correct answer for utilising in the Gulf of Khambhat, the Gulf of Kutch and Sundarbans region in India. Tidal energy is generated by the gravitational forces of the moon and the sun on the earth's water bodies. The Gulf of Khambhat and the Gulf of Kutch are known for their strong tidal currents, making them ideal locations for tidal energy projects. The Sundarbans region, located in the delta of the Ganges, Brahmaputra and Meghna rivers",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 38,
+      "section": "gk",
+      "text": "The Lomas Rishi cave which is a manmade cave is located in which state of India?",
+      "options": {
+        "a": "Maharashtra",
+        "b": "Karnataka",
+        "c": "Madhya Pradesh",
+        "d": "Bihar"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer isBihar. Key Points The Lomas Rishi cave is a famous man-made cave located in the state of Bihar, India. The cave was built during the Mauryan period, between the 3rd and 4th century BCE, and is one of the earliest examples of rock-cut architecture in India. The Lomas Rishi cave is carved out of a single granite rock and is adorned with intricate carvings and sculptures of various deities, including Lord Shiva, Lord Vishnu, and Goddess Durga. The cave is also known for its uni",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 39,
+      "section": "gk",
+      "text": "Commercialisation of agriculture is an indication of _______.",
+      "options": {
+        "a": "income surplus",
+        "b": "producers' surplus",
+        "c": "consumer surplus",
+        "d": "marketable surplus"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Marketable surplus. Key Points Commercialisation of agriculture refers to the process of transforming agriculture from a subsistence-based activity to a commercial enterprise. This involves producing crops and goods not only for personal consumption but also for sale in the market. When agriculture is commercialised, there is an increase in marketable surplus, which is the amount of agricultural produce that is available for sale in the market after meeting the needs of the",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 40,
+      "section": "gk",
+      "text": "The first day of the Tamil calendar on 14 April is celebrated as ________.",
+      "options": {
+        "a": "Pongal",
+        "b": "Mahamaham",
+        "c": "Puthandu",
+        "d": "Onam"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Puthandu. Key Points Puthandu is also known as Tamil New Year's Day and is celebrated on the first day of the Tamil month of Chithirai. The festival is observed by Tamils all over the world and is a time for family gatherings, feasting, and exchanging gifts. It is thought that Lord Indra arrived to earth on this auspicious day to bring about harmony and tranquility. It's also thought that Lord Brahma started the universe's creation. Additional Information Mahamaham is a fes",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 41,
+      "section": "gk",
+      "text": "Identify an endoparasite found in animals.",
+      "options": {
+        "a": "Ctenoplana",
+        "b": "Pleurobrachia",
+        "c": "Flatworms",
+        "d": "Adamsia"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Flatworms. Key Points An endoparasite is a parasite that lives inside the body of its host. It may reside in the digestive tract, blood vessels, or other organs of the host animal. Flatworms are a type of endoparasite that can be found in a variety of animals, including humans. They are also known as tapeworms or flukes. Additional Information Pleurobrachia and Ctenoplana are both marine animals that belong to the phylum Ctenophora, also known as comb jellies. They are carn",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 42,
+      "section": "gk",
+      "text": "The compound in which a hydroxy group, -OH, is attached to a saturated carbon atom which has two other carbon atoms attached to it is called:",
+      "options": {
+        "a": "aldehyde",
+        "b": "tertiary alcohol",
+        "c": "secondary alcohol",
+        "d": "primary alcohol"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is secondary alcohol. Key Points A hydroxy group (-OH) attached to a saturated carbon atom with two other carbon atoms attached to it is known as a secondary alcohol. There are two alkyl groups present; their structures can differ or be the same. Secondary alcohol examples include 2 – propanol and 2 – butanol. Additional Information Primary alcohols have the hydroxy group attached to a carbon atom with only one other carbon atom attached to it. In the case of a tertiary alcoho",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 43,
+      "section": "gk",
+      "text": "Padma Shri, Padma Bhushan and Padma Vibushan awardee, Guru Kelucharan Mohapatra, was instrumental in reviving which of the following classical dances?",
+      "options": {
+        "a": "Odissi",
+        "b": "Kuchipudi",
+        "c": "Bharatanatyam",
+        "d": "Manipuri"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "a",
+      "explanation": "The correct option is Odissi. Key Points Padma Shri, Padma Bhushan and Padma Vibushan awardee, Guru Kelucharan Mohapatra, was instrumental in reviving the classical dance form of Odissi. Guru Kelucharan Mohapatra was a renowned Indian classical dancer and choreographer who played a significant role in popularizing Odissi dance form across the world. Odissi is one of the eight classical dance forms of India that originated in the eastern state of Odisha. It has a rich history and is known for its",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 44,
+      "section": "gk",
+      "text": "Which of the following is mentioned in the Preamble of the Constitution of India?",
+      "options": {
+        "a": "Liberty of thought, expression, belief, faith and worship",
+        "b": "Fraternity assuring human dignity",
+        "c": "Equality of status and employment",
+        "d": "Justice, social, economic and administrative"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Indian Polity — Lucent GK Chapter 13-16",
+      "correct_answer": "a",
+      "explanation": "The correct answer is Liberty of thought, expression, belief, faith, and worship. Key Points The Preamble of the Constitution of India is an introductory statement that sets out the objectives, principles, and purposes of the Constitution. It was adopted on 26th November 1949 by the Constituent Assembly and came into effect on 26th January 1950. The Preamble declares India to be a sovereign, socialist, secular, democratic, and republic nation. It also enshrines the ideals of justice, liberty, eq",
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+    },
+    {
+      "id": 45,
+      "section": "gk",
+      "text": "Who among the following wrote 'Anand Math' from where India's National song 'Vande Mataram' has been taken?",
+      "options": {
+        "a": "Abanindranath Tagore",
+        "b": "Rabindranath Tagore",
+        "c": "Mohammad lqbal",
+        "d": "Bankim Chandra Chatterjee"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Bankim Chandra Chatterjee. Key Points Bankim Chandra Chatterjee was a prominent Bengali writer and novelist who is best known for his novel 'Anand Math'. This novel is set in the backdrop of the Sannyasi Rebellion in the late 18th century and revolves around the theme of patriotism and nationalism. The novel 'Anand Math' is also known for its contribution to the Indian independence movement. The song 'Vande Mataram' which is the national song of India, was first introduced ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 46,
+      "section": "gk",
+      "text": "In September 2022, who among the following was appointed as Chief of Defence Staff (CDS) of India?",
+      "options": {
+        "a": "General Manoj Pande",
+        "b": "Lt General Anil Chauhan (Retired)",
+        "c": "General Dalbir Singh Suhag",
+        "d": "General Manoj Mukund Naravane"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "b",
+      "explanation": "The correct answer is Lt General Anil Chauhan (Retired). Key Points In September 2022, Lt General Anil Chauhan (Retired) was appointed as Chief of Defence Staff (CDS) of India. Chief of Defence Staff (CDS) is a four-star officer rank in the Indian Armed Forces. The CDS is the principal military advisor to the Government of India, and is responsible for coordinating and integrating the operations of the three services - Army, Navy, and Air Force. Additional Information General Manoj Mukund Narava",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 47,
+      "section": "gk",
+      "text": "According to the Census of India 2011, which state of India has the highest Hindu population percentage of the total population?",
+      "options": {
+        "a": "Chhattisgarh",
+        "b": "Odisha",
+        "c": "Himachal Pradesh",
+        "d": "Madhya Pradesh"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Himachal Pradesh. Key Points As per the Census of India 2011, the total population of Himachal Pradesh was 6,864,602, out of which 95.17% were Hindus. This means that almost 6.5 million people in Himachal Pradesh follow Hinduism. The state of Himachal Pradesh is located in the northern part of India and is known for its scenic beauty, snow-capped mountains, and rich cultural heritage. Hinduism is the dominant religion in Himachal Pradesh, and there are several ancient templ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 48,
+      "section": "gk",
+      "text": "The characteristic garlicky odour of garlic is due to ________.",
+      "options": {
+        "a": "iodine",
+        "b": "copper",
+        "c": "chlorine",
+        "d": "sulphur"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is sulphur. Key Points Garlic belongs to the Allium family of vegetables, which also includes onions, leeks, and shallots. When garlic is chopped or crushed, it releases an enzyme called alliinase, which converts alliin (an amino acid) into allicin (an organosulfur compound). Allicin is responsible for the pungent smell and taste of garlic. When allicin breaks down, it produces a variety of sulfur-containing compounds, including diallyl disulfide, allyl mercaptan, and allyl me",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 49,
+      "section": "gk",
+      "text": "Who among the following revolted against Balban, Sultan of Delhi, and declared himself as an independent ruler of Bengal in 1279?",
+      "options": {
+        "a": "Muhammad Khan",
+        "b": "Tughril Beg",
+        "c": "Bughra Khan",
+        "d": "Nasir-ud-din Mahmud"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "c",
+      "explanation": "The correct answer is Bughra Khan. Key Points Balban was the Sultan of Delhi who ruled from 1266 to 1287. He was known for his strict rule and centralization of power. In 1279, Bughra Khan revolted against Balban and declared himself as an independent ruler of Bengal. He was a governor appointed by Balban but he revolted due to his dissatisfaction with the Sultan's policies. Bughra Khan's rebellion was successful and he ruled Bengal independently for a few years until he was defeated and killed ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 50,
+      "section": "gk",
+      "text": "Which of the following organisations was established in 1885?",
+      "options": {
+        "a": "Muslim League",
+        "b": "East India Organization",
+        "c": "Communist Party of India",
+        "d": "Indian National Congress"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "General Awareness — Lucent GK (full revision)",
+      "correct_answer": "d",
+      "explanation": "The correct answer is Indian National Congress. Key Points Indian National Congress was established in 1885 by Allan Octavian Hume, Dadabhai Naoroji, Dinshaw Wacha, and others. The Indian National Congress aimed to unite and mobilize the Indian people against British colonial rule and to promote Indian interests and rights. In addition to leading India's independence from the UK, the Congress had a big impact on other anti-colonial nationalist movements throughout the British Empire. Additional ",
+      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+    },
+    {
+      "id": 51,
+      "section": "quant",
+      "text": "The difference between the cubes of two given natural numbers is 6272 , while the positive difference between the two given numbers is 8. What is the sum of the cubes of the two given numbers?",
+      "options": {
+        "a": "9728",
+        "b": "9684",
+        "c": "8000",
+        "d": "9600"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "a",
+      "explanation": "Given:- x3 - y3 = 6272 x - y = 8 Formula used:- ( A3 + B3) = ( A + B)3 - 3AB( A + B) ( A3 - B3 ) = ( A - B)3 + 3AB( A - B) Calculation:- According to the formula, x3 - y3 = ( x - y )3 + 3xy(x - y) ⇒( x - y )3 + 3xy(x - y) = 6272 ⇒ 83 + 3xy(8) = 6272 ⇒24xy = 6272 - 512 = 5760 ⇒ xy = 240 .....(1) Now, (x - y) = 8 [Given] Square both sides, (x - y)2 = 64 ⇒ x2 + y2 - 2xy = 64 ⇒ x2 + y2 = 64 + 2× 240 [ xy = 240] ⇒ x2 + y2 = 544 ....(2) We know that (x + y)2 = x2 + y2 + 2xy ⇒ (x + y)2 = 544 + 2× 240 ⇒",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 52,
+      "section": "quant",
+      "text": "If the price of petrol is increased by 81%, by what percentage should the consumption of petrol be decreased by the consumer if the expenditure on petrol remains unchanged? (Correct to two decimal places)",
+      "options": {
+        "a": "40.45%",
+        "b": "41.25%",
+        "c": "43.12%",
+        "d": "44.75%"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "d",
+      "explanation": "Given:- The price of oil is increased by 81% Calculation:- Let initially oil is consumed 100lt at 100Rs/lt. Initial expenditure = 100 × 100 = 10000 Now, new price = 181% of 100 = 181 rs And Required percentage = [{(181) - 100}/181] × 100 = % = 44.75% ∴ The required answer is 44.75",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 53,
+      "section": "quant",
+      "text": "If 2x + 3y = 16 and xy = 9, then find 8x3 + 27y3",
+      "options": {
+        "a": "1980",
+        "b": "1504",
+        "c": "2980",
+        "d": "2189"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given:- 2x + 3y = 16 and xy = 9 Concept used:- (a + b)2 = a2 + b2 + 2ab a3 + b3 = (a + b)(a2 - ab + b2) Calculation:- 2x + 3y = 16 On squaring both sides we get (2x + 3y)2 = 256 ⇒ 4x2 + 9y2 + 12xy = 256 ⇒ 4x2 + 9y2 + 12 × 9 = 256 ⇒ 4x2 + 9y2 = 148 Now, 8x3 + 27y3 = (2x)3 + (3y)3 ⇒ (2x)3 + (3y)3 = (2x + 3y)(4x2- 6xy + 9y2) ⇒ (2x)3 + (3y)3 = 16 × (148 - 6 × 9) ⇒ 16 × 94 = 1504 ∴ The required answer is 1504.",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 54,
+      "section": "quant",
+      "text": "In the following figure, O is the centre of the circle. Its two chords AB and CD intersect each other at point P inside the circle. If AB = 18 cm, PB = 6 cm and CP = 4 cm, then find the measure of PD.",
+      "options": {
+        "a": "20 cm",
+        "b": "16 cm",
+        "c": "18 cm",
+        "d": "14 cm"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "c",
+      "explanation": "Given:- Two chords AB and CD intersect each other at point P. AB = 18 cm, PB = 6 cm, and CP = 4 cm Formula used:- If two chords AB and CD intersect each other at point P inside the circle, then AP × PB = CP × PD Calculation:- AP = AB - PB ⇒ AP = 18 - 6 = 12 cm According to the formula AP × PB = CP × PD ⇒ 12 × 6 = 4 × PD ⇒ PD = 72/4 ∴ The required answer is 18.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 55,
+      "section": "quant",
+      "text": "If x + y = 25 and xy = 20, then find the value of x3 + y3.",
+      "options": {
+        "a": "13152",
+        "b": "13125",
+        "c": "14125",
+        "d": "14152"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given:- x + y = 25 and xy = 20 Formula used:- (x + y)3 = x3 + y3 + 3xy(x + y) Calculation:- ⇒ 253 = x3 + y3 + 3 × 20×25 ⇒ 15625 = x3 + y3 + 1500 ⇒ x3 + y3 = 15625 − 1500 = 14125 ∴ The required answer is 14125.",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 56,
+      "section": "quant",
+      "text": "Sohan and Amit started a car race from the same point in the same direction and at the same time on a circular track of length 1125 m with speeds of 36 km/h and 54 km/h, respectively. After how much time (in seconds) will they meet for the first time since the start of the race?",
+      "options": {
+        "a": "220",
+        "b": "225",
+        "c": "210",
+        "d": "215"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given:- Sohan's speed = 36 km/h = (36 × 1000 m) / (3600 s) = 10 m/s Amit's speed = 54 km/h = (54 ×1000 m) / (3600 s) = 15 m/s Formula used:- Two trains/bodies are moving in the same direction at u m/s & v m/s, where u>v then the relative speed in the same direction = (u - v) m/s. Calculation:- Relative speed = Amit's speed - Sohan's speed ⇒15 m/s - 10 m/s = 5 m/s Time (t) = Distance (d) / Relative Speed Time (t) = 1125 m / 5 m/s = 225 seconds ∴ Sohan and Amit will meet for the first time since t",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 57,
+      "section": "quant",
+      "text": "Which of the following is the smallest 5 -digits number that is exactly divisible by 526?",
+      "options": {
+        "a": "10520",
+        "b": "11046",
+        "c": "10516",
+        "d": "10426"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Number System — Lucent Maths Ch. 1-3",
+      "correct_answer": "a",
+      "explanation": "Detailed solution:- Smallest 5-digit number = 10000 On dividing 10000 by 526, ⇒ 10000/526 We get Remainder = 6 So 526 − 6 = 520 should be added to 10000 to divide the smallest 5-digit number by 526. ⇒ 10000 + 520 = 10520 ∴ The required answer is 10520.",
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+    },
+    {
+      "id": 58,
+      "section": "quant",
+      "text": "Two motorists start together to travel to a certain destination, one at the speed of 4 km/h and the other at the speed of 6 km/h. Find the distance travelled by them (in km) if the motorist travelling at 4 km/h arrives half an hour after the other motorist.",
+      "options": {
+        "a": "6",
+        "b": "8",
+        "c": "4",
+        "d": "5"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given:- Speed of first man = 4 km/hr Speed of second man = 6 km/h Formula used:- Distance = Speed x Time Calculation:- Distance = 4 ×T For the second motorist (traveling at 6 km/h) Distance = 6 × (T - 0.5) Their distances must be the same ⇒ Distance1 = Distance2 ⇒ 4T = 6(T - 0.5) ⇒ T = 3/2 Hours Distance = 4 km/h × (3/2) hours = 6 km ∴ The motorist traveling at 4 km/h traveled a distance of 6 km to reach the destination.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 59,
+      "section": "quant",
+      "text": "If A + B = 90° and sin A = , then the value of tan B is __________. ​5 3 ​3 5",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given:- A + B = 90° SinA = 3/5 Formula Used:- Hypotenuse2 = Perpendicular2 + Base2 Sinθ = Perpendicular(P)/Hypotenuse(H) tanθ = Perpendicular/Base(B) tan(90° - A) = cotA Calculation:- SinA = 3/5 = P/H ⇒ P = 3k and H = 5k [Where k is a constant] Base = √(H2 - P2) ⇒ Base = √(5k)2 - (3k)2 ⇒ Base = 4k ⇒ tanA = P/B ⇒ tanA = 3k/4k = 3/4 ⇒ tan(90° - B) = 3/4 ⇒ cotB = 3/4 ⇒ tanB = 4/3 ∴ The required answer is tanB = 4/3.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 60,
+      "section": "quant",
+      "text": "Study the graph carefully. The imports in 1974 were approximately how many times that of the year 1971?",
+      "options": {
+        "a": "3.75",
+        "b": "3",
+        "c": "2.5",
+        "d": "3.5"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Data Interpretation — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given:- Imports in 1974 = 6000 Imports in 1971 = 1600 Calculation:- Imports ratio = Imports in 1974 / Imports in 1971 Imports ratio = 6000 / 1600 Imports ratio = 3.75 ∴The imports in 1974 were 3.75 times that of the imports in 1971.",
+      "lucent_reference": "Data Interpretation — Lucent Maths"
+    },
+    {
+      "id": 61,
+      "section": "quant",
+      "text": "The following data shows the number of boys and girls in Class VII, Class VIII, Class IX and Class X of a school. Study the data and answer the question. ​3 4 ​4 3 ​4 5 Which class has the maximum number of students?",
+      "options": {
+        "a": "Class VII",
+        "b": "Class IX",
+        "c": "Class X",
+        "d": "Class VIII"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Algebra — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Detailed solution:- Class VII- Total students = boys + girls = 65 + 58 = 123 Class VIII- Total students = boys + girls = 59 + 57 = 116 Class IX- Total students = boys + girls = 60 + 62 = 122 Class X- Total students = boys + girls = 61 + 59 = 120 Among these classes, Class VII has the maximum number of students with 123 students. ∴ Class VII has the maximum number of students.",
+      "lucent_reference": "Algebra — Lucent Maths"
+    },
+    {
+      "id": 62,
+      "section": "quant",
+      "text": "Ashok and Anil undertake to do a piece of work for ₹4,500. Ashok alone could do the work in the 8 days and Anil in 12 days. With the assistance of Amar, they finished the work in 4 days. What is the share of Amar?",
+      "options": {
+        "a": "₹1,500",
+        "b": "₹750",
+        "c": "₹2,250",
+        "d": "₹2,500"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given:- Ashok alone can do the work in 8 days. Anil alone can do the work in 12 days. Formula used:- Work = Time × Efficiency Calculations:- LCM of (8, 12) = 24 Let the total work be 24 Efficiency of Ashok = 24/8 = 3 Efficiency of anil = 24/12 = 2 With the assistance of Amer, they finished the work in 4 days. ⇒ Efficiency of Ashok, Anil, and Amer is 24/4 = 6 ⇒ Ashok + Anil + Amer = 6 ⇒ Amer = 6 – 2 – 3 = 1 Their efficiency ratio is Ashok: Anil: Amer = 3: 2: 1 ⇒ Share of Amer = (1/6) × 4500 = 750",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 63,
+      "section": "quant",
+      "text": "In the figure, AB = AD = 9 cm and AC = AE = 13 cm and BC = 15 cm. Find ED?",
+      "options": {
+        "a": "18 cm",
+        "b": "16 cm",
+        "c": "14 cm",
+        "d": "15 cm"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "d",
+      "explanation": "Given:- AB = AD = 9 cm and AC = AE = 13 and BC = 15 cm Concept Used:- According to the concept of similarity, two triangles are said to be similar if two sides of one triangle are in the same ratio as two sides of the other triangle and the the angle subtended by the two sides in both triangles is equal. Calculation:- Since AB = AD, and AC = AE, By concept, ΔABC ∼ ΔADE Therefore, ⇒ AB/AD = BC/ED = AC/AE Now, ⇒ AB/AD = BC/ED ⇒ 1 = 15/ED (∵ AB = AD) ⇒ ED = 15 ∴ The length of ED is 15 cm.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 64,
+      "section": "quant",
+      "text": "Given θ1 + θ2 =  and sin θ1 = , find the value of θ2.",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "π"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Detailed solution:- θ1 + θ2 = π/2 sin(θ1) = 1/2 We can use the fact that sin(π/6) = 1/2 , sin(θ1) = 1/2 implies that θ1 is π/6 or 30 degrees. ⇒ θ 1 + θ 2 = π/2 ⇒ (π/6) + θ2 = π/2 ⇒ θ2 = π/2 - π/6 = π/3 ∴ θ2 is equal to π/3 radians.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 65,
+      "section": "quant",
+      "text": "Find the simple interest on ₹27,000 at per annum for 8 months. ​2 π ​2 1 ​4 π ​2 π ​3 π 14 ​% 3 2",
+      "options": {
+        "a": "₹2,630",
+        "b": "₹2,640",
+        "c": "₹2,610",
+        "d": "₹2,600"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Given:- Principal (P) = ₹27,000 The rate (R) = 44/3% per annum, Time (T) = 8 months = (8/12)year Formula used:- Simple Interest (SI) = (Principal × Rate ×Time) / 100 Calculation:- SI = (27000 × 44 × 8)/ (3 × 12 ×100) ⇒ SI = 60 × 44 = 2640 Rs. ∴ The required answer is 2640.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 66,
+      "section": "quant",
+      "text": "Find the value. 80.40 ÷ 20 - (-4.02) + 2.06 = _________.",
+      "options": {
+        "a": "10.1",
+        "b": "10.2",
+        "c": "9.8",
+        "d": "8.2"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "a",
+      "explanation": "Given:- 80.40 ÷ 20 - (-4.02) + 2.06 = _________. Concept used:- Calculation:- 80.40 ÷ 20 + 4.02 + 2.06 [-(-4.02) = 4.02 (double negative becomes positive)] ⇒ 4.02 + 4.02 +2.06 = 10.1 ∴ The required answer is 10.1.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 67,
+      "section": "quant",
+      "text": "What is the value of given expression if 3 cot A = ?",
+      "options": {
+        "a": "1",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "13",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Given:- 3 cot A = 7/3 Formula used:- cot A = cos A/sin A Calculation:- (3 cosA + 2sinA)/(3 cosA - 2sinA) Dividing upper and lower sides by cos A ⇒[ (3 cos A/sinA) + 2]/ [(3 cos A/sinA) - 2] ⇒ [ (3 cot A + 2]/ (3 cot A - 2)] ⇒[ (7/3) + 2]/[(7/3) - 2] ⇒ 13/1 =13 ∴ The required answer is 13.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 68,
+      "section": "quant",
+      "text": "A man, a woman and a boy can complete a job in 3, 5 and 15 days, respectively. How many boys must assist 1 man and 1 woman to complete the job in  of a day? ​3 7 ​ 3 cos A−2 sin A 3 cos A+2 sin A ​3 1 ​3 2 ​5 1",
+      "options": {
+        "a": "67",
+        "b": "35",
+        "c": "56",
+        "d": "47"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Detailed solution:- Man's 1-day work = 1/3 Woman's 1-day work = 1/5 Boy's 1-day work = 1/15 According to the question- ⇒ 1 × (1/3) + 1 × (1/5) + x × (1/15) = 1/(1/5) { ∵ x be the no. of boys needed} ⇒ x/15 = 5 - (1/3) - (1/5) ⇒ x/15 = (75 - 5 - 3)/15 ⇒ x = 67 ∴ 67 Boys are needed to complete the work.",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 69,
+      "section": "quant",
+      "text": "A shopkeeper gives a 12% additional discount on the discounted price, after giving an initial discount of 25% on the labelled price of a radio. If the final selling price of the radio is ₹792, then what is its labelled price (in ₹)?",
+      "options": {
+        "a": "1980",
+        "b": "1320",
+        "c": "1200",
+        "d": "2330"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "c",
+      "explanation": "Given:- 1st Discount = 25% of M.P 2nd Discount = 12% of 1st Discount S.P = Rs. 792 Formula used:- Discount = Marked Price – Selling Price. And Discount Percentage = (Discount/Marked price) x 100. Calculation:- Let the marked price be x. According to the question, x × (88/100) × (75/100) = 792 ⇒ x = (792 × 100 × 100)/(75 × 88) ⇒ x = 1200 ∴ The required answer is 1200.",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 70,
+      "section": "quant",
+      "text": "Which of the following is the smallest ratio?",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "b",
+      "explanation": "Detailed solution:- ⇒ 5/6 = 0.8333 ⇒ 7/9 = 0.7778 ⇒11/12 = 0.9167 ⇒ 13/18 = 0.7222 The smallest decimal equivalent is for 7/9, Which is approximately 0.7778. ∴The smallest ratio among the given options is 13/18.",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 71,
+      "section": "quant",
+      "text": "A hemispherical bowl has a radius of 7 cm. It is to be painted from inside as well as outside. Find the cost of painting it at the rate of Rs.40 per 20 cm2? (Take thickness of the bowl as negligible). ​, ​, ​, ​ 6 5 9 7 12 11 18 13 ​9 7 ​ 18 13 ​6 5 ​ 12 11",
+      "options": {
+        "a": "Rs. 1,232",
+        "b": "Rs. 1,125",
+        "c": "Rs. 1,432",
+        "d": "Rs. 1,550"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Trigonometry — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given:- A hemispherical bowl has a radius = 7cm The cost of painting it at the rate of Rs.40 per 20 cm2 Formula used:- Curved Surface Area of Sphere = πr² Calculation:- Inside Surface Area = 2π(7 cm)² = 2 × 22/7 × 49 = 308 cm² Outside Surface Area = 2π(7 cm)² = 308 cm² Total Surface Area = Inside Surface Area + Outside Surface Area Total Surface Area = 616cm² The cost of painting this area at the given rate of Rs. 40 for 20 cm² Cost = (Total Surface Area / 20 cm²) × Rs. 40 Cost = (616 / 20) × 40",
+      "lucent_reference": "Trigonometry — Lucent Maths"
+    },
+    {
+      "id": 72,
+      "section": "quant",
+      "text": "If A, B and C can do a work in 6 days, 9 days and 11 days, respectively, then, working together, how many days will they take to do the work?",
+      "options": {
+        "a": "[Image/Figure option — refer to original paper PDF]",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "[Image/Figure option — refer to original paper PDF]",
+        "d": "[Image/Figure option — refer to original paper PDF]"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "correct_answer": "c",
+      "explanation": "Detailed solution:- Let's denote the work rates of A, B, and C as follows A's work rate = 1/6 B's work rate = 1/9 C's work rate = 1/11 Total work = A's work + B's work + C's work Total work = (1/6) + (1/9) + (1/11) ⇒ (33/198) + (22/198) + (18/198) = 73 / 198 Time taken to complete the work together = 1 / Total work rate Time taken = 1 / (73/198) Time is taken = 198 / 73 = ∴ It would take days for A, B, and C to complete the work together.",
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+    },
+    {
+      "id": 73,
+      "section": "quant",
+      "text": "Rini has mixed two colours 'C1' and 'C2' in the ratio 2 ∶ 3. If the rate of the colour 'C1' is ₹500 per unit and she is selling the mixture of the two colours at ₹650 per unit at breakeven price, then what is the rate (in ₹) per unit of the second colour, that is, ' C2'?",
+      "options": {
+        "a": "750",
+        "b": "725",
+        "c": "760",
+        "d": "765"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Ratio & Proportion — Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Detailed solution:- Rini mixed 'C1' and 'C2' in the ratio 2:3. Let's assume that the cost per unit of 'C2' is Rs. ''. Cost of 2 units of 'C1' = 2 × Rs. 500 = Rs. 1000 Cost of 3 units of 'C2' = 3 × Rs. x = 3x According to the question, Rini is selling the mixture at the break-even price of Rs. 650 per unit. Total cost = Rs. 1000 + 3x ...... (1) Total cost = (Selling price per unit ) × (Number of units sold Total cost) 2 ​ 73 52 2 ​ 73 52 ⇒ Rs. 650 × 5 ....(2) (since the ratio is 2:3, so the total",
+      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+    },
+    {
+      "id": 74,
+      "section": "quant",
+      "text": "In the following figure, the length of arc AB is equal to five times of the radius r of the circle. Find the area of sector AOB? 1 ​ 73 52 4 ​ 73 52 2 ​ 73 52 3 ​ 73 52 r2",
+      "options": {
+        "a": "2.5r2",
+        "b": "[Image/Figure option — refer to original paper PDF]",
+        "c": "3r2",
+        "d": "2r2"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "correct_answer": "a",
+      "explanation": "Given:- T he length of arc AB is equal to five times the radius r of the circle. Formula used:- Area of sector = (θ/360) × πr² Length of arc = (θ/360) × 2πr Where, θ is the central angle in degrees r is the radius of the circle Calculation:- The length of arc AB is equal to five times the radius ⇒ 5r = (θ/360) × 2πr ⇒ θ = (5r × 360) / (2πr) θ = 900 /π degrees Area of sector = (900/(360× π )) × πr² Area of sector = 2.5r² ∴The area of sector AOB is 2.5r2.",
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+    },
+    {
+      "id": 75,
+      "section": "quant",
+      "text": "On selling a painting at Rs. 1,498 , the gain is 25% more than the loss incurred on selling it at Rs.1,300. In order to gain 25%, the selling price will be: ​2 1",
+      "options": {
+        "a": "Rs. 1,735",
+        "b": "Rs. 1,335",
+        "c": "Rs. 1,755",
+        "d": "Rs. 1,388"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Percentage — RS Aggarwal / Lucent Maths",
+      "correct_answer": "a",
+      "explanation": "Given: 1st Selling price (S.P) = Rs.1498 2nd selling price (S.P) = Rs.1300 Formula used: Profit = (S.P - C.P) Loss = (C.P - S.P) S.P = C.P × (100 ± P/L) Where, C.P = cost price; S.P = Selling price Calculation: According to the question: ⇒ (1498 - C.P) = 125% × (C.P - 1300) ⇒ (1498 - C.P) = (5/4) × (C.P - 1300) ⇒ 4 × (1498 - C.P) = 5 × (C.P - 1300) ⇒ 5992 - 4C.P = 5 C.P - 6500 ⇒ 9C.P = (6500 + 5992) ⇒ C.P = 12492/9 = Rs.1388 Required S.P = C.P × (100 + 25)% = 1388 × 125% = Rs.1735 ∴ The correct ",
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+    },
+    {
+      "id": 76,
+      "section": "english",
+      "text": "Directions: Each of the following questions has underlined idioms/phrases. Each sentence is followed by four options. Choose the option that best describes the meaning of the underlined idiom/phrase. Hard nut to crack",
+      "options": {
+        "a": "A problem difficult to solve",
+        "b": "To leave an effect",
+        "c": "A situation that can be altered",
+        "d": "To bid farewell"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct answer is\" A problem difficult to solve.\" Key Points The expression \"hard nut to crack\" is an idiomatic phrase in English that means a difficult problem or a person who is not easy to understand, convince, or deal with. (कोई कठिन समस्या या ऐसा व्यक्ति जिसे समझना, समझाना या निपटना आसान नहीं है) It is often used to describe a challenging or formidable situation that requires a significant effort or skill to overcome. Example: That math problem is a hard nut to crack. Hence, option 1 is",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 77,
+      "section": "english",
+      "text": "Direction: Select the option that expresses the given sentence in passive voice. Sanyukta has to bake fifty-one cakes for the anniversary party. party. party. party.",
+      "options": {
+        "a": "Fifty-one cakes will be baked by Sanyukta for the anniversary party.",
+        "b": "Fifty-one cakes had to be baken by Sanyukta for the anniversary",
+        "c": "Fifty-one cakes have to be baked by Sanyukta for the anniversary",
+        "d": "Fifty-one cakes has to be baked by Sanyukta for the anniversary"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The correct answer is\" Fifty-one cakes have to be baked by Sanyukta for the anniversary party.\" Key Points In the active voice sentence, the subject is \"Sanyukta,\" the verb is \"has to bake,\" and the object is \"fifty-one cakes for the anniversary party.\" We must move the object to the beginning of the sentence and make it the new subject. We must add the original subject (\"Sanyukta\") at the end with the preposition \"by\" to indicate the doer of the action in the passive voice. Structure: Subject +",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 78,
+      "section": "english",
+      "text": "Direction: Select the INCORRECTLY spelt word.",
+      "options": {
+        "a": "Submisive",
+        "b": "Validity",
+        "c": "Kaleidoscope",
+        "d": "Animation"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The correct answer is \"Submisive.\" Key Points The incorrectly spelt word is \"Submisive.\" The correct spelling is \"Submissive.\" It means being ready to obey other people and do whatever they want. (आज्ञाकारी, नम्र, दब्‍बू) Example: He was looking for a quiet, submissive wife who would obey his every word. Therefore, the correct answer is Option 1. Additional Information Validity: the quality of being logically or factually sound; soundness or cogency. (विधिमान्‍यता, वैधता) Kaleidoscope: a tube or",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 79,
+      "section": "english",
+      "text": "Direction: Select the option that can be used as a one-word substitute for the italicised group of words in the given sentence. The prime minister paid tributes to the martyrs by laying a circular arrangement of flowers.",
+      "options": {
+        "a": "buds",
+        "b": "posies",
+        "c": "bouquets",
+        "d": "wreaths"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"wreaths.\" Key Points The word \"wreaths\" means a circle of flowers and leaves, especially one that you give to the family of somebody who has died. ((फूलों और पत्तियों का) पुष्‍पचक्र, मालाचक्र (विशेषतः शव पर चढ़ाई या अर्पित की गई)) Example: The bride wore a veil with wreaths of silk flowers. So, a circular arrangement of flowers is called \"wreaths.\" Therefore, the correct answer is Option 4. Additional Information Buds: a compact growth on a plant that develops into a leaf,",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 80,
+      "section": "english",
+      "text": "Directions: Each item in this section consists of sentences with an underlined word followed by four words or group of words. Select the option that is opposite in meaning to the underlined word and mark your response on the answer sheet accordingly. The village fair was cancelled due to incessant rains.",
+      "options": {
+        "a": "Insistent",
+        "b": "Daily",
+        "c": "Sporadic",
+        "d": "Continual"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"Sporadic.\" Key Points The word\" incessant\"means never stopping (and usually annoying). (अविराम, निरंतर (और प्रायः खीज पैदा करने वाला)) Example: The region endured weeks of incessant rain. The antonym of \"incessant\" is \"sporadic.\" The word \"sporadic\" means not done or happening regularly. (अनियमित (रूप से किया गया या होने वाला)) Example: More than 100 people have been killed this year in sporadic outbursts of ethnic violence. Therefore, the correct answer is Option 3. Addit",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 81,
+      "section": "english",
+      "text": "Direction: Select the option that can be used as a one-word substitute for the given group of words. The practice of writing dictionaries",
+      "options": {
+        "a": "Anthropology",
+        "b": "Lexicography",
+        "c": "Photography",
+        "d": "Philology"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"Lexicography.\" Key Points The word \"Lexicography\" means the theory or practice of writing dictionaries. (शब्दकोश लेखन का सिद्धांांत या पेशा; कोश-निर्माण प्रक्रिया, कोश-निर्माण कला, कोशकारिता) Example: The early nineteenth century saw a dramatic rise in the lexicography of music analysis. So, the practice of writing dictionaries is called \"Lexicography.\" Therefore, the correct answer is Option 2. Additional Information Anthropology: the study of human beings, especially of ",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 82,
+      "section": "english",
+      "text": "Direction: Select the most appropriate ANTONYM of the given word. Trivial",
+      "options": {
+        "a": "Significant",
+        "b": "Huge",
+        "c": "Heavy",
+        "d": "Light"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The correct answer is \"Significant.\" Key Points The word \"Trivial\" means of little importance; not worth considering. (महत्वहीन, मामूली; नगण्य, तुच्‍छ) Example: I don't know why he gets so upset about something so trivial. The antonym of \"Trivial\" is \"Significant.\" The word \"Significant\" means important or large enough to be noticed. (महत्वपूर्ण, काफ़ी बड़ा (इतना कि दीख जाए)) Example: Police said that the time of the murder was extremely significant. Therefore, the correct answer is Option 1. Ad",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 83,
+      "section": "english",
+      "text": "Directions: Item in this section consists of a sentence with an underlined word followed by four words. Select the option that is opposite in meaning to the underlined word and mark your response in your Answer Sheet accordingly. I object the false claims made against me.",
+      "options": {
+        "a": "assent",
+        "b": "ease",
+        "c": "restore",
+        "d": "ascertain"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct answer is \"assent.\" Key Points The word \"object\" means to not like or to be against somebody/something. (किसी व्‍यक्ति या वस्‍तु को नापसंद करना, उसके विरुद्घ होना) Example: Many people object to the new tax. The antonym of \"object\" is \"assent.\" The word \"assent\" means express approval or agreement. (अधिकारिक स्‍वीकृति देना) Example: Nobody would assent to the terms he proposed. Therefore, the correct answer is Option 1. Additional Information Ease: to become or make something less pa",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 84,
+      "section": "english",
+      "text": "Direction: Select the most appropriate idiom for the given underlined segment in the sentence. Riya always considers sincerity, devotion and dedication as the highest priority. of a good employee.",
+      "options": {
+        "a": "Fair and square",
+        "b": "Ever and anon",
+        "c": "Free and easy",
+        "d": "First and foremost"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"First and foremost.\" Key Points The expression \"first and foremost\" is an idiom used to emphasize that something is the most important or highest priority. (इस बात पर ज़ोर देना कि कोई चीज़ सबसे महत्वपूर्ण या सर्वोच्च प्राथमिकता है) Example:In planning the project, safety is first and foremost. It is often used to highlight a primary consideration or point in a list or sequence. Therefore, the correct answer is Option 4. Additional Information Fair and square: justly, hones",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 85,
+      "section": "english",
+      "text": "Directions: Each item in this section consists of a sentence with an underlined word followed by four words/group of words. Select the option that is nearest in meaning to the underlined word and mark your response on the answer sheet accordingly. This is credible information provided by the informer.",
+      "options": {
+        "a": "commendable",
+        "b": "dependable",
+        "c": "detachable",
+        "d": "digestible"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"dependable.\" Key Points The word \"credible\" means that you can believe. (विश्‍वसनीय; विश्‍वास करने योग्‍य) Example: It’s hardly credible that such a thing could happen without him knowing it. The synonym of \"credible\" is \"dependable.\" The word \"dependable\" means that someone can be trusted. (भरोसेमंद, विश्‍वसनीय, भरोसे लायक़) Example: The bus service is very dependable. Therefore, the correct answer is Option 2. Additional Information Commendable: that people think is good",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 86,
+      "section": "english",
+      "text": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. here. and dust kicked by the speeding vehicles. Unless it is raining, people set out for walk. him to accompany.",
+      "options": {
+        "a": "ADCB",
+        "b": "BADC",
+        "c": "DCAB",
+        "d": "CADB"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"BADC.\" Key Points The reason for arranging the sentences in this order is to create a logical and coherent flow of ideas within the paragraph: Sentence B: Introduces the setting in London and describes its busy and hectic nature. Sentence A: Explains the paragraph by highlighting that walking is not a popular pastime in the busy and hectic environment of London. Sentence D: Explains Max's behavior of not going out for a walk, setting the stage for the contrast with life in",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 87,
+      "section": "english",
+      "text": "Direction: Select the option that expresses the given sentence in passive voice. My father is reading the newspaper.",
+      "options": {
+        "a": "The newspaper is being read by my father.",
+        "b": "The newspaper happens to be read by my father.",
+        "c": "The newspaper was being read by my father.",
+        "d": "My father likes reading the newspaper."
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "The correct answer is \"The newspaper is being read by my father.\" Key Points The given sentence is in the Present Continuous Tense and in Active Voice. The rule for changing a Present Continuous Tense from Active voice to Passive voice or Passive to Active Voice: Interchange the object and subject with each other, i.e. object of the active sentence become the subject of the passive sentence. Structure: Subject + is/am/are + v1 + ing+ object (Active Voice) Object + is/am/are + being + V3 + by Sub",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 88,
+      "section": "english",
+      "text": "Direction: Select the most appropriate option that can substitute the underlined segment in the given sentence. He described about the scenery yesterday.",
+      "options": {
+        "a": "described about the scenary",
+        "b": "described the scenery",
+        "c": "describing about the scenery",
+        "d": "describe the scenery"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"described the scenery.\" Key Points The error in the original sentence is the use of \"described about.\" The verb \"describe\" does not require the preposition \"about\" after it. Instead, we simply use \"describe\" followed by the direct object, which in this case is \"the scenery.\" The correct answer is option 2. Correct sentence: He described the scenery yesterday.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 89,
+      "section": "english",
+      "text": "Direction: Select the INCORRECTLY spelt word.",
+      "options": {
+        "a": "Oligopoly",
+        "b": "Xylophone",
+        "c": "Zenith",
+        "d": "Robbust"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"Robbust.\" Key Points The incorrectly spelt word is \"Robbust.\" The correct spelling is \"Robust.\" The word \"Robust\" meansstrong and healthy. (तगड़ा और स्‍वस्‍थ) Example: He looks robust and healthy enough. The correct answer is option 4. Additional Information Oligopoly: a state of limited competition, in which a market is shared by a small number of producers or sellers. (सीमित प्रतिस्पर्धा की स्थिति, जिसमें एक बाज़ार को कम संख्या में उत्पादकों या विक्रेेताओं द्वारा साझा कि",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 90,
+      "section": "english",
+      "text": "Direction: Parts of the following sentence have been given as options. Select the option that contains an error. My younger brother were attending a short-term computer course these days.",
+      "options": {
+        "a": "were attending",
+        "b": "My younger brother",
+        "c": "a short-term computer course",
+        "d": "these days"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "a",
+      "explanation": "Here, the erroneous part is \"were attending.\" Key Points The error in the original sentence is the use of \"were attending.\" The context indicates a current activity, we should use the present tense. Since the sentence is referring to a present action, it should use the singular form \"is attending\" instead of the plural \"were attending.\" The correct answer is option 1. Correct sentence: My younger brother is attending a short-term computer course these days.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 91,
+      "section": "english",
+      "text": "Direction: Select the most appropriate option that can substitute the underlined segment in the given sentence. I worked hard so that I might success.",
+      "options": {
+        "a": "that I may success",
+        "b": "that I might successful",
+        "c": "that I might succeed",
+        "d": "that I might successor"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "Here, the correct answer is \"that I might succeed.\" Key Points The error in the original sentence is the use of \"might success.\" The correct form is \"might succeed.\" Structure: Subject + might + V1+ Object Example: She might call you. \"Succeed\" is the appropriate verb form following \"might\" to express possibility or potential success. The correct answer is option 3. Correct sentence: I worked hard so that I might succeed.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 92,
+      "section": "english",
+      "text": "Direction: The sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. these ties. several centuries. woven textiles at one end of the spectrum and capital-intensive modern mills at the other. country's old history and traditions in terms of textiles set it apart from other sectors in the country.",
+      "options": {
+        "a": "DABC",
+        "b": "ABCD",
+        "c": "BCDA",
+        "d": "CBDA"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "c",
+      "explanation": "Here, the correct answer is \"BCDA.\" Key Points The reason for arranging the sentences in this order is to present a logical and coherent flow of information about the textile industry in India. Sentence B: Introduces the topic by providing information about the historical significance of the textile industry in India. Sentence C: Further elaborates on the diversity within the textile business, ranging from traditional hand-spun and hand-woven textiles to modern, capital-intensive mills. Sentence",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 93,
+      "section": "english",
+      "text": "Direction: Select the most appropriate ANTONYM of the given word. Conceal",
+      "options": {
+        "a": "Watch",
+        "b": "See",
+        "c": "Reveal",
+        "d": "Hide"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "c",
+      "explanation": "The correct answer is \"Reveal.\" Key Points The word \"Conceal\" means to hide something/somebody; to prevent something/somebody from being seen or discovered. ((किसी से कुछ) छिपाना; गुप्‍त रखना) Example: She tried to conceal her anger from her friend. The antonym of \"Conceal\" is \"Reveal.\" The word \"Reveal\" means to make something known that was secret or unknown before. ((गुप्‍त या पूर्वतः अज्ञात वस्‍तु को) प्रकट करना, रहस्‍य खोल लेना) Example: He refused to reveal any names to the police. Therefo",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 94,
+      "section": "english",
+      "text": "Direction: Select the option that will improve the underlined part of the given sentence. In case no improvement is needed, select 'No improvement required.' The stranger stood quietly for few moments.",
+      "options": {
+        "a": "For the few moments",
+        "b": "No improvement required",
+        "c": "For moments",
+        "d": "For a few moments"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "English Grammar — Lucent English / SP Bakshi",
+      "correct_answer": "d",
+      "explanation": "Here, the correct answer is \"For a few moments.\" Key Points The error in the original sentence is the use of \"For a few moments.\" The error in the original sentence is the omission of the article \"a\" before \"few moments.\" The correct usage is to include \"a\" to indicate a short, indefinite period of time. Adding \"a\" makes the sentence grammatically correct. The correct answer is option 4. Correct sentence: The stranger stood quietly for a few moments.",
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+    },
+    {
+      "id": 95,
+      "section": "english",
+      "text": "Direction: Select the most appropriate ANTONYM of the given word. Memory",
+      "options": {
+        "a": "Suppress",
+        "b": "Oblivion",
+        "c": "Retrospection",
+        "d": "Impart"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"Oblivion.\" Key Points The word \"Memory\" means a person’s ability to remember things. (स्‍मृरणशक्ति; याददाश्‍त) Example: After the accident he suffered from loss of memory. The antonym of \"Memory\" is \"Oblivion.\" The word \"Oblivion\" means a state in which you do not realize what is happening around you, usually because you are unconscious or asleep. (चेतना- शून्‍यता की स्थिति (क्‍योंकि व्‍यक्ति बेहोश, संज्ञाहीन या सोया हुआ है)) Example: I was in a state of complete oblivion.",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 96,
+      "section": "english",
+      "text": "Direction: In the following passage some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The civil service is an integral part of the government and plays a crucial role in implementing policies and programmes that benefit the public. The ______ (1) ______ of civil services is to ensure that the government is able to provide services to citizens in a timely and effective manner. Civil servants are responsible for a wide range of tasks, including ______ (2) ______ the implementation of policies and programmes, managing budgets and providing advice to government officials. In order to perform their duties effectively, civil servants must have a deep understanding of government processes, as well as strong ______ (3) ______ and analytical skills. They must also be able to communicate effectively with a wide range of stakeholders, including government officials, citizens and other organisations. To become a civil servant, individuals typically need to pass a rigorous exam and undergo extensive training. Once they are appointed, civil servants are expected to abide by a code of conduct that emphasises impartiality, integrity and ______ (4) ______ in carrying out their duties. Despite the challenges and demands of civil service work, it can be a highly rewarding career path, providing opportunities to make a positive impact on society and improve the lives of citizens. Whether working in a local, state or federal government agency, civil servants play a vital role in ______ (5) ______ democratic values and promoting the public good. Select the most appropriate option to fill in blank no. 1.",
+      "options": {
+        "a": "mandate",
+        "b": "recommendation",
+        "c": "defunct",
+        "d": "function"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"function.\" Key Points The reason to use \"function\" in the blank is to convey the purpose or role of civil services in the given context. (उद्देश्य या भूमिका) In this sentence, \"function\" fits well to describe the primary purpose or duty of civil services, which is to ensure the government's ability to provide services to citizens in a timely and effective manner. Therefore, the correct answer is Option 4. Correct paragraph: The civil service is an integral part of the gove",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 97,
+      "section": "english",
+      "text": "Direction: In the following passage some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The civil service is an integral part of the government and plays a crucial role in implementing policies and programmes that benefit the public. The ______ (1) ______ of civil services is to ensure that the government is able to provide services to citizens in a timely and effective manner. Civil servants are responsible for a wide range of tasks, including ______ (2) ______ the implementation of policies and programmes, managing budgets and providing advice to government officials. In order to perform their duties effectively, civil servants must have a deep understanding of government processes, as well as strong ______ (3) ______ and analytical skills. They must also be able to communicate effectively with a wide range of stakeholders, including government officials, citizens and other organisations. To become a civil servant, individuals typically need to pass a rigorous exam and undergo extensive training. Once they are appointed, civil servants are expected to abide by a code of conduct that emphasises impartiality, integrity and ______ (4) ______ in carrying out their duties. Despite the challenges and demands of civil service work, it can be a highly rewarding career path, providing opportunities to make a positive impact on society and improve the lives of citizens. Whether working in a local, state or federal government agency, civil servants play a vital role in ______ (5) ______ democratic values and promoting the public good. Select the most appropriate option to fill in blank no. 2.",
+      "options": {
+        "a": "promoting",
+        "b": "escalating",
+        "c": "developing",
+        "d": "managing"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "d",
+      "explanation": "The correct answer is \"managing.\" Key Points The reason for using \"managing\" in the blank is to indicate the active involvement of civil servants in overseeing and handling the implementation of policies and programs, managing budgets, and providing advice to government officials. \"Managing\" implies a level of control, supervision, and coordination, which aligns with the tasks mentioned in the sentence. (नियंत्रण, पर्यवेक्षण और समन्वय का एक स्तर) It conveys that civil servants are not just passi",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 98,
+      "section": "english",
+      "text": "Direction: In the following passage some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The civil service is an integral part of the government and plays a crucial role in implementing policies and programmes that benefit the public. The ______ (1) ______ of civil services is to ensure that the government is able to provide services to citizens in a timely and effective manner. Civil servants are responsible for a wide range of tasks, including ______ (2) ______ the implementation of policies and programmes, managing budgets and providing advice to government officials. In order to perform their duties effectively, civil servants must have a deep understanding of government processes, as well as strong ______ (3) ______ and analytical skills. They must also be able to communicate effectively with a wide range of stakeholders, including government officials, citizens and other organisations. To become a civil servant, individuals typically need to pass a rigorous exam and undergo extensive training. Once they are appointed, civil servants are expected to abide by a code of conduct that emphasises impartiality, integrity and ______ (4) ______ in carrying out their duties. Despite the challenges and demands of civil service work, it can be a highly rewarding career path, providing opportunities to make a positive impact on society and improve the lives of citizens. Whether working in a local, state or federal government agency, civil servants play a vital role in ______ (5) ______ democratic values and promoting the public good. Select the most appropriate option to fill in blank no. 3.",
+      "options": {
+        "a": "technical",
+        "b": "problem-solving",
+        "c": "interpersonal",
+        "d": "accounting"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"problem-solving.\" Key Points The reason for using \"problem-solving\" in the blank is to emphasize the importance of a specific set of skills that civil servants need to perform their duties effectively. In the context of the sentence, civil servants are required to have a deep understanding of government processes, along with strong problem-solving and analytical skills. \"Problem-solving\" skills suggest the ability to analyze complex situations, identify challenges, and com",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 99,
+      "section": "english",
+      "text": "Direction: In the following passage some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The civil service is an integral part of the government and plays a crucial role in implementing policies and programmes that benefit the public. The ______ (1) ______ of civil services is to ensure that the government is able to provide services to citizens in a timely and effective manner. Civil servants are responsible for a wide range of tasks, including ______ (2) ______ the implementation of policies and programmes, managing budgets and providing advice to government officials. In order to perform their duties effectively, civil servants must have a deep understanding of government processes, as well as strong ______ (3) ______ and analytical skills. They must also be able to communicate effectively with a wide range of stakeholders, including government officials, citizens and other organisations. To become a civil servant, individuals typically need to pass a rigorous exam and undergo extensive training. Once they are appointed, civil servants are expected to abide by a code of conduct that emphasises impartiality, integrity and ______ (4) ______ in carrying out their duties. Despite the challenges and demands of civil service work, it can be a highly rewarding career path, providing opportunities to make a positive impact on society and improve the lives of citizens. Whether working in a local, state or federal government agency, civil servants play a vital role in ______ (5) ______ democratic values and promoting the public good. Select the most appropriate option to fill in blank no. 4.",
+      "options": {
+        "a": "efficiency",
+        "b": "activism",
+        "c": "severity",
+        "d": "popularity"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "a",
+      "explanation": "The correct answer is \"efficiency.\" Key Points The reason for using \"efficiency\" in the blank is to highlight the importance of performing duties with effectiveness, productivity, and proficiency. In the context of the sentence, civil servants are expected to adhere to a code of conduct that emphasizes not only impartiality and integrity but also the efficient execution of their duties. \"Efficiency\" implies the ability to accomplish tasks with minimal waste of time, resources, or effort while ac",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    },
+    {
+      "id": 100,
+      "section": "english",
+      "text": "Direction: In the following passage some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The civil service is an integral part of the government and plays a crucial role in implementing policies and programmes that benefit the public. The ______ (1) ______ of civil services is to ensure that the government is able to provide services to citizens in a timely and effective manner. Civil servants are responsible for a wide range of tasks, including ______ (2) ______ the implementation of policies and programmes, managing budgets and providing advice to government officials. In order to perform their duties effectively, civil servants must have a deep understanding of government processes, as well as strong ______ (3) ______ and analytical skills. They must also be able to communicate effectively with a wide range of stakeholders, including government officials, citizens and other organisations. To become a civil servant, individuals typically need to pass a rigorous exam and undergo extensive training. Once they are appointed, civil servants are expected to abide by a code of conduct that emphasises impartiality, integrity and ______ (4) ______ in carrying out their duties. Despite the challenges and demands of civil service work, it can be a highly rewarding career path, providing opportunities to make a positive impact on society and improve the lives of citizens. Whether working in a local, state or federal government agency, civil servants play a vital role in ______ (5) ______ democratic values and promoting the public good. Select the most appropriate option to fill in blank no. 5. Answers",
+      "options": {
+        "a": "mimicking",
+        "b": "upholding",
+        "c": "lacking",
+        "d": "contextualizing"
+      },
+      "marks": 2,
+      "negative": 0.5,
+      "topic": "Vocabulary & Synonyms — Lucent English",
+      "correct_answer": "b",
+      "explanation": "The correct answer is \"upholding.\" Key Points The reason for using \"upholding\" in the blank is to convey the idea that civil servants are actively involved in maintaining or supporting democratic values and promoting the public good. \"Upholding\" in this context suggests that civil servants have a responsibility to ensure the continued existence and adherence to democratic principles and to actively contribute to the well-being of the public. It implies a proactive and supportive role in preservi",
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+    }
+  ],
+  "pdf_path": "question_papers/2023/2023-07-27_shift-1_english.pdf"
+}
