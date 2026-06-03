@@ -70,7 +70,16 @@ def load_paper(paper_id: str) -> dict | None:
 
 @app.before_request
 def setup():
+    if request.path in ("/health", "/ping"):
+        return None
     init_db()
+
+
+@app.route("/health")
+@app.route("/ping")
+def health_check():
+    """Lightweight endpoint for uptime monitors (keeps Render free tier awake)."""
+    return jsonify({"status": "ok", "service": "ssc-cgl-pyq"}), 200
 
 
 @app.route("/")

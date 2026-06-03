@@ -1,0 +1,48 @@
+# Pings the Render app every 10 minutes so the free-tier service stays awake.
+#
+# Setup (one time):
+#   GitHub repo → Settings → Secrets and variables → Actions → New repository secret
+#   Name:  RENDER_APP_URL
+#   Value: https://your-app-name.onrender.com   (no trailing slash)
+
+name: Keep Render Awake
+
+on:
+  schedule:
+    # Every 10 minutes (UTC)
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check secret is configured
+        run: |
+          if [ -z "${{ secrets.RENDER_APP_URL }}" ]; then
+            echo "::error::Add repository secret RENDER_APP_URL (your Render URL, e.g. https://ssc-cgl-pyq.onrender.com)"
+            exit 1
+          fi
+
+      - name: Ping health endpoint
+        run: |
+          URL="${{ secrets.RENDER_APP_URL }}"
+          URL="${URL%/}"
+          echo "Pinging ${URL}/health ..."
+          code=$(curl -s -o /tmp/ping_body.txt -w "%{http_code}" \
+            --max-time 90 \
+            --retry 2 \
+            --retry-delay 5 \
+            "${URL}/health")
+          echo "HTTP ${code}"
+          cat /tmp/ping_body.txt
+          if [ "$code" != "200" ]; then
+            echo "::warning::Health check returned ${code} (cold start may need retry)"
+            sleep 30
+            code2=$(curl -s -o /tmp/ping2.txt -w "%{http_code}" --max-time 90 "${URL}/health")
+            echo "Retry HTTP ${code2}"
+            cat /tmp/ping2.txt
+            [ "$code2" = "200" ] || exit 1
+          fi
+          echo "OK — service is awake."
