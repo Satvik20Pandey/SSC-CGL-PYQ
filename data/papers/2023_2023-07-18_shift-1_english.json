@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Which two signs should be interchanged to make the given equation correct? 10 - 4 + 13 ÷ 15 × 3 = 71",
+      "text": "Which two signs should be interchanged to make the given equation correct? 10 - 4 + 13 ÷ 15 × 3 = 71",
       "options": {
         "a": "+ and ×",
         "b": "and ÷",
@@ -55,7 +55,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Given statement : 10 - 4 + 13 ÷ 15 × 3 = 71 According to the question, after interchanging the signs : So, Option - (1) : + and × 10 - 4 + 13 ÷ 15 × 3 = 71 ⇒ 10 - 4 × 13 ÷ 15 + 3 = 71 10 - 4 ×0.87 + 3 = 71 10 + 3- 3.48 = 71 13 - 3.48 = 71 9.52 ≠ 71 (LHS ≠ RHS) Option - (2) : - and ÷ 10 - 4 + 13 ÷ 15 × 3 = 71 ⇒ 10 ÷ 4 + 13 - 15 × 3 = 71 2.5 + 13 - 15 × 3 = 71 2.5 + 13 - 45 = 71 15.5 - 45 = 71 29.5 ≠ 71 (LHS ≠ RHS) Option - (3) : ÷ and × 10 - 4 + 13 ÷ 15 × 3 = 71 ⇒ 10 - 4 + 13 × 15 ÷ 3 = 71 10 - 4",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which two signs should be interchanged to make the given equation correct? 10 - 4 + 13 ÷ 15 × 3 = 71"
     },
     {
       "id": 2,
@@ -72,16 +73,17 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Given : BRU_TLP_RUI_LPBR_ITLPB_UIT_ _ By checking options : 1. IBTRUPL → BRUITLPBRUITLPBRUITLPBRUITLP → (It doesn't Follows the pattern) 2. IBTUPLR → BRUITLPBRUITLPBRUITLPBRUITLP → (It doesn't Follows the pattern) 3. IBRUTLP → BRUITLPBRUITLPBRUITLPBRUITLP → (It doesn't Follows the pattern) 4. IBTURLP → BRUITLPBRUITLPBRUITLPBRUITLP → (It follows the pattern of : BRUITLP - BRUITLP - BRUITLP - BRUITLP) ⇒Option - (4) gives the pattern of \"BRUITLP - BRUITLP - BRUITLP - BRUITLP\" Hence, \"IBTURLP \" is t",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. BRU_TLP_RUI_LPBR_ITLPB_UIT_ _"
     },
     {
       "id": 3,
       "section": "reasoning",
       "text": "a paper is folded and cut as shown below. How will it appear when unfolded?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-18_shift-1_english/q3_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-1_english/q3_opt_b.png",
+        "c": "img/papers/2023_2023-07-18_shift-1_english/q3_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -89,7 +91,14 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "According to given figure: The figure will appear when it is opened as follows: Hence, \"Option - (3)\" is the correct answer.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "a paper is folded and cut as shown below. How will it appear when unfolded?",
+      "question_image": "img/papers/2023_2023-07-18_shift-1_english/q3_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-18_shift-1_english/q3_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-1_english/q3_opt_b.png",
+        "c": "img/papers/2023_2023-07-18_shift-1_english/q3_opt_c.png"
+      }
     },
     {
       "id": 4,
@@ -99,14 +108,19 @@
         "a": "[Image/Figure option — refer to original paper PDF]",
         "b": "[Image/Figure option — refer to original paper PDF]",
         "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-18_shift-1_english/q4_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For line element → Number of lines within the given pentagon are increasing subsequently. Final series is : Hence, ‘option - (1)’ is the correct answer.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure that will come next in the following figure series.",
+      "question_image": "img/papers/2023_2023-07-18_shift-1_english/q4_question.png",
+      "option_images": {
+        "d": "img/papers/2023_2023-07-18_shift-1_english/q4_opt_d.png"
+      }
     },
     {
       "id": 5,
@@ -123,7 +137,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "c",
       "explanation": "Logic : 1. (1st number × 2) = 2nd number 2. 3rd number - 2nd number = 22 Given : (16, 32, 54) 16 × 2 = 32 32 = 32 (LHS = RHS) And, 54 - 32 = 22 22 = 22 (LHS = RHS) (29, 58, 80) 16 × 2 = 32 32 = 32 (LHS = RHS) And, 54 - 32 = 22 22 = 22 (LHS = RHS) So, Option - (1) : (17, 35, 59) 17 × 2 = 35 34 ≠ 34 (LHS ≠ RHS) And, 59 - 35 = 22 24 ≠ 22 (LHS ≠ RHS) Option - (2) : (25, 50, 62) 25 × 2 = 50 50 = 50 (LHS = RHS) And, 62 - 50 = 22 12 ≠ 22 (LHS ≠ RHS) Option - (3) : (24, 48, 70) 24 × 2 = 48 48 = 48 (LHS ",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 — Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (16, 32, 54) (29, 58, 80)"
     },
     {
       "id": 6,
@@ -132,7 +147,7 @@
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
         "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2023_2023-07-18_shift-1_english/q6_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -140,7 +155,11 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The correct mirror image of the given figure when mirror is placed at MN is as shown below: Hence, the correct answer is \"Option - (4)\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the correct mirror image from the following options. when the mirror is placed on the right side of the given figure.",
+      "option_images": {
+        "c": "img/papers/2023_2023-07-18_shift-1_english/q6_opt_c.png"
+      }
     },
     {
       "id": 7,
@@ -157,7 +176,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Logic : Increasing odd number series is subtracted from each number subsequently. So, 108 - 9 = 99 99 - 11 = 88 88 - 13 = 75 75 - 15 = 60 60 - 17 = 43 Hence, \"75\" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which of the following numbers will replace the question mark (?) in the given series? 108, 99, 88, ?, 60, 43"
     },
     {
       "id": 8,
@@ -174,7 +194,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "The logic followed here is :- Common d ifference between the position value according to English alphabetic series is (4 ). So, Option - (1) : PTXB Option - (2) : MQUY Option - (3) : GKOS Option - (4) : HKNQ Thus, out of all the options 'HKNQ' is the odd one out as the common difference between the position value according to English alphabetic series is (4 ). Hence, \"HKNQ\" is the correct answer.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Three of the following four letter-clusters are alike In a certain way and one Is different. Pick the odd one out. PTXB GKOS HKNQ MQUY"
     },
     {
       "id": 9,
@@ -191,12 +212,13 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "c",
       "explanation": "Logic :(1st number + 10) = (3rd number - 2nd number) Given : (9, 6, 25) 9 + 10 = 25 - 6 19 = 19 (LHS = RHS) (14, 5, 29) 14 + 10 = 29 - 5 24 = 24 (LHS = RHS) So, Option - (1) : (27, 8, 29) 27 + 10 = 29 - 8 37 ≠ 21 (LHS ≠ RHS) Option - (2) : (18, 4, 42) 18 + 10 = 42 - 4 28 ≠ 38 (LHS ≠ RHS) Option - (3) : (13, 9, 32) 13 + 10 = 32 - 9 23 = 23 (LHS = RHS) Option - (4) : (12, 8, 20) 12 + 10 = 20 - 8 22 ≠ 12 (LHS ≠ RHS) Hence, \"Option - (3)\" is the correct answer.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set In which the numbers are related In the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers Into Its constituent digits. For e.g. 13 — Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (9, 6, 25) (14, 5, 29)"
     },
     {
       "id": 10,
       "section": "reasoning",
-      "text": "Three statements are given followed by three conclusions numbered I, Il and Ill. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All metals are gold. All jewellery are gold. All gold are ornaments. Conclusions: I. Some ornaments are jewellery. Il. Some metals are jewellery. III. All jewellery are ornaments.",
+      "text": "Three statements are given followed by three conclusions numbered I, Il and Ill. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.\n\nStatements:\nAll metals are gold.\nAll jewellery are gold.\nAll gold are ornaments.\n\nConclusions:\nI. Some ornaments are jewellery. Il. Some metals are jewellery.\nIII. All jewellery are ornaments.",
       "options": {
         "a": "Only conclusions I and Ill follow",
         "b": "All conclusions follow",
@@ -208,7 +230,8 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The least possible Venn diagram for the given statement is: Conclusions: I. Some ornaments are jewellery → Follow (As, all jewellery are gold and all gold are ornaments. So, as whole jewellery comes in gold which whole comes in ornaments therefore it is definitely true.) II. Some metals are jewellery → Does not Follow (As, all metals are gold and a ll jewellery are gold. So, it is possible but not definitely true) III. All jewellery are ornaments → Follow (As, a ll jewellery are gold and a ll go",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "Three statements are given followed by three conclusions numbered I, Il and Ill. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>All metals are gold.<br>All jewellery are gold.<br>All gold are ornaments.<br><br><br><strong>Conclusions:</strong><br>I. Some ornaments are jewellery. Il. Some metals are jewellery.<br>III. All jewellery are ornaments."
     },
     {
       "id": 11,
@@ -225,16 +248,17 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Given Statement : Looking at the picture on the wall, he said “My sister-in-law S’s husband Q's son N had a sister R”. Thus, according to the final family tree S is the mother of R. Hence, \"Mother\" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Looking at the picture on the wall, he said “My sister-in-law S’s husband Q&#x27;s son N had a sister R”. How is S related to R?"
     },
     {
       "id": 12,
       "section": "reasoning",
       "text": "select the option figure in which the given figure is embedded (rotation is NOT allowed).",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-18_shift-1_english/q12_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-1_english/q12_opt_b.png",
+        "c": "img/papers/2023_2023-07-18_shift-1_english/q12_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -242,7 +266,14 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Given: The image must not to be rotated Hence, the correct answer is \"Option - (3)\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "select the option figure in which the given figure is embedded (rotation is NOT allowed).",
+      "question_image": "img/papers/2023_2023-07-18_shift-1_english/q12_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-18_shift-1_english/q12_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-1_english/q12_opt_b.png",
+        "c": "img/papers/2023_2023-07-18_shift-1_english/q12_opt_c.png"
+      }
     },
     {
       "id": 13,
@@ -259,7 +290,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "a",
       "explanation": "Logic : (1st number - 2nd number) × 2 = (3rd number - 5) Given : (36, 21, 35) (36 - 21) × 2 = 35 - 5 15 × 2 = 30 30 = 30 (LHS = RHS) (43, 19, 53) (43 - 19) × 2 = 53 - 5 24 × 2 = 48 48 = 48 (LHS = RHS) So, Option - (1) : (51, 34, 39) (51 - 34) × 2 = 39 - 5 17 × 2 = 34 34 = 34 (LHS = RHS) Option - (2) : (48, 37, 25) (48 - 37) × 2 = 25 - 5 11 × 2 = 20 22 ≠ 20 (LHS ≠ RHS) Option - (3) : (44, 20, 54) (44 - 20) × 2 = 54 - 5 24 × 2 = 49 48 ≠ 49 (LHS ≠ RHS) Option - (4) : (35, 22, 34) (35 - 22) × 2 = 34",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the given set. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers Into Its constituent digits. E.g. 13 — Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (36, 21, 35) (43, 19, 53)"
     },
     {
       "id": 14,
@@ -276,7 +308,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "c",
       "explanation": "Given statement : 28 * 4 * 3 * 9 * 42 * 12 According to the question, after replacing the * signs : So, Option - (1) : ÷, ×, -, =, × 28 * 4 * 3 * 9 * 42 * 12 ⇒ 28 ÷ 4 × 3 - 9 = 42 × 12 7 × 3 - 9 = 504 21 - 9 = 504 12 ≠ 504 (LHS ≠ RHS) Option - (2) : ÷, ×, =, +, + 28 * 4 * 3 * 9 * 42 * 12 ⇒ 28 ÷ 4 × 3 = 9 + 42 + 12 7 × 3 = 63 21 ≠ 63 (LHS ≠ RHS) Option - (3) : ÷, ×, +, =, - 28 * 4 * 3 * 9 * 42 * 12 ⇒ 28 ÷ 4 × 3 + 9 = 42 - 12 7 × 3 + 9 = 30 21 + 9 = 30 30 = 30 (LHS = RHS) Option - (4) : +, =, ÷, ×",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Choose one of the following correct combination of mathematical signs which can be filled sequentially to balance the following equation."
     },
     {
       "id": 15,
@@ -293,7 +326,8 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For ' ' element → Shifting in the zig-zag pattern of : left above corner - center - left below corner - right below corner - left above corner. Shifting clockwise and anti-clockwise alternately. Rotation of 90º clockwise and anti-clockwise alternately. 2) For ' ' element → Shifting in the zig-zag pattern of : left below corner - right below corner - left above corner - center - left below corner.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series."
     },
     {
       "id": 16,
@@ -310,7 +344,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "Logic: Second no. = [(First no.)2 + (First no.)] Checking all the options: 1. (15, 240) ⇒ [(15)2 + 15] ⇒ (225 + 15) = 240 2. (13, 180) ⇒ [(13)2 + 13] ⇒ (169 + 13) = 182 ≠ 180 3. (11, 132) ⇒ [(11)2 + 11] ⇒ (121 + 11) = 132 4. (16, 272) ⇒ [(16)2 + 16] ⇒ (256 + 16) = 272 Here, in (13, 180) different logic is followed from the others. Hence, the correct answer is \"Option (2)\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair."
     },
     {
       "id": 17,
@@ -327,7 +362,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "a",
       "explanation": "Given: (5, 32, 7) (4, 30, 14) Logic: Second no. = [(First no.)2 + Third no.] (5, 32, 7) ⇒ [(5)2 + 7] ⇒ (25 + 7) = 32 (4, 30, 14) ⇒ [(4)2 + 14] ⇒ (16 + 14) = 30 Checking all the given options: 1. (7, 60, 11) ⇒ [(7)2 + 11] ⇒ (49 + 11) = 60 2. (6, 65, 13) ⇒ [(6)2 + 13] ⇒ (36 + 13) = 49 ≠ 65 3. (7, 50, 21) ⇒ [(7)2 + 21] ⇒ (49 + 21) = 70 ≠ 50 4. (8, 60, 9) ⇒ [(8)2 + 9] ⇒ (64 + 9) = 73 ≠ 60 Here, (7, 60, 11)shows a similar relation to the given set of numbers. Hence, the correct answer is \"Option (1)\"",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 — Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (5, 32, 7) (4, 30, 14)"
     },
     {
       "id": 18,
@@ -344,7 +380,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Here, we use the table given below: Given: CXW, EVU, GTS, IRQ,? Logic: (2) is added to the first letter's positional value and (2) is subtracted from the second and third letter's positional value. Here, 'KPO' is the next term. Hence, the correct answer is \"Option (4)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which of the following letter-clusters will replace the question mark (?) In the given series to make it logically complete? CXW, EVU, GTS, IRQ, ?"
     },
     {
       "id": 19,
@@ -361,7 +398,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Given: 'CAPSULE' Logic: Each vowel is changed to the previous letter in the English alphabet series and each consonant is changed to the following letter in the English alphabetical series. After changing as per the logic: CAPSULE → DZQTTMD The third letter from the left end is Q and the third from the right end is T. The letters R and S come between Q and T in the English alphabet series. Here, the 'Two' alphabet comes between Q and T. Hence, the correct answer is \"Two\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Each vowel In the word “CAPSULE” Is changed to the previous letter In the following letter in the English alphabetical series. In the newly formed word, how many alphabets are there in the English alphabetical series between the alphabet which is 3rd from the left and 3rd from the right?"
     },
     {
       "id": 20,
@@ -378,16 +416,17 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "a",
       "explanation": "Given: Dog : Labrador → Labrador is a breed of dog. Similarly, Vegetable : Capsicum → Capsicum is a vegetable. Here, 'Vegetable : Capsicum' is the correct pair. Hence, the correct answer is \"Option (1)\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "‘Dog’ is related to ‘Labrador’ in the same way as ‘Vegetable’ is related to &#x27;_______&#x27;"
     },
     {
       "id": 21,
       "section": "reasoning",
       "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Dubai, Asia, Africa",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-18_shift-1_english/q21_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-1_english/q21_opt_b.png",
+        "c": "img/papers/2023_2023-07-18_shift-1_english/q21_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -395,7 +434,14 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "Given: 'Dubai, Asia, Africa ' 1. Dubai → City in Asia continent. 2. Asia → continent. 3. Africa → continent. The Venn diagram is: Hence, the correct answer is \"Option (4)\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Dubai, Asia, Africa",
+      "question_image": "img/papers/2023_2023-07-18_shift-1_english/q21_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-18_shift-1_english/q21_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-1_english/q21_opt_b.png",
+        "c": "img/papers/2023_2023-07-18_shift-1_english/q21_opt_c.png"
+      }
     },
     {
       "id": 22,
@@ -412,7 +458,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Here, we use the table given below: The logic followed in the given pair: BEAUTY : ZVXEJH → FRAGILE : FNLKFXM → Similarly, for 'BEYOND : ?' → Here, 'BEYOND : EPRCJH' is the correct pair. Hence, the correct answer is \"Option (4)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. BEAUTY : ZVXEJH :: FRAGILE : FNLKFXM :: BEYOND : ?"
     },
     {
       "id": 23,
@@ -429,7 +476,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Here, we use the table given below: Logic: Code is formed when (3) is added to the positional value of the given letters. ‘CBVQ’ is written as ‘652520’ → ‘FRJT’ is written as ‘9211323’ → Similarly, 'EHLP' will be coded as: Here, 'EHLP' is coded as '8111519'. Hence, the correct answer is \"Option (4)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, if ‘CBVQ’ is written as ‘652520’ and ‘FRJT’ is written as ‘9211323’, how will ‘EHLP’ be written in the same code language?"
     },
     {
       "id": 24,
@@ -446,15 +494,16 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Here, we use the table given below: The logic followed in the given code language: ‘FRISK’ Is written as ‘THLIQ’ → 'MOADS’ Is written as ‘QODQB’ → Similarly, ‘WAGER’ will be written as: Here, 'WAGER' is written as 'CYJPC'. Hence, the correct answer is \"Option (3)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, ‘FRISK’ Is written as ‘THLIQ’ and &#x27;MOADS’ Is written as ‘QODQB’. How will ‘WAGER’ be written in that language?"
     },
     {
       "id": 25,
       "section": "reasoning",
       "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-18_shift-1_english/q25_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-1_english/q25_opt_b.png",
         "c": "[Image/Figure option — refer to original paper PDF]",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
@@ -463,7 +512,13 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "Here, we unfold the paper step by step: Step 1: Step 2: Hence, the correct answer is \"Option (1)\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "question_image": "img/papers/2023_2023-07-18_shift-1_english/q25_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-18_shift-1_english/q25_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-1_english/q25_opt_b.png"
+      }
     },
     {
       "id": 26,
@@ -480,7 +535,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is 1928 Amsterdam. Key Points The Indian men's hockey team clinched their first Olympic gold medal in the 1928 Amsterdam Olympics. This marked the beginning of India's long dominance in the field of hockey. It was a highly symbolic achievement spotlighting India's potential in international sports. The team did not concede a single goal across five matches, and they scored a total of 29 goals, establishing their supremacy in the tournament. Notably, Major Dhyan Chand, one of I",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "At which Olympic Games did India win a gold medal for the first time?"
     },
     {
       "id": 27,
@@ -497,7 +553,8 @@
       "topic": "Geography — Lucent GK Chapter 9-12",
       "correct_answer": "c",
       "explanation": "The correct answer is Deccan trap. Key Points The Deccan trap, located in the central and western parts of India, is a major region where black soil is found. This soil is typically black due to the high concentration of metallic compounds and minerals, particularly iron compounds, that it contains. Black soil, also known as 'Regur' or 'Cotton Soil', is ideal for growing cotton and is hence named so. The soil has a high capacity to hold moisture and is very fertile, making it suitable for agricu",
-      "lucent_reference": "Geography — Lucent GK Chapter 9-12"
+      "lucent_reference": "Geography — Lucent GK Chapter 9-12",
+      "text_html": "Identify the black soil region of India from the following."
     },
     {
       "id": 28,
@@ -514,7 +571,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Karnam Malleswari. Key Points Karnam Malleswari is the first Indian woman to win an Olympic medal. She accomplished this feat during the 2000 Sydney Olympics, where she won a bronze medal in the women's 54 kg weightlifting category. This landmark achievement marked a significant milestone in the history of Indian women participating in international sports events. Karnam Malleswari's success sent a strong message to Indian women, encouraging them to pursue sports actively a",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who is the first Indian woman to win an Olympic medal?"
     },
     {
       "id": 29,
@@ -531,7 +589,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "c",
       "explanation": "The correct answer is B and C only. Key Points According to Article 318 of the Indian Constitution, the President of India and not the Parliament has the power to determine the conditions of service of the Chairman and other members of the UPSC. Hence, Statement A is incorrect. The Government of India Act, of 1935, envisaged a Public Service Commission for the Federation and a Provincial Public Service Commission for each Province or group of Provinces. Hence, Statement B is correct. Under the G",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Which of the following statements are correct regarding the Union Public Service Commission? service of the Chairman, members and staff of the commission. Commission for the Federation and a Provincial Public Service Commission for each Province or group of Provinces. Public Service Commission by virtue of Clause (1) of Article 378 of the Constitution in 1950."
     },
     {
       "id": 30,
@@ -548,7 +607,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "a",
       "explanation": "The correct answer is Article 18. Key Points Article 18 of the Indian Constitution discusses the 'abolition of titles'. Within this article, it is expressed that the State cannot confer any titles, and citizens of India cannot accept titles from a foreign State. This Article is integral to the principle of equality that the Constitution of India strongly advocates. It is meant to preserve and promote the notion of equal recognition and respect for all citizens, irrespective of their socioeconomi",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Which Article of the Indian Constitution talks about ‘abolition of title’?"
     },
     {
       "id": 31,
@@ -565,7 +625,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is When water vapour is present in the air. Key Points Humidity refers to the presence of water vapour in the air. It is an essential measurement in meteorology and is vital to weather forecasts and climatic conditions. The level of humidity has implications for human comfort and health. High humidity can make temperatures feel warmer than they are, while low humidity can result in dry skin and other discomforts. There are different methods to measure humidity such as absolute",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "What is humidity?"
     },
     {
       "id": 32,
@@ -582,7 +643,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Canada. Key Points The Komagata Maru was a Japanese steamship carrying passengers from British India in 1914. The intended destination of these passengers was Canada. Upon reaching Canadian waters, the ship was denied permission to dock. Most of the passengers were forced to return to India. This incident highlighted the discriminatory immigration policies of Canada based on the assumption that Canada was a \"white man's country\". The event also led to criticism of the unfai",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The authorities of which country denied the permission to land the ship Komagata Maru, carrying Indians?"
     },
     {
       "id": 33,
@@ -599,7 +661,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Navratri. Key Points Navratri typically involves the worship of the goddess Durga, commemorated in nine different forms over the course of the festival. Garba is a popular folk dance native to Gujarat, a state in western India. Its performance is central to Navratri celebrations in Gujarat and is now popular all over India and among Indian communities worldwide. Beyond Navratri, Garba is also performed during other special occasions in Gujarat, indicating its cultural impor",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "During which festival is Garba performed?"
     },
     {
       "id": 34,
@@ -616,7 +679,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Maharashtra and Madhya Pradesh. Key Points In December 2021, the Supreme Court of India suspended the OBC (Other Backward Classes) quota in local body elections. The states affected were Maharashtra and Madhya Pradesh. This ruling translates to the fact that state election commissions can no longer reserve seats for OBCs in all future local body elections across India. The condition to reinstate quotas is to comply with the Supreme Court's triple- test guidelines which incl",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In December 2021, the Supreme Court suspended OBC quotas for local body elections in which of the following states?"
     },
     {
       "id": 35,
@@ -633,7 +697,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Hornbill festival. Key Points The Hornbill festival was started by the Government of Nagaland in 2000. The objective of the festival is to encourage interaction among the various tribes of Nagaland. It also aims to promote and preserve the cultural heritage and traditions of the state. It is sometimes referred to as the \"festival of festivals\" because it represents all the ethnic tribes in Nagaland. The Hornbill Festival is celebrated from 1st to 10th December every year an",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "This festival was started by the Government of Nagaland In 2000 to encourage interaction among tribes and to promote the cultural heritage of the State. Identify the festival."
     },
     {
       "id": 36,
@@ -650,7 +715,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is 17. Key Points The Industrial Policy Resolution of 1956 in India classified industries into three categories: Schedule A, B, and C. There were 17 industries listed under Schedule A. The industries under Schedule A were the ones where the state would have exclusive responsibility. The purpose of such categorization was to help in the systematic development of various sectors in India. Some of the sectors under Schedule A included arms and ammunition, atomic energy, iron and ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "How many industries were listed in Schedule A of Industrial Policy, 1956?"
     },
     {
       "id": 37,
@@ -667,7 +733,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is a-b-c-d. Key Points According to the latest HDI report, Sri Lanka has the highest rank among the four countries, with an HDI value of 0.782 and a rank of 73 out of 191 countries. It falls under the high human development category. Maldives has the second highest rank among the four countries, with an HDI value of 0.743 and a rank of 90 out of 191 countries. It also falls under the high human development category. Bhutan has the third highest rank among the four countries, w",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Identify the option that arranges the following neighbouring countries of India according to their Human Development Index (HDI) ranks in 2021-22 in increasing order. a) Sri Lanka b) Maldives c) Bhutan d) Bangladesh"
     },
     {
       "id": 38,
@@ -684,7 +751,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Eastern Railway. Key Points Asansol, Howrah, Malda, and Sealdah divisions come under the Eastern Railway zone of India. The Eastern Railway is one of the 18 railway zones in India. It is headquartered at Fairley Place, Kolkata. These divisions, like others in the Indian Railways, each have a Divisional Railway Manager (DRM) who reports to the General Manager of the zone. These divisions primarily manage the operations and maintenance of the railways under their jurisdiction",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Asansol, Howrah, Malda and Sealdah division come under which railway zone of India?"
     },
     {
       "id": 39,
@@ -701,7 +769,8 @@
       "topic": "General Science — Lucent GK Chapter 1-3",
       "correct_answer": "b",
       "explanation": "The correct answer is Flame cells. Key Points Flame cells are specialized cells that form part of the excretory system in these organisms, known as protonephridia. Flame cells play a primary role in osmoregulation, the process by which a balance of water and ions is maintained within the body. Along with osmoregulation, flame cells also help in the removal of waste products. This system is not only found in Platyhelminthes but also in other types of flatworms and invertebrates. However, it is mo",
-      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3",
+      "text_html": "What cells help In osmoregulation In platyhelminthes?"
     },
     {
       "id": 40,
@@ -718,7 +787,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Captain Abhilasha Barak. Key Points Captain Abhilasha Barak is the first woman officer to join the Army Aviation Corps as a Combat Aviator. She achieved this milestone after successfully completing her training in May 2022. Her accomplishment represents a significant step in the increasing participation of women in the Indian armed forces. This achievement highlights the progress in creating more equal opportunities for women in sectors historically dominated by men, such a",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who became the first woman officer to join Army Aviation Corps as Combat Aviator after the successful completion of training in May 2022?"
     },
     {
       "id": 41,
@@ -735,7 +805,8 @@
       "topic": "Indian History — Lucent GK Chapter 4-8",
       "correct_answer": "d",
       "explanation": "The correct answer is Ahmednagar. Key Points Malik Ambar was an able administrator of the Ahmadnagar Sultanate. He hailed from the Deccan region of India. Malik Ambar played a significant role in resisting the Mughal incursions into the Deccan region during his tenure. Notably, despite being sold as a slave and brought to India in his youth, he rose to substantial power and influence. He is known for his military and administrative skills, which were instrumental in his successful resistance aga",
-      "lucent_reference": "Indian History — Lucent GK Chapter 4-8"
+      "lucent_reference": "Indian History — Lucent GK Chapter 4-8",
+      "text_html": "Malik Ambar, who resisted Mughals in Deccan, was an able administrator of which state?"
     },
     {
       "id": 42,
@@ -752,7 +823,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Annapurna Devi. Key Points Annapurna Devi is associated with the musical instrument Surbahar. Annapurna Devi was an Indian surbahar player of Hindustani classical music. She was also a renowned music teacher in the Maihar gharana, a school of Hindustani classical music. She was one of the most respected and eminent musicians of the 20th century in India. The Surbahar is a stringed instrument often described as the bass sitar, and it is primarily used in Hindustani classical",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following is associated with the musical instrument Surbahar?"
     },
     {
       "id": 43,
@@ -769,7 +841,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "b",
       "explanation": "The correct answer is Padma Shri. Key Points Matha B Manjamma was conferred the Padma Shri award in 2021 by President Ram Nath Kovind. She was awarded in recognition of her contribution to Jogati Nritya and other folk forms. Matha B Manjamma Jogati is a renowned transgender folk dancer hailing from Karnataka, India. Matha Jogati has been preserving and promoting the traditional folk art forms of Karnataka for many years and her focus has been on Jogati Nritya, a traditional dance form performed ",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "President Ram Nath Kovind conferred which award on Matha B Manjamma for Jogati Nrithyaa in 2021?"
     },
     {
       "id": 44,
@@ -786,7 +859,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Dutee Chand. Key Points Dutee Chand was awarded the Chhattisgarh Veerni Award in 2021. Dutee Chand is an Indian professional sprinter and a national champion in women's 100 metres event. The award recognizes the contribution of Indian women in different fields, including sports. This award is an initiative by the Chhattisgarh state government to honour the outstanding work of women in various sectors. The award aims to uplift and motivate women in India to reach greater hei",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following sportspersons was awarded the Chhattisgarh Veerni Award 2021 ?"
     },
     {
       "id": 45,
@@ -803,7 +877,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Pteridophyta. Key Points Ferns, horsetails, and lycophytes all belong to the group referred to as Pteridophyta. These represent some of the earlier forms of vascular plants on Earth. They are classified as a subdivision of the plant kingdom, known as cryptogams, which do not produce seeds or flowers. Pteridophyta plants reproduce via spores, which are usually located on the underside of the fronds (leaves) in organs or structures called sporangia. The life cycle of Pteridop",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Ferns, horsetails and lycophytes belong to which of the following groups?"
     },
     {
       "id": 46,
@@ -820,7 +895,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Sanskrit Grammar. Key Points Ashtadhyayi, also known as Astadhyayi, is a renowned work on Sanskrit Grammar. This treatise was written by the ancient Indian grammarian Panini between the 6th and 5th century BC. It set the linguistic standards for Classical Sanskrit and is deemed to be the earliest systematic grammar of Sanskrit. Ashtadhyayi is composed of approximately 4,000 sutras and is organized into eight chapters, hence the name \"Ashtadhyayi,\" which translates to \"Eight",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The Ashtadhyayi of Panini is a renowned work on _______."
     },
     {
       "id": 47,
@@ -837,7 +913,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is At room temperature, surface tension of water is less than ethyl alcohol. Key Points Surface tension is indeed typically measured in dynes/cm, which indicates the force required to break a film of length 1 cm. Hence, option 1 is correct. The shape of a water droplet is spherical due to surface tension. Hence, option 2 is also correct. The spherical shape is the result of surface tension minimizing the surface area of the drop, as the sphere is the shape that has the least s",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following statements is NOT correct about surface tension? alcohol. the phenomenon known as surface tension."
     },
     {
       "id": 48,
@@ -854,7 +931,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is saving deposits with post office. Key Points M2 includes all components of M1 (which comprises currency in the hands of the public and demand deposits, or other liquid deposits), plus savings deposits (including money market deposit accounts), small-denomination time deposits (certificates of deposit, or CDs, of under $100,000), and retail (small-denomination) money market mutual fund shares. These elements are seen as \"near money\" and can be readily converted to cash, ther",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "M2, is one of the measures of money supply. M2 is the sum of M1+ ______."
     },
     {
       "id": 49,
@@ -871,7 +949,8 @@
       "topic": "Indian History — Lucent GK Chapter 4-8",
       "correct_answer": "d",
       "explanation": "The correct answer is 1878. Key Points The Vernacular Press Act was enacted in British India in the year 1878. This law was enforced by the British to curtail the freedom of the Indian- language press. The Act was used to prevent the expression of criticism toward British policies, notably, the opposition that had grown with the outset of the Second Anglo- Afghan War (1878-80) It was enacted when Lord Lytton was Viceroy of India; he was known for his controversial and suppressive policies during",
-      "lucent_reference": "Indian History — Lucent GK Chapter 4-8"
+      "lucent_reference": "Indian History — Lucent GK Chapter 4-8",
+      "text_html": "In which year was the Vernacular Press Act enacted in British India?"
     },
     {
       "id": 50,
@@ -888,7 +967,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is d. Key Points Each of the three oxygen atoms in an O3 molecule has six valence electrons. This totals 18 valence electrons for the molecule. In the central oxygen atom, two bonds are formed: one with each of the two other Oxygen atoms. It utilizes 4 out of 18 electrons, leaving us with 14 electrons. The rest of the 14 electrons are distributed as lone pairs. Each oxygen atom receives three lone pairs (2 electrons form a pair), which account for 6 x 3 = 18 electrons. This in",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following is the correct Lewis structure of O3?"
     },
     {
       "id": 51,
@@ -905,7 +985,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Given: (1st natural number - 2nd natural number)3 = 1728 1st natural number × 2nd natural number = 108 Formula used: (A + B)3 = A3 + B3 + 3AB × (A + B) Calculation: Let 1st natural number = A 2nd natural number = B (A - B)3 = 1728 ⇒ (A - B) = 3√1728 = 12 squaring both sides ⇒ (A - B)2 = 144 ⇒ A2 + B2 - 2AB = 144 ⇒ A2 + B2 = 144 + 216 = 360 Now, (A + B) = √(A2 + B2 + 2AB) ⇒ √(360 + 216) = √576 = 24 (A + B)3 = A3 + B3 + 3AB × (A + B) ⇒ A3 + B3 = (A + B)3 - 3AB × (A + B) ⇒ (24)3 - 3 × 108 × 24 ⇒ 13",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "The cube of the difference between two given natural numbers is 1728, while the product of these two given numbers is 108. Find the sum of the cubes of these two given numbers."
     },
     {
       "id": 52,
@@ -922,7 +1003,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Given: 30 men can complete a work = 12 days Formula used: Total work = efficiency × time Calculation: Let, the efficiency of a man = M According to the question: ⇒ (30 × M × 6) + (54 × M × D) = 30 × M × 12 ⇒ (54 × M × D) = 30 × M × 6 ⇒ D = (30 × 6)/54 = 10/3 ⇒ D = 3 days ∴ The correct answer is 3 days.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "30 men can complete a work in 12 days. After 6 days, 24 more men joined them. How many days will they now take to complete the remaining work? days days days days"
     },
     {
       "id": 53,
@@ -939,7 +1021,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: Distance between policeman and thief = 400 m ​3 1 ​3 1 Speed of policeman = 40 km/h Speed of thief = 32 km/h Formula used: Distance = relative speed × time Calculation: Distance = relative speed × time ⇒ 400 = (40 - 32) × (5/18) × time ⇒ 400 = 8 × (5/18) × time ⇒ Time = (400 × 18)/40 = 180 sec Distance travelled by thief = 32 × (5/18) × 180 ⇒ 32 × 5 × 10 = 1600 m ∴ The correct answer is 1600 m.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "A thief is spotted by a policeman from a distance of 400 m. When the policeman starts chasing, the thief also starts running. If the speed of the thief is 32 km/h and that of the policeman is 40 km/h, then how far would the thief have run before he is overtaken? 3 ​3 1 3 ​3 2 3 ​2 1 2 ​3 1"
     },
     {
       "id": 54,
@@ -956,12 +1039,13 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Given: (1st natural number - 2nd natural number)3 = 1728 1st natural number × 2nd natural number = 108 Formula used: (A - B)3 = A3 - B3 - 3AB × (A - B) Calculation: Let 1st natural number = A 2nd natural number = B (A - B)3 = 1728 ⇒ (A - B) = 3√1728 = 12 A3 - B3 = (A - B)3 + 3AB × (A - B) ⇒ 1728 + 3 × 108 × 12 ⇒ 1728 + 3 × 108 × 12 ⇒ 1728 + 3888 = 5616 ∴ The correct answer is 5616.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "The cube of the difference between two given natural numbers is 1728, while the product of these two given numbers is 108. Find the positive difference between the cubes of these two given numbers."
     },
     {
       "id": 55,
       "section": "quant",
-      "text": "Study the following table and answer the question below. School name Total number of students enrolled Percentage of enrolled students who opted for Biology Ratio of male to female students who opted for Biology A 900 30% 7 ∶ 8 B 400 38% 9 ∶ 10 C 1000 24% 5 ∶ 19 D 800 18% 5 ∶ 7 What is the ratio of the total number of male students to that of female students who opted for Biology in schools A and D together?",
+      "text": "Study the following table and answer the question below. School name Total number of students enrolled Percentage of enrolled students who opted for Biology Ratio of male to female students who opted for Biology A 900 30% 7 ∶ 8 B 400 38% 9 ∶ 10 C 1000 24% 5 ∶ 19 D 800 18% 5 ∶ 7 What is the ratio of the total number of male students to that of female students who opted for Biology in schools A and D together?",
       "options": {
         "a": "38 ∶ 31",
         "b": "21 ∶ 38",
@@ -973,7 +1057,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "Calculation: Number of male students who opted biology in school A = (900 × 30% × 7)/15 = 126 Number of male students who opted biology in school D = (800 × 18% × 5)/12 = 60 Number of female students who opted biology in school A = (900 × 30% × 8)/15 = 144 Number of female students who opted biology in school D = (800 × 18% × 7)/12 = 84 Male students who opted for biology in schools A and D : F emale students who opted for biology in schools A and D ⇒ (126 + 60) : (144 + 84) ⇒ 186 : 228 = 31 : 3",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Study the following table and answer the question below. School name Total number of students enrolled Percentage of enrolled students who opted for Biology Ratio of male to female students who opted for Biology A 900 30% 7 ∶ 8 B 400 38% 9 ∶ 10 C 1000 24% 5 ∶ 19 D 800 18% 5 ∶ 7 What is the ratio of the total number of male students to that of female students who opted for Biology in schools A and D together?"
     },
     {
       "id": 56,
@@ -990,7 +1075,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "d",
       "explanation": "Given: Height of tent (H) = 10 m Base diameter (D) = 48 m Formula used: The curved surface area of the cone = π × R × l Where, l = √(H2 + R2) R = radius ; l = slant height Calculation: Base diameter (D) = 48 m Base radius (R) = 48/2 = 24 m Slant height (l) = √(H2 + R2 ) ⇒ √{(10)2 + (24)2 } ⇒ √{100 + 576} = √676 ⇒ 26 m The curved surface area of the cone = π × R × l ⇒ π × 24 × 26 = 624 π m2 ∴ The correct answer is 624 π m2.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "A conical tent of height 10 m and base diameter 48 m was erected by a company in a park. Find the curved surface area of the tent (In m2)."
     },
     {
       "id": 57,
@@ -1007,7 +1093,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "Calculation: The sale of sports bicycles in 2020 = 200 The sale of sports bicycles in 2021 = 145 Percent decrement in sales of sports bicycles = {(200 - 145) × 100}/200 ⇒ 55/2 = 27.5% ∴ The correct answer is 27.5%.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The number of sport bicycles sold by a shopkeeper in five years is shown in the following bar graph. What is the percentage of decrease in the sale of sport bicycles in the year 2021 over that in the previous year?"
     },
     {
       "id": 58,
@@ -1024,7 +1111,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Formula used: Sin (A - B) = sin A × cos B - cos A × sin B Sin (A + B) = sin A × cos B + cos A × sin B Calculation: ⇒ (sin x × cos y - cos x × sin y)/(sin x × cos y + cos x × sin y) × {(sin x/cos x) + (sin y/cos y)}/{(sin x/cos x) + (sin y/cos y)} ⇒ (sin x × cos y - cos x × sin y)/(sin x × cos y + cos x × sin y) × {(sin x × cos y) + (sin y × cos x/(cos x) × (cos y)}/{(sinx × cos y) + (sin y × cos x)/(cos x) × (cosy)} ​ ​ ( sin(x+y) sin(x−y)) ( tan x−tan y tan x+tan y) ⇒ (sin x × cos y - cos x × s",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "Using trigonometric formulas, find the value of"
     },
     {
       "id": 59,
@@ -1041,7 +1129,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Formula used: A2 - B2 = (A + B) × (A - B) Calculation: ⇒ ⇒ [(326 + 222) + (326 - 222) × (326 + 222) - (326 - 222)]/(326 × 222) ⇒ [(326 + 326) × (222 + 222)]/(326 × 222) ⇒ 4 × (326 × 222)/(326 × 222) ​ ​ ( sin(x+y) sin(x−y)) ( tan x−tan y tan x+tan y) ​ (326×222) (326+222) −(326−222) 2 2 ⇒ 4 ∴ The correct answer is 4.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Simplify the given expression."
     },
     {
       "id": 60,
@@ -1058,7 +1147,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: First number (a) = (x2 - y2) Second number (b) = (x - y) Formula used: Third proportional = {2nd number (b)}2/first number (a) (x2 - y2 ) = (x - y) × (x + y) Calculation: Third proportional = (x - y)2/(x2 - y2 ) ⇒ {(x - y) ×(x - y)}/{(x - y) × (x + y)} ⇒ ∴ The correct answer is .",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "The third proportional to (x2 - y2) and (x - y) is: ​ ​ ( sin(x+y) sin(x−y)) ( tan x−tan y tan x+tan y) ​ (326×222) (326+222) −(326−222) 2 2"
     },
     {
       "id": 61,
@@ -1075,7 +1165,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "Formula used: ​ x+y x−y ​ x+y x−y Effective discount = D1% + D2% - (D 1 × D 2)/100 Discount = (free product × 100)/Total product Calculation: For case A : Effective discount = D 1 % + D 2 % - ( D 1 × D 2 )/100 ⇒ 10 + 15 - (10 × 15)/100 = 25 - 1.5 ⇒ 23.5% For case B: Total discount = (free product × 100)/Total product ⇒ (2 × 100)/7 = 28.56% ∴ The correct option is 2.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A shopkeeper offers the following two discount schemes. A) Two successive discounts of 10% and 15% B) Buy 5 get 2 free. Which scheme has the maximum discount percentage?"
     },
     {
       "id": 62,
@@ -1092,7 +1183,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Given: A can finish a work = 20 days B can complete the same work = 15 days Formula used: Total work = efficiency × time Calculation: Efficiency Person Time Total work 3 A 20 60 4 B 15 According to the question: ⇒ B × 9 + A × D = 60 ⇒ 4 × 9 + 3 × D = 60 ⇒ 3D = (60 - 36) = 24 ⇒ D = 24/3 = 8 days ∴ The correct answer is 8 days.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A can finish a work in 20 days and B can complete the same work in 15 days. B worked for 9 days and left the job. In how many days can A alone finish the remaining work? ​ x+y x−y ​ x−y x+y"
     },
     {
       "id": 63,
@@ -1109,7 +1201,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Given: Length of 1st train (T1) = 320 m Length of 1st train (T2 ) = 540 m Speed of 1st train (S1) = 108 km/h Speed of 1st train (S2) = 144 km/h Formula used: Distance = relative speed × time Calculation: Distance = relative speed × time ⇒ (T 1 + T2) = (S 2 - S 1 ) × (5/18) × time ⇒ (320 + 540) = (144 - 108) × (5/18) × time ⇒ 860 = 36 × (5/18) × time ⇒ Time = 860/10 = 86 sec. ∴ The correct answer is 86 sec.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Two trains P and Q of lengths 320 m and 540 m, respectively, are running in the same direction on parallel tracks at 108 km/h and 144 km/h, respectively. How much time will the trains take to cross each other completely?"
     },
     {
       "id": 64,
@@ -1126,7 +1219,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Given: 10 men can do work = 25 days Formula used: Total work = efficiency × time Calculation: Let the efficiency of a man = M According to the question: ⇒ 10 M × 25 = 10 M × 12 + 13 M × D ⇒ 250 M - 120 M = 13 M × D ⇒ 13 M × D = 130 M ⇒ D = 130/13 = 10 days ∴ The correct answer is 10 days.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "10 men can do a work in 25 days. After 12 days of work, 3 more men were engaged to finish the work. The number of days required to complete the remaining work is:"
     },
     {
       "id": 65,
@@ -1143,12 +1237,13 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given: Simple interest (S.I) = 25% × Principal Time = 5 years Formula used: Simple interest (S.I) = (P × R × T)/100 Where, P = principal ; R = rate ; T = time Calculation: Simple interest (S.I) = (P × R × T)/100 ⇒ 25/100 × P = (P × R × 5)/100 ⇒ 25 = R × 5 ⇒ R = 5% According to the question: Simple interest (S.I) = (P × R × T)/100 ⇒ P = (P × 5 × T)/100 ⇒ T = 100/5 = 20 years ∴ The correct answer is 20 years.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "If the simple Interest for 5 years is equal to 25% of the principal, then the Interest will be equal to the principal after ______ years."
     },
     {
       "id": 66,
       "section": "quant",
-      "text": "Which of the following numbers will completely divide 412 + 413 + 414 + 415?",
+      "text": "Which of the following numbers will completely divide 412 + 413 + 414 + 415?",
       "options": {
         "a": "3",
         "b": "7",
@@ -1160,12 +1255,13 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Calculation: ⇒ 412 + 413 + 414 + 415 ⇒ 412 (1 + 4 + 42 + 43) ⇒ 412 (1 + 4 + 16 + 64 ) ⇒ 412 × 85 ⇒ 412 × 5 × 17 So the number is a multiple of 17. ∴ The correct answer is 17.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Which of the following numbers will completely divide 412 + 413 + 414 + 415?"
     },
     {
       "id": 67,
       "section": "quant",
-      "text": "If , then the value of (sin A + cos A) × cosec A is _______.",
+      "text": "If , then the value of (sin A + cos A) × cosec A is _______.",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
         "b": "[Image/Figure option — refer to original paper PDF]",
@@ -1177,7 +1273,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: Cot A = 12/5 Formula used: Pythagorean theorem: H2 = P2 + B2 Cot A = B/P ; sin A = P/H ; cos A = B/H ; cosec A = H/P Where, H = hypotenuse ; P = perpendicular ; B = Base Calculation: Cot A = 12/5 = B/P Using Pythagorean theorem: H2 = P2 + B2 ⇒ H2 = (5)2 + (12)2 ⇒ H = √(25 + 144) = √169 ⇒ H = 13 cm Now, (sin A + cos A) × cosec A ⇒ {(5/13) + (12/13)} × 13/5 ⇒ (17/13) × (13/5) = 17/5 ∴ The correct answer is 17/5.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If , then the value of (sin A + cos A) × cosec A is _______."
     },
     {
       "id": 68,
@@ -1194,7 +1291,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: Income of Raj = Rs.45000 Expenditure = Rs.33000 Formula used: Saving = (income - expenditure) Calculation: Saving = (income - expenditure) ⇒ (45000 - 33000) = Rs.12000 Increment of 20% in income = 45000 × 120% = Rs.54000 Increment of 12% in expenditure = 33000 × 112% = Rs.36960 New saving = (income - expenditure) ⇒ (54000 - 36960) = Rs.17040 Increment in saving = (17040 - 12000) = Rs.5040 % increment = (5040 × 100)/12000 = 42% ∴ The correct answer is 42%.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Raj’s income is Rs. 45,000 and his expenditure is Rs. 33,000. If his income is increased by 20% and expenditure by 12%, then what will be the percentage increase in saving? cot A = ​ 5 12 ​ 5 13 ​ 5 17 ​ 5 14"
     },
     {
       "id": 69,
@@ -1211,7 +1309,8 @@
       "topic": "Number System — Lucent Maths Ch. 1-3",
       "correct_answer": "b",
       "explanation": "Concept used: Divisibility rule of 8: If the last three digits of a number are divisible by 8, the number is divisible by 8. Divisibility rule of 3: a number is completely divisible by 3 if the sum of its digits is divisible by 3. 24 = 3 × 8 If a number is divisible by 3 and 8 then it is also divisible by 24. Calculation: We need to check it by option: Option 1: Number = 52688 Sum of digits = 5 + 2 + 6 + 8 + 8 = 29 29 is not divisible by 3. so the number is not divisible by 3. So the number is a",
-      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3",
+      "text_html": "Which of the following numbers Is divisible by 24?"
     },
     {
       "id": 70,
@@ -1228,7 +1327,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Given: The average weight of 20 people = 59.8 kg Formula used: Average weight = total weight of people of a group/number of people in group Calculation: Correct average weight = {(59.8 × 20) - 68 + 77}/20 ⇒ {1196 + 9}/20 ⇒ 1205/20 = 60.25 kg ∴ The correct answer is 60.25 kg.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "The average weight of a team of 20 people was calculated to be 59.8 kg and it was later discovered that one weight was misread as 68 kg instead of 77 kg. The correct average weight is:"
     },
     {
       "id": 71,
@@ -1245,7 +1345,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "d",
       "explanation": "Given: Area of △PQR = 32 cm2 A, B, and C be the mid-points of sides PQ, QR and PR. Concept used: The line segment in a triangle joining the midpoint of any two sides of the triangle, is said to be parallel to its third side and is also half of the length of the third side. Heron's formula: Area = √{S(S - a)(S - b)(S - c)} Where, S = (a + b + c)/2 And a, b, and c are the sides of the triangle. Calculation: Semi-perimeter (S) = (PQ + QR + PR)/2 Area of △XYZ = √S(S - p)(S - q)(S - r) ⇒ √[(PQ + QR +",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "Let A, B, C be the mid-points of sides PQ, QR PR, respectively, of ΔPQR. If the area of ΔPQR is 32 cm2 then find the area of ΔABC."
     },
     {
       "id": 72,
@@ -1262,7 +1363,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "c",
       "explanation": "Given: Radius of large circle (R) = 15 cm. Radius of small circle (r) = 13 cm Concept used: A line drawn from the centre of the circle to a chord bisects the chord into two halves. The tangent to the circle is perpendicular to the radius of the circle at the point of contact. Pythagorean theorem: H2 = P2 + B2 Where, H = hypotenuse ; P = perpendicular ; B = base Calculation: Here, O is the centre and PQ is the chord of the circle. In △POR ⇒ OP2 = OR2 + PR2 ⇒ (15)2 = (13)2 + PR2 ⇒ PR2 = 225 - 169 ",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "Two concentric circles of radii 15 cm and 13 cm are given. Find the length of the chord of the larger circle which touches the smaller circle."
     },
     {
       "id": 73,
@@ -1279,7 +1381,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given: Marked price (M.P) = Rs.10000 Discount (D) = Rs.500 Additional discount (D1)% = 7% Formula used: If discount = D% Selling price (S.P) = M.P × (100 - D)% Calculation: Selling price = (10000 - 500) = Rs.9500 Additional discount = 7% Final S.P = 9500 × 93% = Rs.8835 ∴ The correct answer is Rs.8835.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "On purchase of articles worth Rs. 10,000, a shopkeeper offers a flat discount of Rs. 500 to his customers. Further, by shopping using a credit card, he gives an additional discount of 7%. If a customer purchases article worth Rs.10000 using a credit card, then how much is he/she required to pay?"
     },
     {
       "id": 74,
@@ -1296,7 +1399,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given: tan (A/2) = x Formula used: tan (A/2) = ± Calculation: tan (A/2) = x ⇒ = x ⇒ x = ∴ The correct option is 3.",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "If , then find x. 8 ​ 14 4 ​ 14 tan ​ = x 2 A ​ ​ 1−cos A ​ 1+cos A ​ ​ 1+cos A ​ 1−sin A ​ ​ 1+cos A ​ 1−cos A ​ ​ 1+cos A ​ cos A−1"
     },
     {
       "id": 75,
@@ -1313,7 +1417,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "a",
       "explanation": "Given: Radius of 1st circle (r1) = 10 cm Radius of 2nd circle (r2) = 5 cm Formula used: Direct common tangent = 2 × √(r1 × r2) Calculation: ​ ​ 1+cos A ​ 1−cos A ​ ​ 1+cos A ​ 1−cos A ​ ​ 1+cos A ​ 1−cos A Direct common tangent = 2 × √(r 1 × r 2 ) ⇒ 2 × √(10 × 5 ) ⇒ 10√2 cm ∴ The correct answer is 10 √2 cm.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "Two circles of radii 10 cm and 5 cm touch each other externally at a point O2 , respectively. The length of PQ is equal to:"
     },
     {
       "id": 76,
@@ -1330,7 +1435,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The correct answer is: Ruined Key Points Ravaged means to cause severe damage or destruction. (गंभीर क्षति या विनाश करना) For example: The tornado ravaged the small town, leaving behind destruction. Marked option Ruined means to damage something so badly that it loses all its value, pleasure, etc. (किसी चीज़ को तबाह कर देना, बरबाद कर देना) For example: The fire completely ruined the historic building. So, 'ruined' is the best synonym for \"ravaged\" in this context. The past tense form of \"ruin\" i",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate synonym for the underlined word in the given sentence Last week&#x27;s rain ravaged the whole city."
     },
     {
       "id": 77,
@@ -1347,7 +1453,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is: living conditions Key Points \"Living conditions\" is the most appropriate option as it accurately conveys the meaning of \"an improvement in people's daily arrangements\". \"Living conditions\" includes the provision of fundamental necessities and an increase in per capita income. Therefore, the correct answer is option 4. Additional Information \"diving techniques\" has no relation to the context of the sentence. \"dining categories\" has no relation to the context of the sentence",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate option that can substitute the underlined segment in the given sentence. National development is defined as an improvement in people&#x27;s daily arrangements, the provision of fundamental necessities to citizens such as food, education, social services, medical help, and so on, as well as an increase in per capita income."
     },
     {
       "id": 78,
@@ -1364,7 +1471,11 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is: Idols Key Points Idols means images or representations of a god or goddess, which is the correct word to use in the given context. (किसी देवता या देवी की छवियां या प्रतिनिधित्व) The word is spelled with an \"o\" and not an \"e\". The word is a noun and can be used in the singular or plural form. For example: The idols of Lord Shiva and Parvati were beautifully decorated in the temple. Therefore, the correct answer is option 1. Complete sentence: They saw the beautiful idols of",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the word with the correct spelling from the options given below to fill in the blank. They saw the beautiful _______ of the Gods in the Temples.",
+      "option_images": {
+        "d": "img/papers/2023_2023-07-18_shift-1_english/q78_opt_d.png"
+      }
     },
     {
       "id": 79,
@@ -1381,7 +1492,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The correct answer is: Inebriated Key Points Inebriated means intoxicated or drunk, which is the intended meaning of the sentence. (नशे में या नशे में धुत्त) For example: He became inebriated after drinking too much at the party. The word is appropriate in this context because it specifically refers to the influence of drugs and alcohol. It is a more formal and precise word choice than some of the other options. Therefore, the correct answer is option 1. Additional Information Simonised means to",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate option that can substitute the underlined words in the given sentence. The traffic sergeant proved through the test that Ra] was under the Influence of drugs and alcohol."
     },
     {
       "id": 80,
@@ -1398,7 +1510,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The correct answer is: Shirts are not bought by him. Key Points The sentence is in the active voice with the subject \"he\" performing the action of \"buying shirts.\" To convert it into passive voice, we need to make the object \"shirts\" the subject of the sentence and add a form of \"be\" before the main verb \"bought.\" The past participle form of \"buy\" is \"bought,\" which is used in passive voice sentences. The sentence in passive voice becomes \"Shirts are not bought by him.\" Hence, option 1 is the co",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that expresses the given sentence in passive voice. He does not buy shirts."
     },
     {
       "id": 81,
@@ -1415,7 +1528,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is: She purchased an apple in the market with me. Key Points The indefinite article \"an\" is used before a word that begins with a vowel sound. In this sentence, \"apple\" begins with a vowel sound, so \"an\" is the correct article to use. Using \"a\" before \"apple\" would be grammatically incorrect. Therefore, the correct answer is option 2. Additional Information Option 1: Incorrect, uses \"a\" instead of \"an\". Option 3: Incorrect, does not use any article. Option 4: Incorrect, uses \"",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Identify the sentence that correctly uses the indefinite article."
     },
     {
       "id": 82,
@@ -1432,7 +1546,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The correct answer is: A new house is being built by her. Key Points The sentence is in active voice, with the subject \"She\" performing the action \"building a new house\". To convert it to passive voice, we need to make the object \"a new house\" the subject, and add a form of the verb \"to be\" and the past participle of the main verb \"built\". The agent \"her\" can be included using the preposition \"by.\" Therefore, the correct answer is option 1. Additional Information \"She had built a new house\" is i",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that expresses the given sentence in passive voice. She is building a new house."
     },
     {
       "id": 83,
@@ -1449,7 +1564,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is: Fraudulent Key Points Spurious means fake, false or not genuine. (नकली, झूठ या असली नहीं) For example: The website was full of spurious claims that couldn't be verified. Marked option Fraudulent means deceitful or dishonest. (धोखेबाज या बेईमान) For example: He was arrested for his fraudulent activities in the stock market. So, the synonym for the underlined word is \"Fraudulent\" as it conveys the same meaning as \"Spurious\". Therefore, the correct answer is option 2. Additio",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the underlined word. The company was engaged in spurious trade practices."
     },
     {
       "id": 84,
@@ -1466,7 +1582,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is: 'Interesting'. Key Points Intriguing means fascinating, captivating or curious. (आकर्षक, लुभावना या जिज्ञासु) For example: The mysterious old key had an intriguing design. Marked option Interesting means engaging, stimulating or thought-provoking. (आकर्षक, प्रेरक या विचारोत्तेजक) For example: The documentary about ancient civilizations was really interesting. So, it is clear that the most appropriate synonym for 'Intriguing' is 'Interesting'. Synonyms of intriguing include",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the given word. Intriguing"
     },
     {
       "id": 85,
@@ -1483,7 +1600,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The erroneous part of the sentence is: \"interfere in\" Key Points The word \"had\" is a past tense auxiliary verb. In this sentence, \"interfered\" is the past participle form of the verb \"interfere,\" which means to become involved in a situation or activity that affects it in a negative way. The verb \"interfere\" always takes the preposition 'with' after it. So, the correct verb form should be \"interfere with\", not \"interfere in\". The error is in the preposition used after \"interfere\". The correct se",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. Sajni had / interfere in / this matter."
     },
     {
       "id": 86,
@@ -1500,7 +1618,11 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The correct answer is: S, R, P, Q Key Points The paragraph starts by stating that science has made the world a smaller place. Sentence S talks about the increased interconnectedness and global nature of the world. Sentence R talks about how the mingling of population leads to an interchange of thought, which is relevant to the topic. Sentence P talks about how the world is becoming a single cooperative group, which builds on the idea of the world becoming smaller. Sentence Q talks about the need",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Sentences of a paragraph are given below. While the first and the last sentences (S1 and S6) are in the correct order, the sentences in between are jumbled up and named P, Q, R, S. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. (S1) Today, the world has become a much smaller place, thanks to the adventures and miracles of science. (P) We are slowly realising that the world is a single cooperative group. (Q) Other religions have become forces with which we have to reckon, and we are seeking for ways and means by which we can live together in peace and harmony. (R) Mingling of population is bringing about interchange of thought. (S) Foreign nations have become our next-door neighbours. (S6) We cannot have religious unity and peace so long as we assert that we are in possession of the light and all others are groping in the darkness.",
+      "option_images": {
+        "d": "img/papers/2023_2023-07-18_shift-1_english/q86_opt_d.png"
+      }
     },
     {
       "id": 87,
@@ -1517,7 +1639,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is: Bad luck Key Points The idiom \"Bad iron\" means bad luck. The term \"iron\" is being used metaphorically here to represent luck or fortune. This idiom is often used in informal conversation to express disappointment or frustration with a run of bad luck. For example: I've been trying to get a job for months, but it's just been bad iron all the way. Therefore, the correct answer is option 3. Additional Information \"No steam\" does not match the meaning of the idiom \"Bad iron\". ",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate meaning of the given idiom. Bad iron"
     },
     {
       "id": 88,
@@ -1534,7 +1657,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is: The mall road of our city is always teeming with street vendors. Key Points The correct spelling of the word is \"teeming\" which means to be full or overflowing with something. The word is spelt with a double \"e\" and a single \"m\" in the middle. The sentence is grammatically correct and makes sense in the given context. It implies that the mall road is always crowded with street vendors. Therefore, the correct answer is option 4. Additional Information Option 1: \"Teyming\" is",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the sentences that contains no spelling errors."
     },
     {
       "id": 89,
@@ -1551,7 +1675,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is: Dutiful Key Points The word \"respectful\" is an adjective that describes teachers who show respect. (सम्मान पूर्ण) For example: He always speaks in a respectful tone to his elders. The synonym for \"respectful\" is \"dutiful,\" which means showing a sense of duty or respect. (कर्तव्य या सम्मान की भावना दिखाना) For example: She diligently completes her assignments, always being dutiful. Other synonyms that could be considered are \"courteous\" or \"polite.\" It is important to choos",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the underlined word. I always enjoy the company of respectful teachers."
     },
     {
       "id": 90,
@@ -1568,7 +1693,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is: Nostalgia Key Points Nostalgia means a sentimental longing or wistful affection for the past. (अतीत के प्रति भावनात्मक लालसा या वात्सल्यपूर्ण स्नेह) It is a one-word substitute for the given group of words. For example: She felt a wave of nostalgia as she walked through her childhood home. Therefore, the correct answer is option 2. Additional Information Hysteria means uncontrollable emotion or excitement. (अनियंत्रित भावना या उत्तेजना) Mania means an excessive enthusiasm ",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. A sentimental memory of the past"
     },
     {
       "id": 91,
@@ -1585,7 +1711,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is: walking on air Key Points \"Walking on air\" means to be extremely happy or elated. (अत्यधिक प्रसन्न या प्रसन्न होना) For example: After receiving the good news, she felt like she was walking on air. This phrase is often used to describe the feeling of great joy or excitement after achieving a goal or receiving good news. In the given sentence, Sweety is feeling extremely happy and elated since her painting won first prize. Therefore, the correct answer is option 4. Addition",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate idiom or phrase to fill in the blank in the given sentence. Sweety has been _______ since her painting won first prize."
     },
     {
       "id": 92,
@@ -1602,7 +1729,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is: Talkative Key Points The word \"verbose\" means using more words than necessary, or being excessively wordy. (आवश्यकता से अधिक शब्दों का प्रयोग करना, या अत्यधिक शब्दाडंबर करना) For example: His explanation was so verbose that it lost the main point. The synonym for \"verbose\" is \"talkative,\" which means liking to talk a lot or speaking easily and often. (बहुत सारी बातें करना या आसानी से और बार-बार बोलना पसंद करना) For example: He became talkative after a few drinks, sharing s",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the underlined word. He became verbose after a few drinks."
     },
     {
       "id": 93,
@@ -1619,7 +1747,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is: Shoal Key Points Shoal is a noun that means a large number of fish swimming together. (बड़ी संख्या में मछलियाँ एक साथ तैर रही हैं) It is a one-word substitute for the given group of words. For example: We saw a shoal of fish in the river. Therefore, the correct answer is option 1. Additional Information Stream refers to a continuous flow of water. (पानी का निरंतर प्रवाह) Sheaf refers to a bundle of grain or stalks of plants. (अनाज का बंडल या पौधों के डंठल) String refers to",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. A large number of fish swimming together"
     },
     {
       "id": 94,
@@ -1636,7 +1765,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is: Impotent Key Points Eloquent means fluent or persuasive in speaking or writing. (बोलने या लिखने में धाराप्रवाह या प्रेरक) For example: Her eloquent speech captivated the audience's attention. Impotent means powerless or ineffective. (शक्तिहीन या अप्रभावी) For example: His arguments were impotent in persuading anyone to change their minds. The two words are antonyms as they have opposite meanings. Therefore, the correct answer is option 3. Additional Information Modest mean",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate ANTONYM of the given word. Eloquent"
     },
     {
       "id": 95,
@@ -1653,12 +1783,13 @@
       "topic": "Reading Comprehension — daily RC practice",
       "correct_answer": "a",
       "explanation": "The correct answer is: Flock Key Points \"Flock\" is the correct term for a group of birds. (पक्षियों का एक समूह) For example: A flock of birds flew across the sky in graceful formation. The word \"herd\" is commonly used for a group of cattle or other grazing animals. (मवेशियों या अन्य चरने वाले जानवरों का समूह) For example: The shepherd guided the herd of cattle to the pasture. The comparison in the sentence suggests that the relationship between cattle and herd is similar to the relationship betw",
-      "lucent_reference": "English Comprehension — Lucent English section"
+      "lucent_reference": "English Comprehension — Lucent English section",
+      "text_html": "Select the most appropriate option to fill in the blanks. As cattle are to herd so are birds to ______."
     },
     {
       "id": 96,
       "section": "english",
-      "text": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. All state universities and colleges in Uttar Pradesh, one of the (1) ______ in India, will now (2) ______  a \"save water\" ritual named 'Jal Bharo' in place of 'lamp lighting' to inaugurate their annual convocations. The governor of the state, who is also chancellor of state universities, instructed that every university and college in the state should install rainwater harvesting plants on its campus. 'Jal Bharo' signifies (3) ______ the vision of 'Jal Shakti'. This ceremony symbolises the (4) ______ importance of water conservation, whereas the lamp lighting ceremony symbolised removing darkness through education and spreading the light of learning. It is really a (5) ______ initiative. Every educational institute in India should ensure to save and recharge groundwater by installing rainwater harvesting plants. These kinds of initiatives provide awareness of using and saving water, the elixir of life. Select the most appropriate option to fill in blank no. 1.",
+      "text": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. All state universities and colleges in Uttar Pradesh, one of the (1) ______ in India, will now (2) ______ a \"save water\" ritual named 'Jal Bharo' in place of 'lamp lighting' to inaugurate their annual convocations. The governor of the state, who is also chancellor of state universities, instructed that every university and college in the state should install rainwater harvesting plants on its campus. 'Jal Bharo' signifies (3) ______ the vision of 'Jal Shakti'. This ceremony symbolises the (4) ______ importance of water conservation, whereas the lamp lighting ceremony symbolised removing darkness through education and spreading the light of learning. It is really a (5) ______ initiative. Every educational institute in India should ensure to save and recharge groundwater by installing rainwater harvesting plants. These kinds of initiatives provide awareness of using and saving water, the elixir of life. Select the most appropriate option to fill in blank no. 1.",
       "options": {
         "a": "more big states",
         "b": "big state",
@@ -1670,12 +1801,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is: biggest states Key Points The blank requires a comparative form of the adjective \"big\", which means it should be \"bigger\" or \"more big\". However, the sentence is referring to multiple states, which means we need to use the superlative form, which is \"biggest\". The correct option is grammatically correct and makes sense in the context of the sentence. Therefore, the correct answer is option 3. Additional Information \"more big states\" is grammatically incorrect because \"more",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. All state universities and colleges in Uttar Pradesh, one of the (1) ______ in India, will now (2) ______ a &quot;save water&quot; ritual named &#x27;Jal Bharo&#x27; in place of &#x27;lamp lighting&#x27; to inaugurate their annual convocations. The governor of the state, who is also chancellor of state universities, instructed that every university and college in the state should install rainwater harvesting plants on its campus. &#x27;Jal Bharo&#x27; signifies (3) ______ the vision of &#x27;Jal Shakti&#x27;. This ceremony symbolises the (4) ______ importance of water conservation, whereas the lamp lighting ceremony symbolised removing darkness through education and spreading the light of learning. It is really a (5) ______ initiative. Every educational institute in India should ensure to save and recharge groundwater by installing rainwater harvesting plants. These kinds of initiatives provide awareness of using and saving water, the elixir of life. Select the most appropriate option to fill in blank no. 1."
     },
     {
       "id": 97,
       "section": "english",
-      "text": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. All state universities and colleges in Uttar Pradesh, one of the (1) ______ in India, will now (2) ______  a \"save water\" ritual named 'Jal Bharo' in place of 'lamp lighting' to inaugurate their annual convocations. The governor of the state, who is also chancellor of state universities, instructed that every university and college in the state should install rainwater harvesting plants on its campus. 'Jal Bharo' signifies (3) ______ the vision of 'Jal Shakti'. This ceremony symbolises the (4) ______ importance of water conservation, whereas the lamp lighting ceremony symbolised removing darkness through education and spreading the light of learning. It is really a (5) ______ initiative. Every educational institute in India should ensure to save and recharge groundwater by installing rainwater harvesting plants. These kinds of initiatives provide awareness of using and saving water, the elixir of life. Select the most appropriate option to fill in blank no. 2.",
+      "text": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. All state universities and colleges in Uttar Pradesh, one of the (1) ______ in India, will now (2) ______ a \"save water\" ritual named 'Jal Bharo' in place of 'lamp lighting' to inaugurate their annual convocations. The governor of the state, who is also chancellor of state universities, instructed that every university and college in the state should install rainwater harvesting plants on its campus. 'Jal Bharo' signifies (3) ______ the vision of 'Jal Shakti'. This ceremony symbolises the (4) ______ importance of water conservation, whereas the lamp lighting ceremony symbolised removing darkness through education and spreading the light of learning. It is really a (5) ______ initiative. Every educational institute in India should ensure to save and recharge groundwater by installing rainwater harvesting plants. These kinds of initiatives provide awareness of using and saving water, the elixir of life. Select the most appropriate option to fill in blank no. 2.",
       "options": {
         "a": "organise",
         "b": "organising",
@@ -1687,12 +1819,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct option is: Organise Key Points The correct verb form to use after \"to\" is the base form (infinitive) of the verb, which is \"organise\". Organise means to plan or arrange an event, activity, etc. (किसी कार्यक्रम, गतिविधि आदि की योजना बनाना या उसकी व्‍यवस्‍था करना) For example: The school organizes trips to various places of interest. Therefore, the correct answer is option 1. Additional Information \"Organising\" is a present participle form, which is not appropriate in this context. \"Ha",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. All state universities and colleges in Uttar Pradesh, one of the (1) ______ in India, will now (2) ______ a &quot;save water&quot; ritual named &#x27;Jal Bharo&#x27; in place of &#x27;lamp lighting&#x27; to inaugurate their annual convocations. The governor of the state, who is also chancellor of state universities, instructed that every university and college in the state should install rainwater harvesting plants on its campus. &#x27;Jal Bharo&#x27; signifies (3) ______ the vision of &#x27;Jal Shakti&#x27;. This ceremony symbolises the (4) ______ importance of water conservation, whereas the lamp lighting ceremony symbolised removing darkness through education and spreading the light of learning. It is really a (5) ______ initiative. Every educational institute in India should ensure to save and recharge groundwater by installing rainwater harvesting plants. These kinds of initiatives provide awareness of using and saving water, the elixir of life. Select the most appropriate option to fill in blank no. 2."
     },
     {
       "id": 98,
       "section": "english",
-      "text": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. All state universities and colleges in Uttar Pradesh, one of the (1) ______ in India, will now (2) ______  a \"save water\" ritual named 'Jal Bharo' in place of 'lamp lighting' to inaugurate their annual convocations. The governor of the state, who is also chancellor of state universities, instructed that every university and college in the state should install rainwater harvesting plants on its campus. 'Jal Bharo' signifies (3) ______ the vision of 'Jal Shakti'. This ceremony symbolises the (4) ______ importance of water conservation, whereas the lamp lighting ceremony symbolised removing darkness through education and spreading the light of learning. It is really a (5) ______ initiative. Every educational institute in India should ensure to save and recharge groundwater by installing rainwater harvesting plants. These kinds of initiatives provide awareness of using and saving water, the elixir of life. Select the most appropriate option to fill in blank no. 3.",
+      "text": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. All state universities and colleges in Uttar Pradesh, one of the (1) ______ in India, will now (2) ______ a \"save water\" ritual named 'Jal Bharo' in place of 'lamp lighting' to inaugurate their annual convocations. The governor of the state, who is also chancellor of state universities, instructed that every university and college in the state should install rainwater harvesting plants on its campus. 'Jal Bharo' signifies (3) ______ the vision of 'Jal Shakti'. This ceremony symbolises the (4) ______ importance of water conservation, whereas the lamp lighting ceremony symbolised removing darkness through education and spreading the light of learning. It is really a (5) ______ initiative. Every educational institute in India should ensure to save and recharge groundwater by installing rainwater harvesting plants. These kinds of initiatives provide awareness of using and saving water, the elixir of life. Select the most appropriate option to fill in blank no. 3.",
       "options": {
         "a": "holding",
         "b": "proceeding",
@@ -1704,12 +1837,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is: strengthening Key Points \"Strengthening\" means to make something stronger or more resilient. (किसी चीज़ को अधिक मजबूत या अधिक लचीला बनाना) For example: Regular exercise is crucial for strengthening your muscles and bones. The word \"strengthening\" accurately conveys the idea of enhancing water resources and infrastructure, aligning with the goals of the 'Jal Shakti' vision. It is the most appropriate because it fits logically with the blank space and the context of the sent",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. All state universities and colleges in Uttar Pradesh, one of the (1) ______ in India, will now (2) ______ a &quot;save water&quot; ritual named &#x27;Jal Bharo&#x27; in place of &#x27;lamp lighting&#x27; to inaugurate their annual convocations. The governor of the state, who is also chancellor of state universities, instructed that every university and college in the state should install rainwater harvesting plants on its campus. &#x27;Jal Bharo&#x27; signifies (3) ______ the vision of &#x27;Jal Shakti&#x27;. This ceremony symbolises the (4) ______ importance of water conservation, whereas the lamp lighting ceremony symbolised removing darkness through education and spreading the light of learning. It is really a (5) ______ initiative. Every educational institute in India should ensure to save and recharge groundwater by installing rainwater harvesting plants. These kinds of initiatives provide awareness of using and saving water, the elixir of life. Select the most appropriate option to fill in blank no. 3."
     },
     {
       "id": 99,
       "section": "english",
-      "text": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. All state universities and colleges in Uttar Pradesh, one of the (1) ______ in India, will now (2) ______  a \"save water\" ritual named 'Jal Bharo' in place of 'lamp lighting' to inaugurate their annual convocations. The governor of the state, who is also chancellor of state universities, instructed that every university and college in the state should install rainwater harvesting plants on its campus. 'Jal Bharo' signifies (3) ______ the vision of 'Jal Shakti'. This ceremony symbolises the (4) ______ importance of water conservation, whereas the lamp lighting ceremony symbolised removing darkness through education and spreading the light of learning. It is really a (5) ______ initiative. Every educational institute in India should ensure to save and recharge groundwater by installing rainwater harvesting plants. These kinds of initiatives provide awareness of using and saving water, the elixir of life. Select the most appropriate option to fill in blank no. 4.",
+      "text": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. All state universities and colleges in Uttar Pradesh, one of the (1) ______ in India, will now (2) ______ a \"save water\" ritual named 'Jal Bharo' in place of 'lamp lighting' to inaugurate their annual convocations. The governor of the state, who is also chancellor of state universities, instructed that every university and college in the state should install rainwater harvesting plants on its campus. 'Jal Bharo' signifies (3) ______ the vision of 'Jal Shakti'. This ceremony symbolises the (4) ______ importance of water conservation, whereas the lamp lighting ceremony symbolised removing darkness through education and spreading the light of learning. It is really a (5) ______ initiative. Every educational institute in India should ensure to save and recharge groundwater by installing rainwater harvesting plants. These kinds of initiatives provide awareness of using and saving water, the elixir of life. Select the most appropriate option to fill in blank no. 4.",
       "options": {
         "a": "sheer",
         "b": "complete",
@@ -1721,12 +1855,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is: Immense Key Points \"Immense\" means extremely large or great in degree. (डिग्री में बहुत बड़ा या महान) The word fits the context of the sentence, suggesting that the blank should be filled with a word indicating a high degree of something. For example: The task of cleaning up after the party was immense, with piles of dishes and trash to be taken care of. Therefore, the correct answer is option 3. Additional Information Sheer means absolute or pure. (पूर्ण या शुद्ध) Complet",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. All state universities and colleges in Uttar Pradesh, one of the (1) ______ in India, will now (2) ______ a &quot;save water&quot; ritual named &#x27;Jal Bharo&#x27; in place of &#x27;lamp lighting&#x27; to inaugurate their annual convocations. The governor of the state, who is also chancellor of state universities, instructed that every university and college in the state should install rainwater harvesting plants on its campus. &#x27;Jal Bharo&#x27; signifies (3) ______ the vision of &#x27;Jal Shakti&#x27;. This ceremony symbolises the (4) ______ importance of water conservation, whereas the lamp lighting ceremony symbolised removing darkness through education and spreading the light of learning. It is really a (5) ______ initiative. Every educational institute in India should ensure to save and recharge groundwater by installing rainwater harvesting plants. These kinds of initiatives provide awareness of using and saving water, the elixir of life. Select the most appropriate option to fill in blank no. 4."
     },
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. All state universities and colleges in Uttar Pradesh, one of the (1) ______ in India, will now (2) ______  a \"save water\" ritual named 'Jal Bharo' in place of 'lamp lighting' to inaugurate their annual convocations. The governor of the state, who is also chancellor of state universities, instructed that every university and college in the state should install rainwater harvesting plants on its campus. 'Jal Bharo' signifies (3) ______ the vision of 'Jal Shakti'. This ceremony symbolises the (4) ______ importance of water conservation, whereas the lamp lighting ceremony symbolised removing darkness through education and spreading the light of learning. It is really a (5) ______ initiative. Every educational institute in India should ensure to save and recharge groundwater by installing rainwater harvesting plants. These kinds of initiatives provide awareness of using and saving water, the elixir of life. Select the most appropriate option to fill in blank no. 5. Answers",
+      "text": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. All state universities and colleges in Uttar Pradesh, one of the (1) ______ in India, will now (2) ______ a \"save water\" ritual named 'Jal Bharo' in place of 'lamp lighting' to inaugurate their annual convocations. The governor of the state, who is also chancellor of state universities, instructed that every university and college in the state should install rainwater harvesting plants on its campus. 'Jal Bharo' signifies (3) ______ the vision of 'Jal Shakti'. This ceremony symbolises the (4) ______ importance of water conservation, whereas the lamp lighting ceremony symbolised removing darkness through education and spreading the light of learning. It is really a (5) ______ initiative. Every educational institute in India should ensure to save and recharge groundwater by installing rainwater harvesting plants. These kinds of initiatives provide awareness of using and saving water, the elixir of life. Select the most appropriate option to fill in blank no. 5. Answers",
       "options": {
         "a": "laudable",
         "b": "louder",
@@ -1738,7 +1873,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is: laudable Key Points \"Laudable\" means deserving praise and commendation. (प्रशंसा और प्रशंसा के पात्र) For example: Her dedication to community service is truly laudable. The sentence requires an adjective to describe the blank, and \"laudable\" is the most appropriate option. Grammatically, \"laudable\" is an adjective that modifies the noun it precedes. Therefore, the correct answer is option 1. Additional Information \"Louder\" is a comparative adjective that means producing m",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. All state universities and colleges in Uttar Pradesh, one of the (1) ______ in India, will now (2) ______ a &quot;save water&quot; ritual named &#x27;Jal Bharo&#x27; in place of &#x27;lamp lighting&#x27; to inaugurate their annual convocations. The governor of the state, who is also chancellor of state universities, instructed that every university and college in the state should install rainwater harvesting plants on its campus. &#x27;Jal Bharo&#x27; signifies (3) ______ the vision of &#x27;Jal Shakti&#x27;. This ceremony symbolises the (4) ______ importance of water conservation, whereas the lamp lighting ceremony symbolised removing darkness through education and spreading the light of learning. It is really a (5) ______ initiative. Every educational institute in India should ensure to save and recharge groundwater by installing rainwater harvesting plants. These kinds of initiatives provide awareness of using and saving water, the elixir of life. Select the most appropriate option to fill in blank no. 5. Answers"
     }
   ],
   "pdf_path": "question_papers/2023/2023-07-18_shift-1_english.pdf"

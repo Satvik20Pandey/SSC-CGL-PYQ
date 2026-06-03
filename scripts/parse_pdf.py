@@ -310,6 +310,12 @@ def parse_paper(pdf_path: Path, meta: dict) -> dict:
     for q in questions:
         enrich_question(q, paper_id, answers, explanations)
 
+    try:
+        from scripts.extract_images import apply_formatting
+        apply_formatting(questions)
+    except ImportError:
+        pass
+
     return {
         "id": paper_id,
         "year": meta["year"],

@@ -122,17 +122,39 @@
         const range = SECTION_RANGES[q.section];
         currentQNum.textContent = q.id - range.start + 1;
 
-        questionText.textContent = q.text;
+        if (q.text_html) {
+            questionText.innerHTML = q.text_html;
+        } else {
+            questionText.innerHTML = formatQuestionHtml(q.text);
+        }
+
+        if (q.question_image) {
+            const qImg = document.createElement('img');
+            qImg.className = 'question-figure';
+            qImg.src = '/static/' + q.question_image;
+            qImg.alt = 'Question figure';
+            questionText.appendChild(document.createElement('br'));
+            questionText.appendChild(qImg);
+        }
+
         optionsContainer.innerHTML = '';
 
         ['a', 'b', 'c', 'd'].forEach(letter => {
             if (!q.options[letter]) return;
             const label = document.createElement('label');
             label.className = 'option-row' + (s.answer === letter ? ' selected' : '');
-            label.innerHTML =
-                '<input type="radio" name="opt" value="' + letter + '"' +
-                (s.answer === letter ? ' checked' : '') + '> ' +
-                '<span>' + escapeHtml(q.options[letter]) + '</span>';
+            const optVal = q.options[letter];
+            const isImg = optVal.startsWith('img/papers/') || optVal.startsWith('/static/');
+
+            let content = '<input type="radio" name="opt" value="' + letter + '"' +
+                (s.answer === letter ? ' checked' : '') + '> ';
+            if (isImg) {
+                const src = optVal.startsWith('/') ? optVal : '/static/' + optVal;
+                content += '<img class="option-figure" src="' + src + '" alt="Option ' + letter.toUpperCase() + '">';
+            } else {
+                content += '<span>' + escapeHtml(optVal) + '</span>';
+            }
+            label.innerHTML = content;
             label.querySelector('input').addEventListener('change', () => selectOption(letter));
             optionsContainer.appendChild(label);
         });
@@ -284,6 +306,14 @@
 
     function escapeHtml(str) {
         return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    function formatQuestionHtml(text) {
+        if (!text) return '';
+        let t = escapeHtml(text);
+        t = t.replace(/\n\n/g, '<br><br>').replace(/\n/g, '<br>');
+        t = t.replace(/&lt;strong&gt;/g, '<strong>').replace(/&lt;\/strong&gt;/g, '</strong>');
+        return t;
     }
 
     init();

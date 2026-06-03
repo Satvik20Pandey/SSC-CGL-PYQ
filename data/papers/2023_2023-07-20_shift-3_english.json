@@ -55,12 +55,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Given: 32 ∶ 8 ∶∶ 72 ∶ 12 ∶∶ 128 ∶ ? Logic: First number = [(Second number)2 ÷ 2] 32 : 8 → ⇒ [(8)2 ÷ 2] ⇒ (64 ÷ 2) = 32 72 : 12 → ⇒ [(12)2 ÷ 2] ⇒ (144 ÷ 2) = 72 Similarly, for '128 : ?' → ⇒ 128 = [(y)2 ÷ 2] ⇒ (y)2 = (128 × 2) ⇒ (y)2 = 256 ⇒ y = 16 Here, '128 : 16' is the correct pair. Hence, the correct answer is \"Option (2)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and the fourth term is related to the third term. 32 ∶ 8 ∶∶ 72 ∶ 12 ∶∶ 128 ∶ ?"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "In this question, three statements are given, followed by two conclusions numbered I and II. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusion(s) logically follows/follow from the statements. Statements: All cricketers are wealthy. Some wealthy are Indians. All Indians are honest. Conclusions: I. All Indians are cricketers. II. Some cricketers are honest.",
+      "text": "In this question, three statements are given, followed by two conclusions numbered I and II. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusion(s) logically follows/follow from the statements.\n\nStatements:\nAll cricketers are wealthy.\nSome wealthy are Indians.\nAll Indians are honest.\n\nConclusions:\nI. All Indians are cricketers.\nII. Some cricketers are honest.",
       "options": {
         "a": "Only conclusion II follows.",
         "b": "Only conclusion I follows.",
@@ -72,12 +73,13 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Statements: All cricketers are wealthy. Some wealthy are Indians. All Indians are honest. The Venn diagram as per the given statements: Conclusions: I. All Indians are cricketers. → Does not follow (Because there is no definite relation given between Indians and cricketers, so it can be possible only but not definitely true) II. Some cricketers are honest. → Does not follow (Because there is no definite relation given between cricketers and honest, so it can be possible only but not definitely t",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "In this question, three statements are given, followed by two conclusions numbered I and II. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusion(s) logically follows/follow from the statements.<br><br><br><strong>Statements:</strong><br>All cricketers are wealthy.<br>Some wealthy are Indians.<br>All Indians are honest.<br><br><br><strong>Conclusions:</strong><br>I. All Indians are cricketers.<br>II. Some cricketers are honest."
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "If '+' means 'subtraction', '−' means 'multiplication', '÷' means 'addition' and '×' means 'division', then what is the value of the following expression? 23 − 31 + 135 × 15 ÷ 16",
+      "text": "If '+' means 'subtraction', '−' means 'multiplication', '÷' means 'addition' and '×' means 'division', then what is the value of the following expression? 23 − 31 + 135 × 15 ÷ 16",
       "options": {
         "a": "698",
         "b": "794",
@@ -89,7 +91,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Here, we use the BODMAS table given below: Given: ⇒ 23 − 31 + 135 × 15 ÷ 16 As per the given data: Symbol Means + Subtraction (-) - Multiplication (×) ÷ Addition (+) × Division (÷) After putting the sign as per the table: ⇒ 23 × 31 - 135 ÷ 15 + 16 Apply BODMAS rule: ⇒ 23 × 31 - 9 + 16 ⇒ 713 - 9 + 16 ⇒ 729 - 9 = 720 ⇒ ' 23 × 31 - 135 ÷ 15 + 16 = 720' The value of the equation is '720'. Hence, the correct answer is \"Option (4)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "If &#x27;+&#x27; means &#x27;subtraction&#x27;, &#x27;−&#x27; means &#x27;multiplication&#x27;, &#x27;÷&#x27; means &#x27;addition&#x27; and &#x27;×&#x27; means &#x27;division&#x27;, then what is the value of the following expression? 23 − 31 + 135 × 15 ÷ 16"
     },
     {
       "id": 4,
@@ -106,7 +109,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Preparing the family tree diagram by using the following symbol: As per the given information: 1. L is the only male in the family, Z and L are in a marital relationship and P, M and A are their children. Here, M is the daughter of Z. Hence, the correct answer is \"Option (4)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "P, M, Z, A and L are part of a five-member family and all except L are females. Z and L are in a marital relationship and P, M and A are their children. How is M related to Z?"
     },
     {
       "id": 5,
@@ -123,24 +127,32 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Given: 5475, 1100, 225, 50, ?, 8, 6.6 Logic: Division by (5) and (5) is added. Here, '15' is the next number. Hence, the correct answer is \"Option (2)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which number should replace the question mark (?) in the following number series? 5475, 1100, 225, 50, ?, 8, 6.6"
     },
     {
       "id": 6,
       "section": "reasoning",
       "text": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-20_shift-3_english/q6_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-3_english/q6_opt_b.png",
         "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-20_shift-3_english/q6_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The embedded part of this image is: Hence, the correct answer is \"Option (1)\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
+      "question_image": "img/papers/2023_2023-07-20_shift-3_english/q6_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-20_shift-3_english/q6_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-3_english/q6_opt_b.png",
+        "d": "img/papers/2023_2023-07-20_shift-3_english/q6_opt_d.png"
+      }
     },
     {
       "id": 7,
@@ -157,7 +169,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Here, we use the table given below: Logic: 3 is added in all letter's positional values and written diagonally. 'BACKED' is coded as 'GHNFDE' → 'CLOSER' is coded as 'UHVROF' → Similarly, 'JUNIOR' will be coded as: → Here, 'JUNIOR' is coded as 'URLQXM'. Hence, the correct answer is \"Option (4)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, &#x27;BACKED&#x27; is coded as &#x27;GHNFDE&#x27; and &#x27;CLOSER&#x27; is coded as &#x27;UHVROF&#x27;. How will &#x27;JUNIOR&#x27; be coded in the same language?"
     },
     {
       "id": 8,
@@ -174,7 +187,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Given: (4, 2, 18) (1, 7, 24) (5, 4, ?) Logic: 'Row wise' First row → Third number = [(First number + Second number) × 3] First row (4, 2, 18) → ⇒ [(4 + 2) × 3] ⇒ (6 × 3) = 18 Second row (1, 7, 24) → ⇒ [(1 + 7) × 3] ⇒ (8 × 3) = 24 Similarly, for the third row (5, 4, ?) → ⇒ [(5 + 4) × 3] ⇒ (9 × 3) = 27 Here, the question mark(?) is replaced by 27. Hence, the correct answer is \"Option (2)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. (4, 2, 18) (1, 7, 24) (5, 4, ?) (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)"
     },
     {
       "id": 9,
@@ -191,24 +205,33 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "Here, we use the BODMAS table given below: Given: ⇒ 16 * 31 * 18 * 2 * 11 * 494 (1) −, ×, +, ÷, = ⇒ 16 * 31 * 18 * 2 * 11 * 494 After putting the signs: ⇒ 16 - 31 × 18 + 2 ÷ 11 = 494 Apply BODMAS rule: ⇒ 16 - 31 × 18 + 0.1818 ⇒ 16 - 558 + 0.1818 ⇒ 16.18 - 558 = (-541.82) Here, the equation is not satisfied. (2)÷, +, −, ×, = ⇒ 16 * 31 * 18 * 2 * 11 * 494 After putting the signs: ⇒ 16 ÷ 31 + 18 - 2 × 11 = 494 Apply BODMAS rule: ⇒ 0.516 + 18 - 2 × 11 ⇒ 0.516 + 18 - 22 ⇒ 18.516 - 22 = 3.48 Here, the",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. 16 * 31 * 18 * 2 * 11 * 494"
     },
     {
       "id": 10,
       "section": "reasoning",
       "text": "Select the figure that will replace the question mark (?) in the following figure series.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-20_shift-3_english/q10_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-3_english/q10_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-3_english/q10_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-3_english/q10_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols move as shown below. From Figure (2) to (3): The symbols move as shown below. From Figure (3) to (4): The symbols move as shown below. From Figure (4) to Answer Figure (5): The symbols move as shown below. Hence, the correct answer is \"Option (4)\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "question_image": "img/papers/2023_2023-07-20_shift-3_english/q10_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-20_shift-3_english/q10_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-3_english/q10_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-3_english/q10_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-3_english/q10_opt_d.png"
+      }
     },
     {
       "id": 11,
@@ -225,7 +248,9 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "Given: 17, 24, 38, 59, 87,? Logic: Addition of consecutive multiple of 7. Here, '122' is the next number. Hence, the correct answer is \"Option (1)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the number from among the given options that can replace the question mark (?) in the following series. 17, 24, 38, 59, 87, ?",
+      "question_image": "img/papers/2023_2023-07-20_shift-3_english/q11_question.png"
     },
     {
       "id": 12,
@@ -233,16 +258,23 @@
       "text": "Select the correct mirror image of the given figure when the mirror is placed at the right side of the figure.",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "b": "img/papers/2023_2023-07-20_shift-3_english/q12_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-3_english/q12_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-3_english/q12_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The mirror image of the given figure is: Hence, the correct answer is \"Option (3)\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at the right side of the figure.",
+      "question_image": "img/papers/2023_2023-07-20_shift-3_english/q12_question.png",
+      "option_images": {
+        "b": "img/papers/2023_2023-07-20_shift-3_english/q12_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-3_english/q12_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-3_english/q12_opt_d.png"
+      }
     },
     {
       "id": 14,
@@ -259,7 +291,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Given: 192 ∶ 24 ∶∶ 48 ∶ 12 ∶∶ 432 ∶ ? Logic: First number = [(Second number ÷ 3) × Second number] 192 : 24 → ⇒[(24 ÷ 3) × 24] ⇒ (8 × 24) = 192 48 : 12 → ⇒[(12 ÷ 3) × 12] ⇒ (4 × 12) = 48 Similarly, for '432 : ?' → ⇒ [(y ÷ 3) × y] = 432 ⇒ y2 = 1296 ⇒ y = 36 Here, '432 : 36' is the correct pair. Hence, the correct answer is \"Option (4)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 192 ∶ 24 ∶∶ 48 ∶ 12 ∶∶ 432 ∶ ?"
     },
     {
       "id": 15,
@@ -276,16 +309,17 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Here, we use the table given below: Logic: Code is formed after 2 is subtracted from each letter's positional value. 'DGOUT' is written as '25131918' → 'RCQFM' is written as '16115411' → Similarly, 'OVHPI' will be coded as: Here, 'OVHPI' is coded as '13206147'. Hence, the correct answer is \"Option (3)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, if &#x27;DGOUT&#x27; is written as &#x27;25131918&#x27; and &#x27;RCQFM&#x27; is written as &#x27;16115411&#x27;, how will &#x27;OVHPI&#x27; be written in the same code language?"
     },
     {
       "id": 16,
       "section": "reasoning",
       "text": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-20_shift-3_english/q16_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-3_english/q16_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-3_english/q16_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -293,7 +327,14 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The mirror image of the given figure is: Hence, the correct answer is \"Option (3)\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side?",
+      "question_image": "img/papers/2023_2023-07-20_shift-3_english/q16_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-20_shift-3_english/q16_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-3_english/q16_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-3_english/q16_opt_c.png"
+      }
     },
     {
       "id": 17,
@@ -310,12 +351,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Given: School : Principal → Principal is the head of the school. Similarly, Prison : Jailor → Jailor is the head of the prison. Here, 'Prison : Jailor' is the correct pair. Hence, the correct answer is \"Option (4)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) School ∶ Principal ∶∶ Prison ∶ ?"
     },
     {
       "id": 18,
       "section": "reasoning",
-      "text": "If, 'B % D' means 'B is the brother of D', 'B & D' means 'B is the mother of D', 'B × D' means 'B is the husband of D', 'B # D' means 'B is the sister of D', 'B $ D' means 'B is the son of D', 'B @ D' means 'B is the father of D', then which of the given options is correct regarding the following expression? S & Z $ F % B % E @ G",
+      "text": "If, 'B % D' means 'B is the brother of D', 'B & D' means 'B is the mother of D', 'B × D' means 'B is the husband of D', 'B # D' means 'B is the sister of D', 'B $ D' means 'B is the son of D', 'B @ D' means 'B is the father of D', then which of the given options is correct regarding the following expression? S & Z $ F % B % E @ G",
       "options": {
         "a": "E is the sister of F.",
         "b": "Z is the son of E's brother.",
@@ -327,7 +369,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Preparing the family tree diagram by using the following symbols: As per the given data: B is Symbol % & × # $ @ Means Brother Mother Husband Sister Son Father of D Given expression: 'S & Z $ F % B % E @ G' S is the mother of Z, Z is the son of F, F is the brother of B, B is the brother of E and E is the father of G. Checking all the options: 1. E is the sister of F. → Incorrect 2. Z is the son of E's brother. → Correct 3. S is the mother of G. → Incorrect 4. B is the maternal uncle of Z. → Inco",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "If, &#x27;B % D&#x27; means &#x27;B is the brother of D&#x27;, &#x27;B &amp; D&#x27; means &#x27;B is the mother of D&#x27;, &#x27;B × D&#x27; means &#x27;B is the husband of D&#x27;, &#x27;B # D&#x27; means &#x27;B is the sister of D&#x27;, &#x27;B $ D&#x27; means &#x27;B is the son of D&#x27;, &#x27;B @ D&#x27; means &#x27;B is the father of D&#x27;, then which of the given options is correct regarding the following expression? S &amp; Z $ F % B % E @ G"
     },
     {
       "id": 19,
@@ -344,7 +387,9 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "Given; DMHR, AJEO, XGBL, ?, RAVF Logic:3 is subtracted from each letter's positional value. Here, 'UDYI' is the missing term. Hence, the correct answer is \"Option (1)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which of the given letter-clusters will replace the question mark (?) in the following series? DMHR, AJEO, XGBL, ?, RAVF",
+      "question_image": "img/papers/2023_2023-07-20_shift-3_english/q19_question.png"
     },
     {
       "id": 20,
@@ -352,16 +397,23 @@
       "text": "Select the option figure which is embedded in the given figure. (Rotation is NOT allowed).",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "b": "img/papers/2023_2023-07-20_shift-3_english/q20_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-3_english/q20_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-3_english/q20_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The embedded part of this image is: Hence, the correct answer is \"Option (1)\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the option figure which is embedded in the given figure. (Rotation is NOT allowed).",
+      "question_image": "img/papers/2023_2023-07-20_shift-3_english/q20_question.png",
+      "option_images": {
+        "b": "img/papers/2023_2023-07-20_shift-3_english/q20_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-3_english/q20_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-3_english/q20_opt_d.png"
+      }
     },
     {
       "id": 21,
@@ -378,16 +430,17 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "The logic followed here is, Logic: Both words are synonyms. Let's check as per the logic, Blank: Empty → Both are synonyms. Similarly, Void: ? → Void is the synonym of Vacuum. Hence, the correct answer is \"Vacuum\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "&#x27;Blank&#x27; is related to &#x27;Empty&#x27; in the same way as &#x27;Void&#x27; is related to &#x27;_______&#x27;."
     },
     {
       "id": 22,
       "section": "reasoning",
       "text": "Which of the given figures when placed in the 5th position would continue the series that is established by the first four figures?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-20_shift-3_english/q22_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-3_english/q22_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-3_english/q22_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -395,7 +448,14 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The logic followed here is, Logic: The cross sign is moving along the corners in clockwise direction. In figure 1 & 2, In figure 2 & 3, In figure 3 & 4, In figure 4 & 5, Hence, the correct answer is \"Option 1\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Which of the given figures when placed in the 5th position would continue the series that is established by the first four figures?",
+      "question_image": "img/papers/2023_2023-07-20_shift-3_english/q22_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-20_shift-3_english/q22_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-3_english/q22_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-3_english/q22_opt_c.png"
+      }
     },
     {
       "id": 23,
@@ -412,7 +472,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Let's check each option, 1 A S S R D A T R T D A T S R D A T S R D 2 A T S R D A T S R D A T S R D A T S R D 3 A T S R D A T S R D A T S R A D T S R D 4 A T S R D A T S R D A D S R T A T S R D Here, we can see that Option 2 follows a repeating pattern of \"ATSRD\". Hence, the correct answer is \"ATSRTDAR\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. _ _ SRDAT _ _ DA _ SR _ _ TS _ D"
     },
     {
       "id": 24,
@@ -429,7 +490,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "c",
       "explanation": "The logic followed here is, Logic: Second Number = (First Number)2 + 2 Let's check each option as per the logic, 1) 19 ∶ 363 → 363 = (19)2 + 2 → 363 = 361 + 2 → 363 = 363 2) 13 ∶ 171 → 171 = (13)2 + 2 → 171 = 169 + 2 → 171 = 171 3) 3 ∶ 17 → 17 = (3)2 + 2 → 17 = 9 + 2 → 17 ≠ 11 → Doesn't satisfy the logic. 4) 7 ∶ 51 → 51 = (7)2 + 2 → 51 = 49 + 2 → 51 = 51 Here, we can see that only Option 3 doesn't satisfy the logic. Hence, the correct answer is \"3 ∶ 17\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs except one. Find that odd number pair."
     },
     {
       "id": 25,
@@ -446,7 +508,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The logic followed here is, Logic: The letters are coded as their positional values. DEAF: 4516 KILL: 1191212 Similarly, LORD: ? Hence, the correct answer is \"1215184\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, &quot;DEAF&quot; is written as &quot;4516&quot; and &quot;KILL&quot; is written as &quot;1191212&quot;. How will &quot;LORD&quot; be written in that language?"
     },
     {
       "id": 26,
@@ -463,7 +526,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Marchantia. Key Points Liverworts:- These are non-vascular plants that belong to the phylum Hepatophyta. The umbrella-shaped structures that raise gametangia above the main gametophyte body are known as archegoniophores. These archegoniophores are found in the genus Marchantia. Marchantia:- It is a genus of liverworts, which are a type of non-vascular plant often found in moist and damp environments. Liverworts belong to the division Marchantiophyta and are some of the earl",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which type of liverworts form umbrella-shaped structures that raise gametangia above the main gametophyte body and sporophytes develop below these structures?"
     },
     {
       "id": 27,
@@ -480,7 +544,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is 1966-1969. Key Points Plan Holiday:- It was a break in the Five Year Plans of India, during which no new plan was launched. It was from 1966 to 1969 when the third plan ended and the fourth plan began. The break was taken to evaluate the progress of the previous plans and to make necessary changes in the upcoming plan. The decision to take a Plan Holiday was made by the then Prime Minister of India, Indira Gandhi. The Plan Holiday helped in improving the economy and reducin",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In Five year plans, Plan Holiday is from ______."
     },
     {
       "id": 28,
@@ -497,7 +562,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Mahatma Gandhi. Key Points Mahatma Gandhi:- Mohandas Karamchand Gandhi, was a prominent leader of the Indian independence movement against British colonial rule. He is celebrated for his philosophy of nonviolent resistance, which he called \"Satyagraha,\" and his tireless efforts to achieve social and political change through peaceful means. He attended the Second Round Table Conference. Second Round Table Conference:- It was held in London from September to December 1931. Th",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following leaders from INC attended the Second Round Table Conference?"
     },
     {
       "id": 29,
@@ -514,7 +580,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Rahul Dev Barman. Key Points Rahul Dev Barman:- He was a versatile music composer who worked in Bollywood films from the 1960s to the 1990s. He is known for his unique style of blending Indian classical music with western music. He is known as \"Pancham Da\" in the music industry. Additional Information Sachin Dev Barman:- He was Rahul Dev Barman's father and also a famous music composer. Kishore Kumar:- He was a playback singer and actor, not a music composer. Nitin Mukesh:-",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following Indian musicians is known as &#x27;Pancham Da&#x27;?"
     },
     {
       "id": 30,
@@ -531,7 +598,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Nethra Kumanan. Key Points Nethra Kumanan became the first Indian female sailor to qualify for the Olympics in April 2021. She qualified for the Tokyo 2020 Olympics in the Laser Radial event. This is a historic achievement for Indian sailing and for women in sports in India. Nethra Kumanan is from Tamil Nadu and started sailing at the age of 14. She has won several medals in national and international sailing competitions. Kumanan is also the first Indian woman to win a med",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following became the first Indian female sailor to qualify for the Olympics when she qualified for the Tokyo 2020 Olympics?"
     },
     {
       "id": 31,
@@ -548,7 +616,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Kerala. Key Points Kerala hosted the National Games for the second time, the first being in 1987. The 35th National Games were held from 31st January to 14th February 2015. Over 12,000 athletes from 36 states and union territories participated in 33 sports disciplines. Kerala emerged as the overall champions with a total of 162 medals, including 54 gold, 48 silver, and 60 bronze medals. Additional Information Goa hosted the 37th National Games in the year 2023. Mumbai has n",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Where were the 35th National Games held in the year 2015?"
     },
     {
       "id": 32,
@@ -565,7 +634,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Exim Bank and SIDBI. Key Points Exim Bank and SIDBI sponsored the 'Ubharte Sitaare Fund' in August 2021. The 'Ubharte Sitaare Fund' is a scheme launched by SIDBI to support micro, small, and medium enterprises (MSMEs) in the country. Exim Bank and SIDBI have jointly set up a Rs. 400 crore fund to support MSMEs in sectors such as pharmaceuticals, healthcare, food processing, and chemicals. The fund aims to provide financial assistance to MSMEs for expansion, capacity buildin",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following sponsored &#x27;Ubharte Sitaare Fund&#x27;, in August 2021?"
     },
     {
       "id": 33,
@@ -582,7 +652,8 @@
       "topic": "Geography — Lucent GK Chapter 9-12",
       "correct_answer": "c",
       "explanation": "The correct answer is About 700. Key Points Bangladesh has around 700 rivers and tributaries, which cover a total length of over 24,000 km and provide a vital source of water for agriculture, fisheries, and other economic activities. Bangladesh is a country with a complex network of rivers and tributaries, which crisscross the country and provide an essential means of transportation, irrigation, and livelihood for millions of people. The major rivers in Bangladesh are the Brahmaputra, the Ganges",
-      "lucent_reference": "Geography — Lucent GK Chapter 9-12"
+      "lucent_reference": "Geography — Lucent GK Chapter 9-12",
+      "text_html": "What is the total number of rivers including tributaries in Bangladesh?"
     },
     {
       "id": 34,
@@ -599,7 +670,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Kathakali. Key Points 'Kalasam' is a dance sequence that is performed in the Kerala-based classical dance form of Kathakali. Kathakali is a highly stylized dance-drama that originated in the 17th century in Kerala. The dance form is known for its elaborate make-up, costumes, facial expressions, and gestures that are used to convey a story. Additional Information Kathak - a classical dance form from North India that emphasizes footwork and fast spins. Bharatanatyam - a class",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "&#x27;Kalasam&#x27; is a dance sequence in which of the following classical dances of India?"
     },
     {
       "id": 35,
@@ -616,7 +688,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Theosophical Society. Key Points Annie Besant was a British socialist, women's rights activist, and theosophist who played a significant role in India's struggle for independence from British rule. She promoted the studies of ancient Indian religions, philosophies, and doctrines through the Theosophical Society. Annie Besant became the President of the Theosophical Society in 1907, which was founded in New York in 1875. The Theosophical Society aimed to promote the study of",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Through which of the following organisations did Annie Besant promote the studies of ancient Indian religions, philosophies and doctrines?"
     },
     {
       "id": 36,
@@ -633,7 +706,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Marital rape. Key Points The PILs challenge the exception clause in Section 375 which excludes marital rape from the definition of rape. The challenge is significant as it could lead to the criminalization of marital rape and provide more protection to women against sexual violence within marriage. Physical torture, dowry death, and suicide are not exceptions in Section 375, but they are related to crimes against women in India. Physical torture and dowry death are often as",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In February 2022, the Delhi High Court reserved judgement on a series of Public Interest Litigations (PILs) challenging which exception in Section 375 of the Indian Penal Code (IPC)?"
     },
     {
       "id": 37,
@@ -650,7 +724,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Brain coral. Key Points Meandrina is the generic name of brain coral, which belongs to the Coelenterata phylum of marine animals. Brain corals are colonial animals that have tube-shaped bodies with ridges and valleys on their surface, resembling the folds of the human brain. They are found in shallow tropical waters of the Atlantic, Caribbean, and Indo-Pacific regions and play a vital role in reef-building and ecosystem maintenance. Brain corals feed on plankton and organic",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Meandrina is the generic name of which Coelenterata animal having soft tube-shaped bodies that live together in large groups?"
     },
     {
       "id": 38,
@@ -667,7 +742,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is President. Key Points The Chairman of a State Public Service Commission is appointed by the Governor of the state. The Constitution of India provides that the Chairman of a State Public Service Commission can be removed by the order of the President of India. The President can remove the Chairman of a State Public Service Commission only after an inquiry into the charges against him/her has been conducted. The Chairman of a State Public Service Commission can be removed on ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The Chairman of a State Public Service Commission can be removed by the order of the ________."
     },
     {
       "id": 39,
@@ -684,7 +760,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is indirect tax. Key Points Goods and Service Tax (GST) is a type of indirect tax that is levied on the sale of goods and services. It is an example of an indirect tax because it is not directly paid by the consumer to the government, but rather collected by businesses and then remitted to the government. GST was introduced in India in 2017 to replace multiple indirect taxes such as excise duty, service tax, and value- added tax (VAT). The aim was to simplify the tax system an",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Goods and Service Tax is an example of ________."
     },
     {
       "id": 40,
@@ -701,7 +778,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Moist Tropical Semi-Evergreen Vegetation. Key Points The plateau of Meghalaya, Sahyadri, and the central and southern islands of the Nicobar group are located in regions with a tropical climate and abundant rainfall. This type of climate supports the growth of moist tropical vegetation. Moist Tropical Semi-Evergreen Vegetation is a type of vegetation that is characterized by trees that shed their leaves partially during the dry season. This allows the trees to conserve wate",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "What type of vegetation is found in the plateau of Meghalaya, Sahyadri and the central and southern islands of the Nicobar group?"
     },
     {
       "id": 41,
@@ -718,7 +796,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Bombay to Thane. Key Points The first railway line in India was started from Bombay (now Mumbai) to Thane in 1853. This railway line was constructed by the Great Indian Peninsular Railway (GIPR), which was later renamed as the Central Railway. The distance between Bombay and Thane is around 34 km and the first train on this route was hauled by three steam locomotives named Sahib, Sindh and Sultan. The inauguration of this railway line was done by Lord Dalhousie, who was the",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The first railway line in India was started from _______ to _______ in 1853."
     },
     {
       "id": 42,
@@ -735,7 +814,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is sulphur hexafluoride. Key Points Sulphur hexafluoride is a synthetic fluorinated gas with an extremely stable molecular structure, making it the most potent greenhouse gas ever found. It has a global warming potential of 23,500 times that of CO2, meaning that it traps 23,500 times more heat in the atmosphere than CO2. Sulphur hexafluoride is commonly used in electrical transmission and distribution equipment, as well as in the production of magnesium and aluminium. Addition",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following is a synthetic fluorinated compound with an extremely stable molecular structure known to be the most potent greenhouse gas ever found?"
     },
     {
       "id": 43,
@@ -752,7 +832,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Kudirai Chettis. Key Points The local communities of merchants in the Vijayanagara empire were known as Kudirai Chettis. Kudirai Chettis were mainly involved in the trade of horses. They were considered an important part of the trading community in the empire. Kudirai Chettis were known for their business acumen and were respected for their wealth and influence. Additional Information Rachavarus were the cultivators who worked on the lands owned by the Vijayanagara empire. ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The local communities of merchants were known as ________ in the Vijayanagara empire."
     },
     {
       "id": 44,
@@ -769,7 +850,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "a",
       "explanation": "The correct answer is Article 22. Key Points Article 22 of the Indian Constitution provides relief to an Indian citizen who is arrested and denied the right to be defended. Article 22(1) provides that every person who is arrested and detained in custody shall be informed of the grounds of such arrest and shall be allowed to consult and be defended by a legal practitioner of his choice Article 22(2) states that every person who is arrested and detained in custody shall be produced before the near",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "In case an Indian citizen is arrested and denied the right to be defended, then in such a situation, which Article of the Indian Constitution can provide a relief?"
     },
     {
       "id": 45,
@@ -786,7 +868,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Vishnu Gupta. Key Points Vishnu Gupta, also known as Chanakya or Kautilya, wrote the Arthashastra during the Mauryan period. The Arthashastra is an ancient Indian text that discusses statecraft, economic policy, and military strategy. Kautilya is traditionally credited as the author of the text and he wrote it as a kind of handbook for kings, specifically for Chandragupta Maurya. The text extensively covers topics like administration, foreign policy, law, civil duties, puni",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who wrote the Mauryan period book Arthashastra?"
     },
     {
       "id": 46,
@@ -803,7 +886,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Blossom shower. Key Points Blossom shower is a weather phenomenon that occurs in Karnataka during the months of February and March, which helps the coffee flowers to blossom. This shower is a combination of light rain and sunshine, which is essential for the growth of coffee flowers. These pre-monsoon showers are critical for the timely blossoming of coffee flowers and the subsequent development of the beans. A good Blossom shower is integral to the yield and quality of the",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following helps the coffee flowers to blossom in Karnataka?"
     },
     {
       "id": 47,
@@ -820,7 +904,8 @@
       "topic": "Indian History — Lucent GK Chapter 4-8",
       "correct_answer": "d",
       "explanation": "The correct answer is 76th. Key Points India celebrated its 76th Independence Day on August 15, 2022, marking the day when the country gained freedom from British colonial rule in 1947. The day is a national holiday and is celebrated with great enthusiasm across the country, with flag-hoisting ceremonies, parades, cultural programs, and patriotic speeches. The first Independence Day was celebrated on August 15, 1947, when India's first Prime Minister, Jawaharlal Nehru, raised the national flag a",
-      "lucent_reference": "Indian History — Lucent GK Chapter 4-8"
+      "lucent_reference": "Indian History — Lucent GK Chapter 4-8",
+      "text_html": "On August 15, 2022, India celebrated its ________ Independence Day from the British rule."
     },
     {
       "id": 48,
@@ -837,7 +922,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer isGhaghara.Key Points The Ghaghara is a perennial transboundary river originating on the Tibetan Plateau. It is one of the major tributaries of the Ganges, joining it in the Indian state of Uttar Pradesh. The Tila, Seti and Beri are some of the many tributaries of the Ghaghara, contributing to its flow. The Ghaghara River is known for its high potential for hydropower generation. It also supports a significant population through its rich plains in India and Nepal. Additional I",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Tila, Seti and Beri are the tributaries of:"
     },
     {
       "id": 49,
@@ -854,7 +940,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Gujarat. Key Points The 36th National Games were held in 2022 in the state of Gujarat. Gujarat hosted the National Games for the first time in its history. The games were held in various cities across the state, including Ahmedabad, Gandhinagar, and Surat. The National Games is a biennial multi-sport event in which athletes from different states of India participate. The event is organized by the Indian Olympic Association (IOA). The 36th National Games were originally sche",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The 36th National games was organised by _________."
     },
     {
       "id": 50,
@@ -871,7 +958,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Kuchipudi. Key Points The National Nritya Shiromani Award 2022 was awarded to Aparna Satheesan for the Kuchipudi dance form. Kuchipudi is a classical Indian dance form that originated in the state of Andhra Pradesh. It is known for its graceful movements, intricate footwork, and expressive facial expressions. The other options mentioned in the question are also classical Indian dance forms, but they are different from Kuchipudi in terms of their origin, style, and repertoir",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The National Nritya Shiromani Award 2022 was awarded to Aparna Satheesan for which of the following dance forms?"
     },
     {
       "id": 51,
@@ -888,7 +976,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "c",
       "explanation": "GIven: From a point Q, the length of the tangent to a circle is 20 cm and the distance of Q from the centre of the circle is 25 cm. Calculation: Let radius is r By Pythagoras theorem , ⇒ 252 = r2 + 202 ⇒ r2 = 252 - 202 ⇒ r2 = 225 ⇒ r = 15 The radius of the circle is 15cm",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "From a point Q, the length of the tangent to a circle is 20 cm and the distance of Q from the centre of the circle is 25 cm. The radius of the circle is:"
     },
     {
       "id": 52,
@@ -905,7 +994,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Calculation: 8 + (−9 − 3) − (−12 − 5) ⇒ 8 -12 +17 = 13 ∴ The correct option is 2",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Solve the following expression. 8 + (−9 − 3) − (−12 − 5)"
     },
     {
       "id": 53,
@@ -922,7 +1012,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: Supraja and Kausalya can complete a work in 30 days and 20 days, respectively. Supraja starts the work and they work on alternate days. Concept used: Efficiency = (Total work / Total time taken) Efficiency = work done in a single day Calculation: Let the total work is the 60 units (LCM of 30 and 20) The efficiency of Supraja is 60 / 30 = 2 units The efficiency of Kausalya is 60 / 20 = 3 units In 2 days they do 3 + 2 = 5 units 75% of the total work is 60 × 3/4 = 45 units So they will take ",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Supraja and Kausalya can complete a work in 30 days and 20 days, respectively. If Supraja starts the work and they work on alternate days, in how many days will 75% of the work be completed?"
     },
     {
       "id": 54,
@@ -939,7 +1030,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Given: A and B can finish a work in 9 days, B and C can finish it in 12 days and C and A can finish in 18 days. Concept used: Efficiency = (Total work / Total time taken) Efficiency = work done in a single day Calculation: Let total work is 72 units ( LCM of 9, 12 , and18 and) The efficiency of A+B = 72 /9 ⇒ 8 units The efficiency of B+C = 72 / 12 ⇒ 6 units The efficiency of A+C = 72 / 18 ⇒ 4 units Total efficiency of A + B + C is (8+ 6 + 4) / 2 = 9 The number of days required is 72 / 9 = 8 days",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A and B can do a project in 9 days. B and C can do it in 12 days while C and A can do it in 18 days. In how many days A, B and C all working together, can finish the project?"
     },
     {
       "id": 55,
@@ -956,7 +1048,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "c",
       "explanation": "Given: In a circle with centre O, PA and PB are the tangents at A and B, respectively, from an external point P. ∠APB = 24° Calculation: ∠AOB = 180° - ∠APB ⇒ 180° - 24° = 156°",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "In a circle with centre O, PA and PB are the tangents at A and B, respectively, from an external point P. If ∠APB = 24°, then find ∠AOB."
     },
     {
       "id": 56,
@@ -973,7 +1066,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Given: A and B working together can finish a piece of work in 8 days while B alone can do it in 24 days. Concept used: Efficiency = (Total work / Total time taken) Efficiency = work done in a single day Calculation: Let the total work is the 24 units (LCM of 8 and 24) The efficiency of A + B is 24 / 8 = 3 units The efficiency of A is 24 / 24 = 1 unit The efficiency of B is (3 - 1) = 2 units The number of days B takes 24 / 2 = 12 days. ∴ The correct option is 3",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A and B working together can finish a piece of work in 8 days while B alone can do it in 24 days. In how many days can A alone finish the work?"
     },
     {
       "id": 57,
@@ -990,7 +1084,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given: A person invests Rs. 9,840 at 5% per annum simple interest to obtain a total amount of Rs. 12,300 Formula used: Simple interest = P × R × T / 100 [ P = principal, R = rate of interest, T = time] Calculation: Let,T = time Simple interest got by the person is 12300 - 9840 = Rs 2460 As per the formula, 2460 = 9840 × 5 × T / 100 ⇒ T = 2460 /492 = 5 years ∴ The correct option is1",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A person invests Rs. 9,840 at 5% per annum simple interest to obtain a total amount of Rs. 12,300. For how many years did he invest the sum?"
     },
     {
       "id": 58,
@@ -1007,7 +1102,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Given: P gives Q a head-start of 2 seconds in a 400 m race, but both finish the race at the same time. The speed of Q is 2 m/sec. Calculation: Time taken by Q to finish the race is 400 / 2 = 200 sec Time taken by P to finish the race is 200 - 2 = 198 secs ∴ The correct option is 1",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "P gives Q a head-start of 2 seconds in a 400 m race, but both finish the race at the same time. Find the time taken by P to finish the race if the speed of Q is 2 m/sec."
     },
     {
       "id": 59,
@@ -1024,7 +1120,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given: The price of an article is increased by r%. The new price was decreased by r% later. Now the latest price is Rs. 1. Concept used: If the price of an article is increased by r% and then decreased by r% , the total decrease is (r/100)2 Calculation: Let the old price be Rs x As per the question, ⇒ x - x × (r/100)2 = 1 ⇒ x = ∴ The correct option is 1",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The price of an article is increased by r%. The new price was decreased by r% later. Now the latest price is Rs. 1. What was the original price of the article?"
     },
     {
       "id": 60,
@@ -1041,7 +1138,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Calculation: The sales of product A is 20 thousand The sales of product E is 40 thousand The ratio will be 20 : 40 = 1:2 The approximate ratio of sales of product A to product E in 2019 is 1: 2",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "Study the given bar-graph and answer the question that follows. A company provides five different products. The sales of these five products (in 1000 number of packs) during 2019 are shown in the bar-graph. What is the approximate ratio of sales of product A to product E in 2019?"
     },
     {
       "id": 61,
@@ -1058,7 +1156,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: The cost of 50 dozens of bananas is Rs. 2,400 and the transport cost per banana is Rs. 0.25. The selling price is Rs. 10 for a pair of bananas. Concept used: SP = CP + Profit ​ 10000−r2 10000 Calculation: The cost price of 1 banana is, ⇒ 2400/(50×12) = Rs 4 After adding the transport cost the cost price is 4 + 0.25 = Rs 4.25 The selling price of each banana is 10 / 2 = Rs 5 Net profit is, 5 - 4.25 = 0.75 So profit percentage is, ⇒ (0.75/4.25) × 100 = 17.6 % ∴ The correct option is 2",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The cost of 50 dozens of bananas is Rs. 2,400 and the transport cost per banana is Rs. 0.25. The selling price is Rs. 10 for a pair of bananas. What is the profit percentage (rounded off up to one decimal place)?"
     },
     {
       "id": 62,
@@ -1075,7 +1174,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given: The three sides of a triangle are 12, 17 and x units. Concept used: For any given triangle, the sum of two sides of a triangle is always greater than the third side. Calculation: Sum of the two given sides is 12 + 17 = 29, So third side should be less than 29 And also greatest than 17 - 12 = 5 units ∴ The correct option is 1",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "The three sides of a triangle are 12, 17 and x units. Which of the following options is correct? ​ 10000−r2 10000 ​ 10000 10000−r2 ​ 100−r2 100 ​ 1−r2 100"
     },
     {
       "id": 63,
@@ -1092,7 +1192,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "Calculation: The demand for company w is 400 the production for company X is 800 As per the question, ⇒ × 800 = 400 ⇒ K = 50 ​ 100 k",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The following bar graph represents the demand and production for five companies, V, W, X, Y and Z. On the basis of the bar graph, answer the question. If K% of the production for company X equals the demand for company W, then K equals:"
     },
     {
       "id": 64,
@@ -1109,7 +1210,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: A thief is noticed by a policeman from a distance of 200 m. The thief starts running as soon as he is noticed, and the policeman chases him simultaneously. The thief and the policeman run at the speeds of 10 km/h and 11 km/h, respectively. Concept used: Distance = speed × time Calculation: Relative speed is (11 -10) × 5/18 = 5/18 m/s Distance covered in 6 × 60 = 360 secs is , ⇒ 360 × 5/18 = 100 meter ∴ The correct option is 2",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "A thief is noticed by a policeman from a distance of 200 m. The thief starts running as soon as he is noticed, and the policeman chases him simultaneously. The thief and the policeman run at the speeds of 10 km/h and 11 km/h, respectively. What is the distance (in m) between them after 6 min policeman starts chasing?"
     },
     {
       "id": 65,
@@ -1126,7 +1228,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Given: a + b + c = 7, ab + bc + ca = 11 and abc = −1 Formula used: a3 + b3 + c3 - 3abc = (a + b + c)(a2 + b2 + c2 - ab - bc - ca) (a + b + c)2 = ( a2 + b2 + c2 + 2ab + 2bc + 2ca) Calculation: (a2 + b2 + c2) = (a + b + c)2 - 2ab + 2bc + 2ca ⇒ (a2 + b2 + c2) = 49 - 22 ⇒ (a2 + b2 + c2) = 27 So, a3 + b3 + c3 - 3abc = 7× (27 - 11) ⇒ a3 + b3 + c3 - 3abc = 112 ⇒ a3 + b3 + c3 = 112 - 3 ⇒ a3 + b3 + c3 = 109 ∴ The correct option is3",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "If a + b + c = 7, ab + bc + ca = 11 and abc = −1, then a3 + b3 + c3 is equal to:"
     },
     {
       "id": 66,
@@ -1143,7 +1246,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Calculation: The maximum value of sinθ is 1 , where θ is 90° Again the value of cos90° = 0 So the maximum value of (sin12θ + cos20θ) is, ⇒ 1 + 0 = 1 ∴ The correct option is 3",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "The maximum value of (sin12θ + cos20θ) for all the real values of θ is:"
     },
     {
       "id": 67,
@@ -1160,7 +1264,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Calculation: tan2 60° + 3 cos2 30° − 2 sec2 30° − cot2 60°. ⇒ 2/3 × 3 + 3 × 3/4 - 2 × 4/3 - 3/4 × 1/3 ⇒ 2 + 9/4 - 8/3 - 1/4 ⇒ 4 - 8/3 ⇒ 4/3 = 1.33 ∴ The correct option is 3",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "Find the value of tan2 60° + 3 cos2 30° − 2 sec2 30° − cot2 60°."
     },
     {
       "id": 68,
@@ -1177,7 +1282,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Calculation: The square of 72 is equal to, 72 × 72 Let the number is x As per the question, ​3 2 ​4 3 ⇒ 216 × x = 72 × 72 ⇒ 3x = 72 ⇒ x = 24 ∴ The correct option is 3",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "The square of 72 is equal to the product of 216 and a number. Find the number."
     },
     {
       "id": 69,
@@ -1194,12 +1300,13 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: P and Q can do a job in 24 days, Q and R can do it in 30 days, while P and R can do it in 40 days. X is four times as efficient as P, Y is half as efficient as Q, and Z is 2.5 times as efficient as R. Determine the number of days required to complete the same job if X, Y and Z work together. Concept used: Efficiency = (Total work / Total time taken) Efficiency = work done in a single day Calculation: Let total work is 120 units ( LCM of 24, 30 , and 40 and) The efficiency of P+Q = 120 /24",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "P and Q can do a job in 24 days, Q and R can do it in 30 days, while P and R can do it in 40 days. X is four times as efficient as P, Y is half as efficient as Q, and Z is 2.5 times as efficient as R. Determine the number of days required to complete the same job if X, Y and Z work together. ​3 2 ​4 3"
     },
     {
       "id": 70,
       "section": "quant",
-      "text": "Simplify. 325 + 276 ÷ [150 − {9 × 9 + (83 − 4 × 15)}]",
+      "text": "Simplify. 325 + 276 ÷ [150 − {9 × 9 + (83 − 4 × 15)}]",
       "options": {
         "a": "332",
         "b": "333",
@@ -1211,7 +1318,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Concept used: Calculation: 325 + 276 ÷ [150 − {9 × 9 + (83 − 4 × 15)}] ⇒ 325 + 276 ÷ [150 − {9 × 9 + 23}] ⇒ 325 + 276 ÷ [150 − 104] ⇒ 325 + 276 ÷ 46 ⇒ 325 + 6 = 331",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Simplify. 325 + 276 ÷ [150 − {9 × 9 + (83 − 4 × 15)}]"
     },
     {
       "id": 71,
@@ -1228,7 +1336,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: A retailer announces a discount of 30% for selling an air-conditioner marked at Rs. 92,000. The cost price of the air-conditioner is 70% below the marked price. He offers a further discount of 20% if the buyer presents his membership card of the retailer's store Formula used: Selling Price (Sp) = Cp + ( ) × Cp Cp = ( ) × Sp Calculation: ​ 100 Profit ​ 100 + profit Percent 100 The selling price after giving 30% discount is ⇒ 92000 × 70/100 = Rs 64,400 The cost price is 92000 × 30/100 = Rs ",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A retailer announces a discount of 30% for selling an air-conditioner marked at Rs. 92,000. The cost price of the air-conditioner is 70% below the marked price. He offers a further discount of 20% if the buyer presents his membership card of the retailer&#x27;s store. The profit of the retailer with the membership card scheme is what percentage of the profit of the retailer without the membership card scheme?"
     },
     {
       "id": 72,
@@ -1245,7 +1354,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Calculation: As per the question, x - 1/x = 2√2 ⇒ (x + 1/x)2 - 4= 8 ⇒ (x + 1/x) = √12 = 2√3 Again, (x2 - 1/x2 )= 2√2 ×2 √3 ⇒ 4√6 Then, x6 - 1/x6 = (x2 - 1/x2 )3 +3 (x2 - 1/x2 ) ⇒ (4√6)3 + 12√6 ⇒ 384√ 6 + 12√6 = 396√6 ∴ The correct option is3",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "If = 2√2, and x &gt; 1, what is the value of ?"
     },
     {
       "id": 73,
@@ -1262,7 +1372,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Formula used: (A + B)2 = A2 + 2AB + B2 Calculation: ( 2y + 2/y) = 7 ⇒ (y + 1/y) = 7/2 ⇒ (y + 1/y)2 = 49/4 ⇒ = (49/4) - 2 ⇒ = 41/4",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "If = 7, find the value of . x − ​ ( x 1) x − ​ ( 6 x61 ) 2y + ​ ( y 2) y + ​ ( 2 y2 1 ) ​ 4 41 ​ 4 45 ​ 4 49 ​ 2 49"
     },
     {
       "id": 74,
@@ -1279,7 +1390,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "d",
       "explanation": "Given: The slant height of a cone is 10 cm, and the radius is 6 cm. Formula used: The curved surface area of the cone = πrl The radius is r cm and the slant height is l l2 = r2 + h2. Total surface = πr(l+r) Calculation: As per the question, The Total surface area of the cone is, ⇒ πr(l+r) ⇒ 3.14 × 6 (10+6) ⇒ 3.14 × 6 × 16 ⇒ 301.44 cm2 y + ​ ( 2 y2 1 ) y + ​ ( 2 y21 ) y + ​ ( 2 y21 ) ∴ The correct option is 4",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "The slant height of a cone is 10 cm, and the radius is 6 cm. What is the total surface area of the cone? Take π = 3.14"
     },
     {
       "id": 75,
@@ -1296,7 +1408,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Formula used: Sin (360 + θ) = sin θ Calculation: Sin (- 405°) = - sin (405°) ⇒ - sin (360 + 45) ⇒ - sin 45° = - (1/√2) ∴ The correct answer is - (1/√2).",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "What is the value of sin(−405°)? ​2 1 ​ 2 −1 ​ 2 ​5"
     },
     {
       "id": 76,
@@ -1313,7 +1426,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is \"it is raining very heavily.\" Key Points The idiom \"raining cats and dogs\" means heavy rain. (भारी वर्षा) Example: Don't forget to take your umbrella - it's raining cats and dogs out there. The idiom is often used in informal conversations and writing to describe a particularly heavy rainstorm. Other similar idioms include \"pouring rain\" and \"bucketing down.\" Therefore, the correct answer is Option 1.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the most appropriate meaning of the given idiom. Raining cats and dogs"
     },
     {
       "id": 77,
@@ -1330,7 +1444,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is \"Gentle.\" Key Points The given sentence talks about someone's behaviour being violent. The word 'violent' means using physical force to hurt or harm someone or something. (जिसमें किसी को चोट पहुँचाने या मारने के लिए भौतिक शक्ति का प्रयोग हो, हिंसक; हिंसात्‍मक, हिंसापूर्ण) Example: The demonstration started peacefully but later turned violent. The word 'gentle'means being kind and mild in nature. ((व्‍यक्ति) दयालु और शांत; बिना चोट पहुँचाए कोमलता से व्‍यवहार करने वाला; सौम्‍",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the most appropriate ANTONYM of the underlined word. He was quite violent in his behaviour."
     },
     {
       "id": 78,
@@ -1347,7 +1462,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is \"umpteen.\" Key Points The underlined word is \"very less,\" which indicates a decrease in the number of visitors. (बहुत कम) Example: The hardware complexity of the involution block is very less. \"Umpteen\" means a large, unspecified number. (बहुत बार; बहुत सारे, बहुतेरे, बहुत-से) Example:We've been there umpteen times and she still can't remember the way. \"Umpteen\" is an antonym for \"very less.\" The correct answer is Option 4. Correct sentence:We usually had umpteen visitors d",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Direction: Select the most appropriate ANTONYM of the underlined word in the given sentence to fill in the blank. We usually had ______ visitors dropping by, but now we have very less visitors."
     },
     {
       "id": 79,
@@ -1364,7 +1480,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The correct answer is \"had not committed it.\" Key Points The first half of the sentence is in the past tense, so to maintain the uniformity of the sentence, we must use the past perfect tense. \"Had not committed it\" is the past perfect tense of the verb \"to commit.\" The sentence structure is \"subject + verb + object,\" so the correct pronoun to use is \"he.\" The sentence is in the negative form, so \"not\" is required before the verb. The sentence is grammatically correct with the replacement option",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Direction: Select the most appropriate option that can substitute the underlined segment in the given sentence. The man was convicted of murder by the jury but he is not committed it."
     },
     {
       "id": 80,
@@ -1381,7 +1498,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "Here, the erroneous part is \"will be exercised.\" Key Points The verb 'exercised' is not appropriate in this context. The word \"exercised\" means to make use of something, for example, a power, right, etc. ((सत्ता, अधिकार आदि का) इस्‍तेमाल करना) Example:You should exercise your right to vote. The correct verb should be 'exerted.' 'Exerted' means to apply or bring about. (किसी वस्‍तु को प्रयोग में लाना (जैसे प्रभाव, ताक़त आदि)) Example:Parents exert a powerful influence on their children’s opinions",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. Hardik&#x27;s horoscope says / that the stars / will be exercised/ a benign influence on his life."
     },
     {
       "id": 81,
@@ -1398,7 +1516,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is \"Imposter.\" Key Points \"Imposter\" means someone who dishonestly pretends to be someone else in order to deceive others. (छद्मवेशी, पररूपधारक, बहुरूपिया) Example:The man was an imposter who had tricked the entire company with his fake credentials. Someone who dishonestly pretends to deceive under an assumed character means \"Imposter.\" The correct answer is option 1.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the option that can be used as a one-word substitute for the given group of words. Someone who dishonestly pretends to deceive under an assumed character"
     },
     {
       "id": 82,
@@ -1415,7 +1534,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is \"Today is the sixth day of our workshop. All the participants are highly enthusiastic.\" Key Points We use the definite article \"the\" with ordinal numbers (first, second, third, etc.) and sequence words (such as next and last) that precede a noun. Example: This is the third time you have been late. The word \"sixth\" is an ordinal number, so we must use \"the\" before it. The phrase \"all the participants\" is either neutral in stress, or slightly emphasizes \"participants.\" So, \"A",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Direction: Select the grammatically correct sentence."
     },
     {
       "id": 83,
@@ -1432,7 +1552,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The correct answer is \"Did they not attend the conference?\" Key Points The given sentence is in Passive Voice. It is in Simple Past Tense(Interrogative, Negative sentence ). As per the given question, we must change it to Active Voice. The structure of the given sentence is as follows: Did + Subject + not+ V1 + Object. (Active Voice) Was/were + Subject (objective case) + not + V3 + by + Object (subjective case). (Passive Voice) Example: Did they not solve the question? (Active Voice) Was the que",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Direction: Select the option that expresses the given sentence in active voice. Was the conference not attended by them?"
     },
     {
       "id": 84,
@@ -1449,7 +1570,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is \"Was she not beating the beggar?\" Key Points The given sentence is in Passive Voice. It is in Simple Past Tense(Interrogative, Negative sentence ). As per the given question, we must change it to Active Voice. The structure of the given sentence is as follows: Did + Subject + not+ V1 + Object. (Active Voice) Was/were + Subject (objective case) + not + V3 + by + Object (subjective case). (Passive Voice) Example: Did they not solve the question? (Active Voice) Was the questio",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Direction: Select the option that expresses the given sentence in active voice. Was the beggar not being beaten by her?"
     },
     {
       "id": 85,
@@ -1466,7 +1588,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is \"is coming to the meeting.\" Key Points The subject of the sentence is \"Neither John nor Simon\", which is a compound subject. When \"neither ...... nor\" links singular terms, the verb is singular. When the subjects are connected by \"nor\", the verb should agree with the subject closest to it. Example: Neither the car nor the truck is available. In this case, it is \"Simon.\" \"Is coming\" is the correct verb form for the singular subject \"Simon\". The correct answer is Option 4. Co",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Direction: Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select &#x27;No substitution&#x27;. Neither John nor Simon are coming to the meeting."
     },
     {
       "id": 86,
@@ -1483,7 +1606,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is \"Being a millionaire, he is leading a luxurious life.\" Key Points The correct spelling of the word is 'millionaire', not 'milionaire' or 'millinaire.' The word'millionaire' is a person who has a million pounds, dollars, etc.; a very rich person. (लखपति, करोड़पति; बहुत धनी व्‍यक्ति) Example:You want me to buy you a new car - do you think I'm a millionaire or something? The correct spelling of the word is 'luxurious', not 'luxurius' or 'luxurous.' The word \"luxurious\" means v",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Direction: The given sentence has some words with incorrect spellings. Select the most appropriate option that corrects the spellings. Being a milionaire, he is leading a luxurius life."
     },
     {
       "id": 87,
@@ -1500,7 +1624,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is \"Unfortunate.\" Key Points \"Hapless\" means unlucky or unfortunate. (अभागा; भाग्यहीन; दयनीय, अत्यंत दुःखी; नाख़ुश, उदास) Example: The hapless flood victims were stranded on rooftops for ten days. The word \"fortunate\" meanslucky. (भाग्‍यशाली) Example: It was fortunate that he was at home when you phoned. Therefore, the option that is similar in meaning to the given word is \"Unfortunate.\" The correct answer is Option 2. Additional Information Happy means feeling or expressing j",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the option that is similar in meaning to the given word. Hapless"
     },
     {
       "id": 88,
@@ -1517,7 +1642,8 @@
       "topic": "Reading Comprehension — daily RC practice",
       "correct_answer": "d",
       "explanation": "The correct answer is \"writing.\" Key Points \"Writing\" is the correct spelling of the word that fits in the blank. The word \"writing\" means to form letters or words on a surface with a pen or pencil. (लिखना (काग़ज़ पर क़लम या पेंसिल से)) Example:Write your name and address on the form. The sentence suggests that students today are not interested in this activity of writing. The correct answer is Option 4. Correct sentence:I find that students nowadays are not interested in writing letters by hand",
-      "lucent_reference": "English Comprehension — Lucent English section"
+      "lucent_reference": "English Comprehension — Lucent English section",
+      "text_html": "Select the most appropriate option to fill in the blank. I find that students nowadays are not interested in ______ letters by hand."
     },
     {
       "id": 89,
@@ -1534,7 +1660,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is \"Conspirasy.\" Key Points The correct spelling of the word is \"conspiracy.\" The word \"conspiracy\" means a secret plan by a group to do something unlawful or harmful. (अनुचित या गै़र-क़ानूनी काम की गुप्‍त योजना; षड्‌यंत्र, साज़िश) Example:The three men are accused of conspiracy. The correct answer is Option 3. Additional Information Consultancy means the provision of expert advice within a particular field. Constitution refers to a set of fundamental principles or established",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the INCORRECTLY spelt word."
     },
     {
       "id": 90,
@@ -1551,7 +1678,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is \"Vacillate.\" Key Points Vacillate means to keep changing your ideas or opinions about something, especially in a way that annoys other people. ((विचार या मत में) टुलमुल होना, डाँवाँडोल होना, प्रायः खीजते हुए आगा-पीछा करना) Example:Her mood vacillated between hope and despair. Waver between different opinions or actions means \"Vacillate.\" The correct answer is Option 4. Additional Information Sway means to move back and forth or to influence someone's opinion or decision. (झ",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the option that can be used as a one-word substitute for the given phrase. Waver between different opinions or actions"
     },
     {
       "id": 91,
@@ -1568,7 +1696,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is \"Pessimist.\" Key Points A \"pessimist\" is someone who always looks at the negative side of things. (निराशावादी व्‍यक्ति) Example:My friend is such a pessimist that she always expects the worst to happen. One who looks at the negative side of everything is called \"Pessimist.\" The correct answer is Option 4. Additional Information Optimist - A person who always looks at the positive side of things. (आशावादी व्यक्ति) Activist - A person who campaigns for social or political cha",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the option that can be used as a one-word substitute for the given group of words. One who looks at the negative side of everything"
     },
     {
       "id": 92,
@@ -1585,7 +1714,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is \"To deal with a difficult situation in a very direct or confident way.\" Key Points \"Taking a bull by the horns\" is an idiom that means confronting a difficult or challenging situation head-on. (किसी कठिन परिस्थिति से बहुत ही सीधे तरीके से निपटना) Example: I know this project is risky, but we need to take a bull by the horns and try our best to succeed. The idiom suggests that it is better to face a problem directly rather than avoid it or be passive. The correct answer is O",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the most appropriate meaning of the given idiom. Taking a bull by the horns"
     },
     {
       "id": 93,
@@ -1602,7 +1732,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is \"Active.\" Key Points 'Sluggish' means slow and lacking energy. (सुस्‍ती भरी धीमी गति से चलने या काम करने वाला; ढीला-ढाला) Example: A heavy lunch makes me sluggish in the afternoon. 'Active' means lively and full of energy. (सक्रिय, क्रियाशील; चुस्‍त, फुरतीला, जीवंत) Example:My grandfather is very active for his age. The most appropriate ANTONYM of the underlined word is \"Active.' The correct answer is Option 1. Additional Information Distorted means twisted or deformed. (शक",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate ANTONYM of the underlined word. Heavy outfits make the movement of trekkers sluggish."
     },
     {
       "id": 94,
@@ -1619,7 +1750,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The correct answer is \"nor rebuilding.\" Key Points The use of \"neither\" at the beginning of the sentence requires the use of a negative conjunction. The sentence requires a negative conjunction to show that the family is not interested in both selling and rebuilding the house. We use neither … nor when we are talking about two or more things that are not true or that do not happen. \"Nor\" is a negative conjunction that connects two negative clauses. The sentence would be grammatically incorrect i",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Direction: Select the most appropriate option that can substitute the underlined segment in the given sentence. The family is neither interested in selling the house or rebuilding it."
     },
     {
       "id": 95,
@@ -1636,12 +1768,13 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The correct answer is \"impudence.\" Key Points \"Temerity\" means audacity or boldness. (अत्यधिक विश्‍वासभरा आचरण जिसमें रुखेपन की झलक मिलती है; दुस्साहस, धृष्टता) Example:He had the temerity to call the teacher a liar! \"Impudence\" also means audacity or boldness. (निर्लज्जता, अशिष्‍टता) Example:With a hint of impudence she told him not to talk. Therefore, impudence is the most appropriate synonym for temerity in this context. The correct answer is Option 1. Additional Information Tedious means bor",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate synonym for the underlined word in the given sentence. She had the temerity to call her teacher a liar."
     },
     {
       "id": 96,
       "section": "english",
-      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The ______ (1) _______ of climate change is one of the most pressing issues facing the world today. Rising temperatures, extreme weather events and melting ice caps are just a few of the ______ (2) _______ of a changing climate. To combat this, many countries have pledged to reduce their greenhouse gas emissions, but progress has been slow. In addition, some people are still sceptical of the ______ (3) _______ of climate change or believe that it's a natural occurrence that humans can't do much about. However, scientists agree that urgent action is needed to prevent the worst impacts of climate change. This includes not only reducing emissions but also adapting to the changes that have already ______ (4) _______. This might involve building sea walls to protect against rising sea levels, planting drought-resistant crops or developing new technologies to remove carbon from the atmosphere. Ultimately, addressing climate change will require a ______ (5) _______ effort from individuals, governments and businesses around the world. Select the most appropriate option to fill in blank no. 1.",
+      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The ______ (1) _______ of climate change is one of the most pressing issues facing the world today. Rising temperatures, extreme weather events and melting ice caps are just a few of the ______ (2) _______ of a changing climate. To combat this, many countries have pledged to reduce their greenhouse gas emissions, but progress has been slow. In addition, some people are still sceptical of the ______ (3) _______ of climate change or believe that it's a natural occurrence that humans can't do much about. However, scientists agree that urgent action is needed to prevent the worst impacts of climate change. This includes not only reducing emissions but also adapting to the changes that have already ______ (4) _______. This might involve building sea walls to protect against rising sea levels, planting drought-resistant crops or developing new technologies to remove carbon from the atmosphere. Ultimately, addressing climate change will require a ______ (5) _______ effort from individuals, governments and businesses around the world. Select the most appropriate option to fill in blank no. 1.",
       "options": {
         "a": "advantage",
         "b": "challenge",
@@ -1653,12 +1786,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is \"challenge.\" Key Points \"Challenge\" fits best in the sentence as it refers to a difficulty or obstacle. The word \"challenge\" means something new and difficult that forces you to make a lot of effort. (चुनौती) Example: The company will have to face many challenges in the coming months. \"Aspect\" could work, but \"challenge\" is a more appropriate and fitting word. The correct answer is Option 2. Correct passage: The challenge of climate change is one of the most pressing issues",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The ______ (1) _______ of climate change is one of the most pressing issues facing the world today. Rising temperatures, extreme weather events and melting ice caps are just a few of the ______ (2) _______ of a changing climate. To combat this, many countries have pledged to reduce their greenhouse gas emissions, but progress has been slow. In addition, some people are still sceptical of the ______ (3) _______ of climate change or believe that it&#x27;s a natural occurrence that humans can&#x27;t do much about. However, scientists agree that urgent action is needed to prevent the worst impacts of climate change. This includes not only reducing emissions but also adapting to the changes that have already ______ (4) _______. This might involve building sea walls to protect against rising sea levels, planting drought-resistant crops or developing new technologies to remove carbon from the atmosphere. Ultimately, addressing climate change will require a ______ (5) _______ effort from individuals, governments and businesses around the world. Select the most appropriate option to fill in blank no. 1."
     },
     {
       "id": 97,
       "section": "english",
-      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The ______ (1) _______ of climate change is one of the most pressing issues facing the world today. Rising temperatures, extreme weather events and melting ice caps are just a few of the ______ (2) _______ of a changing climate. To combat this, many countries have pledged to reduce their greenhouse gas emissions, but progress has been slow. In addition, some people are still sceptical of the ______ (3) _______ of climate change or believe that it's a natural occurrence that humans can't do much about. However, scientists agree that urgent action is needed to prevent the worst impacts of climate change. This includes not only reducing emissions but also adapting to the changes that have already ______ (4) _______. This might involve building sea walls to protect against rising sea levels, planting drought-resistant crops or developing new technologies to remove carbon from the atmosphere. Ultimately, addressing climate change will require a ______ (5) _______ effort from individuals, governments and businesses around the world. Select the most appropriate option to fill in blank no. 2.",
+      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The ______ (1) _______ of climate change is one of the most pressing issues facing the world today. Rising temperatures, extreme weather events and melting ice caps are just a few of the ______ (2) _______ of a changing climate. To combat this, many countries have pledged to reduce their greenhouse gas emissions, but progress has been slow. In addition, some people are still sceptical of the ______ (3) _______ of climate change or believe that it's a natural occurrence that humans can't do much about. However, scientists agree that urgent action is needed to prevent the worst impacts of climate change. This includes not only reducing emissions but also adapting to the changes that have already ______ (4) _______. This might involve building sea walls to protect against rising sea levels, planting drought-resistant crops or developing new technologies to remove carbon from the atmosphere. Ultimately, addressing climate change will require a ______ (5) _______ effort from individuals, governments and businesses around the world. Select the most appropriate option to fill in blank no. 2.",
       "options": {
         "a": "benefits",
         "b": "advancements",
@@ -1670,12 +1804,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is \"consequences.\" Key Points The word \"consequences\" means something that happens or follows as a result of something else, the results or effects of a particular action or situation. (परिणाम, नतीजा, फल, प्रभाव) It is the most appropriate option to fill in the blank because the other options do not fit the context of the sentence. Example:The consequences of not studying for exams are usually poor grades. The correct answer is Option 3. Correct passage: The challenge of clima",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The ______ (1) _______ of climate change is one of the most pressing issues facing the world today. Rising temperatures, extreme weather events and melting ice caps are just a few of the ______ (2) _______ of a changing climate. To combat this, many countries have pledged to reduce their greenhouse gas emissions, but progress has been slow. In addition, some people are still sceptical of the ______ (3) _______ of climate change or believe that it&#x27;s a natural occurrence that humans can&#x27;t do much about. However, scientists agree that urgent action is needed to prevent the worst impacts of climate change. This includes not only reducing emissions but also adapting to the changes that have already ______ (4) _______. This might involve building sea walls to protect against rising sea levels, planting drought-resistant crops or developing new technologies to remove carbon from the atmosphere. Ultimately, addressing climate change will require a ______ (5) _______ effort from individuals, governments and businesses around the world. Select the most appropriate option to fill in blank no. 2."
     },
     {
       "id": 98,
       "section": "english",
-      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The ______ (1) _______ of climate change is one of the most pressing issues facing the world today. Rising temperatures, extreme weather events and melting ice caps are just a few of the ______ (2) _______ of a changing climate. To combat this, many countries have pledged to reduce their greenhouse gas emissions, but progress has been slow. In addition, some people are still sceptical of the ______ (3) _______ of climate change or believe that it's a natural occurrence that humans can't do much about. However, scientists agree that urgent action is needed to prevent the worst impacts of climate change. This includes not only reducing emissions but also adapting to the changes that have already ______ (4) _______. This might involve building sea walls to protect against rising sea levels, planting drought-resistant crops or developing new technologies to remove carbon from the atmosphere. Ultimately, addressing climate change will require a ______ (5) _______ effort from individuals, governments and businesses around the world. Select the most appropriate option to fill in blank no. 3.",
+      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The ______ (1) _______ of climate change is one of the most pressing issues facing the world today. Rising temperatures, extreme weather events and melting ice caps are just a few of the ______ (2) _______ of a changing climate. To combat this, many countries have pledged to reduce their greenhouse gas emissions, but progress has been slow. In addition, some people are still sceptical of the ______ (3) _______ of climate change or believe that it's a natural occurrence that humans can't do much about. However, scientists agree that urgent action is needed to prevent the worst impacts of climate change. This includes not only reducing emissions but also adapting to the changes that have already ______ (4) _______. This might involve building sea walls to protect against rising sea levels, planting drought-resistant crops or developing new technologies to remove carbon from the atmosphere. Ultimately, addressing climate change will require a ______ (5) _______ effort from individuals, governments and businesses around the world. Select the most appropriate option to fill in blank no. 3.",
       "options": {
         "a": "fiction",
         "b": "myth",
@@ -1687,12 +1822,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is \"reality.\" Key Points \"Reality\" refers to something that actually exists or happens, as opposed to something that is imagined or fictional. (वास्‍तविकता, यथार्थ (जीवन जैसा है वैसा, न कि जैसा वह लग सकता है या जैसा हमें पसंद है)) Example:I enjoyed my holiday, but now it’s back to reality. Grammatically, it is the most appropriate option to fill in the blank. The correct answer is option 3. Correct passage: The challenge of climate change is one of the most pressing issues fac",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The ______ (1) _______ of climate change is one of the most pressing issues facing the world today. Rising temperatures, extreme weather events and melting ice caps are just a few of the ______ (2) _______ of a changing climate. To combat this, many countries have pledged to reduce their greenhouse gas emissions, but progress has been slow. In addition, some people are still sceptical of the ______ (3) _______ of climate change or believe that it&#x27;s a natural occurrence that humans can&#x27;t do much about. However, scientists agree that urgent action is needed to prevent the worst impacts of climate change. This includes not only reducing emissions but also adapting to the changes that have already ______ (4) _______. This might involve building sea walls to protect against rising sea levels, planting drought-resistant crops or developing new technologies to remove carbon from the atmosphere. Ultimately, addressing climate change will require a ______ (5) _______ effort from individuals, governments and businesses around the world. Select the most appropriate option to fill in blank no. 3."
     },
     {
       "id": 99,
       "section": "english",
-      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The ______ (1) _______ of climate change is one of the most pressing issues facing the world today. Rising temperatures, extreme weather events and melting ice caps are just a few of the ______ (2) _______ of a changing climate. To combat this, many countries have pledged to reduce their greenhouse gas emissions, but progress has been slow. In addition, some people are still sceptical of the ______ (3) _______ of climate change or believe that it's a natural occurrence that humans can't do much about. However, scientists agree that urgent action is needed to prevent the worst impacts of climate change. This includes not only reducing emissions but also adapting to the changes that have already ______ (4) _______. This might involve building sea walls to protect against rising sea levels, planting drought-resistant crops or developing new technologies to remove carbon from the atmosphere. Ultimately, addressing climate change will require a ______ (5) _______ effort from individuals, governments and businesses around the world. Select the most appropriate option to fill in blank no. 4.",
+      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The ______ (1) _______ of climate change is one of the most pressing issues facing the world today. Rising temperatures, extreme weather events and melting ice caps are just a few of the ______ (2) _______ of a changing climate. To combat this, many countries have pledged to reduce their greenhouse gas emissions, but progress has been slow. In addition, some people are still sceptical of the ______ (3) _______ of climate change or believe that it's a natural occurrence that humans can't do much about. However, scientists agree that urgent action is needed to prevent the worst impacts of climate change. This includes not only reducing emissions but also adapting to the changes that have already ______ (4) _______. This might involve building sea walls to protect against rising sea levels, planting drought-resistant crops or developing new technologies to remove carbon from the atmosphere. Ultimately, addressing climate change will require a ______ (5) _______ effort from individuals, governments and businesses around the world. Select the most appropriate option to fill in blank no. 4.",
       "options": {
         "a": "ceasing",
         "b": "reversing",
@@ -1704,12 +1840,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is \"occurred.\" Key Points \"Occurred\" is the most appropriate option to fill in the blank as it fits in the context of the sentence. The word \"Occurred\" means to happen or take place. (कुछ घटित हो जाना (प्रायः अचानक)) It is a past tense form of the verb 'occur.' Example:The accident occurred on the highway last night. The correct answer is option 3. Correct passage: The challenge of climate change is one of the most pressing issues facing the world today. Rising temperatures, e",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The ______ (1) _______ of climate change is one of the most pressing issues facing the world today. Rising temperatures, extreme weather events and melting ice caps are just a few of the ______ (2) _______ of a changing climate. To combat this, many countries have pledged to reduce their greenhouse gas emissions, but progress has been slow. In addition, some people are still sceptical of the ______ (3) _______ of climate change or believe that it&#x27;s a natural occurrence that humans can&#x27;t do much about. However, scientists agree that urgent action is needed to prevent the worst impacts of climate change. This includes not only reducing emissions but also adapting to the changes that have already ______ (4) _______. This might involve building sea walls to protect against rising sea levels, planting drought-resistant crops or developing new technologies to remove carbon from the atmosphere. Ultimately, addressing climate change will require a ______ (5) _______ effort from individuals, governments and businesses around the world. Select the most appropriate option to fill in blank no. 4."
     },
     {
       "id": 100,
       "section": "english",
-      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The ______ (1) _______ of climate change is one of the most pressing issues facing the world today. Rising temperatures, extreme weather events and melting ice caps are just a few of the ______ (2) _______ of a changing climate. To combat this, many countries have pledged to reduce their greenhouse gas emissions, but progress has been slow. In addition, some people are still sceptical of the ______ (3) _______ of climate change or believe that it's a natural occurrence that humans can't do much about. However, scientists agree that urgent action is needed to prevent the worst impacts of climate change. This includes not only reducing emissions but also adapting to the changes that have already ______ (4) _______. This might involve building sea walls to protect against rising sea levels, planting drought-resistant crops or developing new technologies to remove carbon from the atmosphere. Ultimately, addressing climate change will require a ______ (5) _______ effort from individuals, governments and businesses around the world. Select the most appropriate option to fill in blank no. 5. Answers",
+      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The ______ (1) _______ of climate change is one of the most pressing issues facing the world today. Rising temperatures, extreme weather events and melting ice caps are just a few of the ______ (2) _______ of a changing climate. To combat this, many countries have pledged to reduce their greenhouse gas emissions, but progress has been slow. In addition, some people are still sceptical of the ______ (3) _______ of climate change or believe that it's a natural occurrence that humans can't do much about. However, scientists agree that urgent action is needed to prevent the worst impacts of climate change. This includes not only reducing emissions but also adapting to the changes that have already ______ (4) _______. This might involve building sea walls to protect against rising sea levels, planting drought-resistant crops or developing new technologies to remove carbon from the atmosphere. Ultimately, addressing climate change will require a ______ (5) _______ effort from individuals, governments and businesses around the world. Select the most appropriate option to fill in blank no. 5. Answers",
       "options": {
         "a": "joint",
         "b": "individual",
@@ -1721,7 +1858,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is \"joint.\" Key Points \"Joint\" means shared by two or more people or entities. (दो या अधिक लोगों की भागीदारी या स्‍वामित्‍व वाला; संयुक्त) Example:They have a joint bank account. It can be used as an adjective or a noun. In this passage, the word \"joint\" is used as an adjective as it is modifying the noun \"effort.\" The correct answer is option 1. Correct passage: The challenge of climate change is one of the most pressing issues facing the world today. Rising temperatures, ext",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The ______ (1) _______ of climate change is one of the most pressing issues facing the world today. Rising temperatures, extreme weather events and melting ice caps are just a few of the ______ (2) _______ of a changing climate. To combat this, many countries have pledged to reduce their greenhouse gas emissions, but progress has been slow. In addition, some people are still sceptical of the ______ (3) _______ of climate change or believe that it&#x27;s a natural occurrence that humans can&#x27;t do much about. However, scientists agree that urgent action is needed to prevent the worst impacts of climate change. This includes not only reducing emissions but also adapting to the changes that have already ______ (4) _______. This might involve building sea walls to protect against rising sea levels, planting drought-resistant crops or developing new technologies to remove carbon from the atmosphere. Ultimately, addressing climate change will require a ______ (5) _______ effort from individuals, governments and businesses around the world. Select the most appropriate option to fill in blank no. 5. Answers"
     }
   ],
   "pdf_path": "question_papers/2023/2023-07-20_shift-3_english.pdf"

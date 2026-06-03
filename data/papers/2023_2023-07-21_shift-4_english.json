@@ -55,7 +55,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The logic followed here is: Similarly, Hence, 'WJC' is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. XPF : DLV :: VAN : FAN :: ERY : ?"
     },
     {
       "id": 2,
@@ -72,7 +73,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The logic followed here is: Similarly, Hence, 'UYXC' is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. GOOD : IMQB :: CARE : EYTC :: SAVE : ?"
     },
     {
       "id": 3,
@@ -89,16 +91,21 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "As Q is the common face on both the dice, keeping it constant and then rotating in clockwise direction, we get the faces opposite to each other: Q R M Q O N Clearly, R is the letter on the face opposite to the vowel O. Hence, 'R' is the correct answer.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Six letters M, N, O, P, Q and R are written on different faces of a dice. Two positions of this dice are shown in the figure. Find the letter on the face opposite to a vowel.",
+      "question_image": "img/papers/2023_2023-07-21_shift-4_english/q3_question.png",
+      "option_images": {
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q3_opt_d.png"
+      }
     },
     {
       "id": 4,
       "section": "reasoning",
       "text": "Select the Venn diagram that best represents the relationship between the following classes. Woman, Humans, Lions",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q4_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q4_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q4_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -106,7 +113,14 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "The Venn diagram that best represents the relationship between Woman, Humans, Lions is shown below: All women are human. Lion is an animal. Hence, 'option 4' is the correct answer.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the Venn diagram that best represents the relationship between the following classes. Woman, Humans, Lions",
+      "question_image": "img/papers/2023_2023-07-21_shift-4_english/q4_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q4_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q4_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q4_opt_c.png"
+      }
     },
     {
       "id": 5,
@@ -123,24 +137,32 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The logic followed here is: Similarly, Hence, 'BMJLBK' is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, &quot;FABRIC&quot; is written as &quot;GZCQJB&quot; and &quot; BITTER&quot; is written as &quot;CHUSFQ&quot;. How will &quot;ANIMAL&quot; be written in that language?"
     },
     {
       "id": 6,
       "section": "reasoning",
       "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q6_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q6_opt_b.png",
         "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q6_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The paper when unfolded will appear as shown below: Hence, 'option 3' is the correct answer.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "question_image": "img/papers/2023_2023-07-21_shift-4_english/q6_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q6_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q6_opt_b.png",
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q6_opt_d.png"
+      }
     },
     {
       "id": 7,
@@ -157,7 +179,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "c",
       "explanation": "Here, we use the BODMAS table given below: Given: ⇒ 25 * 82 * 12 * 6 * 8 * 91 (1) -, ×, +, ÷, = ⇒ 25 * 82 * 12 * 6 * 8 * 91 After putting the signs: ⇒ 25 - 82 × 12 + 6 ÷ 8 = 91 Apply BODMAS rule: ⇒ 25 - 82 × 12 + 0.75 ⇒ 25 - 984 + 0.75 ⇒ 25.75 - 984 = (-958.25) Here, the equation is not satisfied. (2) ÷, +, -, ×, = ⇒ 25 * 82 * 12 * 6 * 8 * 91 After putting the signs: ⇒ 25 ÷ 82 + 12 - 6 × 8 = 91 Apply BODMAS rule: ⇒ 0.304 + 12 - 6 × 8 ⇒ 0.304 + 12 - 48 ⇒ 12.304 - 48 = (-35.69) Here, the equation ",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. 25 * 82 * 12 * 6 * 8 * 91"
     },
     {
       "id": 8,
@@ -174,7 +197,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Given: YO_LECT_OPL_C_YOP_ _CTYOPLE_T Checking all the options: 1. PEYTELC YOPLECT / EOPLYCT / YOPELCT / YOPLECT 2. PYETLEC YOPLECT / YOPLECT / YOPLECT / YOPLECT Here, the series is completed. 3. PYECTLE YOPLECT / YOPLECC / YOPTLCT / YOPLEET 4. PEYTLCE YOPLECT / EOPLYCT / YOPLCCT / YOPLEET Hence, the correct answer is \"Option (2)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. YO_LECT_OPL_C_YOP_ _CTYOPLE_T"
     },
     {
       "id": 9,
@@ -191,16 +215,17 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "Given: (34, 12, 10) (56, 17, 22) Logic: First no. = [(Second no. × 2) + Third no.] (34, 12, 10) → ⇒ [(12 × 2) + 10] ⇒ (24 + 10) = 34 (56, 17, 22) → ⇒ [(17 × 2) + 22] ⇒ (34 + 22) = 56 Checking all the given options: 1.(56, 19, 8) ⇒ [(19 × 2) + 8] ⇒ (38 + 8) = 46 2. (46, 19, 8) ⇒ [(19 × 2) + 8] ⇒ (38 + 8) = 46 3. (46, 19, 18) ⇒ [(19 × 2) + 18] ⇒ (38 + 18) = 56 4.(46, 49, 8) ⇒ [(49 × 2) + 8] ⇒ (98 + 8) = 106 Here, (46, 19, 8) shows a similar relation to the given set of numbers. Hence, the correct ",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g., 13 - Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (34, 12, 10) (56, 17, 22)"
     },
     {
       "id": 11,
       "section": "reasoning",
       "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Laptops, Electronics, Microwave ovens",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q11_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q11_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q11_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -208,7 +233,14 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "The Venn diagram that best illustrates the relationship between Laptops, Electronics, Microwave ovens is shown below: Both Laptop and Microwave ovens are electronic device. Hence, 'option 4' is the correct answer.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Laptops, Electronics, Microwave ovens",
+      "question_image": "img/papers/2023_2023-07-21_shift-4_english/q11_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q11_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q11_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q11_opt_c.png"
+      }
     },
     {
       "id": 12,
@@ -225,7 +257,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "c",
       "explanation": "Logic: Second no. = [(First no.)3 × (First no. + 1)] Checking all the given options: 1. (2, 24) ⇒ [(2)3 × (2 + 1)] ⇒ (8 × 3) = 24 2. (4, 320) ⇒ [(4)3 × (4 + 1)] ⇒ (64 × 5) = 320 3. (5, 430) ⇒ [(5)3 × (5 + 1)] ⇒ (125 × 6) = 750 4. (3, 108) ⇒ [(3)3 × (3 + 1)] ⇒ (27 × 4) = 108 Here, in (5, 430) different logic is followed. Hence, the correct answer is \"Option (3)\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair."
     },
     {
       "id": 13,
@@ -242,7 +275,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "Given: (36, 24, 65) (40, 54, 19) Logic: Third no. = [(First no. ÷ 4)2 - (Second no. ÷ 6)2] (36, 24, 65) → ⇒ [(36 ÷ 4)2 - (24 ÷ 6)2 ] ⇒ [(9)2 - (4)2] ⇒ (81 - 16) = 65 (40, 54, 19) → ⇒ [(40 ÷ 4)2 - (54 ÷ 6)2] ⇒ [(10)2 - (9)2] ⇒ (100 - 81) = 19 Checking all the given options: 1. (10, 21, 321) ⇒ [(10 ÷ 4)2 - (21 ÷ 6)2] ⇒ [(2.5)2 - (3.5)2] ⇒ (6.25 - 12.25) = (-6) 2. (20, 18, 16) ⇒ [(20 ÷ 4)2 - (18 ÷ 6)2] ⇒ [(5)2 - (3)2] ⇒ (25 - 9) = 16 3.(13, 8, 98) ⇒ [(13 ÷ 4)2 - (8 ÷ 6)2] ⇒ [(3.25)2 - (1.33)2] ⇒ (1",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (36, 24, 65) (40, 54, 19)"
     },
     {
       "id": 14,
@@ -259,7 +293,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "By using the symbols in the table given below, we can draw the following family tree: He is my wife's father's son's only sister's is Amit's wife itself. And father-in-law of Amit's wife is Father of Amit. Clearly, the person in the photo is father of Amit. Hence, 'Father' is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Looking at the family picture, Amit said, &quot;He is my wife&#x27;s father&#x27;s son&#x27;s only sister&#x27;s father-in-law.&#x27; How is the person in the photo related to Amit?"
     },
     {
       "id": 15,
@@ -276,7 +311,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The logic followed here is: Hence, '362' is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which number should replace the question mark (?) in the following number series? 32, 54, 98, 186, ?, 714"
     },
     {
       "id": 16,
@@ -293,24 +329,33 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "c",
       "explanation": "Given: (4, 1024, 64) (225, 81, 135) Logic: [ (a)2, (b)2, (a × b)] (4, 1024, 64) → ⇒ [(2)2, (32)2, (32 × 2)] ⇒ [(4), (1024), (64)] (225, 81, 135) → ⇒ [(15)2, (9)2, (15 × 9)] ⇒ [(225), (81), (135)] Checking all the given options: 1. (30, 676, 78) ⇒ [(5 × 6), (26)2, (26 × 3)] 2.(27, 125, 15) ⇒ [(3)3, (5)3, (3 × 5)] ⇒ [ (27), (125), (15)] 3. (49, 841, 203) ⇒ [(7)2, (29)2, (7 × 29)] ⇒ [(49), (841), (203)] 4.(64, 256, 512) ⇒ [(8)2, (16)2, (8 × 16)] ⇒ [(64), (256), (128)] Here, (49, 841, 203)shows a si",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (4, 1024, 64) (225, 81, 135)"
     },
     {
       "id": 17,
       "section": "reasoning",
       "text": "Select the correct mirror image of the given figure when the mirror is placed at AB.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q17_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q17_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q17_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q17_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The correct mirror image of the given figure when the mirror is placed at AB is shown below: Hence, 'option 4' is the correct answer.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at AB.",
+      "question_image": "img/papers/2023_2023-07-21_shift-4_english/q17_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q17_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q17_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q17_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q17_opt_d.png"
+      }
     },
     {
       "id": 18,
@@ -318,33 +363,47 @@
       "text": "Select the figure that will replace the question mark (?) in the following figure series.",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q18_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q18_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q18_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols are moved as shown below and the symbol C changes into 7. From Figure (2) to (3): The symbols are moved as shown below. From Figure (3) to (4): The symbols are moved as shown below and the symbol (=) changes into a triangle. From Figure (4) to Answer Figure (5): The symbols are moved as shown below. Hence, the correct answer is \"Option (3)\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "question_image": "img/papers/2023_2023-07-21_shift-4_english/q18_question.png",
+      "option_images": {
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q18_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q18_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q18_opt_d.png"
+      }
     },
     {
       "id": 19,
       "section": "reasoning",
       "text": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q19_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q19_opt_b.png",
         "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q19_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The image embedded in given figure is as shown below: Hence, 'option 3' is the correct answer.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
+      "question_image": "img/papers/2023_2023-07-21_shift-4_english/q19_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q19_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q19_opt_b.png",
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q19_opt_d.png"
+      }
     },
     {
       "id": 20,
@@ -361,7 +420,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The code for each word is shown below: Code for words are: for - pa today - hz Clearly, 'for today' will be coded as 'hz pa' in that language. Hence, 'hz pa' is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, &#x27;travel for fun&#x27; is coded as &#x27;dv pa vi&#x27;; &#x27;fun will begin&#x27; is coded as &#x27;cr dv em&#x27; and &#x27;will travel today&#x27; is coded as &#x27;vi cr hz&#x27;. (All the codes are two-letter codes only.) How will &#x27;for today&#x27; be coded in that language?"
     },
     {
       "id": 21,
@@ -378,7 +438,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "Given: (189, 148, 107) (206, 165, 124) Logic: [(First no. - Second no.) = (Second no. - Third no.)] (189, 148, 107) → ⇒ [(189 - 148) = (148 - 107)] ⇒ [41 = 41] (206, 165, 124) → ⇒ [(206 - 165) = (165 - 124)] ⇒ [41 = 41] Checking all the given options: 1.(84, 67, 39) ⇒ [(84 - 67) = (67 - 39)] ⇒ [17 = 28] 2.(121, 85, 45) ⇒ [(121 - 85) = (85 - 45)] ⇒ [36 = 40] 3.(76, 46, 26) ⇒ [(76 - 46) = (46 - 26)] ⇒ [30 = 20] 4. (108, 67, 26) ⇒ [(108 - 67) = (67 - 26)] ⇒ [41 = 41] Here, (108, 67, 26) shows a sim",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (189, 148, 107) (206, 165, 124) (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)"
     },
     {
       "id": 22,
@@ -395,7 +456,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "a",
       "explanation": "Here, we use the BODMAS table given below: Given: ⇒ (1) ÷, ×, +, =, - After Putting the signs: ⇒ 42 ÷ 7 × 5 + 5 = 40 - 5 Apply BODMAS rule: ⇒ 6 × 5 + 5 = 40 - 5 ⇒ 30 + 5 = 35 ⇒ 35 = 35 Here, the equation is satisfied. (2) ÷, ×, =, +, - After Putting the signs: ⇒ 42 ÷ 7 × 5 = 5 + 40 - 5 Apply BODMAS rule: ⇒ 6 × 5 = 45 - 5 ⇒ 30 = 40 Here, the equation is not satisfied. (3) ÷, ×, -, =, + After Putting the signs: ⇒ 42 ÷ 7 × 5 - 5 = 40 + 5 Apply BODMAS rule: ⇒ 6 × 5 - 5 = 45 ⇒ 30 - 5 = 45 ⇒ 25 = 45 H",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the correct combination of mathematical signs to sequentially fill in the diamond-shapes and to balance the given equation."
     },
     {
       "id": 23,
@@ -403,16 +465,23 @@
       "text": "Which of the given figures when placed in the 5th position would continue the series that is established by the first four figures?",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q23_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q23_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q23_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols (+) and (-) interchange their positions and one shape is added to the existing shape. From Figure (2) to (3): The symbols (+) and (-) interchange their positions and one shape is added to the existing shape. From Figure (3) to (4): The symbols (+) and (-) interchange their positions and one shape is added to the existing shape. From Figure (4) to Answer Figure (5): The symbols (+) and (-) interchange their posi",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Which of the given figures when placed in the 5th position would continue the series that is established by the first four figures?",
+      "question_image": "img/papers/2023_2023-07-21_shift-4_english/q23_question.png",
+      "option_images": {
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q23_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q23_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q23_opt_d.png"
+      }
     },
     {
       "id": 24,
@@ -429,7 +498,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The logic followed here is: Similarly, Hence, 'FHLRP' is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. PLATE : FVDPU :: SPOON : OQRTX :: KNIFE : ?"
     },
     {
       "id": 25,
@@ -446,7 +516,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The logic followed here is: Hence, 'PXG' is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which of the following terms will replace the question mark (?) in the given series? XLO, VOM, TRK, RUI, ?"
     },
     {
       "id": 26,
@@ -463,7 +534,8 @@
       "topic": "Economics — Lucent GK Chapter 17-18",
       "correct_answer": "b",
       "explanation": "The correct answer is Estimated; estimated. Key Points The government budget shows estimated expenditures and estimated receipts. Estimated expenditure and actual receipts would mean that the government has budgeted a certain amount of spending but has actually received a different amount of revenue. Actual expenditure and estimated receipts would mean that the government has spent a certain amount but expects to receive a different amount of revenue. Actual expenditure and actual receipts would",
-      "lucent_reference": "Economics — Lucent GK Chapter 17-18"
+      "lucent_reference": "Economics — Lucent GK Chapter 17-18",
+      "text_html": "______ expenditure and ______ receipts are shown by the government budget."
     },
     {
       "id": 27,
@@ -480,7 +552,8 @@
       "topic": "General Science — Lucent GK Chapter 1-3",
       "correct_answer": "d",
       "explanation": "The correct answer isMendelevium. Key Points The metallic radioactive transuranic element with atomic number 101 in the actinide series is called Mendelevium. It was discovered in 1955 by a team of American scientists led by Albert Ghiorso. Mendelevium is named after the Russian chemist Dmitri Mendeleev, who is known for creating the periodic table of elements. It is a synthetic element, which means that it is not found naturally on Earth and can only be produced in a laboratory. Additional Info",
-      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3",
+      "text_html": "What is the name of a metallic radioactive transuranic element with atomic number 101 in the actinide series, discovered in 1955?"
     },
     {
       "id": 28,
@@ -497,7 +570,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is lignite. Key Points Neyveli in Tamil Nadu is known for its lignite mines, which are the largest in the country. Lignite is a type of coal that is considered to be of lower quality than other types of coal such as bituminous or anthracite coal. Lignite is mainly used for power generation and is found in abundance in the Neyveli region. Additional Information The world's largest metal statue of Lord Shiva, the first of its sort in Asia, is located in Neyveli. The Nataraja Tem",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The principal ______ reserves are in Neyveli in Tamil Nadu."
     },
     {
       "id": 29,
@@ -514,7 +588,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Rigveda. Key Points Dasarajna war (the war of ten kings) was mentioned in the Rigveda. This war was fought between the Puru and Bharata tribes and was one of the earliest recorded conflicts in ancient India. The Rigveda describes the battle in detail, including the names of the ten kings and the strategies they used. The outcome of the war was in favor of the Puru tribe, and their leader Sudas emerged victorious. Additional Information The Rigveda is the oldest and most imp",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In which of the following Vedas was Dasarajna war (the war of ten kings) mentioned?"
     },
     {
       "id": 30,
@@ -531,7 +606,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is 54.6%. Key Points The percentage share of agricultural workers in India as per Census 2011 is 54.6%. This means that out of the total workforce in India, only 0.546% were engaged in agricultural activities as per the 2011 Census. This is a significant drop from the previous Census in 2001, which recorded 60% of the total workforce as agricultural workers. The decline in the percentage share of agricultural workers in India can be attributed to various factors such as indust",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "What is the percentage share of agricultural workers in India as per Census 2011?"
     },
     {
       "id": 31,
@@ -548,7 +624,8 @@
       "topic": "Current Affairs — Lucent + monthly CA",
       "correct_answer": "d",
       "explanation": "The correct answer is Chhattisgarh. Key Points The Kaushalya Matritva Yojana was launched by the Chhattisgarh government in March 2022. The scheme aims to provide skill training to pregnant and lactating women in order to enhance their employability and income. The scheme also provides financial assistance to women during their pregnancy and childbirth. The scheme will benefit about 50,000 women in the state. Additional Information The state government of Madhya Pradesh launched the 'Mukhya Mant",
-      "lucent_reference": "Current Affairs — Lucent + monthly CA"
+      "lucent_reference": "Current Affairs — Lucent + monthly CA",
+      "text_html": "Which state government launched &#x27;Kaushalya Matritva Yojana&#x27; in March 2022?"
     },
     {
       "id": 32,
@@ -565,7 +642,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer isAlauddin Khalji. Key Points Alauddin Khalji introduced the system of Dagh and Huliyah, which was a branding system for horses and soldiers, respectively. This helped in maintaining a strong army. He also introduced the system of cash payment to soldiers, which was a departure from the earlier practice of granting land as payment. This helped in boosting the morale of the soldiers and ensuring their loyalty. Alauddin Khalji was a powerful ruler of the Delhi Sultanate who rule",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who introduced the system of Dagh and Huliyah and cash payment to soldiers in the Delhi sultanate?"
     },
     {
       "id": 33,
@@ -582,7 +660,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "d",
       "explanation": "The correct answer is Geiger and Nuttall. Key Points Geiger and Nuttall found the empirical relationship between the half-life of alpha decay and the energy of the emitted alpha particles in 1911. This relationship is known as the Geiger-Nuttall law, which states that the logarithm of the half-life of an alpha decay is proportional to the reciprocal of the square root of the energy of the alpha particle. Chadwick and Lawrence discovered the neutron in 1932, which was a significant breakthrough i",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Who found an empirical relationship between the half-life of alpha decay and the energy of the emitted alpha particles in 1911?"
     },
     {
       "id": 34,
@@ -599,7 +678,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Himachal Pradesh. Key Points Nati is a folk dance from the state of Himachal Pradesh in India. It is a traditional dance form that is performed during various festivals and celebrations in the state. The dance is performed in a circle with participants holding each other's hands and moving in a synchronized manner. The dance form is usually accompanied by traditional Himachali music and instruments like the dhol, nagara, and shehnai. Additional Information Nagaland is known",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Nati is a folk dance from which of the following states of India?"
     },
     {
       "id": 35,
@@ -616,7 +696,8 @@
       "topic": "Geography — Lucent GK Chapter 9-12",
       "correct_answer": "b",
       "explanation": "The correct answer is Sutlej - Dal Lake. Key Points Sutlej River is incorrectly matched with its respective place of origin, which is mentioned as Dal Lake. Sutlej river actually originates from the Rakshastal in Tibet. Mahanadi River is correctly matched with its respective place of origin, which is mentioned as Sihawa Mountain. Ganga River is correctly matched with its respective place of origin, which is mentioned as Gangotri Glacier. Godavari River's. The Godavari River originates in the Wes",
-      "lucent_reference": "Geography — Lucent GK Chapter 9-12"
+      "lucent_reference": "Geography — Lucent GK Chapter 9-12",
+      "text_html": "Which of the following rivers is INCORRECTLY matched with its respective place of origin?"
     },
     {
       "id": 36,
@@ -633,7 +714,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Cnidarian. Key Points Cnidarians are the only animal group that lacks bilateral symmetry. They are radially symmetrical, meaning their body parts are arranged around a central axis like the spokes of a wheel. The absence of bilateral symmetry in cnidarians is due to their simple body plan, which consists of a sac-like body with a single opening for both ingestion and excretion. Additional Information Annelids are a phylum of segmented worms that exhibit bilateral symmetry. ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Identify the animal that does NOT have bilateral symmetry."
     },
     {
       "id": 37,
@@ -650,7 +732,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is 22 yards. Key Points The correct length of the pitch in cricket is 22 yards or 20.12 meters. This measurement is taken from the bowling crease to the batting crease. The length of the pitch has remained the same since the 19th century. The size of the pitch is important in cricket as it affects the gameplay and scoring opportunities. Additional Information The pitch is a rectangular area of the ground that is 22 yards long and 10 feet wide. The pitch is made up of different",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The length of the pitch in cricket is ______"
     },
     {
       "id": 38,
@@ -667,7 +750,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "c",
       "explanation": "The correct answer is 13th. Key Points The 13th National Voters' Day was celebrated on 25th January 2023. National Voters' Day is celebrated to encourage more people to participate in the electoral process and create awareness about the importance of voting. President of India Droupadi Murmu graced the national-level event held at New Delhi to mark the occasion. The theme for the 13th National Voters' Day was \"Making Our Voters Empowered, Vigilant, Safe, and Informed\". Additional Information The",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "The ______ National Voters&#x27; Day was celebrated across the country on 25th January 2023, with President of India Droupadi Murmu gracing the national level event held at New Delhi."
     },
     {
       "id": 39,
@@ -684,7 +768,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Acromegaly - Adrenaline. Key Points Acromegaly is a hormonal disorder that results in the excessive production of growth hormone, which is produced by the pituitary gland. Adrenaline is not associated with acromegaly. Instead, it is a hormone that is produced by the adrenal glands and is involved in the body's \"fight or flight\" response. Cushing's syndrome is a condition that is caused by the overproduction of cortisol, a steroid hormone that is produced by the adrenal glan",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following pairs is INCORRECTLY matched?"
     },
     {
       "id": 40,
@@ -701,7 +786,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is NK Singh. Key Points NK Singh was appointed as the Chairman of the Fifteenth Finance Commission of India in November 2017. The Fifteenth Finance Commission of India was constituted in November 2017. Its main task was to recommend the sharing of taxes between the central government and the state governments for a five-year period starting from April 2020. Additional Information Vijay Kelkarwas was the Chairman of the Thirteenth Finance Commission of India. He is a renowned e",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who was the Chairman of the Fifteenth Finance Commission of India?"
     },
     {
       "id": 41,
@@ -718,7 +804,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Bajirao Mastani. Key Points Birju Maharaj won the Filmfare award for best Choreographer for the film \"Bajirao Mastani\" in 2016. \"Bajirao Mastani\" is a period drama film directed by Sanjay Leela Bhansali and features Ranveer Singh, Deepika Padukone, and Priyanka Chopra in lead roles. The film portrays the love story of Maratha Peshwa Baji Rao I and his second wife Mastani. The choreography of the film was highly appreciated and Birju Maharaj's work was lauded for adding dept",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Noted dancer Birju Maharaj bagged the Filmfare award for best Choreographer for which film in 2016?"
     },
     {
       "id": 42,
@@ -735,7 +822,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Chhattisgarh. Key Points The Sirpur National Dance and Music Festival is an annual cultural event held in the town of Sirpur in Chhattisgarh. The festival celebrates the rich cultural heritage of India and showcases various traditional dance and music forms. It is organized by the Chhattisgarh Tourism Board and attracts artists and performers from all over the country. The festival also includes workshops, seminars, and exhibitions on various art forms. Additional Informati",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The Sirpur National Dance and Music Festival is organised every year in which Indian state?"
     },
     {
       "id": 43,
@@ -752,7 +840,8 @@
       "topic": "Current Affairs — Lucent + monthly CA",
       "correct_answer": "d",
       "explanation": "The correct answer is the Fifth Five-Year Plan. Key Points DP Dhar prepared and launched the Fifth Five-Year Plan. The Fifth Five-Year Plan was launched in 1974 and continued till 1979. The main objective of the Fifth Five-Year Plan was to achieve self-sufficiency in food grains, increase agricultural productivity, and promote employment opportunities. The Fifth Five-Year Plan also focused on the development of small-scale industries, rural electrification, and the establishment of agricultural ",
-      "lucent_reference": "Current Affairs — Lucent + monthly CA"
+      "lucent_reference": "Current Affairs — Lucent + monthly CA",
+      "text_html": "Which of the Five-Year Plans was prepared and launched by DP Dhar?"
     },
     {
       "id": 44,
@@ -769,7 +858,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Rajasthan. Key Points In February 2021, the Rajasthan government announced its plan to set up a Vedic Education and Sanskar Board to revive the knowledge of Sanskrit scriptures and Vedas. The board aims to promote and preserve ancient Indian knowledge and culture. The board will work towards providing education on ancient Indian scriptures, including Vedas, Puranas, and Upanishads. The board will also provide training for priests and ensure the quality of Vedic education in",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In 2021, which State Government was in the news for planning to set up a Vedic Education and Sanskar Board to revive the knowledge of Sanskrit scriptures and Vedas?"
     },
     {
       "id": 45,
@@ -786,7 +876,8 @@
       "topic": "Economics — Lucent GK Chapter 17-18",
       "correct_answer": "b",
       "explanation": "The correct answer is Engineering Goods. Key Points According to the data provided, the sector that has the highest percentage share of goods exports in the annual GDP (at current prices) for the year 2020- 21 is Engineering Goods. Engineering Goods include various products such as machinery, electrical equipment, vehicles, and parts thereof. These goods are in high demand globally and are exported to various countries. The percentage share of Engineering Goods in the annual GDP (at current pric",
-      "lucent_reference": "Economics — Lucent GK Chapter 17-18"
+      "lucent_reference": "Economics — Lucent GK Chapter 17-18",
+      "text_html": "Which sector has the highest percentage share of goods exports in the annual GDP (at current prices) for the year 2020-21?"
     },
     {
       "id": 46,
@@ -803,7 +894,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Article 19 - Protection of certain rights regarding freedom of speech. Key Points Article 19 of the Indian Constitution guarantees the right to freedom of speech and expression to all citizens. Press freedom is a component of freedom of expression. It also includes websites and blogs. In 1987, it was established. Additional Information Article 15 prohibits discrimination on the basis of religion, race, caste, sex, or place of birth, and also prohibits human trafficking and ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following pairs is correctly matched?"
     },
     {
       "id": 47,
@@ -820,7 +912,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Lucknow. Key Points The first All-India Kisan Sabha was formed in Lucknow in 1936. It was formed under the leadership of N.G. Ranga and Swami Sahajanand Saraswati. The main objective of the Sabha was to unite farmers and agricultural workers against the oppressive policies of the British government. The Sabha played an important role in the Indian independence movement and continued to work for the welfare of farmers even after India gained independence. The All India Kisan",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Where was the first All-India Kisan Sabha formed?"
     },
     {
       "id": 48,
@@ -837,7 +930,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Mandolin. Key Points U Srinivas is a famous player of Mandolin, a stringed musical instrument that belongs to the lute family. He is known for his unique style of playing the Mandolin, which is a blend of Indian classical music and Western music. U Srinivas has won several awards for his contribution to music, including the Padma Shri and the Sangeet Natak Akademi Award. He has collaborated with many renowned musicians from around the world, such as John McLaughlin, Michael",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "U Srinivas is a famous player of which of the following instruments?"
     },
     {
       "id": 49,
@@ -854,7 +948,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Murshid Quli Khan. Key Points The founder of the Independent State of Bengal was Murshid Quli Khan, who served as the governor of Bengal under the Mughal Empire from 1717 to 1727. He managed to consolidate his power in the region and established an independent state with its capital at Murshidabad. Murshid Quli Khan was known for his administrative and economic reforms, which included introducing a new revenue system and promoting trade and commerce. His successors, includi",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who founded the independent State of Bengal?"
     },
     {
       "id": 50,
@@ -871,7 +966,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": ".The correct answer is Attack line The attack line is not a designated line or marking on the kabaddi court. Key Points Baulk line: The baulk line is a transverse line drawn in the middle of the kabaddi court, dividing it into two halves. Players from one team cannot cross the baulk line into the opponent's territory without first touching their own team's bonus line. Attack line: The attack line is an imaginary line that is approximately 3 meters away from the baulk line, on the opponent's side",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following lines is NOT related to kabaddi?"
     },
     {
       "id": 51,
@@ -888,12 +984,13 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Calculation: 8 cot A = 7 CotA = 7/8 Sin A = 8 /√(72 + 82) ⇒ 8/√113 ∴ The correct option is 2",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If 8 cot A = 7, find sin A."
     },
     {
       "id": 52,
       "section": "quant",
-      "text": "If 28 ∶ 98 ∶∶ 98 ∶ y, find the value of y.",
+      "text": "If 28 ∶ 98 ∶∶ 98 ∶ y, find the value of y.",
       "options": {
         "a": "333",
         "b": "343",
@@ -905,7 +1002,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Concept used: If four number a,b,c,d are in proportion Then we can say that a / b = c / d ⇒ a × d = b × c Calculation: So the value of y is ⇒ 98 × 98 / 28 = 343",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "If 28 ∶ 98 ∶∶ 98 ∶ y, find the value of y."
     },
     {
       "id": 53,
@@ -922,7 +1020,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Calculation: The efficiency ratio of A : B = 7 : 5 Total work will be 31 × 7 = 217 units The number of days required by together will be, ⇒ 217 / (7+5) = 217 /12 days ∴ The correct option is 1",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A is 40% more efficient than B. How much time will they take to work together to complete a job, which A alone could have done in 31 days? days days days days ​ 15 7 ​ ​ 113 8 ​8 7 ​7 8 ​ 12 217 ​ 32 515 ​ 12 215 ​ 32 517"
     },
     {
       "id": 54,
@@ -939,7 +1038,8 @@
       "topic": "Number System — Lucent Maths Ch. 1-3",
       "correct_answer": "d",
       "explanation": "Concept used: The sum of the digits should be divisible by 9 Calculation: The number is 6234a6 As per the question, 6 + 2 + 3 + 4 + a + 6 = 21 + a Then value of a should be 6",
-      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3",
+      "text_html": "Find the value of a to make 6234a6 divisible by 9."
     },
     {
       "id": 55,
@@ -956,7 +1056,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Formula used: (a3 - b3) = (a - b)3 - 3ab (a - b) Calculation: Let the value of a is 2 and b is 1 By putting the value we get , (a3 - b3) = 8 - 1 = 7 Among the options the value of option 1 is a2 + ab + b2 = 4 + 2 + 1 = 7 ∴ The correct option is1",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "If (a - b) = 1, then what is the value of (a3 - b3)?"
     },
     {
       "id": 56,
@@ -973,7 +1074,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Given: A can do a piece of work in 8 days, while B can do it in 18 days. Concept used: Efficiency = (Total work / Total time taken) Efficiency = work done in a single day Calculation: Let the total work is the 72 units (LCM of 8 and 18) The efficiency of A is 72 / 8 = 9 units The efficiency of Bi is 72 / 18 = 4 units In 2 days they do 9 + 4 = 13 units They do 65 units of work in 5× 2 = 10 days Then B does 4 units in 1 day Then A does 3 units in 1/3 day Total number of days will be 10 + 1 + 1/3 =",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A can do a piece of work in 8 days, while B can do it in 18 days. In how many days will the work be completed if they both work on alternate days starting with B?"
     },
     {
       "id": 57,
@@ -990,7 +1092,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Calculation: By putting the value t= 30° we get, - 3/4 - 1/12 = 2/3 By putting the value in option 2, t= 30° we get, ⇒ 1/√3 × 2/√3 = 2/3",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "Simplify ​3 1 ​3 1 ​3 1 ​ − 4−4sint 1+sint ​ 4+4sint 1−sint"
     },
     {
       "id": 58,
@@ -1007,7 +1110,8 @@
       "topic": "Data Interpretation — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Calculation: Value of 360° = 3000 So value of 75° is (3000/360)× 75 = 625 ∴ The correct option is 3",
-      "lucent_reference": "Data Interpretation — Lucent Maths"
+      "lucent_reference": "Data Interpretation — Lucent Maths",
+      "text_html": "The given pie-chart shows the marks scored by a student in different skills in an examination: mathematical ability. verbal ability, reasoning, coding and puzzle solving. The values are given in degrees. Answer the following question. If total marks were 3000, then what would be the marks in reasoning?"
     },
     {
       "id": 59,
@@ -1024,7 +1128,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "​3 1 ​ 4−4×1/2 (1+1/2) ​ 4+4×1/2 (1−1/2) Calculation: Let the cost price is Rs 100 Market price is 140 After 10% discount selling price is ⇒ 140 - 140× 10/100 ⇒140 - 14 = Rs 126 Net profit percentage is 26%",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Ramlal marks up his goods by 40% and gives a discount of 10%. What is his net profit percentage?"
     },
     {
       "id": 60,
@@ -1041,7 +1146,9 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "c",
       "explanation": "Concept used: ∠PSQ = 90° because PQ diameter. Calculation: ∠PQS = 180° - ( ∠PSQ +∠QPS) ⇒ 180° - (90° + 70°) = 20° ∴ The correct option is3",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "In the given figure, PQ is a chord passing through the centre &#x27;O&#x27; of the circle. Calculate ∠PQS.",
+      "question_image": "img/papers/2023_2023-07-21_shift-4_english/q60_question.png"
     },
     {
       "id": 61,
@@ -1058,7 +1165,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Calculation: The decreased amount is 3465 - 1600 = 1865 The percentage will be, ⇒(1865/ 3465) × 100 = 54% ∴ The correct option is 1",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Study the given graph carefully and answer the question that follows. The decrease in imports in 1971 was what percentage of the imports in 1970 (rounded off to the nearest integer)?"
     },
     {
       "id": 62,
@@ -1075,7 +1183,8 @@
       "topic": "Number System — Lucent Maths Ch. 1-3",
       "correct_answer": "d",
       "explanation": "Calculation: If we add 6 to the given number New number = 9454351632 Sum of the numbers of odd place is 9 + 5 + 3 + 1 + 3 = 21 Sum of the digits of even place is, 4 + 4 + 5 + 6 + 6 = 21 Thus, the difference becomes zero. ∴ The number 6 should be added to 9454351626 to make it divisible by 11.",
-      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3",
+      "text_html": "What is the smallest number that can be added to 9454351626 so that it becomes divisible by 11?"
     },
     {
       "id": 63,
@@ -1092,7 +1201,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Given: Ajeet works 4 times as fast as Sohan. If Sohan can complete a work in 20 days independently Concept used: Efficiency = (Total work / Total time taken) Efficiency = work done in a single day Calculation: Efficiency ratio of Ajeet : Sohan = 4 : 1 So time ratio will be 1 : 4 So Ajeet takes it 20/4 = 5days Together does in 1 day, ⇒1/5 + 1/20 = 1/4 part Then Ajeet and Sohan can together finish the work in 4 days",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Ajeet works 4 times as fast as Sohan. If Sohan can complete a work in 20 days independently, the number of days in which Ajeet and Sohan can together finish the work is:"
     },
     {
       "id": 64,
@@ -1109,7 +1219,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Given: Anil and Tirath drove between two points A and B 192 km apart. Anil started the journey from point A at 8:20 a.m.; drove at a speed of 64 km/h; reached point B and immediately returned to A at the same speed. Tirath started the journey from point A at 9:50 a.m.; drove at a speed of 96 km/h; reached point B and immediately returned to A at the same speed. Calculation: Anil takes to reach B 192 / 64 = 3hr Tirath takes to reach 192 km i.e 192 / 96 = 2 hr They will definitely meet in between ",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Anil and Tirath drove between two points A and B 192 km apart. Anil started the journey from point A at 8:20 a.m.; drove at a speed of 64 km/h; reached point B and immediately returned to A at the same speed. Tirath started the journey from point A at 9:50 a.m.; drove at a speed of 96 km/h; reached point B and immediately returned to A at the same speed. At what time did Anil and Tirath first meet each other?"
     },
     {
       "id": 65,
@@ -1126,7 +1237,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "d",
       "explanation": "Given: An arc on a circle, whose length is 19.25 cm, subtends an 18° angle at the centre Concept used: Arc Length = θ × r, Where r = Radius, θ is in radian Calculation: 18° = π/10 rad So, r = (19.25 × 10)/π r = 192.5/π Area of the circle is ⇒ π × (192.5 /π) × (192.5 /π) ⇒ 11790.625 cm2 ∴ The correct option is 4",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "An arc on a circle, whose length is 19.25 cm, subtends an 18° angle at the centre. What is the area of the circle? [Usе π = ] ​ 7 22"
     },
     {
       "id": 66,
@@ -1143,7 +1255,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "a",
       "explanation": "Explanation: Two triangles are congruent if the size and shape of the triangles may or may not be equal. This option is incorrect because if two triangles are congruent the size and shape of the triangles will be equal. Option 1 is incorrect .",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "Which of the following statements is FALSE? may or may not be equal. angles and the included side of other triangle, then the triangles are congruent. superimposed on the other triangle."
     },
     {
       "id": 67,
@@ -1160,24 +1273,29 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "d",
       "explanation": "Given: If the inner radius of a hemispherical bowl is 5 cm and its thickness is 0.25 cm, then find the volume of the material required in making the bowl. Concept used: Volume fo hemisphere = 2/3 π(R3 - r3) Calculation: The volume will be, 2/3 π(R3 - r3 ) ⇒ 2/3 × 22/7 (5.253 - 53 ) ⇒ 44/21 × (144.7 - 125) ⇒ 2.09 × 19.7 ⇒ 41.17 ≈ 41.28 ⇒ 41.28 cm3 ∴ The correct option is 4",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "If the inner radius of a hemispherical bowl is 5 cm and its thickness is 0.25 cm, then find the volume of the material required in making the bowl. (use π = ) (Rounded up to two places of decimals)."
     },
     {
       "id": 68,
       "section": "quant",
-      "text": "PQR is a triangle right angled at Q and PQ ∶ QR = 3 ∶ 4. What is the value of sin P + sin Q + sin R? ​ 7 22",
+      "text": "PQR is a triangle right angled at Q and PQ ∶ QR = 3 ∶ 4. What is the value of sin P + sin Q + sin R? ​ 7 22",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
         "b": "[Image/Figure option — refer to original paper PDF]",
         "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q68_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "b",
       "explanation": "Calculation: As per the question, sin P + sin Q + sin R = 4/5 + 1 + 3/5 = 12/5",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "PQR is a triangle right angled at Q and PQ ∶ QR = 3 ∶ 4. What is the value of sin P + sin Q + sin R? ​ 7 22",
+      "option_images": {
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q68_opt_d.png"
+      }
     },
     {
       "id": 69,
@@ -1194,7 +1312,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Formula used: (A + B)3 = A3 + 3A2B + 3 AB2 + B3 Calculation: 64x3 + 36x2y + 24xy2 + 2y3 ⇒ 64x3 + 48 x2y + 12xy2 + y3 - 12x2y + 12xy2 + y3 ⇒(4x + y)3 + y3 - 12xy(x - y) ⇒ (4 × 3 - 4)3 + (-4)3 - 12(3)(-4)[3 - (-4)] ⇒ 512 - 64 + 1008 = 1456 ∴ The correct option is2",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "What is the value of 64x3 + 36x2y + 24xy2 + 2y3, when x = 3 and y = -4?"
     },
     {
       "id": 70,
@@ -1211,7 +1330,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: R wants to deposit ₹80,000 in the bank for a year. In his account, the bank gives 12% simple annual interest but charges ₹3,000 as a processing fee for the account. Formula used: Simple interest = P × R × T / 100 [ P = principal, R = rate of interest, T = time] Calculation: Simple interest is 80000 × 12 × 1/100 = Rs 9600 After charging the processing fee the profit amount 9600 - 3000 = 6600 As per the question, The percentage of earning in this account is (6600 / 80000) × 100 = 8.25% ∴ Th",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "R wants to deposit ₹80,000 in the bank for a year. In his account, the bank gives 12% simple annual interest but charges ₹3,000 as a processing fee for the account. What would be his percentage earnings in the account?"
     },
     {
       "id": 71,
@@ -1228,7 +1348,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "Calculation: Two successive discounts of 30% and 30% is equal to one single discount of 30 + 30 - = 51% Value of 1 % is 43 So the value of 100% = 4300 The cost of the shirt is Rs 4300",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A shop provides flat 50% discount on one shirt, while another shop provides two successive discounts of 30% and 30%. If the difference in the bill is ₹43, then find the cost of the shirt. ​5 3 ​ 5 12 ​5 4 ​5 2"
     },
     {
       "id": 72,
@@ -1245,7 +1366,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Given: A shopkeeper bought 20 chairs for ₹18,000. On selling them he had a gain equal to the selling price of four chairs Calculation: Profit = (S.P. of 20 tables) − (C.P. of 20 tables) ⇒ S.P. of 4 tables = S.P. of 20 tables − C.P. of 20 tables ⇒ S.P. of 16 tables = C.P. of 20 tables ​ 100 30×30 = Rs. 18000 ⇒ S.P. of 1 dining table = Rs. 18000/16 ⇒ Rs 1125 ∴ The correct option is 1",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A shopkeeper bought 20 chairs for ₹18,000. On selling them he had a gain equal to the selling price of four chairs. What is the selling price of each chair?"
     },
     {
       "id": 73,
@@ -1262,7 +1384,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Calculation: Total marks of college P is 180 × 88 = 15840 Total marks of college Q is 320 × 72 = 23040 Totla number of students is 320 + 180 = 500 Average will be , = 77.76 ∴ The correct option is 3",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "College P has 180 students scoring average marks of 88 and college Q has 320 students scoring average marks of 72. Find the average marks of both the colleges together."
     },
     {
       "id": 74,
@@ -1279,7 +1402,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Calculation: x2 + 1 / x2 = 18 (X + 1 / X)2 = 18 +2 = 20 x+1/x = 2√5 ​ 500 23040+15840 (x3 + ) = (x+1/x)3 - 3 (x+1/x) ⇒ 40√5 - 6√5 = 34 ∴ The correct option is 4",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "If (x2 + ) = 18, and x &gt; 0, what is the value of (x3 + )? ​ x2 1 ​ x3 1"
     },
     {
       "id": 75,
@@ -1296,7 +1420,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Given: Speed for the first 160 km = 64 km/h Speed for the second 160 km = 80 km/h Formula used: Average speed = total distance/total time taken Time taken to cover a certain distance = distance/speed Calculation: Total distance = 160 + 160 = 320 km Time taken to cover the 160 km distance at 64 km/h = 160/64 ⇒ 10/4 hours = 2.5 hours Time taken to cover the 160 km distance at 80 km/h = 160/80 ⇒ 2 hours Total time taken to cover the distance of 320 km = 2 + 2.5 = 4.5 hours Average speed = 320/4.5 ​",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A car travels the first 160 km at a speed of 64 km/h and the next 160 km at a speed of 80 km/hr What is the average speed for the first 320 km of the tour? ​5 ​5 ​5 ​5"
     },
     {
       "id": 76,
@@ -1313,7 +1438,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is 'cheap'. Key Points The most appropriate antonym of the given word 'expensive' is 'cheap'. Expensive: costing a lot of money. (ख़र्चीला, बहुत महँगा, क़ीमती) Example: Keeping a horse is expensive. Cheap: low in price, costing little money. (सस्‍ता, कम क़ीमत का) Example: Oranges are cheap at the moment. Correct Answer:cheap. Additional Information Let's look at the meaning of other words: costly: costing a lot of money; expensive. (बड़ी लागत वाला; महँगा, क़ीमती) premium: an a",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Fill in the blank with the most appropriate ANTONYM of the word given in the brackets. She was wearing a ______ new outfit. (expensive)"
     },
     {
       "id": 77,
@@ -1330,7 +1456,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is 'The decision to change the hospital saved the life of the daughter of the doctor.' Key Points The grammatically correct sentence among the options is: The decision to change the hospital saved the life of the daughter of the doctor. This sentence correctly uses the definite article \"the\" before \"hospital,\" indicating a specific hospital that was changed. Additionally, it uses the correct word order and article (\"the\") before \"life\" and does not use the article \"an\" before ",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the grammatically correct sentence. the doctor. the doctor. the doctor. doctor."
     },
     {
       "id": 78,
@@ -1347,7 +1474,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer 'wajes'. Key Points Among the given options the incorrectly spelt word is 'wajes'. Its correct spelling is 'wages'. Wages: the regular amount of money that you earn for a week’s work. [वेतन, मज़दूरी (काम करने के लिए प्राप्‍त नियमित धनराशि)] Example: minimum wage [the lowest wage that an employer is allowed to pay by law]... Correct Answer:wajes. Additional Information Let's look at the meaning of other words: Refusal: saying or showing that you will not do, give or accept some",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the INCORRECTLY spelt word."
     },
     {
       "id": 79,
@@ -1364,7 +1492,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is 'it will rain'. Key Points The given sentence is grammatically incorrect. Here, 'it rains' should be used instead of 'it will rain'. The sentence is a conditional statement. In conditional sentences of this structure (first conditional), the correct order is: \"If + present simple, will + base verb.\" The original sentence, \"If it will rain, we will have a tough time,\" creates a redundancy by using \"will\" after \"if.\" In English, it's incorrect to use \"will\" in both parts of a",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. If / it will rain, / we will have / a tough time."
     },
     {
       "id": 80,
@@ -1381,7 +1510,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is 'Is the butter not licked by Sneha?' Key Points The given sentence is written in an interrogative form as the question tag is there, and we need to convert it into the passive form. Active Voice describes a sentence where the subject performs the action stated by the verb. While in the Passive Voice subject is acted upon by the verb. We follow the following structure in case of an interrogative sentence: Active voice: Do/Does/Did + Doer + Verb 1 + Noun/Pronoun + Rest of the",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that expresses the given sentence in passive voice. Does Sneha not lick the butter?"
     },
     {
       "id": 81,
@@ -1398,7 +1528,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is 'He cut corners on his homework and got a bad grade.' Key Points The sentence that uses the idiom \"cut corners\" correctly is: He cut corners on his homework and got a bad grade. The idiom \"cut corners\" refers to doing something hastily or in a way that compromises quality by neglecting necessary steps or standards. In this sentence, it implies that the person didn't put in the required effort or complete the homework properly, leading to a bad grade. Example sentence: \"She ",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the sentence that uses the given idiom correctly. Cut corners unfinished. my hard work."
     },
     {
       "id": 82,
@@ -1415,7 +1546,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The correct answer is 'The pill would not be swallowed by Rover.' Key Points The given sentence is an example of Active Voice. As per the given question, we have to change it to Passive Voice. The process of transformation is as follows: The subject of the given sentence is 'Rover'. The object of the given sentence is 'the pill'. Since a modal verb has been used in the active voice, therefore, the passive voice will follow the given structure:- Active Voice - Subject + modal verb(would) + V1 + O",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that expresses the given sentence in passive voice. Rover would not swallow the pill."
     },
     {
       "id": 83,
@@ -1432,7 +1564,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is 'the nearest large'. Key Points The sentence aims to describe the moon in terms of its proximity to Earth and its significant size compared to other celestial bodies. The original phrase \"nearby large\" doesn't effectively convey both the sense of proximity and the notion of significant size. The corrected phrase \"the nearest large\" effectively combines two elements: \"Nearest\" indicates the proximity of the moon to Earth, portraying it as the closest celestial body. \"Large\" ",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select &#x27;No substitution&#x27;. The moon is Earth&#x27;s only natural satellite and the nearby large celestial body."
     },
     {
       "id": 84,
@@ -1449,7 +1582,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is 'Encouraged'. Key Points The most appropriate synonym of the underlined word 'cheered' is 'encouraged'. Cheered: to shout to show that you like something or to encourage somebody who is taking part in competition, sport, etc. (किसी को स्‍पर्धा, खेल आदि में प्रोत्‍साहित करने के लिए चिल्‍लाना आदि) Example: Everyone cheered the winner as he crossed the finishing line. Encouraged: to give hope, support or confidence to somebody. [(किसी को) प्रोत्‍साहित करना; (किसी की) हिम्‍मत ब",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym to substitute the underlined word. The crowd cheered the cricketer."
     },
     {
       "id": 85,
@@ -1466,7 +1600,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is 'Granary'. Key Points The most appropriate word for the given group of words is 'granary'. A granary (अनाजगार) specifically refers to a place or building designed for storing grains after harvesting. It's meant to safeguard the grains from moisture, pests, and other damaging elements. The other options, like tannery (where leather is processed), pantry (a storage space in a house for food), and mint (where coins are produced), don't specifically denote a place meant for sto",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. Place where grains are stored."
     },
     {
       "id": 86,
@@ -1483,7 +1618,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is 'Oaf'. Key Points The most appropriate word for the given group of words is 'Oaf'. An \"oaf [भोला-भाला (Bhola-Bhala)]\" specifically refers to a person who is not only big or clumsy but also often lacks finesse or quick understanding, making them appear slow-witted or awkward in social situations. It encompasses the idea of both physical clumsiness and slower mental processing. Example: The new student, with his awkward movements and slow understanding, was often referred to ",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. A big clumsy often slow-witted person"
     },
     {
       "id": 87,
@@ -1500,7 +1636,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is 'Deaf'. Key Points The most appropriate word for the given group of words is 'Deaf'. \"Deaf [बहरा (Bahra)]\" specifically refers to someone who has a partial or complete inability to hear. It's a medically recognized term to describe the inability to perceive sound. Example: The concert had sign language interpreters to cater to the needs of the deaf attendees. Correct Answer:Deaf. Additional Information Let's look at the meaning of other words: Illegible - Unable to be read ",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. One who cannot hear."
     },
     {
       "id": 88,
@@ -1517,7 +1654,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is 'pedagogy'. Key Points The most appropriate synonym of the given word 'education' is 'pedagogy'. \"Pedagogy [शिक्षण विधि (Shikshan Vidhi)]\" specifically refers to the method and practice of teaching or education. In the context provided, the phrase \"a very strict and traditional education\" aligns well with the concept of teaching methods and practices, which \"pedagogy\" signifies. Example: The new curriculum emphasizes modern pedagogy, aiming to engage students more effective",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym to substitute the underlined word. My mother said to me that she had gone through a very strict and traditional education."
     },
     {
       "id": 89,
@@ -1534,7 +1672,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The correct answer is 'crossing'. Key Points The correct form of the underlined verb in the sentence is 'crossing'. A gerund is a verb form ending in \"-ing\" that functions as a noun, representing an action or activity. In this case, \"crossing\" is a gerund that acts as the object of the preposition \"when.\" Grammatically, the phrase \"when crossing busy roads\" serves as an adverbial clause modifying the verb \"exercise.\" It indicates the time or circumstance when the exercise of great care is necess",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Correct the sentence with the appropriate form of the underline verb. Parents should tell their children to exercise great care when crossed busy roads."
     },
     {
       "id": 90,
@@ -1551,7 +1690,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is 'A violent, overbearing, turbulent, brawling, quarrelsome woman'. Key Points The most appropriate meaning of the word \"termagant\" is 'A violent, overbearing, turbulent, brawling, quarrelsome woman'. \"Termagant\" is an archaic term used to describe a woman who is violent, overbearing, turbulent, brawling, or quarrelsome. It typically carries a negative and derogatory connotation, portraying a woman as aggressive or domineering. This term has historical usage and is not common",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate meaning of the given word. Termagant"
     },
     {
       "id": 91,
@@ -1568,7 +1708,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is 'Gaining a big success'. Key Points The most appropriate meaning of the idiom \"hit the jackpot\" is 'Gaining a big success'. \"Hit the jackpot\" is an idiom that originated from gambling, specifically from slot machines or lottery games where hitting the jackpot means winning a large sum of money or a significant prize. Metaphorically, it has expanded to refer to any situation where someone achieves a significant or highly desirable success or outcome, not just in terms of mon",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate meaning of the given idiom. Hit the jackpot"
     },
     {
       "id": 92,
@@ -1585,7 +1726,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is 'military personnel'. Key Points The most appropriate option to substitute the underlined segment in the given sentence is 'military personnel'. The term \"military personnel\" refers to individuals who are actively serving in the military or armed forces. It encompasses all members, including officers and enlisted personnel. In the context of the sentence, \"personnel\" accurately denotes the collective body of individuals within the military, making it the most suitable choic",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate option that can substitute the underlined segment in the given sentence. This compartment is reserved for military person."
     },
     {
       "id": 93,
@@ -1602,7 +1744,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is 'Celebrate'. Key Points The most appropriate antonym of \"lament\" among the given options is 'celebrate'. \"Lament\" refers to expressing grief, sorrow, or regret for something. \"Celebrate [जश्न मनाना (Jashn Manana)],\" on the other hand, means to observe or mark an event or occasion with joy, festivity, or positive emotions. In contrast to lamenting, celebrating involves expressing happiness, pleasure, or delight over an event or achievement. Example: The team gathered to cele",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate ANTONYM of the given word. Lament"
     },
     {
       "id": 94,
@@ -1619,7 +1762,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is 'Whisper'. Key Points The most appropriate antonym of \"yell\" among the given options is 'Whisper'. \"Yell\" means to shout loudly or raise one's voice in a forceful manner. Its antonym, \"whisper [फुसफुसाना (Phusphusana)],\" signifies speaking in a soft, low voice, often to maintain privacy or secrecy, and is the direct opposite in terms of volume and intensity. Example: She chose to whisper her secrets to her friend instead of yelling them across the room. Correct Answer:Whisp",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate ANTONYM of the underlined word. One should not yell at children."
     },
     {
       "id": 95,
@@ -1636,12 +1780,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is 'Antisocial'. Key Points The most appropriate synonym of \"misanthropic\" among the given options is 'Antisocial'. \"Misanthropic\" describes a person who dislikes humankind and avoids human society. Among the options provided, \"antisocial [असामाजिक (Asamajik)]\" closely aligns with this meaning, denoting a reluctance or unwillingness to engage or associate with others in a friendly or normal manner. Both terms imply a certain level of aversion or lack of interest in social inte",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the given word. Misanthropic"
     },
     {
       "id": 96,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A 'data terminal' is all an ATM is. A point where data can be entered or retrieved via a link to the 'Boss-in-Charge', a large computer known as a host processor, is referred to as a 'data terminal'. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a 'leased line connection' with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in- charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Select the most appropriate option to fill in blank no. 1.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A 'data terminal' is all an ATM is. A point where data can be entered or retrieved via a link to the 'Boss-in-Charge', a large computer known as a host processor, is referred to as a 'data terminal'. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a 'leased line connection' with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in- charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Select the most appropriate option to fill in blank no. 1.",
       "options": {
         "a": "grow",
         "b": "discover",
@@ -1653,12 +1798,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is 'emerge'. Key Points The most appropriate option to fill in blank no. 1 is 'emerge'. The sentence talks about the surprise or shock that would have been experienced by the speaker's grandmother upon witnessing money \"emerge\" from machines. The context suggests a sudden appearance or coming into view of something unexpected, which fits well with the idea of money appearing from ATMs after the user interacts with the machine. Correct Passage:Money does not come from trees, as",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A &#x27;data terminal&#x27; is all an ATM is. A point where data can be entered or retrieved via a link to the &#x27;Boss-in-Charge&#x27;, a large computer known as a host processor, is referred to as a &#x27;data terminal&#x27;. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a &#x27;leased line connection&#x27; with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in- charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Select the most appropriate option to fill in blank no. 1."
     },
     {
       "id": 97,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A 'data terminal' is all an ATM is. A point where data can be entered or retrieved via a link to the 'Boss-in-Charge', a large computer known as a host processor, is referred to as a 'data terminal'. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a 'leased line connection' with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in-charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Select the most appropriate option to fill in blank no. 2.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A 'data terminal' is all an ATM is. A point where data can be entered or retrieved via a link to the 'Boss-in-Charge', a large computer known as a host processor, is referred to as a 'data terminal'. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a 'leased line connection' with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in-charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Select the most appropriate option to fill in blank no. 2.",
       "options": {
         "a": "conduct",
         "b": "employ",
@@ -1670,12 +1816,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is 'operate'. Key Points The most appropriate option to fill in blank no. 2 is 'operate'. The sentence indicates the functioning or running of ATMs throughout the day and night. The word \"operate\" accurately conveys this idea. ATMs are functional 24/7, allowing users to withdraw cash at any time. The word \"operate\" in this context refers to the continuous functioning or working of the ATMs, aligning perfectly with the notion of machines being available and in working condition",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A &#x27;data terminal&#x27; is all an ATM is. A point where data can be entered or retrieved via a link to the &#x27;Boss-in-Charge&#x27;, a large computer known as a host processor, is referred to as a &#x27;data terminal&#x27;. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a &#x27;leased line connection&#x27; with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in-charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Select the most appropriate option to fill in blank no. 2."
     },
     {
       "id": 98,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A 'data terminal' is all an ATM is. A point where data can be entered or retrieved via a link to the 'Boss-in-Charge', a large computer known as a host processor, is referred to as a 'data terminal'. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a 'leased line connection' with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in- charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Select the most appropriate option to fill in blank no. 3.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A 'data terminal' is all an ATM is. A point where data can be entered or retrieved via a link to the 'Boss-in-Charge', a large computer known as a host processor, is referred to as a 'data terminal'. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a 'leased line connection' with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in- charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Select the most appropriate option to fill in blank no. 3.",
       "options": {
         "a": "proposed",
         "b": "preferred",
@@ -1687,12 +1834,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is 'proposed'. Key Points The most appropriate option to fill in blank no. 3 is 'proposed'. The sentence talks about the origination or introduction of the ATM concept. The phrase \"the ATM concept was first [blank]\" refers to the initial appearance or presentation of the concept, which fits well with the word \"proposed.\" In this context, \"proposed\" indicates that the idea of ATMs was put forward or suggested in 1968. In the context of the sentence discussing the inception of t",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A &#x27;data terminal&#x27; is all an ATM is. A point where data can be entered or retrieved via a link to the &#x27;Boss-in-Charge&#x27;, a large computer known as a host processor, is referred to as a &#x27;data terminal&#x27;. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a &#x27;leased line connection&#x27; with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in- charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Select the most appropriate option to fill in blank no. 3."
     },
     {
       "id": 99,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A 'data terminal' is all an ATM is. A point where data can be entered or retrieved via a link to the 'Boss-in-Charge', a large computer known as a host processor, is referred to as a 'data terminal'. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a 'leased line connection' with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in- charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Select the most appropriate option to fill in blank no. 4.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A 'data terminal' is all an ATM is. A point where data can be entered or retrieved via a link to the 'Boss-in-Charge', a large computer known as a host processor, is referred to as a 'data terminal'. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a 'leased line connection' with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in- charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Select the most appropriate option to fill in blank no. 4.",
       "options": {
         "a": "behind",
         "b": "for",
@@ -1704,12 +1852,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is 'across'. Key Points The most appropriate option to fill in blank no. 4 is 'across'. The phrase \"which is spread out (4) _______ the city or country\" suggests the distribution or placement of the host processor in various locations within the city or country. The word \"across\" accurately conveys the idea of the host processor being spread or distributed over different areas or locations, indicating its presence throughout the city or country. Correct Passage:Money does not ",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A &#x27;data terminal&#x27; is all an ATM is. A point where data can be entered or retrieved via a link to the &#x27;Boss-in-Charge&#x27;, a large computer known as a host processor, is referred to as a &#x27;data terminal&#x27;. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a &#x27;leased line connection&#x27; with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in- charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Select the most appropriate option to fill in blank no. 4."
     },
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A 'data terminal' is all an ATM is. A point where data can be entered or retrieved via a link to the 'Boss-in-Charge', a large computer known as a host processor, is referred to as a 'data terminal'. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a 'leased line connection' with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in- charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Select the most appropriate option to fill in blank no. 5. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A 'data terminal' is all an ATM is. A point where data can be entered or retrieved via a link to the 'Boss-in-Charge', a large computer known as a host processor, is referred to as a 'data terminal'. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a 'leased line connection' with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in- charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Select the most appropriate option to fill in blank no. 5. Answers",
       "options": {
         "a": "depending",
         "b": "drooping",
@@ -1721,7 +1870,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is 'depending'. Key Points The most appropriate option to fill in blank no. 5 is 'depending'. The sentence discusses how the host processor connects to ATMs and mentions that the connection method, either dial-up or leased line, depends on factors such as the bank's preferences and the number of customers it serves. The word \"depending\" indicates a conditional relationship, suggesting that the choice of connection method is contingent upon or influenced by these factors. There",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A &#x27;data terminal&#x27; is all an ATM is. A point where data can be entered or retrieved via a link to the &#x27;Boss-in-Charge&#x27;, a large computer known as a host processor, is referred to as a &#x27;data terminal&#x27;. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a &#x27;leased line connection&#x27; with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in- charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Select the most appropriate option to fill in blank no. 5. Answers"
     }
   ],
   "pdf_path": "question_papers/2023/2023-07-21_shift-4_english.pdf"

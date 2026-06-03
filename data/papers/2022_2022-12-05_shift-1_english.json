@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "By interchanging the given two signs and numbers which of the following equation will be not correct? × and ÷, 2 and 6 I. 7 – 4 × 3 ÷ 6 + 2 = 8 II. 6 – 8 × 2 + 9 ÷ 3 = 5",
+      "text": "By interchanging the given two signs and numbers which of the following equation will be not correct? × and ÷, 2 and 6 I. 7 – 4 × 3 ÷ 6 + 2 = 8 II. 6 – 8 × 2 + 9 ÷ 3 = 5",
       "options": {
         "a": "Only II",
         "b": "Neither I nor II",
@@ -55,24 +55,32 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The pattern followed here is: Interchanging × and ÷, 2 and 6 in the given equation and find which is not correct. I. 7 – 4 × 3 ÷ 6 + 2 = 8 After interchanging the sign and numbers we get the: ⇒ 7 –4 ÷ 3× 2 + 6 = 8 ⇒ 7 -1.333 × 2+ 6 = 8 ⇒7- 2.666+ 6= 8 ⇒ 13 - 2.666 = 8 ⇒ 10.334 ≠ 8 (Not correct) II. 6 – 8 × 2 + 9 ÷ 3 = 5 After interchanging the sign and numbers we get the: ⇒ 2 –8 ÷ 6 + 9 × 3 = 5 ⇒ 2 - 1.333 +9 × 3= 5 ⇒2- 1.333+ 27= 5 ⇒ 29 - 1.333 = 5 ⇒ 27.667 ≠ 5 (Not correct) So, Both I and II a",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "By interchanging the given two signs and numbers which of the following equation will be not correct? × and ÷, 2 and 6 I. 7 – 4 × 3 ÷ 6 + 2 = 8 II. 6 – 8 × 2 + 9 ÷ 3 = 5"
     },
     {
       "id": 2,
       "section": "reasoning",
       "text": "Select the correct mirror image of the given figure when the mirror is placed at AB as shown.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2022_2022-12-05_shift-1_english/q2_opt_a.png",
         "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "c": "img/papers/2022_2022-12-05_shift-1_english/q2_opt_c.png",
+        "d": "img/papers/2022_2022-12-05_shift-1_english/q2_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The correct mirror image of the given figure when the mirror is held on the AB side. Hence, the correct answer is \"Option 4\". Additional Information 1) In the mirror image left side and right side changed vice-versa where the top and bottom remain the same. 2) In a real given mirror image the farthest number or alphabet appears closest in the mirror image.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at AB as shown.",
+      "question_image": "img/papers/2022_2022-12-05_shift-1_english/q2_question.png",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-05_shift-1_english/q2_opt_a.png",
+        "c": "img/papers/2022_2022-12-05_shift-1_english/q2_opt_c.png",
+        "d": "img/papers/2022_2022-12-05_shift-1_english/q2_opt_d.png"
+      }
     },
     {
       "id": 3,
@@ -89,7 +97,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "c",
       "explanation": "The pattern followed here is: Logic: (First number - Third number) = Second number. 1) (70, 14, 56) ⇒ (70 - 56) = 14 2) (88, 30, 58) ⇒ (88 - 58) = 30 Let's check each option one by one. Option 1) (44, 24, 33) ⇒ (44 - 33) = 11 ≠ 24 (Incorrect) Option 2) (59, 36, 25) ⇒ (59 - 25) = 34 ≠ 36 (Incorrect) Option 3) (52, 19, 33) ⇒ (52 - 33) = 19 = 19 (Correct) Option 4) (38, 16, 24) ⇒ (38 - 24) = 14 ≠ 16 (Incorrect) Hence, the correct answer is \"(52, 19, 33)\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (70, 14, 56) (88, 30, 58)"
     },
     {
       "id": 4,
@@ -106,12 +115,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The pattern followed here is: Logic: (First number) 2× 2 = Second number. 1) 8: 128 ⇒ 8 2× 2 ⇒ 64 × 2 = 128 And, 2) 11: 242 ⇒ 11 2× 2 ⇒ 121 × 2 = 242 Similarly, 3) 6: ? ⇒ 6 2× 2 ⇒ 36 × 2 = 72 Hence, the correct answer is \"72\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the third number in the same way as the second number is related to the first number and the sixth number is related to the fifth number. 8 : 128 :: 6 : ? :: 11 : 242"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "After interchanging the given two numbers and two signs what will be the values of equations (I) and (II) respectively? – and ×, 6 and 4 I. 7 × 6 + 8 ÷ 2 – 4 II. 4 – 7 × 6 + 8 ÷ 2",
+      "text": "After interchanging the given two numbers and two signs what will be the values of equations (I) and (II) respectively? – and ×, 6 and 4 I. 7 × 6 + 8 ÷ 2 – 4 II. 4 – 7 × 6 + 8 ÷ 2",
       "options": {
         "a": "27, 42",
         "b": "27, 47",
@@ -123,12 +133,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The pattern followed here is: Here in this question interchanging the given two numbers and two signs in the given equation. Given: – and ×, 6 and 4 I. 7 × 6 + 8 ÷ 2 – 4 After interchanging the two numbers and two signs we get the; ⇒ 7 - 4 +8 ÷ 2× 6 ⇒ 7 - 4 +4 × 6 ⇒7- 4+ 24 ⇒ 31 - 4 = 27 II. 4 – 7 × 6 + 8 ÷ 2 After interchanging the two numbers and two signs we get the; ⇒ 6 × 7 - 4 +8 ÷ 2 ⇒6 × 7- 4 + 4 ⇒42- 4+ 4 ⇒ 46 - 4 = 42 Hence, the correct answer is \"27, 42\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "After interchanging the given two numbers and two signs what will be the values of equations (I) and (II) respectively? – and ×, 6 and 4 I. 7 × 6 + 8 ÷ 2 – 4 II. 4 – 7 × 6 + 8 ÷ 2"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements: I. Some F are D. II. No A is D. Conclusion: I. Some F are A. II. No D is A. III. Some F are not A.",
+      "text": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements.\n\nStatements:\nI.\nSome F are D. II.\nNo A is D. Conclusion: I.\nSome F are A. II.\nNo D is A. III.\nSome F are not A.",
       "options": {
         "a": "Neither conclusion follows",
         "b": "Both conclusions II and III follows",
@@ -140,7 +151,8 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The pattern followed here is: The least possible Venn diagram is shown below according to the given information. Statements: I. Some F are D. II. No A is D. Conclusion: I. Some F are A → Does not follow → As some F are D and No A is D. So some F are A is possible but not definitely followed. II. No D is A → Follow → As No A is D. So No D is A is definitely followed. III. Some F are not A → Follow → As some F are D and No A is D. We can say that part of F which are D definitely not A. So some F a",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements.<br><br><br><strong>Statements:</strong><br>I.<br>Some F are D. II.<br>No A is D. Conclusion: I.<br>Some F are A. II.<br>No D is A. III.<br>Some F are not A."
     },
     {
       "id": 7,
@@ -157,7 +169,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The pattern followed here is: Logic: (First number - 2) 2 : Second number. 1) 7 : 25 ⇒ (7 - 2) 2 ⇒ (5) 2 ⇒ 25 And, 2) 4 : 4 ⇒ (4 - 2) 2⇒ (2) 2 ⇒ 4 Similarly, 3) 3 : ? ⇒ (3 - 2) 2 ⇒ (1) 2 ⇒ 1 Hence, the correct answer is \"1\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 7 : 25 :: 4 : 4 :: 3 : ?"
     },
     {
       "id": 8,
@@ -174,7 +187,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "a",
       "explanation": "The pattern followed here is: The given words are arranged as per the English dictionary order. 4. Seniority 5. Senna 1. Sennet 2. Sennight 3. Sennit Hence, the correct answer is \"4, 5, 1, 2, 3\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1- Sennet 2- Sennight 3- Sennit 4- Seniority 5- Senna"
     },
     {
       "id": 9,
@@ -191,33 +205,41 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The pattern followed here is: Movie: Director → A movie director is a person who controls a film's artistic and dramatic aspects and visualizes the screenplay while guiding the film crew. Similarly, Orchestra: Conductor → A conductor conducting is the art of directing a musical performance, such as an orchestral or choral concert. Hence, the correct answer is \"Conductor\". Word Meaning Choreographer A person who is skilled at combining movement into dances to be performed. Dancer Dance is an art ",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Movie : Director :: Orchestra : ?"
     },
     {
       "id": 10,
       "section": "reasoning",
       "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2022_2022-12-05_shift-1_english/q10_opt_a.png",
         "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "c": "img/papers/2022_2022-12-05_shift-1_english/q10_opt_c.png",
+        "d": "img/papers/2022_2022-12-05_shift-1_english/q10_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The pattern followed here is: 1) In the every next figure one leaf is added in the anti clockwise direction and also rotated 90º anti clockwise direction. Hence, the correct answer is \"Option 1\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "question_image": "img/papers/2022_2022-12-05_shift-1_english/q10_question.png",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-05_shift-1_english/q10_opt_a.png",
+        "c": "img/papers/2022_2022-12-05_shift-1_english/q10_opt_c.png",
+        "d": "img/papers/2022_2022-12-05_shift-1_english/q10_opt_d.png"
+      }
     },
     {
       "id": 11,
       "section": "reasoning",
       "text": "Select the figure that will come next in the following figure series.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2022_2022-12-05_shift-1_english/q11_opt_a.png",
+        "b": "img/papers/2022_2022-12-05_shift-1_english/q11_opt_b.png",
+        "c": "img/papers/2022_2022-12-05_shift-1_english/q11_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -225,7 +247,14 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The pattern followed here is: 1) The middle figure is newly formed in every next figure and the number of sides are decrease in every next figure, in first arrow is given, in the second figure in the middle hexagon is given, then the pentagon is given in the third figure, then the square is given in the fourth figure, and the triangle is given in the last figure. 2) Square is shifted towards the left side in middle in the second figure, then shifted right upper corner in the third figure, then s",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure that will come next in the following figure series.",
+      "question_image": "img/papers/2022_2022-12-05_shift-1_english/q11_question.png",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-05_shift-1_english/q11_opt_a.png",
+        "b": "img/papers/2022_2022-12-05_shift-1_english/q11_opt_b.png",
+        "c": "img/papers/2022_2022-12-05_shift-1_english/q11_opt_c.png"
+      }
     },
     {
       "id": 12,
@@ -242,7 +271,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The position of the English alphabet letters is given below: Given: AVTE CTRG ERPI GPNK ? Hence, the correct answer is \"INLM\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which of the following terms will replace the question mark (?) in the given series? AVTE CTRG ERPI GPNK ?"
     },
     {
       "id": 13,
@@ -259,12 +289,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Preparing the family tree using the following symbol: Given: A ÷ B means that A is the brother of B A × B means that A is the sister of B A – B means that A is the father of B Symbol Symbol Denoted Relation ÷ Brother × Sister - Father Find:- Which expression shows that P is the paternal uncle of R. Let's check each option one by one. Option 1) P - R ÷ Q P is the father of R, and R is the brother of Q. Here, P is the Father of R. (Incorrect) Option 2) P ÷ R × Q P is the brother of R, and R is the",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "If A ÷ B means that A is the brother of B, A × B means that A is the sister of B, and A – B means that A is the father of B then which of the following expression shows that P is the paternal uncle of R?"
     },
     {
       "id": 14,
       "section": "reasoning",
-      "text": "Which two numbers, from amongst the given options, should be interchanged to make the given equation correct? (6) 2 – 20 + (28 ÷ 7) – + (2) 2 = 40 ​ × 8 [( 4) ]",
+      "text": "Which two numbers, from amongst the given options, should be interchanged to make the given equation correct? (6) 2 – 20 + (28 ÷ 7) – + (2) 2 = 40 ​ × 8 [( 4) ]",
       "options": {
         "a": "6 and 8",
         "b": "7 and 2",
@@ -276,24 +307,33 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The pattern followed here is: We have to interchange the two numbers to make the given equation correct. Let's check the option one by one. Option 1) 6 and 8 Given : (6) 2 – 20 + (28 ÷ 7) – + (2) 2 = 40 After interchanging the numbers we get the: ⇒(8)2 – 20 +(28 ÷ 7) – +(2)2 = 40 ⇒ 64 - 20 + 4 -2 × 6+ 4 = 40 ⇒64- 20+ 4- 12+ 4= 40 ⇒72 - 20 - 12= 40 ⇒ 40 = 40 ⇒ LHS = RHS Option 2) 7 and 2 Given : (6) 2 – 20 + (28 ÷ 7) – + (2) 2 = 40 After interchanging the numbers we get the: ⇒ (6)2 – 20 +(28 ÷ 2)",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which two numbers, from amongst the given options, should be interchanged to make the given equation correct? (6) 2 – 20 + (28 ÷ 7) – + (2) 2 = 40 ​ × 8 [( 4) ]"
     },
     {
       "id": 15,
       "section": "reasoning",
       "text": "Select the correct mirror image of the given combination when the mirror is placed at 'PQ' as shown below.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2022_2022-12-05_shift-1_english/q15_opt_a.png",
+        "b": "img/papers/2022_2022-12-05_shift-1_english/q15_opt_b.png",
+        "c": "img/papers/2022_2022-12-05_shift-1_english/q15_opt_c.png",
+        "d": "img/papers/2022_2022-12-05_shift-1_english/q15_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The correct mirror image of the given figure when the mirror is held on the PQ side. Detailed Explanation: The correct mirror image of the given figure is \" \" the second word of the given image is 'O' and the correct mirror image is \" \" but it is wrongly given in option 2 and option 4 so option 2 and 4 is eliminated. The correct mirror image of the given figure is \" \" the sixth number of the given image is '8' and the correct mirror image is \" \" but it is wrongly given in option 3 so option 3 is",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the correct mirror image of the given combination when the mirror is placed at &#x27;PQ&#x27; as shown below.",
+      "question_image": "img/papers/2022_2022-12-05_shift-1_english/q15_question.png",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-05_shift-1_english/q15_opt_a.png",
+        "b": "img/papers/2022_2022-12-05_shift-1_english/q15_opt_b.png",
+        "c": "img/papers/2022_2022-12-05_shift-1_english/q15_opt_c.png",
+        "d": "img/papers/2022_2022-12-05_shift-1_english/q15_opt_d.png"
+      }
     },
     {
       "id": 16,
@@ -310,12 +350,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "By using the symbols in the table given below, we can draw the following family tree: Given: A + B means ‘A is the father of B’ A – B means ‘A is the mother of B’ A % B means ‘A is the brother of B’ A # B means ‘A is the daughter of B’ Symbol Relation + Father - Mother % Brother # Daughter Given: P + Q % R % S # T – U P is the father of Q, Q is the brother of R, R is the brother of S, S is the daughter of T, T is the mother of U. Find: How is Q related to U? Clearly, Q is the Brother of U. Hence",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "A + B means ‘A is the father of B’ A – B means ‘A is the mother of B’ A % B means ‘A is the brother of B’ A # B means ‘A is the daughter of B’ If P + Q % R % S # T – U, then how is Q related to U?"
     },
     {
       "id": 17,
       "section": "reasoning",
-      "text": "Read the given statement(s) and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statement(s). Statements: Some ships are cups. No cup is a stool. All windows are cups. Conclusions: I. Some ships being windows is a possibility. II. No window is a stool. III. All cups are windows. IV. No ship is a stool.",
+      "text": "Read the given statement(s) and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statement(s).\n\nStatements:\nSome ships are cups.\nNo cup is a stool.\nAll windows are cups.\n\nConclusions:\nI. Some ships being windows is a possibility.\nII. No window is a stool.\nIII. All cups are windows.\nIV. No ship is a stool.",
       "options": {
         "a": "Only Conclusions I, II and IV follow",
         "b": "Only Conclusions II and III follow",
@@ -327,7 +368,8 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The pattern followed here is: The least possible Venn diagram is shown below according to the given information. Statements: Some ships are cups. No cup is a stool. All windows are cups. Conclusions: I. Some ships being windows is a possibility → Follow → As some ships are cups and No cup is a stool and all windows are cups. So some ships being windows is a possibility is definitely followed. II. No window is a stool → Follow → As No cup is a stool and All windows are cups. So No window is a sto",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "Read the given statement(s) and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statement(s).<br><br><br><strong>Statements:</strong><br>Some ships are cups.<br>No cup is a stool.<br>All windows are cups.<br><br><br><strong>Conclusions:</strong><br>I. Some ships being windows is a possibility.<br>II. No window is a stool.<br>III. All cups are windows.<br>IV. No ship is a stool."
     },
     {
       "id": 18,
@@ -344,7 +386,11 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The pattern followed here is: Here, we have to find the face opposite the face showing '5'. 1) We are taking dice figures (1) & (2) together. Here, 5 and 3 are common in both figure and 2 is opposite to 4. 2) We are taking dice figure (2) & (3) together. Here, 5 and 2 are common in both figure and 3 is opposite to 1. Opposite pairs are: 3 → 1 2 → 4 6 → 5 Clearly, 5 is opposite to 6. Hence, the correct answer is \"6\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing &#x27;5&#x27;.",
+      "option_images": {
+        "d": "img/papers/2022_2022-12-05_shift-1_english/q18_opt_d.png"
+      }
     },
     {
       "id": 19,
@@ -361,7 +407,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The pattern followed here is: 'CHILDREN' is written as ‘FKLOGUHQ’ And, ‘SCHOOL’ is written as ‘VFKRRO’ Similarly, 'CLASSROOM' be written as '?' Hence, the correct answer is \"FODVVURRP\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, &#x27;CHILDREN&#x27; is written as ‘FKLOGUHQ’ and ‘SCHOOL’ is written as ‘VFKRRO’, how will &#x27;CLASSROOM&#x27; be written in that language?"
     },
     {
       "id": 20,
@@ -378,7 +425,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The pattern followed here is: Given: 41, 54, 67, 80, 93, ? Hence, the correct answer is \"106\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In the following question, select the missing number from the given series. 41, 54, 67, 80, 93, ?"
     },
     {
       "id": 21,
@@ -395,7 +443,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "The pattern followed here is: Logic: (First number × 2) - 3 = Second number. Let's check each option one by one. Option 1) 17 - 31 ⇒ (17 × 2) - 3 ⇒ 34 - 3 = 31 = 31 (Correct) Option 2) 13 - 25 ⇒ (13 × 2) - 3 ⇒ 26 - 3 = 23 ≠ 25 (Incorrect) Option 3) 15 - 27 ⇒ (15 × 2) - 3 ⇒ 30 - 3 = 27 = 27 (Correct) Option 4) 9 - 15 ⇒ (9 × 2) - 3 ⇒ 18 - 3 = 15 = 15 (Correct) Hence, the correct answer is \"13 - 25\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "In the following question, four number pairs are given. In each pair the number on left side of (–) is related to the number of the right side of (–) with some Logic/Rule/Relation. Three pairs are similar on basis of same Logic/Rule/Relation. Select the odd one out from the given alternatives. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g.13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)"
     },
     {
       "id": 22,
@@ -412,7 +461,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The pattern followed here is: 1) 'INBOX’ is written as 'MRYCL' And, 2) 'EMAIL' is written as 'NVZOR' Similarly, 3) 'DRAFT' is written as '?' Hence, the correct answer is \"IWZGU\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, &#x27;INBOX’ is written as &#x27;MRYCL&#x27; and &#x27;EMAIL&#x27; is written as &#x27;NVZOR&#x27;. How will &#x27;DRAFT&#x27; be written in that language?"
     },
     {
       "id": 23,
@@ -429,7 +479,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "The pattern followed here is: Logic: First alphabet - 3 = Second alphabet + 1 = Third alphabet. Option 1) TQR Option 2) MJK Option 3) IFG Option 4) NKI Hence, the correct answer is \"NKI\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Three of the following four letter-clusters are alike in a certain way and one is different. Pick the odd one out."
     },
     {
       "id": 24,
@@ -446,7 +497,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The pattern followed here is: Given: LE, OJ, UO, DT, ? Hence, the correct answer is \"PY\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which of the following letter-clusters will replace the question mark (?) and complete the following letter-cluster series? LE, OJ, UO, DT, ?"
     },
     {
       "id": 25,
@@ -463,7 +515,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The pattern followed here is: 1) GAIN : HBKP And, 2) ACHE : BDJG Similarly, 3) CAKE : ? Hence, the correct answer is \"DBMG\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. GAIN : HBKP :: ACHE : BDJG :: CAKE : ?"
     },
     {
       "id": 26,
@@ -480,7 +533,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is nickel and iron. Key Points Core: The innermost layer is the core with a radius of about 3500 km. The central core has a very high temperature and pressure. The inner core (1200 km) is in the solid state whereas the outer core (2300 km) is in the liquid state. The innermost layer is the core with a radius of about 3500 km and divided into Inner and Outer core. The inner core is with a radius of 350 km mainly made up of- nickel and iron. The innermost layer is also called ‘n",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Earth’s core is mainly made up of ______."
     },
     {
       "id": 27,
@@ -497,7 +551,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is The principle of National Income. Key Points Principle of National Income: The value of the commodities and services a nation produces in a fiscal year is referred to as national income. As a result, it represents the sum of all economic activity carried out in a nation over the course of a year. It is valued in monetary terms. The terms \"national income\" and \"national dividend,\" as well as \"national output\" and \"national spending,\" are ambiguous. Macro Economics: It is the",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The subject of the Study of Macro Economics is based on which principle?"
     },
     {
       "id": 28,
@@ -514,7 +569,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Abhishek Singh. Key Points Abhishek Singh is a senior IAS official. He has been promoted to CEO of the National e-Governance Division (NeGD) in march 2022. The IAS officer from the Nagaland cadre would hold the position with the rank and salary of Additional Secretary. Additional Information Nitin Chugh: To oversee its digital banking activities, State Bank of India (SBI) has recruited Nitin Chugh as Deputy Managing Director (DMD). He has been appointed for a three-year fir",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who has been appointed as new National e-Governance Division CEO in March 2022?"
     },
     {
       "id": 29,
@@ -531,7 +587,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is 1400. Key Points Aihole, Karnataka, India is home to the early eighth-century Hindu temple known as the Durga temple. It was originally dedicated to Surya. Its relief panels, which feature the artwork of Shaivism, Vaishnavism, Shaktism, and Vedic deities , are the largest and most elaborate in Aihole. It is renowned for its apsidal layout, a unique example of early Chalukyan Hindu temple construction. It is part of a pending UNESCO World Heritage Site application. Additiona",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The Durga temple at Aihole, built about ______ years ago."
     },
     {
       "id": 30,
@@ -548,7 +605,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Gandhayukli. Key Points An encyclopaedia written in Sanskrit and published in the sixth century in Ujjain was called Brhat-Samhita. In addition to divination, the book covers a wide range of topics, such as astronomy, planetary motion, eclipses, rainfall, architecture, crop development, perfume production, matrimony, household relationships, gems, and ceremonies. Varahmihir’s Brihat Samhita gives references to perfumes and cosmetics. Recipes for hair dying were made from pl",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "According to the Brihat Samhita, what do you call the process of making scents, mouth perfumes and bath powders?"
     },
     {
       "id": 31,
@@ -565,7 +623,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Carboxylic acid. Key Points A carboxyl group (C(=O)OH) coupled to an R-group makes up a carboxylic acid, an organic acid. The general formula of a carboxylic acid is R−COOH or R−CO2H , with R referring to the alkyl, alkenyl, aryl, or other group. Carboxylic acids are very common. The amino acids and fatty acids are two prime examples. A carboxylate anion is produced when a carboxylic acid is deprotonated. They produce carboxylate ions when they interact with metals and alka",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which organic compound has the structure R−COOH, with R referring to the alkyl, alkenyl, aryl, or other group?"
     },
     {
       "id": 32,
@@ -582,7 +641,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "d",
       "explanation": "The correct answer is Article 143. Key Points Article 143: Power of President to consult Supreme Court . 1. If at any time it appears to the President that a question of law or fact has arisen, or is likely to arise, which is of such a nature and such public importance that it is expedient to obtain the opinion of the Supreme Court upon it, he may refer the question to that Court for consideration and the Court may, after such hearing as it thinks fit, report to the President its opinion thereon",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Which Article of the Constitution of India authorises the President to seek the opinion of the Supreme Court in specific categories of matters?"
     },
     {
       "id": 33,
@@ -599,7 +659,8 @@
       "topic": "Indian History — Lucent GK Chapter 4-8",
       "correct_answer": "d",
       "explanation": "The correct answer is Red Fort. Key Points On 15 August 1947 , the first Prime Minister of India, Jawaharlal Nehru raised the Indian national flag above the Lahori Gate of the Red Fort in Delhi. From August 15, 1947, to 1964, he unfurled the Indian flag at Red Fort for continuous 17 years. Every year, the Prime Minister of India unfurls the flag at the Red Fort, but there are some who got a chance to become PM of India but were not able to hoist the flag at the iconic monument. Additional Inform",
-      "lucent_reference": "Indian History — Lucent GK Chapter 4-8"
+      "lucent_reference": "Indian History — Lucent GK Chapter 4-8",
+      "text_html": "The ‘flag-raising’ ceremony by the Prime Minister of India on Independence Day is held at which of the following places in Delhi?"
     },
     {
       "id": 34,
@@ -616,7 +677,8 @@
       "topic": "Indian History — Lucent GK Chapter 4-8",
       "correct_answer": "b",
       "explanation": "The correct answer is1858. Key Points On August 2, 1858, a measure to transfer control of India from the East Indian Company to the British Crown was approved by Parliament. For the highest-ranking representative of the British Government in India, the title of viceroy was established. This bill's clause asked for the British East India Company , which ruled India with the support of the Parliament, to be dissolved and its authority to be transferred to the British Crown. This law was introduced",
-      "lucent_reference": "Indian History — Lucent GK Chapter 4-8"
+      "lucent_reference": "Indian History — Lucent GK Chapter 4-8",
+      "text_html": "The British Parliament transferred the powers of the East India company to the British crown in ______."
     },
     {
       "id": 35,
@@ -633,7 +695,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is 933. Key Points According to census 2001, sex ratio is 933 females per 1000 males. The sex ratio is used to describe the number of females per 1000 males. Sex ratio is a valuable source for finding the population of women in India and what is the ratio of women to that men in India. In the Population Census of 2011 , it was revealed that the population ratio in India in 2011 is 943 females per 1000 males. The Sex Ratio 2011 shows an upward trend from the census 2001 data. C",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "According to census 2001, sex ratio is ______ females per 1000 males."
     },
     {
       "id": 36,
@@ -650,7 +713,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is August. Key Points The Central Universities (Amendment) Bill, 2022 was passed in Lok Sabha in August . The Central Universities (Amendment) Bill, 2022 was introduced in Lok Sabha on August 1, 2022. The Bill amends the Central Universities Act, 2009, which provides for establishing central universities in various states. Additional Information Key features of the Bill include: Gati Shakti Vishwavidyalaya: The Bill seeks to convert the National Rail and Transportation Institu",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The Central Universities (Amendment) Bill, 2022 was passed in Lok Sabha in ________."
     },
     {
       "id": 37,
@@ -667,7 +731,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Ahmedabad. Key Points Ahmedabad is often referred to as the 'Manchester of India' . Favorable locational factors were responsible for the development of the textile industry in Ahmedabad. Ahmedabad is situated in the heart of a cotton-growing area. This ensures the easy availability of raw materials. Ahmedabad is known as the “Manchester of India” because of its similarity with the well-known cotton textile center of Manchester, Great Britain, and the following reasons. Ahm",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which city is called the ‘Manchester of India’?"
     },
     {
       "id": 38,
@@ -684,7 +749,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Sodium thiosulphate. Key Points Sodium thiosulfate Sodium thiosulfate (sodium hyposulfite), Na 2S 2O 3, is used by photographers to fix developed negatives and prints. It acts by dissolving the part of the silver salts coated onto film which remains unchanged by exposure to light. Additional Information Sodium bicarbonate Baking Soda is the common name for Sodium Bicarbonate. Its chemical formula is NaHCO3 . It is a crystalline white solid that is salty and alkaline. It is ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following is used in photography?"
     },
     {
       "id": 39,
@@ -701,7 +767,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Muhammad Tughluq. Key Points Muhammad Tughluq appointed Ladha and Pira, two gardeners to high administrative posts. Sultan Muhammad Tughluq appointed: Aziz Khummar, a wine distiller, Firuz Hajjam, a barber, Manka Tabbakh, a cook, and Two gardeners, Ladha and Pira, to high administrative posts. Ziyauddin Barani, a mid-fourteenth-century chronicler, reported their appointments as a sign of Sultan’s loss of political judgment and his incapacity to rule. Barani had criticized M",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following rulers appointed Ladha and Pira, two gardeners to high administrative post?"
     },
     {
       "id": 40,
@@ -718,7 +785,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Basketball. Key Points Pivoting is related to Basketball . Pivoting is when a player stands still and steps with one foot. The foot that stays on the ground is called the pivot foot. List of Sports Terms: Additional Information Sports Terms Sports Terminology Sports Term of Basketball Free throw, Common foul, Underhead, Technical foul, Overhead, etc. Sports Term of Baseball Pinching, Homerun, Base runner, Perfect game, Throw, Strike, Put out, etc. Sports Term of Badminton S",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Pivoting is related to which of the following sports?"
     },
     {
       "id": 41,
@@ -735,7 +803,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Anil Chauhan. Key Points The Government announced Lt General Anil Chauhan (retired) as the new CDS. He is the second CDS of India. General Anil Chauhan , PVSM, UYSM, AVSM, SM, and VSM assumed office as the Chief of Defence Staff (CDS) on September 30, 2022 . Additional Information The Chief of Defence Staff (CDS) is the military head and acts as the single- point advisor to the Government of India in matters of India’s military. He is also the permanent Chairman of the Chie",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who has been appointed as the country’s second Chief of Defence Staff (CDS)?"
     },
     {
       "id": 42,
@@ -752,7 +821,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is 1. Key Points In all AIBA Boxing competitions, the rest time between each round is 1 minutes. A professional boxing match generally consists of 4 to 12 rounds . 1 minute is scheduled in between each round for rest. This estimate includes fights that ended early, due to knockout or injury. The average length of a boxing match is about 5.9 rounds, with each round being 3 minutes long. This means the average match would be 17.7 minutes in length, not counting breaks between ro",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In all AIBA Boxing competitions, the rest time between each round is ________ minutes."
     },
     {
       "id": 43,
@@ -769,7 +839,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "a",
       "explanation": "The correct answer is fundamental duty. Key Points List of fundamental duties - Abide by the Constitution and respect the national flag & National Anthem Follow the ideals of the freedom struggle Protect the sovereignty & integrity of India Defend the country and render national services when called upon Spirit of common brotherhood Preserve composite culture Preserve natural environment Develop scientific temper Safeguard public property and abjure violence Strive for excellence Duty for all pa",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "To safeguard public property and to abjure violence is a ________ in the Indian Constitution."
     },
     {
       "id": 44,
@@ -786,7 +857,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Amjad Ali Khan Day. Key Points Ustad Amjad Ali Khan (born 9 October 1945) is an Indian classical sarod player , best known for his clear and fast ekhara taans. Khan first performed in the United States in 1963 and continued till 2000 The U.S. state of Massachusetts proclaimed 2 0 April as Amjad Ali Khan Day in 1984 . Khan was awarded the 21st Rajiv Gandhi National Sadbhavna Award. Khan received Padma Shri in 1975, Padma Bhushan in 1991, and Padma Vibhushan in 2001, and was ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In honour of an Indian musician, the US state of Massachusetts proclaimed 20 April as __________ in 1984."
     },
     {
       "id": 45,
@@ -803,7 +875,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Bharatanatyam. Key Points Rukmini Devi Arundale was a reputed dancer and choreographer of Bharatnatyam In 1956 , Rukmini Devi was awarded the Padma Bhushan . in 1967 she received the \" Sangeet Natak Akademi Fellowship \". Rukmini Devi was the first woman to be nominated as a member of the Rajya Sabha . She was featured in India Today's list of 100 people who shaped India. Additional Information Some famous personalities related to Dance Bharatanatyam - Sonal Mansingh, Bala S",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Rukmini Devi Arundale is the exponent of which of the following Indian classical dance forms?"
     },
     {
       "id": 46,
@@ -820,7 +893,8 @@
       "topic": "General Science — Lucent GK Chapter 1-3",
       "correct_answer": "c",
       "explanation": "The correct answer isGroup 17. Key Points Halogens are a group of six elements of Group 17 in the periodic table. Fluorine (F) Chlorine (Cl) Bromine (Br) Iodine (I) Astatine (At) Tennessine (Ts) Halogens are nonmetals. Halogens are very reactive, the reactivity decreases from Fluorine to Astatine. Physical Properties of Halogens: They have a strong and often nasty smell. They are extremely toxic. They are poor conductors of heat and electricity. They have low melting and boiling points. Chemical",
-      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3",
+      "text_html": "In which group are the non-metal elements placed in a vertical column on the right side of the periodic table?"
     },
     {
       "id": 47,
@@ -837,7 +911,8 @@
       "topic": "Economics — Lucent GK Chapter 17-18",
       "correct_answer": "b",
       "explanation": "The correct answer is Gross domestic product. Key Points Gross domestic product (GDP) It is the standard monetary measure of the value-added created through the production of goods and services in a country during a certain period As such, it also measures the income earned from that production or the total amount spent on final goods and services (fewer imports) As a broad measure of overall domestic production, its functions as a comprehensive scorecard of a given country's economic performanc",
-      "lucent_reference": "Economics — Lucent GK Chapter 17-18"
+      "lucent_reference": "Economics — Lucent GK Chapter 17-18",
+      "text_html": "_________ measures the aggregate production of final goods and services taking place within the domestic economy during a year."
     },
     {
       "id": 48,
@@ -854,7 +929,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Healthy fats. Key Points Monounsaturated fats and polyunsaturated fats are known as the “good fats” because they are good for your heart, your cholesterol, and your overall health. These fats can help to lower the risk of heart disease and stroke, cholesterol levels, and Prevent abnormal heart rhythms. Monounsaturated fat good sources include olive, canola, peanut, and sesame oils, Nuts (almonds, peanuts, macadamia, hazelnuts, pecans, cashews), avocados etc. Polyunsaturated",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Nuts, vegetable oil, and fish are good source of which of the following?"
     },
     {
       "id": 49,
@@ -871,7 +947,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is 1907 . Key Points In 1907, the session of the Indian National Congress was held in Surat, in which the Congress was divided into two parties called the Extremist Party and the Moderate Dal. This is called the Surat division. The session of 1907 was presided over by Rash Behari Ghosh. Additional Information In 1907, the Congress session was held in Surat on the banks of the Tapti River under the chairmanship of Rash Behari Ghosh. In this, the differences between the moderate",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In which of the following years was the Indian National Congress split into two groups named as Moderates and Extremists?"
     },
     {
       "id": 50,
@@ -888,12 +965,13 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Terence Lewis. Key Points Terence Lewis is an Indian dancer and choreographer. Lewis won the 2002 American Choreography Award for choreographing the songs of the movie Lagaan along with Saroj Khan, Raju Khan, Ganesh Hegde and Vaibhavi Merchant The WEB Europe Scholarship programme offers young professional dancers and choreographers from mainly European but also from non-European countries the possibility to participate in an intense multinational further training programme.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following contemporary-style dancers was the first Indian dancer to receive the dance WEB Europe Scholarship? He/She also won the 2002 American Choreography Award for his/her work in the movie ‘Lagaan’?"
     },
     {
       "id": 51,
       "section": "quant",
-      "text": "Find the number of common tangents, if r 1 + r 2 = C 1C 2. (With usual notations, r 1 & r 2 and C 1& C 2 are the radii and centres of the two circles.)",
+      "text": "Find the number of common tangents, if r 1 + r 2 = C 1C 2. (With usual notations, r 1 & r 2 and C 1& C 2 are the radii and centres of the two circles.)",
       "options": {
         "a": "1",
         "b": "0",
@@ -905,7 +983,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "c",
       "explanation": "Calculation: As the expression given is C 1C 2 = r 1 + r 2 C 1 C 2 represents the distance between the centers of the circles. r 1represents the radius of the first circle r 2represents the radius of the second circle. C 1 C 2 =r 1 + r 2 represents that the distance between the centers of the circle is equal to the sum of the radius, which means the circle touches each other externally. When the circle touches each other externally then there are only three tangents are possible. i.e. two direct",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "Find the number of common tangents, if r 1 + r 2 = C 1C 2. (With usual notations, r 1 &amp; r 2 and C 1&amp; C 2 are the radii and centres of the two circles.)"
     },
     {
       "id": 52,
@@ -922,7 +1001,8 @@
       "topic": "Number System — Lucent Maths Ch. 1-3",
       "correct_answer": "d",
       "explanation": "Given: 674pq0 is divisible by both 3 and 11 Concept used: If the sum of digits of a number is a multiple of 3, the number will be completely divisible by 3 If the difference of the sum of alternative digits of a number is 0 or divisible by 11, then that number is divisible by 11 completely. Calculation: As 674pq0 divisible by 3 So, 6 + 7 + 4 + p + q + 0 ⇒ 17 + p + q also divisible by 3 Now, Possible values of p + q = 4, 7, 10, 13, 16 From the options Option 1 and Option 4 is satisfying Now, For ",
-      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3",
+      "text_html": "Which of the following pairs of non-zero values of p and q make the 6- digit number 674pq0 divisible by both 3 and 11?"
     },
     {
       "id": 53,
@@ -939,7 +1019,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given: A policeman saw a thief from a distance of 450 m. The ratio of speeds of the thief to the policeman is 7 : 8. Concept used: Distance = Time × Speed The relative speed of A and B running in the same direction = Speed A– Speed B Calculation: Let the speed of the police and the thief be 8a m/sec and 7a m/sec So, relative speed = 8a - 7a ⇒ a m/sec Now, Time taken to catch the thief = 450/a sec So, distance travelled by the policeman = (450/a) × 8a ⇒ 3600 m or 3.6 km ∴ The policeman can catch ",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "A policeman saw a thief from a distance of 450 m. When the policeman started chasing him, the thief also started running. The ratio of speeds of the thief to the policeman is 7 : 8. After running how much distance (in km) can the policeman catch the thief?"
     },
     {
       "id": 54,
@@ -956,7 +1037,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "a",
       "explanation": "Given: Edge of the cube = 5.6 cm Formula used: The volume of the sphere = (4/3) × π × r 3 Calculation: Diameter of the sphere = Edge of the cube ⇒ 2 × radius of sphere = 5.6 cm ⇒ The radius of sphere = 5.6/2 = 2.8 cm The volume of the sphere = (4/3) × (22/7) × (2.8) 3 ⇒ 88/21 × 21.952 ⇒ 91.98 ∴ T he volume of the largest sphere that can be taken out of the cube is 91.98 cm 3",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "The length of the side of a cube is 5.6 cm. What is the volume of the largest sphere that can be taken out of the cube?"
     },
     {
       "id": 55,
@@ -973,7 +1055,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "b",
       "explanation": "Given: The curved surface area of the sphere is 154 cm 2 Concept used: Surface area of a sphere = 4πr 2 Volume of a sphere = 4/3πr 3 Here, r = radius Calculation: 4πr 2= 154 ⇒ 4 × 22/7 × r 2 = 154 ⇒ r 2 = 49/4 ⇒ r = 7/2 So, volume = 4/3 × 22/7 × (7/2) 3 ⇒ 4/3 × 22 × 49/8 ⇒ 11 × 49/3 ⇒ 539/3 ⇒ 179.66 ≈ 179.7 ∴ T he volume of the sphere is 179.7 cm 2.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "The curved surface area of the sphere is 154 cm 2. Find the volume of the sphere (rounded off to one digit after decimal)."
     },
     {
       "id": 56,
@@ -990,7 +1073,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: Concept used: (a 2+ b 2) = (a + b)(a - b) Calculation: ⇒ ⇒ ⇒ ⇒ x + ​ = x 1 −14 x + ​ = x 1 −14 x + 2 ​ + x21 2 = 196 x + 2 ​ + x21 2 −4 = 196 −4 x + 2 ​ − x21 2 = 192 (x − ​) = x 1 2 192 ⇒ As x < -1 So, Now, = - 14 × - ⇒ ∴ The required answer is .",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "If , and x &lt; -1, what will be the value of ? x + ​ = x 1 −14 x − 2 ​ x21 −112 ​3 112 ​3 −140 ​2 140 ​2"
     },
     {
       "id": 57,
@@ -1007,7 +1091,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Calculation: Total number of donuts sold by stores P and R together in October = 125 + 960 ⇒ 1085 Total number of donuts sold by stores R and Q together in October = 905 + 960 ⇒ 1865 Ratio = 1085 : 1865 ⇒ 217 : 373 ∴ The required answer is 217 : 373.",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "Study the given table and answer the question that follows. The table shows the number of donuts sold by three different stores in five different months. Store Month July August September October November P 400 350 263 125 420 Q 660 170 465 905 180 R 342 182 700 960 235 What is the ratio of the number of donuts sold by stores P and R together in October to the total number of donuts sold by stores Q and R together in the same month?"
     },
     {
       "id": 58,
@@ -1024,7 +1109,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "c",
       "explanation": "Calculation: x − ​ = x 1 ±8√3 x − ​ = x 1 −8 ​3 x − 2 ​ x21 −8 ​3 112 ​3 112 ​3 (0.5/20) × 100 ⇒ 5/2 ⇒ 2.5 ∴ The required answer is 2.5%.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "0.5 is what percentage of 20?"
     },
     {
       "id": 59,
@@ -1041,7 +1127,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "c",
       "explanation": "Given: AB = 8.4 cm, and AC = 5.6 cm, DC = 2.8 cm Concept used: The angle bisector of a triangle divides the opposite side into two parts proportional to the other two sides of the triangle. Calculation: According to the concept, AB/AC = BD/DC ⇒ 8.4/5.6 = BD/2.8 ⇒ 8.4/2 = BD ⇒ 4. 2 = BD So, BD + DC = BC BC = 4.2 + .8 ⇒ 7 cm ∴ T he length of side BC will be 7 cm .",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "In triangle ABC, AD is the angle bisector of angle A. If AB = 8.4 cm and AC = 5.6 cm and DC = 2.8 cm, then the length of side BC will be:"
     },
     {
       "id": 60,
@@ -1058,7 +1145,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given: A hotel is giving a discount of 12% on the booking of 2 or more rooms Additionally, the hotel is offering a 5% discount only on payment using any card of SBI. Actual cost of each room = Rs. 1500 Calculation: Price after 1st discount = (1500 × 2) × 88% ⇒ 3000 × 88% ⇒ 2640 Price after 2nd discount = 2640 × 95% ⇒ 2508 ∴ He had to pay Rs. 2508.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A hotel is giving a discount of 12% on the booking of 2 or more rooms. Additionally, the hotel is offering a 5% discount only on payment using any card of SBI. Rakesh booked 2 rooms in the hotel for a day at the rate of Rs. 1,500 per room per day. While checking out, he paid the bill using SBI Silver Card. How much amount did he have to pay?"
     },
     {
       "id": 61,
@@ -1075,7 +1163,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: R jogs at twice the speed of walking and runs at twice the speed of jogging. The distance between his office and home is 10 km He walks at the speed of 5 km/h Concept used: Average speed = Total distance/Total time taken Calculation: R's jogging speed = 5 × 2 ⇒ 10 km/h R's running speed = 10 × 2 ⇒ 20 km/h Now, At the time of going to his office time taken = 5/5 + 5/10 ⇒ 1 + 0.5 ⇒ 1.5 hours At the time of returning to his home time taken = 5/10 + 5/20 ⇒ 0.5 + 0.25 ⇒ 0.75 hour So, total tim",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "R jogs at twice the speed of walking and runs at twice the speed of jogging. From his home to office, he covers half of the distance by walking and the rest by jogging. From his office to home, he covers half the distance jogging and the rest by running. What is his average speed (in km/h) in a complete round from his home to office and back home if the distance between his office and home is 10 km and he walks at the speed of 5 km/h?"
     },
     {
       "id": 62,
@@ -1092,7 +1181,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given: Ratio between the present ages of Ram and Ramesh is 3 : 5 After 7 years the ratio of their ages will be 4 : 5. Calculation: Let the present age of Ram and Ramesh be 3x and 5x According to the question, ⇒ 15x + 35 = 20x + 28 ⇒ 35 - 28 = 20x - 15x ⇒ 5x = 7 ⇒ x = 7/5 So, the present age of Ramesh = 5 × 7/5 ⇒ 7 years ​ 9 80 ​ 9 80 ​ = 5x+7 3x+7 ​5 4 ∴T he present age of Ramesh is 7 years.",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "The ratio of the present ages of Ram and Ramesh is 3 : 5. After 7 years the ratio of their ages will be 4 : 5. Find the present age of Ramesh."
     },
     {
       "id": 63,
@@ -1109,7 +1199,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Given: Concept used: If The, Calculation: ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ Now, = 3 3- 3 × 3 k + 4 ​ = k41 47 a + ​ = b a 1 a + ​ = b −3b 3 a31 3 (a + ​) = a + ​ + 2 a 1 2 2 a21 k + 4 ​ = k41 47 k + 4 ​ + k41 2 = 47 + 2 (k + 2 ​) = k21 2 49 k + 2 ​ = k21 7 k + 2 ​ + k21 2 = 7 + 2 (k + ​) = k 1 2 9 k + ​ = k 1 3 k + 3 ​ k3 1 ⇒ = 27 - 9 ⇒ = 18 ∴ The required answer is 18.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "If , then what is the value of ? ​ 8 90 ​ 8 60 ​ 9 60 ​ 9 80 k + 4 ​ = k41 47 k + 3 ​ k31"
     },
     {
       "id": 64,
@@ -1126,7 +1217,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given: SP = Rs. 4,00,000 Loss% = 20% New Profit = 5% Calculation: Let CP be 100x Now, SP after 20% loss = Rs. 100x × (100 – 20)% ⇒ Rs. 80x And, SP after 5% profit = Rs. 100x × (100 + 5)% ⇒ Rs. 105x According to the question, ⇒ 80x = Rs. 4,0,000 ⇒ 105x = Rs. (4,00,000/80) × 105 ⇒ Rs. 5,25,000 ∴ The required selling price is Rs. 5,25,000. k + 3 ​ k31 k + 3 ​ k31",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Ram sold a plot for Rs. 4,00,000 at a 20% loss. For what price should he sell the plot to gain a 5% profit?"
     },
     {
       "id": 65,
@@ -1143,12 +1235,13 @@
       "topic": "Number System — Lucent Maths Ch. 1-3",
       "correct_answer": "b",
       "explanation": "Given: Two numbers are 110 and 1980 Calculation: 110 = 2 × 5 × 11 1980 = 2 2 × 3 2× 5 × 11 So, HCF = 2 × 5 × 11 ⇒ 110 ∴ The required answer is 110.",
-      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3",
+      "text_html": "The HCF of two numbers 110 and 1980 is:"
     },
     {
       "id": 66,
       "section": "quant",
-      "text": "The simplified form of (x + 2y) 3 +  (x - 2y) 3  is:",
+      "text": "The simplified form of (x + 2y) 3 + (x - 2y) 3 is:",
       "options": {
         "a": "2x3 + 24 xy2",
         "b": "2x3  - 24 xy2",
@@ -1160,7 +1253,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given: (x + 2y) 3 + (x - 2y) 3 Concept used: a 3+ b 3= (a + b)(a 2+ b 2- 2ab) Calculation: (x + 2y) 3 + (x - 2y) 3 = (x + 2y + x - 2y)[ (x + 2y) 2 + (x - 2y) 2 - (x + 2y) (x - 2y) ] ⇒ (x + x)[ (x 2+ 4y 2 + 4xy + x 2 + 4y 2 - 4xy - x 2 + 4y 2) ] ⇒ 2x (x 2 + 12y 2 ) ⇒ 2x 3 + 24 xy 2 ∴ The required answer is 2x 3 + 24 xy 2.",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "The simplified form of (x + 2y) 3 + (x - 2y) 3 is:"
     },
     {
       "id": 67,
@@ -1177,7 +1271,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given: Sum = Rs. 5250 Amount = Rs. 9870 Rate = 11% Concept used: S.I = (P × T × R)/100 Here, P = Sum T = Time R = Rate Amount = Sum + S. I Calculation: Interest = 9870 - 5250 ⇒ 4620 Now, Let the time be T years 4620 = (5250 × T × 11)/100 ⇒ 420 = 210T/4 ⇒ T = 4 × 2 = 8 So, time is 8 years ∴ The required time is 8 years.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "In how much time will a sum of Rs. 5250 amounts to Rs. 9870 at the rate of 11 percent per annum at simple interest?"
     },
     {
       "id": 68,
@@ -1194,12 +1289,13 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Calculation: Total production of trucks in H and I = 400 + 300 ⇒ 700 Total production of bikes in J and K = 350 + 400 ⇒ 750 Ratio = 700 : 750 ⇒ 14 : 15 ∴ The required answer is 14 : 15.",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "The table given below shows the production of bike and truck by five companies. Production Companies Bike Truck G 800 600 H 550 400 I 600 300 J 350 700 K 400 750 What is the ratio of the production of truck by company H and I together to the production bike by company J and K together?"
     },
     {
       "id": 69,
       "section": "quant",
-      "text": "If , then what is the value of tan θ + cot θ ?",
+      "text": "If , then what is the value of tan θ + cot θ ?",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
         "b": "[Image/Figure option — refer to original paper PDF]",
@@ -1211,7 +1307,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given: Concept used: sin 2θ + cos 2θ = 1 Calculation: ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ Now, tan θ + cot θ = ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ sin θ + cos θ = ​ 2 ​2 ​−1 3 sin θ + cos θ = ​ 2 ​2 ​−1 3 (sin θ + cos θ) = 2 ​ ( 2 ​2 ​−1 3 ) 2 sin θ + 2 cos θ + 2 2sinθ.cosθ = ​ ( 8 3+1−2 ​.1 3 ) 1 + 2sinθ.cosθ = ​ 8 4−2 ​3 2sinθ.cosθ = ​ − 8 4−2 ​3 1 2sinθ.cosθ = ​ 8 4−2 ​−8 3 sinθ.cosθ = ​ 8 −( ​+2) 3 ​ + ​ cosθ sinθ sinθ cosθ ​ sinθ.cosθ sin θ+cos θ 2 2 ​ sinθ.cosθ 1 ​ ​ 8 −( ​+2) 3 1 ​ ( ​+2) 3 −8 ​ ( ​+2)( ​−2) 3 3 −8( ​−2) 3 ​ 3−4 −8",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If , then what is the value of tan θ + cot θ ?"
     },
     {
       "id": 70,
@@ -1228,12 +1325,13 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "d",
       "explanation": "Given: AB = 10 cm, and AC = 14 cm Concept used: The angle bisector of a triangle divides the opposite side into two parts proportional to the other two sides of the triangle. Calculation: According to the concept, AB/AC = BD/DC ⇒ 10/14 = BD/DC ⇒ 5/7 = BD/DC So, BD : DC = 5 : 7 Now, BC = 5 + 7 ⇒ 12 8 ​ −2 ( 3 ) So, BD : BC = 5 : 12 ∴ The required answer is 5 : 12.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "In triangle ABC, the bisector of angle BAC cuts the side BC at D. If AB = 10 cm, and AC = 14 cm then what is BD : BC ?"
     },
     {
       "id": 71,
       "section": "quant",
-      "text": "If , then find the value of tan θ. sin θ + cos θ = ​ 2 ​2 ​−1 3 8 √3 −2 ( ) 12 √3 −2 ( ) 12 √3 + 2 ( ) 8 √3 + 2 ( ) sin θ = ​ 17 8 ​ 17 15 ​ 15 8",
+      "text": "If , then find the value of tan θ. sin θ + cos θ = ​ 2 ​2 ​−1 3 8 √3 −2 ( ) 12 √3 −2 ( ) 12 √3 + 2 ( ) 8 √3 + 2 ( ) sin θ = ​ 17 8 ​ 17 15 ​ 15 8",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
         "b": "[Image/Figure option — refer to original paper PDF]",
@@ -1245,7 +1343,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: Concept used: (H)Hypotenuse 2 = (P)Perpendicular 2 + (B)Base 2 Calculation: sinθ = P/H So, H 2= P 2+ B 2 ⇒ 17 2= 8 2+ B 2 ⇒ 289 = 64 + B 2 ⇒ 225 = B 2 ⇒ 15 = B Now, tanθ = P/B So, tanθ = ∴ The required answer is . sin θ = ​ 17 8 ​ 15 8 ​ 15 8",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If , then find the value of tan θ. sin θ + cos θ = ​ 2 ​2 ​−1 3 8 √3 −2 ( ) 12 √3 −2 ( ) 12 √3 + 2 ( ) 8 √3 + 2 ( ) sin θ = ​ 17 8 ​ 17 15 ​ 15 8"
     },
     {
       "id": 72,
@@ -1262,7 +1361,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: sec 2θ = cosec (θ – 36°) Concept used: Calculation: sec 2θ = cosec (θ – 36°) ⇒ sec 2θ = sec (90° – θ + 36°) ⇒ sec 2θ = sec (126° – θ) ⇒ 2θ = 126° – θ ⇒ 3θ = 126° ⇒ θ = 42° ∴ The required answer is 42°.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If sec 2θ = cosec (θ – 36°), where 2θ is an acute angle, find the value of θ."
     },
     {
       "id": 73,
@@ -1279,7 +1379,8 @@
       "topic": "Data Interpretation — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Calculation: The total number of students who opted for Yoga and Painting taken together = 300 × (18 + 12)% ⇒ 300 × 30% ⇒ 90 The total number of students who opted for Music and Dance taken together = 300 × (24 + 16)% ⇒ 300 × 40% ⇒ 120 Difference = 120 - 90 ⇒ 30 ∴ The required answer is 30.",
-      "lucent_reference": "Data Interpretation — Lucent Maths"
+      "lucent_reference": "Data Interpretation — Lucent Maths",
+      "text_html": "The given pie-chart shows the total number of children who opted different courses in a summer camp in May 2019. 300 students attended the summer camp, and every child was allowed to opt only one activity for the camp. The total number of students who opted for Yoga and Painting taken together is how much less than the total number of children who opted for Music and Dance taken together? ​ 8 15 ​ 15 17"
     },
     {
       "id": 74,
@@ -1296,7 +1397,8 @@
       "topic": "Data Interpretation — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Calculation: State T has witnessed two times increase in 2016 and 2017 State A has witnessed two times increase in 2019 and 2020 State M has witnessed two times increase in 2019 and 2020 State K has witnessed two times increase in 2020 and 2021 So, total 4 states witnessed an increase in the amount of annual rainfall continuously for two times in immediate years ∴ The required answer is 4.",
-      "lucent_reference": "Data Interpretation — Lucent Maths"
+      "lucent_reference": "Data Interpretation — Lucent Maths",
+      "text_html": "The following table shows the amount of annual rainfall in inches in 8 different states of India. T A M N K P D R 2015 80 70 98 78 68 65 70 59 2016 85 70 95 77 69 60 71 59 2017 86 71 96 76 66 67 71 59 2018 84 70 96 75 67 66 69 61 2019 80 74 97 74 67 64 75 60 2020 81 75 98 75 68 65 74 65 2021 82 72 98 73 70 65 73 65 How many states have witnessed an increase in the amount of annual rainfall continuously for two times in immediate years?"
     },
     {
       "id": 75,
@@ -1313,7 +1415,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Given: Numan does half the work as Gagan in 4/5 of the time. Together they take 16 days to complete a piece of work Calculation: According to the question, Numan × 4/5 = Gagan × 1/2 ⇒ Numan = Gagan × 5/8 ⇒ Numan/Gagan = 5/8 So, Numan ’s efficiency = 5 unit/day. & Gagan’s efficiency = 8 unit/day. Now, Total work = 16 × (5 + 8) ⇒ 16 × 13 Time taken by Gagan = ( 16 × 13)/8 ⇒ 26 Days ∴ Gagan will take 26 days to complete the work.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Numan does half the work as Gagan in 4/5 of the time. If together they take 16 days to complete a piece of work, then how long will it take Gagan to complete the work?"
     },
     {
       "id": 76,
@@ -1330,7 +1433,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "The correct answer is: Steadfastness Key Points Perseverance means persistence in doing something despite difficulty or delay in achieving success. (सफलता प्राप्त करने में कठिनाई या देरी के बावजूद किसी कार्य को करने में लगे रहना) Marked option Steadfastness means the quality of being resolutely or dutifully firm and unwavering. (दृढ़ या कर्तव्यपरायण रूप से दृढ़ और अटूट होने का गुण) It is clear that 'Perseverance' and 'Steadfastness' are similar in meaning. Therefore the correct answer is option ",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate synonym of the given word. Perseverance"
     },
     {
       "id": 77,
@@ -1347,7 +1451,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "The correct answer is: Foreign. Key Points Native: Relating to or describing someone's country or place of birth or someone who was born in a particular country or place. (किसी के देश या जन्म स्थान या किसी विशेष देश या स्थान में पैदा हुए व्यक्ति से संबंधित या उसका वर्णन करना) Let us look at the meaning of the given words in the options section. Vicinity : T he area or region near or about a place; surrounding district; neighborhood. (किसी स्थान के पास या उसके आस-पास का क्षेत्र; आसपास का जिला; अड",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate ANTONYM of the given word. Native"
     },
     {
       "id": 78,
@@ -1364,7 +1469,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "The correct answer is: Striphe Key Points The correct spelling should be \"Strife\" Strife : A ngry or bitter disagreement over fundamental issues; conflict. (मूलभूत मुद्दों पर क्रोधित या कटु असहमति; टकराव) Therefore, the correct answer is option 2 , which is incorrectly spelled. Additional Information Delight : A high degree of gratification or pleasure; joy. (संतुष्टि या आनंद का एक उच्च स्तर; आनंद) Fright : F ear excited by the sudden danger. (अचानक आए खतरे से भयभीत) Knight : A man who serves hi",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the INCORRECTLY spelt word."
     },
     {
       "id": 79,
@@ -1381,7 +1487,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "The correct answer is: Veteran Key Points Veteran: A person who has had long experience in a particular field. (एक व्यक्ति जिसे किसी विशेष क्षेत्र में लंबा अनुभव रहा हो) So, it is clear that 'Veteran' can be used as a one-word substitute for 'A person having significant experience in an occupation' Therefore, the correct answer is option 3 . Additional Information Agnostic: A person who believes that nothing is known or can be known of the existence or nature of God. (एक व्यक्ति जो मानता है कि क",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. A person having significant experience in an occupation"
     },
     {
       "id": 80,
@@ -1398,7 +1505,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "The correct answer is: SRQP Key Points Here, the first part of the whole sentence is already given. After that ' S' should be the best fit to keep the sentence meaningful. The first word of the 'S' part is \"fatalistic\". So, if we connect it with the first one, the sentence will be like \"Jobseekers are not fatalistic\" which means \"Job seekers do not believe in fate.\" Then ' R' follows 'S' to keep the sentence meaningful. The sentence will be like \"...but reapply themselves relentlessly...\" After ",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Rearrange the parts of the sentence in the correct order. Jobseekers are not P. being unemployed are a test of faith Q. self-purification, where the difficulties of R. relentlessly to a pilgrimage of S. fatalistic but reapply themselves"
     },
     {
       "id": 81,
@@ -1415,7 +1523,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "The correct answer is: is preparing Key Points Replace \" prepares \" with \" is preparing \" to correct the sentence. The sentence says, \" Don’t disturb the boy \" which means the action is happening. The present continuous or the present progressive tense is used to tell about whatever action is happening at the time of speaking. The structure should be: Subject + is/am/are+ v1+ ing + object So, we have to change the tense of the sentence to make it correct. Thus, option 2 is the correct answer. Co",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate option that can substitute the underlined segment in the given sentence. Don’t disturb the boy, he prepares for his examination."
     },
     {
       "id": 82,
@@ -1432,7 +1541,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "The correct answer is: in advance Key Points 'In advance' is a phrase that means ahead in time. (अग्रिम रूप से) Example: You need to book weeks in advance. As per the meaning of the given words, \"inadvance \" is the best fit for the given sentence. The implied meaning of the sentence is: He reserved the show's tickets ahead of time. Therefore, the correct answer is option 4 . The complete sentence will be:He booked the tickets for the show in advance . Additional Information Let us look at the me",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate option to complete the given sentence. He booked the tickets for the show _____."
     },
     {
       "id": 83,
@@ -1449,7 +1559,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "The correct answer is: It becomes easily and quickly achievable Key Points The idiom \"Bob’s your uncle!\" is used enviously for someone who achieved something in a simple manner without having to work hard for it. Example - You add two cups of water to the mix, heat it for five minutes and Bob’s your uncle , the soup is ready. So, it is clear that the most appropriate meaning of the given idiom \"Bob’s your uncle!\" is \"It becomes easily and quickly achievable\" Hence, the correct answer is option 1",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate meaning of the underlined idiom in the given sentence. “Just add a bit of cheese to your pasta and Bob’s your uncle! ” Reena suggested it to me over dinner last night."
     },
     {
       "id": 84,
@@ -1466,7 +1577,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "The correct answer is: Speaking in a confusing manner without giving a correct answer Key Points The idiom \"Beating around the bush\" means to treat a topic, but omit its main points, often intentionally; discuss a matter without coming to the point. (घुमा फिराकर बात करना) Example - Don't beat around the bush, come straight to the point! So, it is clear that the most appropriate meaning of the given idiom \"B eating around the bush\" is \"Speaking in a confusing manner without giving a correct answe",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate meaning of the underlined idiom in the given sentence. When the District Attorney asked the convict about details of the day of the crime, he started beating around the bush."
     },
     {
       "id": 85,
@@ -1483,7 +1595,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "The correct answer is: Innocense. Key Points The correct spelling should be \"Innocence\" Innocence: The quality or state of being innocent; freedom from sin or moral wrong. (बेगुनाही) Therefore, the correct answer is option 1 , which is incorrectly spelled. Additional Information Governance: The act or process of governing or overseeing the control and direction of something such as a country or a state. (शासन) Enforcement: The act of compelling observance of or compliance with a law, rule, or ob",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Choose the incorrectly spelt word."
     },
     {
       "id": 86,
@@ -1500,7 +1613,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "The correct answer is: The movie fascinated me. Key Points The given sentence is in the passive form and we need to change it into the active form . The given sentence is written in the passive form of the Simple Past Tense . The Simple Past Tense in the passive voice has the following structure: Object+ was/were V3+ by + subject The Simple Past Tense in the active voice has the following structure: Subject + V2+ object Example - Passive voice -He was saved by me. Active voice -I saved him. Rule",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the option that expresses the given sentence in active voice. I was fascinated by the movie."
     },
     {
       "id": 87,
@@ -1517,7 +1631,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "The correct answer is: Modern. Key Points Ancient : Belonging to the very distant past and no longer in existence. (प्राचीन) Let us look at the meaning of the given words in the options section. Multiple: Having or involving several parts, elements, or members. (एकाधिक) Modern: Relating to the present or recent times as opposed to the remote past. (आधुनिक) Slow: Moving or operating, or designed to do so, only at a low speed; not quick or fast. (धीमा) Primitive: Relating to, denoting, or preservi",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Identify the most appropriate ANTONYM of the underlined word in the given sentence. The patient was happy that he was givenancientmethods of treatment to cure her health condition."
     },
     {
       "id": 88,
@@ -1534,7 +1649,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "The correct answer is: Dissent Key Points Consent: Permission for something to happen or agreement to do something. (अनुमति) Let us look at the meaning of the words given in the options section. Dissent: A strong disagreement or dissatisfaction with a decision or opinion. (मतभेद) Variety: The quality or state of having different forms or types. (विविधता) Integrity: The quality of being honest and having strong moral principles. (ईमानदार होने और मजबूत नैतिक सिद्धांांत रखने का गुण; अखंडता) Sanctio",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate ANTONYM of the given word. Consent"
     },
     {
       "id": 89,
@@ -1551,7 +1667,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "The erroneous part of the sentence is: get on the train by Mumbai Key Points Replace \" get \" with \" got \" and \" by \" with \" to \" to correct the sentence. \" Had + v3 \" is used in the past perfect tense to make it clear that one event happened before another in the past. In such sentences, the first action is written in the past perfect and second action in the simple past tense . So, \" got \" should be used here in the given sentence. The preposition 'to' will be used instead of 'by' as it means i",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. I had walked / for most of the day / to Kanpur and then / get on the train by Mumbai."
     },
     {
       "id": 90,
@@ -1568,7 +1685,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "The correct answer is: Do you want me Key Points Replace the verb form \" have \" with \" do \" correct the sentence. We use do as question words when we want to ask yes/no questions. We use do with personal pronouns (you, we, they) and with plural noun forms. \" Have you \" is used with the perfect tense. For example -Have you eaten yet? “ to verb ” is used when we need to present the purpose or the intention of an action. The given sentence is written in the simple present tense and the question mar",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select ‘No substitution required’. Have you want me to come with you to the dentist?"
     },
     {
       "id": 91,
@@ -1585,7 +1703,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "The correct answer is: rough Key Points 'Rough idea' is a basic collocation meaning a vague or approximate idea, concept, memory, etc. Example: I can't remember exactly when we left, but I've got a rough idea. The implied meaning of the sentence is: Despite the fact that she did not share her ideas in detail, I had a basic notion. So, as per the context of the sentence \" rough \" is the most appropriate option to fill in the blank and complete the collocation. Therefore, the correct answer is opt",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate option to fill in the blank and complete the collocation. Although she didn&#x27;t reveal her plans clearly, I had a ________ idea."
     },
     {
       "id": 92,
@@ -1602,7 +1721,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "The correct answer is: Farewell is being bid to their seniors by the first-year students. Key Points The given sentence is in the active form and we need to change it to the passive form . The given sentence is written in the present continuous tense . The present continuous tense in the active voice has the following structure: Subject + is/am/are+ v1+ ing + object The present continuous tense in the passive voice has the following structure: Object+ is/am/are+ being+ V3+ by + subject Example -",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the option that expresses the given sentence in passive voice. The first-year students are bidding farewell to their seniors."
     },
     {
       "id": 93,
@@ -1619,7 +1739,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "c",
       "explanation": "The erroneous part of the sentence is: their criticism in heart. Key Points The error here lies in the choice of preposition. Replace \" in heart \" with \" to heart \" to correct the sentence. \" Take something to heart \" is an idiomatic expression which means to be deeply affected or hurt by something . For example-He really took it to heart when I asked him to reconsider. So, \" to heart \" should be used here. Therefore, the correct answer is option 3 which contains an error in it. Corrected senten",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "Parts of the following sentence have been given as options. Select the option that contains a grammatical error. The jury was not happy with the performance / and was quite harsh. / The singer took /their criticism in heart."
     },
     {
       "id": 94,
@@ -1636,7 +1757,8 @@
       "topic": "Data Interpretation — Lucent Maths",
       "correct_answer": "b",
       "explanation": "The correct answer is \"RSPQ\" Key Points Let's look at the correct sequence of the passage. Statement R is the opening sentence of the passage as it gives a brief introduction of the person named 'Jason'. Statement S is the second sentence of the passage which explains that he takes a while to open up, and even then, he doesn't say too much. Statement P is the third sentence of the passage which explains his awareness of the contribution he and his people make to maintaining Shivsagar Lake's aest",
-      "lucent_reference": "Data Interpretation — Lucent Maths"
+      "lucent_reference": "Data Interpretation — Lucent Maths",
+      "text_html": "The question below consists of a set of labeled sentences. Out of the four options given, select the most logical order of the sentences to form a coherent paragraph. P. He is well aware of the role he and his people play in keeping Shivsagar Lake beautiful and ecologically thriving. Q. However, he is also deeply aware of the fact that the urban idea of conservation often seeks to keep traditional dwellers out. R. Jason, 45, has a quiet, confident presence. S. He takes a long time to open up and even after that, he speaks little."
     },
     {
       "id": 95,
@@ -1653,12 +1775,13 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "The correct answer is: Priya told me that she could stay in that night. Key Points The given sentence is in direct speech and we need to convert it to indirect speech. When we change a direct speech to an indirect speech, we must follow these rules: The reporting verb \" assured \" is changed to \" told \" in the indirect speech. The inverted commas (\"...\") are replaced with the conjunction ' that ' to show the indirect speech part. The comma (,) is removed in the indirect speech. The first word of ",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the correct indirect form of the given sentence. Priya assured me, “I can stay in tonight.”"
     },
     {
       "id": 96,
       "section": "quant",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Four of the most popular forms i.e. Facebook, Twitter, Snapchat, and Instagram of social media (1)________ great damage to young people’s mental health. These four platforms have a negative effect because they can (2) ________ children’s and young people’s body image worries, and worsen bullying, sleep problems, anxiety, depression, and loneliness. The findings follow growing (3) _________ among politicians, health bodies, doctors, and parents about young people suffering harm as a result of cyberbullying and social media (4)_________ feelings of self-loathing and leading them to commit suicide. However, the leader of the UK’s psychiatrists said these findings were too simplistic and they (5)________ blamed social media for the complex reasons why the mental health of so many young people is suffering. Select the most appropriate option to fill in blank number 1.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Four of the most popular forms i.e. Facebook, Twitter, Snapchat, and Instagram of social media (1)________ great damage to young people’s mental health. These four platforms have a negative effect because they can (2) ________ children’s and young people’s body image worries, and worsen bullying, sleep problems, anxiety, depression, and loneliness. The findings follow growing (3) _________ among politicians, health bodies, doctors, and parents about young people suffering harm as a result of cyberbullying and social media (4)_________ feelings of self-loathing and leading them to commit suicide. However, the leader of the UK’s psychiatrists said these findings were too simplistic and they (5)________ blamed social media for the complex reasons why the mental health of so many young people is suffering.\n\nSelect the most appropriate option to fill in blank number 1.",
       "options": {
         "a": "inflict",
         "b": "impious",
@@ -1670,12 +1793,13 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "a",
       "explanation": "The correct answer is: inflict. Key Points Let's look at the meaning of the given words. Inflict : Cause something unpleasant or painful to be suffered by someone or something. (किसी को या किसी चीज़ को अप्रिय या दर्दनाक होने का कारण; थोपना) Impious : Showing a lack of respect for God or religion. (ईश्वर या धर्म के प्रति सम्मान की कमी दिखाना) Perpetrating : To commit a crime or a violent or harmful act. (अपराध करना) Discrete : Individually separate and distinct. (अलग) So, as per the meaning of th",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Four of the most popular forms i.e. Facebook, Twitter, Snapchat, and Instagram of social media (1)________ great damage to young people’s mental health. These four platforms have a negative effect because they can (2) ________ children’s and young people’s body image worries, and worsen bullying, sleep problems, anxiety, depression, and loneliness. The findings follow growing (3) _________ among politicians, health bodies, doctors, and parents about young people suffering harm as a result of cyberbullying and social media (4)_________ feelings of self-loathing and leading them to commit suicide. However, the leader of the UK’s psychiatrists said these findings were too simplistic and they (5)________ blamed social media for the complex reasons why the mental health of so many young people is suffering.<br><br><br>Select the most appropriate option to fill in blank number 1."
     },
     {
       "id": 97,
       "section": "quant",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Four of the most popular forms i.e. Facebook, Twitter, Snapchat, and Instagram of social media (1)________ great damage to young people’s mental health. These four platforms have a negative effect because they can (2) ________ children’s and young people’s body image worries, and worsen bullying, sleep problems, anxiety, depression, and loneliness. The findings follow growing (3) _________ among politicians, health bodies, doctors, and parents about young people suffering harm as a result of cyberbullying and social media (4)_________ feelings of self-loathing and leading them to commit suicide. However, the leader of the UK’s psychiatrists said these findings were too simplistic and they (5)________ blamed social media for the complex reasons why the mental health of so many young people is suffering. Select the most appropriate option to fill in blank number 2.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Four of the most popular forms i.e. Facebook, Twitter, Snapchat, and Instagram of social media (1)________ great damage to young people’s mental health. These four platforms have a negative effect because they can (2) ________ children’s and young people’s body image worries, and worsen bullying, sleep problems, anxiety, depression, and loneliness. The findings follow growing (3) _________ among politicians, health bodies, doctors, and parents about young people suffering harm as a result of cyberbullying and social media (4)_________ feelings of self-loathing and leading them to commit suicide. However, the leader of the UK’s psychiatrists said these findings were too simplistic and they (5)________ blamed social media for the complex reasons why the mental health of so many young people is suffering.\n\nSelect the most appropriate option to fill in blank number 2.",
       "options": {
         "a": "mitigate",
         "b": "effectuate",
@@ -1687,12 +1811,13 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "c",
       "explanation": "The correct answer is: exacerbate. Key Points Let's look at the meaning of the given words. Mitigate : To make something less severe or less unpleasant. (कम करना) Effectuate : To do something or make something happen. (सिद्ध करना) Exacerbate : To make a situation more violent, bitter, or severe. (किसी स्थिति को अधिक हिंसक, कड़वा या गंभीर बनाना) Alleviate : To make less hard to bear; lighten or relieve pain, suffering, etc. (सहन करने के लिए कम कठिन बनाना; दर्द, पीड़ा आदि को हल्का या दूर करना) So,",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Four of the most popular forms i.e. Facebook, Twitter, Snapchat, and Instagram of social media (1)________ great damage to young people’s mental health. These four platforms have a negative effect because they can (2) ________ children’s and young people’s body image worries, and worsen bullying, sleep problems, anxiety, depression, and loneliness. The findings follow growing (3) _________ among politicians, health bodies, doctors, and parents about young people suffering harm as a result of cyberbullying and social media (4)_________ feelings of self-loathing and leading them to commit suicide. However, the leader of the UK’s psychiatrists said these findings were too simplistic and they (5)________ blamed social media for the complex reasons why the mental health of so many young people is suffering.<br><br><br>Select the most appropriate option to fill in blank number 2."
     },
     {
       "id": 98,
       "section": "quant",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Four of the most popular forms i.e. Facebook, Twitter, Snapchat, and Instagram of social media (1)________ great damage to young people’s mental health. These four platforms have a negative effect because they can (2) ________ children’s and young people’s body image worries, and worsen bullying, sleep problems, anxiety, depression, and loneliness. The findings follow growing (3) _________ among politicians, health bodies, doctors, and parents about young people suffering harm as a result of cyberbullying and social media (4)_________ feelings of self-loathing and leading them to commit suicide. However, the leader of the UK’s psychiatrists said these findings were too simplistic and they (5)________ blamed social media for the complex reasons why the mental health of so many young people is suffering. Select the most appropriate option to fill in blank number 3.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Four of the most popular forms i.e. Facebook, Twitter, Snapchat, and Instagram of social media (1)________ great damage to young people’s mental health. These four platforms have a negative effect because they can (2) ________ children’s and young people’s body image worries, and worsen bullying, sleep problems, anxiety, depression, and loneliness. The findings follow growing (3) _________ among politicians, health bodies, doctors, and parents about young people suffering harm as a result of cyberbullying and social media (4)_________ feelings of self-loathing and leading them to commit suicide. However, the leader of the UK’s psychiatrists said these findings were too simplistic and they (5)________ blamed social media for the complex reasons why the mental health of so many young people is suffering.\n\nSelect the most appropriate option to fill in blank number 3.",
       "options": {
         "a": "concern",
         "b": "consternate",
@@ -1704,12 +1829,13 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "a",
       "explanation": "The correct answer is: concern. Key Points Let's look at the meaning of the given words. Concern : A matter of interest, seriousness, or importance to someone. (किसी के लिए रुचि, गंभीरता या महत्व का विषय) Consternate : A feeling of strong annoyance and anger. (तीव्र झुंझलाहट और क्रोध की भावना) Bridle : To hold back from or control in doing something. (किसी काम को करने से रोकना या नियंत्रित करना) Poise : Calm confidence in a person's way of behaving, or quality of grace. (शिष्टता; किसी व्यक्ति के",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Four of the most popular forms i.e. Facebook, Twitter, Snapchat, and Instagram of social media (1)________ great damage to young people’s mental health. These four platforms have a negative effect because they can (2) ________ children’s and young people’s body image worries, and worsen bullying, sleep problems, anxiety, depression, and loneliness. The findings follow growing (3) _________ among politicians, health bodies, doctors, and parents about young people suffering harm as a result of cyberbullying and social media (4)_________ feelings of self-loathing and leading them to commit suicide. However, the leader of the UK’s psychiatrists said these findings were too simplistic and they (5)________ blamed social media for the complex reasons why the mental health of so many young people is suffering.<br><br><br>Select the most appropriate option to fill in blank number 3."
     },
     {
       "id": 99,
       "section": "quant",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Four of the most popular forms i.e. Facebook, Twitter, Snapchat, and Instagram of social media (1)________ great damage to young people’s mental health. These four platforms have a negative effect because they can (2) ________ children’s and young people’s body image worries, and worsen bullying, sleep problems, anxiety, depression, and loneliness. The findings follow growing (3) _________ among politicians, health bodies, doctors, and parents about young people suffering harm as a result of cyberbullying and social media (4)_________ feelings of self-loathing and leading them to commit suicide. However, the leader of the UK’s psychiatrists said these findings were too simplistic and they (5)________ blamed social media for the complex reasons why the mental health of so many young people is suffering. Select the most appropriate option to fill in blank number 4.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Four of the most popular forms i.e. Facebook, Twitter, Snapchat, and Instagram of social media (1)________ great damage to young people’s mental health. These four platforms have a negative effect because they can (2) ________ children’s and young people’s body image worries, and worsen bullying, sleep problems, anxiety, depression, and loneliness. The findings follow growing (3) _________ among politicians, health bodies, doctors, and parents about young people suffering harm as a result of cyberbullying and social media (4)_________ feelings of self-loathing and leading them to commit suicide. However, the leader of the UK’s psychiatrists said these findings were too simplistic and they (5)________ blamed social media for the complex reasons why the mental health of so many young people is suffering.\n\nSelect the most appropriate option to fill in blank number 4.",
       "options": {
         "a": "reinforcing",
         "b": "accentuate",
@@ -1721,12 +1847,13 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "a",
       "explanation": "The correct answer is: reinforcing. Key Points Let's look at the meaning of the given words. Reinforcing : Strengthening or supporting an object or substance, especially with additional material. (किसी वस्तु या पदार्थ को मजबूत करना या सहारा देना, विशेष रूप से अतिरिक्त सामग्री के साथ) Accentuate : Make more noticeable or prominent. (अधिक ध्यान देने योग्य या प्रमुख बनाना) Augment : To make something larger or fuller by adding something to it. (इसमें कुछ जोड़कर कुछ बड़ा या पूर्ण बनाना; बढ़ाना) Ebbi",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Four of the most popular forms i.e. Facebook, Twitter, Snapchat, and Instagram of social media (1)________ great damage to young people’s mental health. These four platforms have a negative effect because they can (2) ________ children’s and young people’s body image worries, and worsen bullying, sleep problems, anxiety, depression, and loneliness. The findings follow growing (3) _________ among politicians, health bodies, doctors, and parents about young people suffering harm as a result of cyberbullying and social media (4)_________ feelings of self-loathing and leading them to commit suicide. However, the leader of the UK’s psychiatrists said these findings were too simplistic and they (5)________ blamed social media for the complex reasons why the mental health of so many young people is suffering.<br><br><br>Select the most appropriate option to fill in blank number 4."
     },
     {
       "id": 100,
       "section": "quant",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Four of the most popular forms i.e. Facebook, Twitter, Snapchat, and Instagram of social media (1)________ great damage to young people’s mental health. These four platforms have a negative effect because they can (2) ________ children’s and young people’s body image worries, and worsen bullying, sleep problems, anxiety, depression, and loneliness. The findings follow growing (3) _________ among politicians, health bodies, doctors, and parents about young people suffering harm as a result of cyberbullying and social media (4)_________ feelings of self-loathing and leading them to commit suicide. However, the leader of the UK’s psychiatrists said these findings were too simplistic and they (5)________ blamed social media for the complex reasons why the mental health of so many young people is suffering. Select the most appropriate option to fill in blank number 5. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Four of the most popular forms i.e. Facebook, Twitter, Snapchat, and Instagram of social media (1)________ great damage to young people’s mental health. These four platforms have a negative effect because they can (2) ________ children’s and young people’s body image worries, and worsen bullying, sleep problems, anxiety, depression, and loneliness. The findings follow growing (3) _________ among politicians, health bodies, doctors, and parents about young people suffering harm as a result of cyberbullying and social media (4)_________ feelings of self-loathing and leading them to commit suicide. However, the leader of the UK’s psychiatrists said these findings were too simplistic and they (5)________ blamed social media for the complex reasons why the mental health of so many young people is suffering.\n\nSelect the most appropriate option to fill in blank number 5. Answers",
       "options": {
         "a": "legitimately",
         "b": "impartially",
@@ -1738,7 +1865,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "c",
       "explanation": "The correct answer is: unfairly. Key Points Let's look at the meaning of the given words. Legitimately : In a way that is allowed by law. (एक तरह से जो कानून द्वारा अनुमत है) Impartially : In a way that treats all rivals or disputants equally. (एक तरह से जो सभी प्रतिद्वंद्वियों या विवादों के साथ समान व्यवहार करता है) Unfairly : In a manner that is not in accordance with the principles of equality and justice. (एक तरह से जो समानता और न्याय के सिद्धांांतों के अनुरूप नहीं है) Outlandish : Strange a",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Four of the most popular forms i.e. Facebook, Twitter, Snapchat, and Instagram of social media (1)________ great damage to young people’s mental health. These four platforms have a negative effect because they can (2) ________ children’s and young people’s body image worries, and worsen bullying, sleep problems, anxiety, depression, and loneliness. The findings follow growing (3) _________ among politicians, health bodies, doctors, and parents about young people suffering harm as a result of cyberbullying and social media (4)_________ feelings of self-loathing and leading them to commit suicide. However, the leader of the UK’s psychiatrists said these findings were too simplistic and they (5)________ blamed social media for the complex reasons why the mental health of so many young people is suffering.<br><br><br>Select the most appropriate option to fill in blank number 5. Answers"
     }
   ],
   "pdf_path": "question_papers/2022/2022-12-05_shift-1_english.pdf"

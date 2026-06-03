@@ -55,33 +55,41 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Here, we use the BODMAS table given below: Given: ⇒ 17 + 10 × 5 ÷ 9 + 18 = 53 (1) + and ÷ ⇒ 17 + 10 × 5 ÷ 9 + 18 = 53 After interchanging the signs: ⇒ 17 ÷ 10 × 5 + 9 ÷ 18 = 53 Apply BODMAS rule: ⇒ 1.7 × 5 + 0.5 ⇒ 8.5 + 0.5 = 9 Here, the equation is not satisfied. (2) + and × ⇒ 17 + 10 × 5 ÷ 9 + 18 = 53 After interchanging the signs: ⇒ 17 × 10 + 5 ÷ 9× 18 = 53 Apply BODMAS rule: ⇒ 17 × 10 + 0.55 × 18 ⇒ 170 + 9.9 = 179.9 Here, the equation is not satisfied. (3) + and­ − ⇒ 17 + 10 × 5 ÷ 9 + 18 = 5",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which two signs should be interchanged to make the given equation correct? 17 + 10 × 5 ÷ 9 + 18 = 53"
     },
     {
       "id": 2,
       "section": "reasoning",
       "text": "Select the figure that will replace the question mark (?) in the following figure series.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_b.png",
         "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols are moved as shown below. From Figure (2) to (3): The symbols are moved as shown below. From Figure (3) to (4): The symbols are moved as shown below. From Figure (4) to Answer Figure (5): The symbols are moved as shown below. Hence, the correct answer is \"Option (2)\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q2_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_b.png",
+        "d": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_d.png"
+      }
     },
     {
       "id": 3,
       "section": "reasoning",
       "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -89,16 +97,23 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The paper when unfolded will appear as shown below: Hence, 'option 1' is the correct answer.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q3_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_c.png"
+      }
     },
     {
       "id": 4,
       "section": "reasoning",
       "text": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -106,7 +121,14 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side is shown below: Hence, 'option 3' is the correct answer.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side?",
+      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q4_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_c.png"
+      }
     },
     {
       "id": 5,
@@ -114,16 +136,23 @@
       "text": "Select the option figure in which the given figure is embedded. (Rotation is NOT allowed.)",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "b": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The image embedded in given figure is as shown below: Hence, 'option 1' is the correct answer.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the option figure in which the given figure is embedded. (Rotation is NOT allowed.)",
+      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q5_question.png",
+      "option_images": {
+        "b": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_d.png"
+      }
     },
     {
       "id": 6,
@@ -140,12 +169,13 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "Given: (71, 114, 157) (36, 79, 122) Logic: Second no. = [(First no. + Third no.) ÷ 2] (71, 114, 157) → ⇒ [(71 + 157) ÷ 2] ⇒ (228 ÷ 2) = 114 (36, 79, 122) → ⇒ [(36 + 122) ÷ 2] ⇒ (158 ÷ 2) = 79 Checking all the given options: 1. (52, 95, 137) ⇒ [(52 + 137) ÷ 2] ⇒ (189 ÷ 2) = 94.5 2. (25, 68, 111) ⇒ [(25 + 111) ÷ 2] ⇒ (136 ÷ 2) = 68 3. (16, 56, 98) ⇒ [(16 + 98) ÷ 2] ⇒ (114 ÷ 2) = 57 4. (5, 45, 88) ⇒ [(5 + 88) ÷ 2] ⇒ (93 ÷ 2) = 46.5 Here, (25, 68, 111) shows a similar relation to the given set of nu",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (71, 114, 157) (36, 79, 122)"
     },
     {
       "id": 8,
       "section": "reasoning",
-      "text": "Three statements are followed by three conclusions numbered I, II and III. You have to consider these statements to be true, even if they seem to be at variance with commonly known facts. Decide which of the given conclusions logically follow(s) from the given statements. Statements: All peacocks are pigeons. Some pigeons are pinks. Some pinks are birds. Conclusions: (I) Some pinks are peacocks. (II) Some birds are pigeons. (III) Some peacocks are birds.",
+      "text": "Three statements are followed by three conclusions numbered I, II and III. You have to consider these statements to be true, even if they seem to be at variance with commonly known facts. Decide which of the given conclusions logically follow(s) from the given statements.\n\nStatements:\nAll peacocks are pigeons.\nSome pigeons are pinks.\nSome pinks are birds.\n\nConclusions:\n(I) Some pinks are peacocks. (II) Some birds are pigeons. (III) Some peacocks are birds.",
       "options": {
         "a": "None of the conclusion follow",
         "b": "Either conclusion I or conclusion III follows",
@@ -157,7 +187,8 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The least possible Venn diagram is: Conclusions: (I) Some pinks are peacocks. → Does not follow (There is no definite relation between pinks and peacocks. Hence, false) (II) Some birds are pigeons. → Does not follow (There is no definite relation between birds and pigeons. Hence, false) (III) Some peacocks are birds. → Does not follow (There is no definite relation between birds and peacocks. Hence, false) Hence, 'None of the conclusion follow' is the correct answer.",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "Three statements are followed by three conclusions numbered I, II and III. You have to consider these statements to be true, even if they seem to be at variance with commonly known facts. Decide which of the given conclusions logically follow(s) from the given statements.<br><br><br><strong>Statements:</strong><br>All peacocks are pigeons.<br>Some pigeons are pinks.<br>Some pinks are birds.<br><br><br><strong>Conclusions:</strong><br>(I) Some pinks are peacocks. (II) Some birds are pigeons. (III) Some peacocks are birds."
     },
     {
       "id": 9,
@@ -174,7 +205,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Given: 5 ∶ 140 ∶∶ 8 ∶ 536 ∶∶ 6 ∶ ? Logic: Second no. = [(First no.)3 + (First no. × 3)] 5 : 140 → ⇒ [(5)3 + (5 × 3)] ⇒ (125 + 15) = 140 8 : 536 → ⇒ [(8)3 + (8 × 3)] ⇒ (512 + 24) = 536 Similarly, for '6 : ?' → ⇒ [(6)3 + (6 × 3)] ⇒ (216 + 18) = 234 Here, '6 : 234' is the correct pair. Hence, the correct answer is \"Option (3)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 5 ∶ 140 ∶∶ 8 ∶ 536 ∶∶ 6 ∶ ?"
     },
     {
       "id": 10,
@@ -191,12 +223,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "By using the symbols in the table given below, we can draw the following family tree: The mother-in-law of the daughter-in-law of my father is my mother. Mother-in-law of my mother is my paternal grandmother. Therefore, Param is grandson of the woman. Hence, 'Grandson' is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Pointing to a woman, Param(a man) said, &quot;She is the mother-in-law of the mother-in-law of the daughter-in-law of my father.&quot; How is Param related to the woman?"
     },
     {
       "id": 11,
       "section": "reasoning",
-      "text": "Three statements are given, followed by four conclusions numbered I, II, III and IV. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All birds are ducks. Some ducks are crows. All crows are parrots. Conclusions: I. Some parrots are birds. II. Some parrots are ducks. III. Some crows are birds. IV. All parrots are birds.",
+      "text": "Three statements are given, followed by four conclusions numbered I, II, III and IV. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.\n\nStatements:\nAll birds are ducks.\nSome ducks are crows.\nAll crows are parrots.\n\nConclusions:\nI. Some parrots are birds.\nII. Some parrots are ducks.\nIII. Some crows are birds.\nIV. All parrots are birds.",
       "options": {
         "a": "Only conclusions I and IV follow",
         "b": "Only conclusion II follows",
@@ -208,7 +241,8 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The least possible Venn diagram is: Conclusions: I. Some parrots are birds. → Does not follow (There is no definite relation between parrots and birds. Hence, false) II. Some parrots are ducks. → Follows (As, Some ducks are crows and All crows are parrots) III. Some crows are birds. → Does not follow (There is no definite relation between crows and birds. Hence, false) IV. All parrots are birds. → Does not follow (There is no definite relation between parrots and birds. Hence, false) Hence, ‘Onl",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "Three statements are given, followed by four conclusions numbered I, II, III and IV. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>All birds are ducks.<br>Some ducks are crows.<br>All crows are parrots.<br><br><br><strong>Conclusions:</strong><br>I. Some parrots are birds.<br>II. Some parrots are ducks.<br>III. Some crows are birds.<br>IV. All parrots are birds."
     },
     {
       "id": 12,
@@ -225,7 +259,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The logic followed here is: Hence, '36' is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which of the following numbers will replace the question mark (?) in the given series? 1, 4, 27, 16, 125, ?"
     },
     {
       "id": 14,
@@ -242,7 +277,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "By using the symbols in the table given below, we can draw the following family tree: Clearly, Q is daughter of S. Hence, ‘Daughter’ is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "P is the brother of Q and the son of T. S is the wife of T and the mother-in- law of R. If T and S have only 2 children, a son and a daughter, then how is Q related to S?"
     },
     {
       "id": 15,
@@ -259,7 +295,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "Here, we use the BODMAS table given below: Given: ⇒ 12 * 4 * 15 * 3 * 16 * 24 (1) +, −, ÷, ×, = ⇒ 12 * 4 * 15 * 3 * 16 * 24 After putting the signs: ⇒ 12 + 4 - 15 ÷ 3 × 16 = 24 Apply BODMAS rule: ⇒ 12 + 4 - 5 × 16 ⇒ 12 + 4 - 80 ⇒ 16 - 80 = (-64) Here, the equation is not satisfied. (2) −, +, ÷, ×, = ⇒ 12 * 4 * 15 * 3 * 16 * 24 After putting the signs: ⇒ 12 - 4 + 15 ÷ 3 × 16 = 24 Apply BODMAS rule: ⇒ 12 - 4 + 5 × 16 ⇒ 12 - 4 + 80 ⇒ 92 - 4 = 88 Here, the equation is not satisfied. (3) ÷, −, +, ×, ",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the correct combination of mathematical signs to sequentially replace the * signs and balance the given equation. 12 * 4 * 15 * 3 * 16 * 24"
     },
     {
       "id": 16,
@@ -276,7 +313,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "Given: Socks ∶ Feet → Socks are worn on the feet. Similarly, Glares : Eyes → Glares are used for eyes. Here, 'Glares : Eyes' is the correct pair. Hence, the correct answer is \"Option (1)\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must NOT be related to each other based on the number of letters/number of consonants/vowels in the word.) Socks ∶ Feet ∶∶ Glares ∶ ?"
     },
     {
       "id": 17,
@@ -293,7 +331,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The logic followed here is: Similarly, Hence, 'SBFI' is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. ECHO ∶ PIDF ∶∶ EARS ∶ TSBF ∶∶ HEAR ∶ ?"
     },
     {
       "id": 18,
@@ -310,7 +349,9 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The logic followed here is: Hence, 'ZAT' is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. PQJ, LMF, HIB, DEX, ?",
+      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q18_question.png"
     },
     {
       "id": 19,
@@ -327,16 +368,17 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The code for each letter is shown below: Clearly, 5 is the code for 'E' in the given code language. Hence, '5' is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, &#x27;GALE&#x27; is coded as &#x27;3576&#x27; and &#x27;FLAG&#x27; is coded as &#x27;7361&#x27;. What is the code for &#x27;E&#x27; in the given code language?"
     },
     {
       "id": 20,
       "section": "reasoning",
       "text": "Select the figure that will come next in the following figure series.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -344,24 +386,39 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "From Figure (1) to (4): 90º clockwise rotation. Similarly, From Figure (2) to Answer Figure (5): 90 º clockwise rotation. Hence, the correct answer is \"Option (3)\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure that will come next in the following figure series.",
+      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q20_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_c.png"
+      }
     },
     {
       "id": 21,
       "section": "reasoning",
       "text": "Select the correct mirror image from the following options, when the mirror is placed on the right side of the given figure.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-24_shift-2_english/q21_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-2_english/q21_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-2_english/q21_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-2_english/q21_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The correct mirror image from the following options, when the mirror is placed on the right side of the given figure is shown below: Hence, the correct answer is \"Option 3\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the correct mirror image from the following options, when the mirror is placed on the right side of the given figure.",
+      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q21_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-24_shift-2_english/q21_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-2_english/q21_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-2_english/q21_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-2_english/q21_opt_d.png"
+      }
     },
     {
       "id": 22,
@@ -378,7 +435,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "Logic: [(x)3 , (x ÷ 2)3] Checking all the given options: 1. (1000, 125) → [(10)3, (10 ÷ 2)3] → [(10)3 , (5)3 ] 2. (216, 49) → [(6)3 , (6 +1)2] → [(6)3, (7)2] 3. (1728, 216) → [(12)3, (12 ÷ 2)3] → [(12)3 , (6)3 ] 4. (512, 64) → [(8)3, (8 ÷ 2)3] → [(8)3 , (4)3 ] Here, in (216, 49) different logic is followed. Hence, the correct answer is \"(216, 49) \".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair."
     },
     {
       "id": 23,
@@ -395,12 +453,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The logic followed here is: STOP: OQMO JUMP: FRKO Similarly, MOVE:? Hence, the correct answer is \"ILTD\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter cluster. STOP ∶ OQMO ∶∶ JUMP ∶ FRKO ∶∶ MOVE ∶ ?"
     },
     {
       "id": 24,
       "section": "reasoning",
-      "text": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 16 ∶ 8 ∶∶ 36 ∶ 12 ∶∶ 64 ∶ ?",
+      "text": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 16 ∶ 8 ∶∶ 36 ∶ 12 ∶∶ 64 ∶ ?",
       "options": {
         "a": "24",
         "b": "18",
@@ -412,7 +471,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Given: 16 ∶ 8 ∶∶ 36 ∶ 12 ∶∶ 64 ∶ ? Logic: First no. = [Second no. × (Second no. ÷ 4)] 16 : 8 → ⇒ [8 × (8 ÷ 4)] ⇒ (8 × 2) = 16 36 : 12 → ⇒ [12 × (12 ÷ 4)] ⇒ (12 × 3) = 36 Similarly, for '64 : ?' → ⇒ [Y × (Y ÷ 4)] = 64 ⇒ (Y)2 = (64 × 4) ⇒ (Y)2 = 256 ⇒ Y = 16 Hence, the correct answer is \"16\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 16 ∶ 8 ∶∶ 36 ∶ 12 ∶∶ 64 ∶ ?"
     },
     {
       "id": 25,
@@ -429,7 +489,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "Here, we use the BODMAS table given below: Given: ⇒ 62 * 11 * 42 * 6 * 18 * 21 * 7 (1) +, −, =, ×, −, ÷ ⇒ 62 * 11 * 42 * 6 * 18 * 21 * 7 After putting the signs: ⇒ 62 + 11 - 42 = 6 × 18 -21 ÷ 7 Apply BODMAS rule: ⇒ 73 - 42 = 6 × 18 - 3 ⇒ 31 = 108 - 3 ⇒ 31 = 105 Here, the equation is not satisfied. (2) =, ×, ÷, −, +, ÷ ⇒ 62 * 11 * 42 * 6 * 18 * 21 * 7 After putting the signs: ⇒ 62 = 11 × 42 ÷ 6 - 18 + 21 ÷ 7 Apply BODMAS rule: ⇒ 62 = 11 × 7 - 18 + 3 ⇒ 62 = 77 - 18 + 3 ⇒ 62 = 80 - 18 ⇒ 62 = 62 Her",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. 62 * 11 * 42 * 6 * 18 * 21 * 7"
     },
     {
       "id": 26,
@@ -446,7 +507,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Assam. Key Points Majuli is a river island located in the Brahmaputra River in Assam, which is the world's largest river island and the cultural capital of the state. The Majuli festival is a popular cultural festival celebrated in Assam to showcase the state's rich cultural heritage and traditional art forms. It is a three-day festival held in November every year. The festival includes various cultural activities such as dance performances, folk music, traditional sports, ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which state is famous for celebrating the Majuli festival?"
     },
     {
       "id": 27,
@@ -463,7 +525,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is the National Highways Authority of India. Key Points The National Highways Authority of India (NHAI) is responsible for the development, maintenance, and management of national highways in India. NHAI is an autonomous agency under the Ministry of Road Transport and Highways and was established in 1988. NHAI is responsible for the construction of new national highways, the widening of existing highways, and the maintenance of highways across the country. NHAI also collects t",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In India, which organization maintains the national highways?"
     },
     {
       "id": 28,
@@ -480,7 +543,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Ribosomes, mitochondria and lysosomes are found in animal cells. Key Points Ribosomes are found in all cells, including animal cells. Ribosomes are responsible for synthesizing proteins. Mitochondria are the energy-producing organelles in animal cells. Mitochondria are organelles that are found in eukaryotic cells (cells that have a nucleus) and are responsible for producing energy in the form of ATP. Lysosomes are also found in animal cells and are responsible for breaking",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Select the correct statement."
     },
     {
       "id": 29,
@@ -497,7 +561,8 @@
       "topic": "Economics — Lucent GK Chapter 17-18",
       "correct_answer": "b",
       "explanation": "The correct answer is Gross fiscal deficit = Net borrowing at home + Borrowing from RBI + Borrowing from abroad. Key Points Gross fiscal deficit refers to the difference between the government's total expenditure and its total revenue. It takes into account all types of borrowing, including borrowing from RBI and borrowing from abroad. Typically, a significant increase in capital expenditures or an income shortfall causes a fiscal deficit. To construct long-term assets like factories, buildings,",
-      "lucent_reference": "Economics — Lucent GK Chapter 17-18"
+      "lucent_reference": "Economics — Lucent GK Chapter 17-18",
+      "text_html": "Which of the following expressions is correct regarding the gross fiscal deficit? Borrowing from abroad Borrowing from abroad Borrowing from abroad Borrowing from abroad"
     },
     {
       "id": 30,
@@ -514,7 +579,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Devabhuti. Key Points The last king of the Shunga dynasty was Devabhuti. Shunga dynasty ruled over a major part of northern India from the 2nd century BCE to the 1st century BCE. The Shunga dynasty was preceded by the Maurya dynasty and succeeded by the Kanva dynasty. The Shunga period saw the revival of Hinduism and Sanskrit literature, after the decline of Buddhism under the Mauryas. Devabhuti was a weak and ineffective ruler, who was overthrown by his minister Vasudeva K",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who was the last king of the Shunga dynasty?"
     },
     {
       "id": 31,
@@ -531,7 +597,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Vladimir Prelog. Key Points The person who received the Nobel Prize 'for his research in the stereochemistry of organic molecules and reactions' in 1975 is Vladimir Prelog. Prelog was a Croatian-Swiss chemist who made significant contributions to the field of stereochemistry, which is the study of the spatial arrangement of atoms in molecules. His research focused on the three-dimensional structure of molecules and their interactions with other molecules, which helped to ex",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who received the Nobel Prize &#x27;for his research in the stereochemistry of organic molecules and reactions&#x27; in 1975?"
     },
     {
       "id": 32,
@@ -548,7 +615,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Thailand. Key Points Thailand was the debutant team in the ICC Women's T20 World Cup 2020. This was the first time Thailand participated in the ICC Women's T20 World Cup. Thailand played in Group B alongside heavyweights like Australia, India, New Zealand, and Sri Lanka. Although Thailand did not win any matches, they put up a spirited performance and earned respect from fans and opponents alike. Additional Information The International Cricket Council (ICC), which oversees",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following was the debutant team in the ICC Women T20 World Cup 2020?"
     },
     {
       "id": 33,
@@ -565,7 +633,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Facebook. Key Points In July 2021, the Supreme Court of India rejected Facebook's plea against the summons issued by the Delhi Assembly's Peace and Harmony Committee. The summons were related to allegations of the social media platform's inaction against hate speech and posts promoting violence during the Delhi riots in February 2020. The committee had sought Facebook's representatives to appear before it for questioning, but the company argued that the summons was unconsti",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which Social Media Platform&#x27;s plea against summons to the Delhi Assembly was rejected by the Supreme Court in July 2021?"
     },
     {
       "id": 34,
@@ -582,7 +651,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Tanzania, Uganda, and Kenya. Key Points Lake Victoria is in Uganda, Tanzania, and Kenya. The lake is the largest in Africa and the second-largest freshwater lake in the world. It is an important source of water for the surrounding countries and supports a large fishing industry. The lake is also a popular tourist destination, known for its beautiful scenery and diverse wildlife. Additional Information Three nations share the lake's landmass: Tanzania (49%), Uganda (45%), an",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Lake Victoria is in which of the following countries?"
     },
     {
       "id": 35,
@@ -599,7 +669,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Jaintia Hills. Key Points Jaintia Hills is a part of the Meghalaya plateau, which is located in the northeastern part of India. The Meghalaya Plateau is a part of the larger Deccan Plateau and consists of several hills and valleys. The Jaintia Hills are known for their rich biodiversity, including several endemic species of flora and fauna. The hills are also home to several indigenous tribes, including the Jaintia and Pnar communities. Additional Information Cardamom Hills",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which hill is a part of the Meghalaya plateau?"
     },
     {
       "id": 36,
@@ -616,7 +687,8 @@
       "topic": "Current Affairs — Lucent + monthly CA",
       "correct_answer": "c",
       "explanation": "The correct answer is Ministry of Rural Development. Key Points Prajwala Challenge is a nationwide initiative launched by the Ministry of Rural Development. The Prajwala Challenge was launched in 2019 and is open to individuals, startups, and organizations to submit innovative ideas and solutions for rural development. The objective of the Prajwala Challenge is to identify and support innovative solutions that can be scaled up and replicated to address the challenges faced by rural communities i",
-      "lucent_reference": "Current Affairs — Lucent + monthly CA"
+      "lucent_reference": "Current Affairs — Lucent + monthly CA",
+      "text_html": "Prajjwala Challenge, a nationwide initiative to provide a platform to thoughtful minds to bring about change was launched by"
     },
     {
       "id": 37,
@@ -633,7 +705,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Kathak. Key Points Ishwari Prasad is associated with the Indian classical dance form of Kathak. The roots of the Kathak Lucknow Gharana may be traced back to Sri Ishwari Prasadji, an Allahabad inhabitant of the Handia Tehsil. Kathak is a North Indian classical dance form that originated in the Mughal era and is known for its intricate footwork and graceful movements. Additional Information Manipuri is a classical dance form from Manipur in Northeast India. It is characteriz",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Ishwari Prasad is associated with which of the following Indian classical dances?"
     },
     {
       "id": 38,
@@ -650,7 +723,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Ishwari Prasad. Key Points Ishwari Prasad was a prominent dancer and musician who developed the Lucknow gharana of Kathak. He was born in Lucknow in 1856 and learned Kathak from his father, Thakur Prasad. He blended the traditional Kathak style with elements of Persian and Urdu culture to create the Lucknow gharana. Some of the distinctive features of this gharana include the use of chakkars (spins), thumris (classical songs), and abhinaya (expressive storytelling). Additio",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who founded Lucknow Gharana of Kathak?"
     },
     {
       "id": 39,
@@ -667,7 +741,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Vijayanagar. Key Points The battle of Talikota was fought between the Vijayanagara Empire and the Deccan Sultanates in 1565. The victorious armies of the Deccan Sultanates, comprising Bijapur, Ahmadnagar, Bidar, and Golconda, sacked the city of Vijayanagar after winning the battle. Vijayanagar was the capital city of the Vijayanagara Empire, situated in present-day Hampi, Karnataka. The city was known for its grandeur and opulence, with magnificent temples, palaces, and mar",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following cities was sacked by victorious armies after the battle of Talikota?"
     },
     {
       "id": 40,
@@ -684,7 +759,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is the Seventh Five-Year Plan. Key Points The seventh Five-Year Plan was implemented from 1985 to 1990. The main objective of this plan was to achieve rapid growth in food grain production and increase self-sufficiency in food. The plan aimed to increase the food grains production from 155 million tonnes in 1984-85 to 200 million tonnes by the end of the plan period. The Seventh Five-Year Plan also focused on increasing employment opportunities, improving infrastructure, and p",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which five-year plan aimed to increase the rapid growth in food grains production?"
     },
     {
       "id": 41,
@@ -701,7 +777,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is April. Key Points The All India Survey on Migrant Workers was conducted under the overall guidance of an Expert Group constituted by the Ministry of Labour and Employment. It came into effect in April. The survey aimed to collect data on the socio-economic profile of migrant workers, their skill sets, employment status, and their access to social security benefits. The survey was conducted in 4,200 sample villages/wards and covered 1.14 lakh migrant workers across all state",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In which month of 2021 was the All India Survey on Migrant Workers under the overall guidance of an Expert Group came into effect?"
     },
     {
       "id": 42,
@@ -718,7 +795,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is 382 persons/km2. Key Points As per the 2011 Census, the density of the population of India is 382 persons/km2. This means that on average, there are 382 people living in every square kilometer of India's land area. India is the second most populous country in the world after China, and its population density is much higher than the global average of 56 persons/km2. Additional Information Population density is a measure of the number of people living in a given area. It is c",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "As per the 2011 Census, what is the density of the population of India?"
     },
     {
       "id": 43,
@@ -735,7 +813,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Satyendra Nath Tagore. Key Points Satyendra Nath Tagore was the first Indian to qualify for Covenanted service. He cleared the Indian Civil Service (ICS) examination in 1863 and joined the Bengal Presidency Civil Service. He was a member of Bramho Samaj. Tagore was a prominent member of the Tagore family and was the elder brother of Nobel laureate Rabindranath Tagore. Additional Information Covenanted service was a term used to describe the higher ranks of the Indian Civil ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who was the first Indian to qualify for Covenanted service?"
     },
     {
       "id": 44,
@@ -752,7 +831,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer isEngland. Key Points The first Women's Cricket World Cup was hosted by England in 1973. The tournament was played in a round-robin format with four teams - England, Australia, New Zealand, and Jamaica. England emerged as the champions by winning all three of their matches, while Australia finished as runners-up with two wins. The Women's Cricket World Cup is held once every four years and the current champions are England, who won the 2017 edition held in England and Wales. A",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The first Women&#x27;s Cricket World Cup was hosted by which of the following countries?"
     },
     {
       "id": 45,
@@ -769,7 +849,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Moist tropical forest. Key Points The plant varieties mentioned in the question, such as bamboo, epiphytes, aini, semul, gutel, and mundane are found in moist tropical forests in India. Moist tropical forests are characterized by high rainfall and high humidity, with temperatures ranging from 20-28oC. These forests are also known as evergreen forests because the trees here do not shed their leaves all at once, unlike deciduous forests. Additional Information Bamboo is a fas",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Plant varieties like bamboo, epiphytes, aini, semul, gutel and mundane are found in which type of Indian forest?"
     },
     {
       "id": 46,
@@ -786,7 +867,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Gwalior. Key Points Ustad Hassu Khan was one of the founders of the Gwalior Gharana of music. The Gwalior Gharana is one of the oldest and most prominent Gharanas of Indian classical music. The Gwalior Gharana is known for its emphasis on voice culture, clarity of notes, and intricate rhythmic patterns. Ustad Hassu Khan was succeeded by his son Ustad Haddu Khan, who also became a renowned musician of the Gwalior Gharana. Additional Information Rampur Gharana is known for it",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Ustad Hassu Khan was one of the founders of which of the following Gharanas of music?"
     },
     {
       "id": 47,
@@ -803,7 +885,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Sublimable substances. Key Points Sublimation is the process in which a solid substance directly converts into its gaseous form without going through the liquid phase. Dry ice, ammonium chloride, naphthalene balls, and camphor exhibit sublimation on heating. Dry ice is solid carbon dioxide, which sublimates at -78.5 degrees Celsius and is commonly used as a cooling agent because it undergoes sublimation, transitioning directly from solid to gas without becoming liquid. This",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Dry ice, ammonium chloride, naphthalene balls, and camphor, all these compounds are an example of:"
     },
     {
       "id": 48,
@@ -820,7 +903,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is 26 January 1950. Key Points 26 January 1950 date marks the inauguration of the Supreme Court of India. It replaced the Federal Court of India and was established under the Constitution of India. The Supreme Court is the highest judicial body in the country, and its decisions are binding on all other courts in India. The first Chief Justice of India was Hiralal J. Kania, who served from 1950 to 1951. Additional Information The Chief Justice of India and up to 33 other judges",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The Supreme Court of India came into existence on ________."
     },
     {
       "id": 49,
@@ -837,7 +921,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Bareilly. Key Points Khan Bahadur led the revolt of 1857 from Bareilly. Bareilly was an important centre of the revolt of 1857 and was the site of several battles between the rebels and the British. In 1857, during the Indian uprising against British colonial control, Khan Bahadur established his own government at Bareilly as a show of protest. During the Rebellion of 1857, the British took Bareilly prisoner. At seventy, Khan Bahadur rose up in rebellion against the British",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Khan Bahadur led the revolt of 1857 from:"
     },
     {
       "id": 50,
@@ -854,7 +939,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "b",
       "explanation": "The correct answer is the USSR. Key Points USSR (Union of Soviet Socialist Republics) was the first country to incorporate Fundamental Duties in its Constitution in 1977. The concept of Fundamental Duties was introduced in the Indian Constitution in 1976 through the 42nd Amendment, but India was not the first country to incorporate it in its Constitution. Fundamental Duties were recommended by the Swaran Singh Committee in 1976, and their importance became apparent during the internal emergency ",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Which was the first country to incorporate Fundamental Duties in its Constitution?"
     },
     {
       "id": 51,
@@ -871,7 +957,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Given Total students in the class = 60 Girls = 20 The average weight of the boys = 40 kg The average weight of the girls = 35 kg Formula used: Average = sum of values/total values Calculation Let the average weight (in kg) of the entire class be x. Sum of weight of all boys = 40 × 40 = 1600 Sum of weight of all girls = 20 × 35 = 700 The sum of weight of all classes = 60x ⇒ 60x = 1600 + 700 ⇒ 60x = 2300 ⇒ x = 38.33 kg The average weight (in kg) of the entire class is 38.33 kg",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "In a class of 60 students, 20 are girls. The average weight of the boys in the class is 40 kg, while that of all the girls is 35 kg. What is the average weight (in kg) of the entire class (correct to two decimal places)?"
     },
     {
       "id": 52,
@@ -888,7 +975,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Identity used: cosec2θ – cot2θ = 1 Calculation: ⇒ cosec θ + cot θ = m ---- (1) ⇒ (cosec θ - cot θ)(cosec θ + cot θ) = 1 ⇒ (cosec θ - cot θ) =1/m ⇒ cosec θ - cot θ = 1/m ---- (2) By adding (1) and (2), we'll get 2cosecθ = m + 1/m cosecθ = (m2 + 1)/2m ...(3) By subtracting (1) and (2), we'll get 2cotθ = m - 1/m ...(4) cotθ = (m2 - 1)/2m ⇒ Putting eq. (3) annd (4) in above expression: ⇒ 2mcotθ/2mcosecθ ⇒ cotθ/ cosecθ ⇒ cosθ The value is cos θ.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If Cosec θ + Cot θ = m, find the value of ."
     },
     {
       "id": 53,
@@ -905,7 +993,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given Three numbers are in the ratio . Calculation ⇒ 4/5 × 12 = 9.6 ⇒ 5/6 × 12 = 10 ⇒ 9/10 × 12 = 10.8 The three numbers are in the ratio = 9.6:10:10.8 Let the numbers be 9.6x, 10x, and 10.8x. ⇒ 10.8x - 9.6x = 12 ⇒ 1.2x = 12 ⇒ x = 10 ​ m +1 2 m −1 2 ​ : 5 4 ​ : 6 5 ​ 10 9 The numbers are 96, 100 and 108 The number which is NEITHER the smallest NOR the greatest is 100. Alternate Method Calculation: LCM of 5, 6 and 10 is 30. 4/5 × 30 = 24 5/6 × 30 = 25 9/10 × 30 = 27 ⇒ A ∶ B ∶ C = 24x ∶ 25x ∶ 27x ",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "Three numbers are in the ratio . The difference between the smallest and the greatest numbers is 12. Find the number which is NEITHER the smallest NOR the greatest. ​ m +1 2 m −1 2 ​ : 5 4 ​ : 6 5 ​ 10 9"
     },
     {
       "id": 54,
@@ -922,7 +1011,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "d",
       "explanation": "Given: Radii of circles are 13 cm and 15 cm Distance between centres = 14 cm Concept Used: The line joining the centers of two circles is the perpendicular bisector of the common chord of the two circles. ⇒ AB = 2AM Calculation: From the figure, P and Q are the centers of two circles of radius 15 cm and 13cm respectively and AB is the common chord In ΔAMP, PA = 15 cm By Pythagoras theorem, AM2 = PA2 - PM2 ⇒ AM2 = 152 - PM2 ⇒ AM2 = 225 - PM2 -----(1) In ΔAMQ, QA = 13 cm By Pythagoras theorem, AM2",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "The length of the common chord of two circles of radii 15 cm and 13 cm, whose centres are 14 cm apart, is:"
     },
     {
       "id": 55,
@@ -939,7 +1029,8 @@
       "topic": "Data Interpretation — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Concept used Cumulative frequency: the total of frequencies, that are distributed over different class intervals Calculation The students who scored less than 20 marks are 5.",
-      "lucent_reference": "Data Interpretation — Lucent Maths"
+      "lucent_reference": "Data Interpretation — Lucent Maths",
+      "text_html": "The following table shows the marks distribution among the students in a class. Marks No. of Students Less than 10 2 Less than 20 5 Less than 30 6 Less than 40 8 Less than 50 10 How many students scored less than 20 marks?"
     },
     {
       "id": 56,
@@ -956,7 +1047,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Calculation ⇒ x2 + y2 ⇒ 12 + 22 ⇒ 1 + 4 = 5 The value is 5.",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "The value of x2 + y2 when x = 1, y = 2 is:"
     },
     {
       "id": 57,
@@ -973,7 +1065,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: Cost Price of the mangoes = Rs.16 per kg Selling Price of the mangoes = Rs.20 per kg Cheats by 1000 - 800 = 200 gram Formula used: Profit % = (Profit / Cost Price) × 100 Profit = (Selling Price – Cost Price) Calculations: The cost price of 1000 grams of sugar = Rs.16 The cost price of 1 gram of sugar = 16/1000 He gave only 800 grams, and cheat on the customer with 200 grams So the cost price of 800 gram sugar = (16 × 800)/1000 The cost price of 800 grams of sugar = 12.8 The selling price ",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A dishonest shopkeeper sells millet at Rs. 20 per kg which he has bought at Rs. 16 per kg and he is giving 800 gm instead of 1000 gm. Find his actual profit percentage."
     },
     {
       "id": 58,
@@ -990,7 +1083,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Given:- A can do a certain piece of work in 1.5 times the number of days in which B and C together can do it. A and B together can do the said piece of work in 30 days C alone can do it in 120 days Concept:- The ratio of efficiency is reciprocal of time. Number of days required to complete a certain work = (Work to be completed/Work efficiency) Calculation:- A = 1.5 (B + C) A/(B + C) = 3/2 A/(B + C)(efficiency) = 2/3 Total work be 120(LCM of 30 and 120) Efficiency of A + B = 120/30 = 4 unit/day ",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A can do a certain piece of work in 1.5 times the number of days in which B and C together can do it. If A and B together can do the said piece of work in 30 days and C alone can do it in 120 days, then how many days will B take to do this piece of work alone?"
     },
     {
       "id": 59,
@@ -1007,7 +1101,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Given: Aarti can type 85 pages in 10 hours Aarti and Bina together can type 500 pages in 40 hours Formula Used: Efficiency = Work done/Time Taken Calculation: By using the above formula The efficiency of Aarti is = 85/10 = 8.5 pages/hr The efficiency of Aarti and Bina = 500/40= 12.5 pages/hr The efficiency of Bina = 12.5 - 8.5 = 4 pages/hr The time taken by Bina to type 40 pages will be ⇒ 40/4= 10 hr ∴ The Time taken by Bina is 10 hours.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Aarti can type 85 pages in 10 hours. Aarti and Bina together can type 500 pages in 40 hours. How much time will Bina take to type 40 pages?"
     },
     {
       "id": 60,
@@ -1024,7 +1119,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given A person invests on simple interest = Rs. 800 A person invests on simple interest = Rs. 600 Rate of Interest = 5.5% Rate of Interest = 4% Time = 6 year Time = t year Formula used. Simple interest = Principal × Time × Rate/100 Amount = Principal(1 - Rate/100)2 Calculation The Rate of Interest for the first and second sum is 4% and 5% p.a. respectively. (800 × 5.5 × 6) / 100 = ((600) × 4 × t) / 100 ⇒ 24t = 264 ⇒ t = 264/24 ⇒ t = 11 The value of t (in percentage) is 11 years.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The simple interest on Rs. 800 for 6 years at 5.5% per annum is equal to the simple interest on Rs. 600 at 4% per annum for a certain period of time. The period of time is:"
     },
     {
       "id": 61,
@@ -1041,7 +1137,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Calculation Students studying in class IX of schools Q and R together = 157 + 143 = 300 Students studying in class VI of schools S and T together = 142 + 144 = 286 The ratio of the two = 300 : 286 = 150 : 143 The respective ratio of students studying in class IX of schools Q and R together to those studying in class VI of schools S and T together is 150:143.",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "Study the given table and answer the question that follows. The table shows the number of students studying in six different classes of six different schools. School Class V Class VI Class VII Class VIII Class IX Class X P 152 160 145 156 147 144 Q 148 166 150 155 157 143 R 161 152 140 145 143 165 S 159 142 149 140 142 168 T 147 144 158 163 154 150 U 150 160 162 160 161 140 Total 917 924 904 919 904 910 What is the respective ratio of students studying in class IX of schools Q and R together to those studying in class VI of schools S and T together?"
     },
     {
       "id": 62,
@@ -1058,7 +1155,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given tan x = -12/5 Concept tan x = Perpendicular/base Sin x = Perpendicular/hypotenuse Calculation tan x = -12/5 = Perpendicular/base P = 12 and B = - 5 H2 = P2 + B2 H2 = 144 + 25 H2 = 169 H = 13 ⇒ sin x − cot x ⇒ P/H + B/P ...(since cot is also negative in second quadrant) ⇒ (P2 + BH)PH ⇒ (144 + 65)/156 ⇒ 209/156 The value is 209/156.",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "If tan x = , where x lies in the second quadrant, what is the value of sin x − cot x? − ​ 5 12 ​ 156 209 ​ 156 169 ​ 209 156 ​ 169 144"
     },
     {
       "id": 63,
@@ -1075,7 +1173,8 @@
       "topic": "Number System — Lucent Maths Ch. 1-3",
       "correct_answer": "a",
       "explanation": "Concept used To find the least perfect square number which is divisible by 2, 3, 5, 6, 9 and 18 first, find the LCM of the given numbers Calculation LCM (2, 3, 5, 6, 9 and 18) = 90 90 = 2 x 3 x 3 x 5. As 2 and 5 are not in pair in LCM’s factor so we need to multiply 90 by 5 and 2 to make it a perfect square. 900 x 2 x 5 = 900. ∴ 900 is the least perfect square divisible by 2, 3 , 5, 6, 9 and 18",
-      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3",
+      "text_html": "Find the least number divisible by 2, 3, 5, 6, 9 and 18, which is a perfect square."
     },
     {
       "id": 64,
@@ -1092,7 +1191,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Formula used (a + b)2 = a2 + b2 + 2ab Calculation (4x + 1)2 − (4x + 3) (4x − 1) ⇒ 16x2 + 1 + 2 × 4x × 1 - (16x2 - 4x + 12x - 3) ⇒ 1 + 8x × 1 - 8x + 3 ⇒ 4 The value is 4.",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "Simplify the following expression. (4x + 1)2 − (4x + 3) (4x − 1)"
     },
     {
       "id": 65,
@@ -1109,7 +1209,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "GIVEN: GD = 10 cm CONCEPT: Centroid divides the median AD in the ratio 2 : 1 CALCULATION: Since G is the centroid of the triangle: AD = 3 × 10 = 30 cm The length of AD is 30 cm.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "In ΔABC, D is the mid-point of BC and G is the centroid. If GD = 10 cm, then the length of AD is ________."
     },
     {
       "id": 66,
@@ -1126,7 +1227,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Given: x + 1/x = 2√2 Formula used: If x + 1/x = n then, x2 + 1/x2 = n2 - 2 And (a + b)3 = a3 + b3 + 3ab (a + b) Calculation: x + 1/x = 2√2 ⇒ x2 + 1/x2 = (2√2)2 - 2 ⇒ x2 + 1/x2 = 6 Cubing both side we get ⇒ (x2 + 1/x2)3 = 63 ⇒ x6 + 1/x6 + 3 (x2 × 1/x2) (x2 + 1/x2) = 63 ⇒ x6 + 1/x6 + 3 × 1 × 6 = 63 ⇒ x6 + 1/x6 = 63 - 3 × 6 ⇒ x6 + 1/x6 = 216 - 18 ⇒ x6 + 1/x6 = 198 ∴ The value of x6 + 1/x6 is 198.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "If = 2√2, what is the value of ?"
     },
     {
       "id": 67,
@@ -1143,7 +1245,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given A pipe can fill a tank in 30 hours. Due to leakage at the bottom, it is filled in 50 hours. Formula used: Total work = man × efficiency Calculation Tank filled without leakage = 1/30 Tank filled with leakage = 1/50 Pipe empty the completely filled tank in one hour = 1/30 – 1/50 = (100-06)/300 = 1/75 75 hours is the time taken to empty the completely filled tank. Shortcut Trick time taken to empty the completely filled tank = [(50) × 30] /(50 - 30) = (1500)/(20) = 75 hours",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "A pipe can fill a tank in 30 hours. Due to a leakage at the bottom, it is filled in 50 hours. How much time will the leakage take to empty the completely filled tank?"
     },
     {
       "id": 68,
@@ -1160,7 +1263,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given Two men walk from a place at speeds of 9 km/h and 12 km/h, respectively. Formula used Time = distance/speed Calculation 20 min = 1/3 Let the total distance be x km. According to the question x/9 - x/12 = 1/3 ⇒ (4x - 3x)36 = 1/3 ⇒ x/36 = 1/3 ⇒ x = 12 The distance of the journey is 12 km. Shortcut Trick The distance is = [(9 × 12)/(12 - 9)] × 1/3 = 12 km",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "Two men walk from a place at speeds of 9 km/h and 12 km/h, respectively. The first man takes 20 minutes more than the second one to cover the journey. Find the distance of the journey. x + ​ ( x 1) x + ​ ( 6 x61 )"
     },
     {
       "id": 69,
@@ -1177,7 +1281,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given: X and Y start from the same point and at the same time at speeds of 54 km/h and 63 km/h. Distance = 4225 m Formula used: Distance = relative speed × time Calculations: The relative speed of both in the opposite direction = S2 + S1 = 54 + 63 =117 km/h = 117 * (5/18) = 65/2 m/s. So, Time is taken by them to meet for the first time on the track while running in opposite direction = Length of track / relative speed in opposite direction = 4225/(65/2) = 130 seconds Hence, The Required time is ",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "In a circular race of 4225 m, X and Y start from the same point and at the same time at speeds of 54 km/h and 63 km/h. When will they meet again for the first time on the track when they are running in the opposite direction?"
     },
     {
       "id": 70,
@@ -1194,7 +1299,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Given: Marked Price (M.P.) is Rs. 15,000 Selling Price (S.P.) is Rs. 13,500 Formula Used: Discount % = discount/marked price × 100 Discount = M.P. - S.P. Calculation: Discount = ( M.P. – S.P.) ⇒ Discount = (15,000 – 13,500) ⇒ Discount = Rs 1,500 Now, Discount% = 1500/ 15000 × 100 = 10%. Hence, the Discount percentage is 10%.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "The marked price of a mobile phone is Rs. 15,000 and the shopkeeper sold it for Rs. 13,500. What is the rate of discount offered by the shopkeeper?"
     },
     {
       "id": 71,
@@ -1211,7 +1317,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Given P and Q together can complete a piece of work in 6 days. P can alone complete the work in 18 days. Formula used: Total work = man × efficiency Calculation P’s 1-day work = 1/18 (P + Q)’s 1 day work = 1/6 Q’s 1 day work = 1/6 – 1/18 = 1/9 Hence, Q can alone do the work in 9 days Shortcut Trick Q’s = [(P + Q) × P] /(P + Q - P) Q’s = (18 × 6)/(18 - 6) Q’s = 9 days.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "P and Q together can complete a piece of work in 6 days. If P can alone complete the work in 18 days, then the number of days required for Q to finish the work is:"
     },
     {
       "id": 72,
@@ -1228,7 +1335,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given tan 5° tan 25° tan 45° tan 65° tan 85° Concept used Tan (90 - θ) = cotθ Calculation ⇒ tan (90 - 85) × tan (90 - 65) × tan 45° × tan 65° × tan 85° ⇒ cot 85° × cot 65° × 1 × tan 65° × tan 85° = 1 The value is 1.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "The value of tan 5° tan 25° tan 45° tan 65° tan 85° is equal to ________."
     },
     {
       "id": 73,
@@ -1245,7 +1353,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: 10% of the voters did not cast their vote and 10% of the polled vote were found invalid. The winning candidate got 56% of the valid votes and won the election by a margin of 1,458 votes. Concept Used: The percentage is calculated based on 100 i.e. 100 is the base 40% means 40 out of 100 Calculation: Let, the total enrolled voters be x 10% did not cast a vote means cast or polled vote = 9x/10 10% vote is invalid That means valid vote = (90/100) × (9x/10) ⇒ 81x/100 The winning candidate got",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "In an election between two candidates, 10% of the voters in the voter list did not cast their vote, whereas 10% of the votes cast were found to be invalid. The winning candidate got 56% of the valid votes and won the election by a margin of 1,458 votes. What is the total number of voters enrolled in the voter list?"
     },
     {
       "id": 74,
@@ -1262,7 +1371,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given: Length of room = 10 m Breadth of room = 8 m Height of room = 6 m Rate of whitewashing = Rs 7.50 per m2 Concept Used: Area of four walls of room = 2h (l + b) Area of ceiling = l × b Calculation: Area of four walls of room = 2h (l + b) Area of four walls of room = 2 × 6 (10 + 8) ⇒ 12 × 18= 216 m2 Area of ceiling = l × b Area of ceiling = 10 × 8 = 80 m2 Total area of four walls and ceiling = 216 + 80 = 296 m2 Now, the cost of whitewashing the walls and ceiling = 296 × 7.50 = Rs.2,220 ∴ The p",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "The length, breadth, and height of a room are 10 m, 8 m and 6 m respectively. Find the cost of white washing the walls of the room and the ceiling at the rate of Rs. 7.50 per m2."
     },
     {
       "id": 75,
@@ -1279,7 +1389,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "b",
       "explanation": "The question is based on the direct formula, The formula is as follow, ⇒ Sin (A + B) = sin A cos B + cos A sin B ∴ The correct option is 2.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "Which of the following options gives an expression equivalent to sin(A + B)?"
     },
     {
       "id": 76,
@@ -1296,7 +1407,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is \"Tidy .\" Key Points The word \"Disheveled\" means (used about a person’s appearance) very untidy. ((व्‍यक्ति की शकल, कपड़े, बाल आदि) अस्‍त-व्‍यस्‍त, मैला-कुचैला) Example: He ran in looking hot and disheveled. The antonym of \"Disheveled\" is \"Tidy.\" The word \"Tidy\" means arranged with everything in good order. (ठीक-ठाक, चुस्‍त- दुरुस्‍त, सुव्‍यवस्थित, साफ़-सुथरा) Example: If you keep your room tidy it is easier to find things. Therefore, the correct answer is Option 1. Addition",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the most appropriate ANTONYM of the underlined word. The boy looked disheveled and lost."
     },
     {
       "id": 77,
@@ -1313,7 +1425,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is \"Fatalist .\" Key Points The word \"Fatalist\" means someone who believes that people cannot change the way events will happen and that events, especially bad ones, cannot be avoided. (कोई ऐसा व्यक्ति जो मानता है कि लोग घटनाओं के घटित होने के तरीके को नहीं बदल सकते हैं और घटनाओं, विशेषकर बुरी घटनाओं को टाला नहीं जा सकता है) Example: He said he was not a fatalist. One who believes in fate is a \"Fatalist.\" Therefore, the correct answer is Option 3. Additional Information Realist",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the option that can be used as a one-word substitute for the given group of words. One who believes in fate."
     },
     {
       "id": 78,
@@ -1330,7 +1443,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is \"A .\" Key Points The error in the sentence is with the article \"A\" before \"honourable.\" The correct form is to use \"An\" before \"honourable\" because \"honourable\" begins with a vowel sound. Example: He is an honourable man. Therefore, the correct answer is Option 4. Correct sentence: An honourable person deserves respect from everybody.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Direction: The following sentence has been divided into three segments, A, B, C. One of them may contain a grammatical error. Select the segment that contains the error, from the given options. If you don&#x27;t find any error, mark &#x27;No error&#x27; as your answer. A honourable person (A) / deserves respect (B) / from everybody (C)."
     },
     {
       "id": 79,
@@ -1347,7 +1461,8 @@
       "topic": "Reading Comprehension — daily RC practice",
       "correct_answer": "b",
       "explanation": "The correct answer is \"neighbouring .\" Key Points \"Neighbouring\" means near or next to. (समीपस्‍थ, निकटवर्ती, पड़ोस का) Example: She married a man from the neighbouring village. The reason for using \"neighbouring\" in the blank is to convey the geographical relationship between Tibet and the country being referred to. \"Neighbouring\" indicates that Tibet is adjacent to or located nearby the country in question. Therefore, the correct answer is Option 2. Correct sentence:Tibet is our neighbouring c",
-      "lucent_reference": "English Comprehension — Lucent English section"
+      "lucent_reference": "English Comprehension — Lucent English section",
+      "text_html": "Direction: Select the most appropriate option to fill in the blank. Tibet is our ______ country. Its people are called &#x27;Tibetans&#x27;."
     },
     {
       "id": 80,
@@ -1364,7 +1479,9 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is \"DABC .\" Key Points The sequence of the sentences is organized to provide a coherent and logical flow of information about the topic of spam on the internet: Introduction to Spam (Sentence D): The paragraph begins with a definition and explanation of what spam is, setting the stage for the topic. Acknowledging the Problem (Sentence A): The last sentence broadens the perspective by stating that the seemingly harmless activities of a small number of people are becoming a seri",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. increasingly becoming a serious problem for the internet. your email box. message, in an attempt to force the message on people who would not otherwise choose to receive it.",
+      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q80_question.png"
     },
     {
       "id": 81,
@@ -1381,7 +1498,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The correct answer is \"her arms .\" Key Points The error in the sentence is a pronoun mismatch. In the original sentence, it says, \"waved my arms,\" which suggests that the narrator (the person speaking or writing) is waving their own arms. However, considering the context, it is more likely that the girl in the water is the one waving her arms. Therefore, the pronoun \"her\" should be used to correctly refer to the girl in the water. Therefore, the correct answer is Option 1. Correct sentence:The g",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Direction: Select the most appropriate option that can substitute the underlined segment in the given sentence. The girl in the water whistled with full might and waved my arms to draw attention to her plight."
     },
     {
       "id": 82,
@@ -1398,7 +1516,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is \"Guage .\" Key Points The word \"Guage\" is incorrectly spelt. The correct spelling is \"Gauge.\" It means an instrument for measuring the amount of something. (किसी वस्‍तु की मात्रा मापने का उपकरण; पैमाना) Example: Do you have a tyre gauge in your car? Therefore, the correct answer is Option 3. Additional Information Terrifying: to frighten somebody very much. ((किसी को) बहुत डरा देना, भयभीत कर देना) Frosty: very cold, with frost. (बहुत ठंडा, पाले वाला) Effervescent: (used abou",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the INCORRECTLY spelt word."
     },
     {
       "id": 83,
@@ -1415,7 +1534,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is \"reduction .\" Key Points The word \"mitigation\" means the action of reducing the severity, seriousness, or painfulness of something. (किसी चीज़ की गंभीरता या पीड़ा को कम करने की क्रिया) Example: There has been no significant increase in funding for flood mitigation works. The synonym of \"Mitigation\" is \"Reduction.\" The word \"Reduction\" means the action of becoming or making something less or smaller. (पहले से कम या छोटा होने या करने की क्रिया; कमी, घटाव, कटौती) Example: Redu",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the most appropriate synonym of the underlined word. For many, a warming climatic system is expected to impact the availability of basic necessities like freshwater, food security, and energy, while efforts to redress climate change, both through adaptation and mitigation, will similarly inform and shape the global development agenda."
     },
     {
       "id": 84,
@@ -1432,7 +1552,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The correct answer is \"The children were plucking the flowers in the garden.\" Key Points The given sentence is in Past Continuous Tense and in Passive Voice. The rule for changing a Past Continuous Tense from Active voice to Passive voice or Passive to Active Voice: Interchange the object and subject with each other, i.e. object of the active sentence become the subject of the passive sentence. Structure: Subject + was/were + v1 + ing + object (Active Voice) Object + was/were + being + V3 + by S",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Direction: Select the option that expresses the given sentence in active voice. The flowers were being plucked by the children in the garden."
     },
     {
       "id": 85,
@@ -1449,7 +1570,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is \"Bitter .\" Key Points The word \"Sweet\" means containing, or tasting as if it contains, a lot of sugar. (मधुर, मीठा (चीनी भरा), मीठा या मधुर लगने वाला) Example: The pineapple was sweet and juicy. The antonym of \"Sweet\" is \"Bitter.\" The word \"Bitter\" means with an unpleasantly sharp taste. (एक अप्रिय तीखे स्वाद के साथ) Example: That food has a bitter flavour. Therefore, the correct answer is Option 3. Additional Information Delicious: having a very pleasant taste or smell. (स",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the most appropriate ANTONYM of the underlined word. The apple tasted incredibly sweet."
     },
     {
       "id": 86,
@@ -1466,7 +1588,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is \"waive .\" Key Points The word \"Wave\" means to move your hand from side to side in the air, usually to attract somebody’s attention or as you meet or leave somebody. (हाथ हिलाना (प्रायः किसी का ध्यान आकृष्‍ट करने के लिए या किसी से मुलाक़ात करते या विदा लेते समय)) Example: I leant out of the window and waved goodbye to my friends. The error in the sentence is the use of \"wave\" instead of \"waive.\" The word \"Waive\" means to say officially that a rule, etc. need not be obeyed; t",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the most appropriate option to substitute the underlined word and make it meaningful. The government has finally agreed to wave the entertainment tax on the movie."
     },
     {
       "id": 87,
@@ -1483,7 +1606,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is \"Take risk .\" Key Points The phrase \"throw caution to the wind\" means to take a risk or act recklessly, disregarding potential consequences or dangers. (संभावित परिणामों या खतरों की परवाह किए बिना जोखिम उठाना या लापरवाही से कार्य करना) It implies a willingness to be daring, adventurous, or bold without being overly cautious or careful. Example: Despite the uncertainty surrounding the new business venture, Sarah decided to throw caution to the wind. When someone throws cauti",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the most appropriate meaning of the underlined phrase. Ravish is ready to throw caution to the wind."
     },
     {
       "id": 88,
@@ -1500,7 +1624,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The correct answer is \"saved the Union during.\" Key Points The error lies in the use of the word \"save.\" The error in the sentence is the use of \"save\" instead of \"saved.\" The use of \"saved\" in the corrected sentence is appropriate because it reflects the past action of Abraham Lincoln during the American Civil War. Abraham Lincoln played a crucial role in preserving the Union during that conflict, and \"saved\" is the past tense form of the verb \"save.\" The word \"during\" is used to indicate the t",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Direction: Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select &#x27;No substitution&#x27;. Abraham Lincoln has been the sixteenth president of the United States and save the Union at the American Civil war."
     },
     {
       "id": 89,
@@ -1517,7 +1642,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The correct answer is \"worsen .\" Key Points The word \"Rectify\" means to correct something that is wrong. (अशुद्घ को शुद्घ करना) Example: I am determined to take whatever action is necessary to rectify the situation. The antonym of \"Rectify\" is \"Worsen.\" The word \"Worsen\" means to become worse or to make something worse. (बदतर हो जाना या (किसी को) बदतर कर देना) Example: As the company's financial problems worsened, several directors resigned. Therefore, the correct answer is Option 1. Additional ",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Direction: Select the most appropriate ANTONYM of the underlined word in the given sentence. I must have a chance to rectify my error."
     },
     {
       "id": 90,
@@ -1534,7 +1660,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "Here, the erroneous part is \"will take a seat and .\" Key Points The error in the sentence is a mismatch of verb tenses. The error in the sentence is the use of \"will\" after \"if.\" When reporting or asking about future events in indirect speech, the correct tense is \"would.\" In the corrected version, \"will\" will be changed to \"would\" to maintain consistency with the past tense of \"asked.\" Therefore, the correct answer is Option 3. Correct sentence: The receptionist asked if Diya would take a seat ",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Direction: The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don&#x27;t find any error, mark &#x27;No error&#x27; as your answer. The receptionist asked if Diya / will take a seat and / wait for the boss to call her in."
     },
     {
       "id": 91,
@@ -1551,7 +1678,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is \"Take it with a grain of salt.\" Key Points The phrase \"take it with a grain of salt\" means to be skeptical or cautious about the information being provided. (प्रदान की गई जानकारी के बारे में संदेह करना या सतर्क रहना) It suggests that the information may not be entirely accurate or reliable, and it advises the listener to approach it with a degree of skepticism. In other words, it encourages someone to not believe something too strongly or to be aware that there may be some ",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Direction: Select the most appropriate idiom or phrase that can substitute the underlined segment in the given sentence. Mahesh has learnt not to take things seriously."
     },
     {
       "id": 92,
@@ -1568,7 +1696,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is \"Charishma.\" Key Points The incorrectly spelt word is \" Charishma.\" The correct spelling is \"Charisma.\" It means a powerful personal quality that some people have to attract and influence other people. (कुछ व्‍यक्तियों में दूसरों को आकर्षित व प्रभावित करने का प्रबल व्‍यक्तिगत गुण, आकर्षण) Example: The president of the students’ union is not very clever, but he has great charisma. Therefore, the correct answer is Option 2. Additional Information Dominate: to be more powerful",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the INCORRECTLY spelt word."
     },
     {
       "id": 93,
@@ -1585,7 +1714,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is \"The sheet is not being spoilt by me.\" Key Points The given sentence is in the Negative and Present Continuous Tense and in Active Voice. The rule for changing a Present Continuous Tense from Active voice to Passive voice or Passive to Active Voice: Interchange the object and subject with each other, i.e. object of the active sentence become the subject of the passive sentence. Structure: Subject + is/am/are + not + v1 + ing+ object (Active Voice) Object + is/am/are + not +",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Direction: Select the option that expresses the given sentence in passive voice. I am not spoiling the sheet."
     },
     {
       "id": 94,
@@ -1602,7 +1732,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is \"Violation .\" Key Points The word \"Transgression\" means an act that goes against a law, rule, or code of conduct; an offence. (अतिक्रमण, उल्लंघन) Example: Adolescence is a period marked by fascination with the transgression of rules. The synonym of \"Transgression\" is \"Violation.\" The word \"Violation\" means the action of violating someone or something. ((मर्यादा का) उल्‍लंघन, हनन) Example: It was clear that they had not acted in violation of the rules. Therefore, the correct",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the most appropriate synonym of the given word. Transgression"
     },
     {
       "id": 95,
@@ -1619,12 +1750,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is \"Fatal .\" Key Points The word \"Fatal\" means causing or ending in death. (घातक; जिससे अंत में मृत्‍यु हो जाए, जानलेवा) Example: That was a fatal accident. Causing or ending in death is a \"Fatal.\" Therefore, the correct answer is Option 3. Additional Information Gruesome: (used about something concerned with death or injury) very unpleasant or shocking. ((मृत्‍यु या चोट से संबंधित स्थिति) बहुत दुखद या स्‍तब्‍ध कर देने वाला; वीभत्‍स) Foster: to take a child who needs a home in",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: Select the option that can be used as a one-word substitute for the given group of words. Causing or ending in death."
     },
     {
       "id": 96,
       "section": "english",
-      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. In today's world, handling money and making purchases and sales come naturally to us. However, prior to the development of any kind of currency, people ______ (1) ______ in a variety of ways. The barter trade was the simplest of them all. People would trade the things they owned for the things they wanted in this kind of ______ (2) ______. For example, if someone wanted a set of clothes and had a cow left over, he would have to find someone who would want a cow and be willing to give away a set of clothes. However, it wasn't as straightforward as 'give-and-take', and people would be cheated. The ______ (3) ______ of money finally took root in people's minds after many years. The usually erratic barter trade eventually gave way to the monetary method of exchange as such. At first, anything could be used such as hooks, money beads, shells or trinkets. The first gold coins were used as currency near Turkey, and each coin had a different denomination. In the kingdom of Lydia, the value of each coin was first standardised around 700 BC. However, as time passed, the idea of carrying a bulky coin pouch became less ______ (4) ______ because it attracted robbers. Checks were first created at that time by Greek and Roman traders who purchased goods from distant cities. Because they could only be used by the person whose name was on them, these were not only lightweight but also deterred robberies. In accordance with this concept, banks later issued notes in exchange for ______ (5) ______ gold that could be used as cash. Select the most appropriate option to fill in blank no. 1.",
+      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. In today's world, handling money and making purchases and sales come naturally to us. However, prior to the development of any kind of currency, people ______ (1) ______ in a variety of ways. The barter trade was the simplest of them all. People would trade the things they owned for the things they wanted in this kind of ______ (2) ______. For example, if someone wanted a set of clothes and had a cow left over, he would have to find someone who would want a cow and be willing to give away a set of clothes. However, it wasn't as straightforward as 'give-and-take', and people would be cheated. The ______ (3) ______ of money finally took root in people's minds after many years. The usually erratic barter trade eventually gave way to the monetary method of exchange as such. At first, anything could be used such as hooks, money beads, shells or trinkets. The first gold coins were used as currency near Turkey, and each coin had a different denomination. In the kingdom of Lydia, the value of each coin was first standardised around 700 BC. However, as time passed, the idea of carrying a bulky coin pouch became less ______ (4) ______ because it attracted robbers. Checks were first created at that time by Greek and Roman traders who purchased goods from distant cities. Because they could only be used by the person whose name was on them, these were not only lightweight but also deterred robberies. In accordance with this concept, banks later issued notes in exchange for ______ (5) ______ gold that could be used as cash. Select the most appropriate option to fill in blank no. 1.",
       "options": {
         "a": "advertised",
         "b": "operated",
@@ -1636,12 +1768,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is \"traded.\" Key Points \"Traded\" is used to convey the idea that people engaged in the exchange of goods or services before the existence of a formal currency system. It means to exchange something for something else. (एक वस्‍तु देकर दूसरी वस्‍तु लेना, वस्‍तु-विनिमय करना) It implies the act of swapping or exchanging items without the use of a standardized medium of exchange like money. Hence, the answer is option 3. Correct paragraph: In today's world, handling money and makin",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. In today&#x27;s world, handling money and making purchases and sales come naturally to us. However, prior to the development of any kind of currency, people ______ (1) ______ in a variety of ways. The barter trade was the simplest of them all. People would trade the things they owned for the things they wanted in this kind of ______ (2) ______. For example, if someone wanted a set of clothes and had a cow left over, he would have to find someone who would want a cow and be willing to give away a set of clothes. However, it wasn&#x27;t as straightforward as &#x27;give-and-take&#x27;, and people would be cheated. The ______ (3) ______ of money finally took root in people&#x27;s minds after many years. The usually erratic barter trade eventually gave way to the monetary method of exchange as such. At first, anything could be used such as hooks, money beads, shells or trinkets. The first gold coins were used as currency near Turkey, and each coin had a different denomination. In the kingdom of Lydia, the value of each coin was first standardised around 700 BC. However, as time passed, the idea of carrying a bulky coin pouch became less ______ (4) ______ because it attracted robbers. Checks were first created at that time by Greek and Roman traders who purchased goods from distant cities. Because they could only be used by the person whose name was on them, these were not only lightweight but also deterred robberies. In accordance with this concept, banks later issued notes in exchange for ______ (5) ______ gold that could be used as cash. Select the most appropriate option to fill in blank no. 1."
     },
     {
       "id": 97,
       "section": "english",
-      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. In today's world, handling money and making purchases and sales come naturally to us. However, prior to the development of any kind of currency, people ______ (1) ______ in a variety of ways. The barter trade was the simplest of them all. People would trade the things they owned for the things they wanted in this kind of ______ (2) ______. For example, if someone wanted a set of clothes and had a cow left over, he would have to find someone who would want a cow and be willing to give away a set of clothes. However, it wasn't as straightforward as 'give-and-take', and people would be cheated. The ______ (3) ______ of money finally took root in people's minds after many years. The usually erratic barter trade eventually gave way to the monetary method of exchange as such. At first, anything could be used such as hooks, money beads, shells or trinkets. The first gold coins were used as currency near Turkey, and each coin had a different denomination. In the kingdom of Lydia, the value of each coin was first standardised around 700 BC. However, as time passed, the idea of carrying a bulky coin pouch became less ______ (4) ______ because it attracted robbers. Checks were first created at that time by Greek and Roman traders who purchased goods from distant cities. Because they could only be used by the person whose name was on them, these were not only lightweight but also deterred robberies. In accordance with this concept, banks later issued notes in exchange for ______ (5) ______ gold that could be used as cash. Select the most appropriate option to fill in blank no. 2.",
+      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. In today's world, handling money and making purchases and sales come naturally to us. However, prior to the development of any kind of currency, people ______ (1) ______ in a variety of ways. The barter trade was the simplest of them all. People would trade the things they owned for the things they wanted in this kind of ______ (2) ______. For example, if someone wanted a set of clothes and had a cow left over, he would have to find someone who would want a cow and be willing to give away a set of clothes. However, it wasn't as straightforward as 'give-and-take', and people would be cheated. The ______ (3) ______ of money finally took root in people's minds after many years. The usually erratic barter trade eventually gave way to the monetary method of exchange as such. At first, anything could be used such as hooks, money beads, shells or trinkets. The first gold coins were used as currency near Turkey, and each coin had a different denomination. In the kingdom of Lydia, the value of each coin was first standardised around 700 BC. However, as time passed, the idea of carrying a bulky coin pouch became less ______ (4) ______ because it attracted robbers. Checks were first created at that time by Greek and Roman traders who purchased goods from distant cities. Because they could only be used by the person whose name was on them, these were not only lightweight but also deterred robberies. In accordance with this concept, banks later issued notes in exchange for ______ (5) ______ gold that could be used as cash. Select the most appropriate option to fill in blank no. 2.",
       "options": {
         "a": "contraction",
         "b": "agreement",
@@ -1653,12 +1786,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is \"transaction.\" Key Points \"Transaction\" is used to describe the exchange or trade between individuals. It means a piece of business that is done between people. ((लोगों के बीच) लेन-देन, सौदा) It conveys the idea that there is a formal or organized process involved in the swapping of goods or services. Using \"transaction\" adds a sense of structure and systematization to the process of people exchanging items. Hence, the answer is option 3. Correct paragraph: In today's world",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. In today&#x27;s world, handling money and making purchases and sales come naturally to us. However, prior to the development of any kind of currency, people ______ (1) ______ in a variety of ways. The barter trade was the simplest of them all. People would trade the things they owned for the things they wanted in this kind of ______ (2) ______. For example, if someone wanted a set of clothes and had a cow left over, he would have to find someone who would want a cow and be willing to give away a set of clothes. However, it wasn&#x27;t as straightforward as &#x27;give-and-take&#x27;, and people would be cheated. The ______ (3) ______ of money finally took root in people&#x27;s minds after many years. The usually erratic barter trade eventually gave way to the monetary method of exchange as such. At first, anything could be used such as hooks, money beads, shells or trinkets. The first gold coins were used as currency near Turkey, and each coin had a different denomination. In the kingdom of Lydia, the value of each coin was first standardised around 700 BC. However, as time passed, the idea of carrying a bulky coin pouch became less ______ (4) ______ because it attracted robbers. Checks were first created at that time by Greek and Roman traders who purchased goods from distant cities. Because they could only be used by the person whose name was on them, these were not only lightweight but also deterred robberies. In accordance with this concept, banks later issued notes in exchange for ______ (5) ______ gold that could be used as cash. Select the most appropriate option to fill in blank no. 2."
     },
     {
       "id": 98,
       "section": "english",
-      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. In today's world, handling money and making purchases and sales come naturally to us. However, prior to the development of any kind of currency, people ______ (1) ______ in a variety of ways. The barter trade was the simplest of them all. People would trade the things they owned for the things they wanted in this kind of ______ (2) ______. For example, if someone wanted a set of clothes and had a cow left over, he would have to find someone who would want a cow and be willing to give away a set of clothes. However, it wasn't as straightforward as 'give-and-take', and people would be cheated. The ______ (3) ______ of money finally took root in people's minds after many years. The usually erratic barter trade eventually gave way to the monetary method of exchange as such. At first, anything could be used such as hooks, money beads, shells or trinkets. The first gold coins were used as currency near Turkey, and each coin had a different denomination. In the kingdom of Lydia, the value of each coin was first standardised around 700 BC. However, as time passed, the idea of carrying a bulky coin pouch became less ______ (4) ______ because it attracted robbers. Checks were first created at that time by Greek and Roman traders who purchased goods from distant cities. Because they could only be used by the person whose name was on them, these were not only lightweight but also deterred robberies. In accordance with this concept, banks later issued notes in exchange for ______ (5) ______ gold that could be used as cash. Select the most appropriate option to fill in blank no. 3.",
+      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. In today's world, handling money and making purchases and sales come naturally to us. However, prior to the development of any kind of currency, people ______ (1) ______ in a variety of ways. The barter trade was the simplest of them all. People would trade the things they owned for the things they wanted in this kind of ______ (2) ______. For example, if someone wanted a set of clothes and had a cow left over, he would have to find someone who would want a cow and be willing to give away a set of clothes. However, it wasn't as straightforward as 'give-and-take', and people would be cheated. The ______ (3) ______ of money finally took root in people's minds after many years. The usually erratic barter trade eventually gave way to the monetary method of exchange as such. At first, anything could be used such as hooks, money beads, shells or trinkets. The first gold coins were used as currency near Turkey, and each coin had a different denomination. In the kingdom of Lydia, the value of each coin was first standardised around 700 BC. However, as time passed, the idea of carrying a bulky coin pouch became less ______ (4) ______ because it attracted robbers. Checks were first created at that time by Greek and Roman traders who purchased goods from distant cities. Because they could only be used by the person whose name was on them, these were not only lightweight but also deterred robberies. In accordance with this concept, banks later issued notes in exchange for ______ (5) ______ gold that could be used as cash. Select the most appropriate option to fill in blank no. 3.",
       "options": {
         "a": "concept",
         "b": "belief",
@@ -1670,12 +1804,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is \"concept.\" Key Points \"Concept\" means an idea; a basic principle. (विचार; मूल सिद्घांांत) In this sentence, \"concept\" is used to convey the idea that the understanding or abstract notion of money began to be comprehended and accepted by people over time. It suggests a mental grasp or awareness of the idea of money rather than its physical presence. The term \"concept\" fits well here as it captures the intangible nature of the understanding that gradually developed. Hence, th",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. In today&#x27;s world, handling money and making purchases and sales come naturally to us. However, prior to the development of any kind of currency, people ______ (1) ______ in a variety of ways. The barter trade was the simplest of them all. People would trade the things they owned for the things they wanted in this kind of ______ (2) ______. For example, if someone wanted a set of clothes and had a cow left over, he would have to find someone who would want a cow and be willing to give away a set of clothes. However, it wasn&#x27;t as straightforward as &#x27;give-and-take&#x27;, and people would be cheated. The ______ (3) ______ of money finally took root in people&#x27;s minds after many years. The usually erratic barter trade eventually gave way to the monetary method of exchange as such. At first, anything could be used such as hooks, money beads, shells or trinkets. The first gold coins were used as currency near Turkey, and each coin had a different denomination. In the kingdom of Lydia, the value of each coin was first standardised around 700 BC. However, as time passed, the idea of carrying a bulky coin pouch became less ______ (4) ______ because it attracted robbers. Checks were first created at that time by Greek and Roman traders who purchased goods from distant cities. Because they could only be used by the person whose name was on them, these were not only lightweight but also deterred robberies. In accordance with this concept, banks later issued notes in exchange for ______ (5) ______ gold that could be used as cash. Select the most appropriate option to fill in blank no. 3."
     },
     {
       "id": 99,
       "section": "english",
-      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. In today's world, handling money and making purchases and sales come naturally to us. However, prior to the development of any kind of currency, people ______ (1) ______ in a variety of ways. The barter trade was the simplest of them all. People would trade the things they owned for the things they wanted in this kind of ______ (2) ______. For example, if someone wanted a set of clothes and had a cow left over, he would have to find someone who would want a cow and be willing to give away a set of clothes. However, it wasn't as straightforward as 'give-and-take', and people would be cheated. The ______ (3) ______ of money finally took root in people's minds after many years. The usually erratic barter trade eventually gave way to the monetary method of exchange as such. At first, anything could be used such as hooks, money beads, shells or trinkets. The first gold coins were used as currency near Turkey, and each coin had a different denomination. In the kingdom of Lydia, the value of each coin was first standardised around 700 BC. However, as time passed, the idea of carrying a bulky coin pouch became less ______ (4) ______ because it attracted robbers. Checks were first created at that time by Greek and Roman traders who purchased goods from distant cities. Because they could only be used by the person whose name was on them, these were not only lightweight but also deterred robberies. In accordance with this concept, banks later issued notes in exchange for ______ (5) ______ gold that could be used as cash. Select the most appropriate option to fill in blank no. 4.",
+      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. In today's world, handling money and making purchases and sales come naturally to us. However, prior to the development of any kind of currency, people ______ (1) ______ in a variety of ways. The barter trade was the simplest of them all. People would trade the things they owned for the things they wanted in this kind of ______ (2) ______. For example, if someone wanted a set of clothes and had a cow left over, he would have to find someone who would want a cow and be willing to give away a set of clothes. However, it wasn't as straightforward as 'give-and-take', and people would be cheated. The ______ (3) ______ of money finally took root in people's minds after many years. The usually erratic barter trade eventually gave way to the monetary method of exchange as such. At first, anything could be used such as hooks, money beads, shells or trinkets. The first gold coins were used as currency near Turkey, and each coin had a different denomination. In the kingdom of Lydia, the value of each coin was first standardised around 700 BC. However, as time passed, the idea of carrying a bulky coin pouch became less ______ (4) ______ because it attracted robbers. Checks were first created at that time by Greek and Roman traders who purchased goods from distant cities. Because they could only be used by the person whose name was on them, these were not only lightweight but also deterred robberies. In accordance with this concept, banks later issued notes in exchange for ______ (5) ______ gold that could be used as cash. Select the most appropriate option to fill in blank no. 4.",
       "options": {
         "a": "enchanting",
         "b": "appealing",
@@ -1687,12 +1822,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is \"appealing.\" Key Points \"Appealing\" means attractive or interesting. (आकर्षक, रुचिकर) In this context, \"appealing\" is used to indicate that the idea of carrying a bulky coin pouch lost its attractiveness or desirability. The risk of attracting robbers made the concept less appealing to people over time. Hence, the answer is option 2. Correct paragraph: ........The concept of money finally took root in people's minds after many years. The usually erratic barter trade eventua",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. In today&#x27;s world, handling money and making purchases and sales come naturally to us. However, prior to the development of any kind of currency, people ______ (1) ______ in a variety of ways. The barter trade was the simplest of them all. People would trade the things they owned for the things they wanted in this kind of ______ (2) ______. For example, if someone wanted a set of clothes and had a cow left over, he would have to find someone who would want a cow and be willing to give away a set of clothes. However, it wasn&#x27;t as straightforward as &#x27;give-and-take&#x27;, and people would be cheated. The ______ (3) ______ of money finally took root in people&#x27;s minds after many years. The usually erratic barter trade eventually gave way to the monetary method of exchange as such. At first, anything could be used such as hooks, money beads, shells or trinkets. The first gold coins were used as currency near Turkey, and each coin had a different denomination. In the kingdom of Lydia, the value of each coin was first standardised around 700 BC. However, as time passed, the idea of carrying a bulky coin pouch became less ______ (4) ______ because it attracted robbers. Checks were first created at that time by Greek and Roman traders who purchased goods from distant cities. Because they could only be used by the person whose name was on them, these were not only lightweight but also deterred robberies. In accordance with this concept, banks later issued notes in exchange for ______ (5) ______ gold that could be used as cash. Select the most appropriate option to fill in blank no. 4."
     },
     {
       "id": 100,
       "section": "english",
-      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. In today's world, handling money and making purchases and sales come naturally to us. However, prior to the development of any kind of currency, people ______ (1) ______ in a variety of ways. The barter trade was the simplest of them all. People would trade the things they owned for the things they wanted in this kind of ______ (2) ______. For example, if someone wanted a set of clothes and had a cow left over, he would have to find someone who would want a cow and be willing to give away a set of clothes. However, it wasn't as straightforward as 'give-and-take', and people would be cheated. The ______ (3) ______ of money finally took root in people's minds after many years. The usually erratic barter trade eventually gave way to the monetary method of exchange as such. At first, anything could be used such as hooks, money beads, shells or trinkets. The first gold coins were used as currency near Turkey, and each coin had a different denomination. In the kingdom of Lydia, the value of each coin was first standardised around 700 BC. However, as time passed, the idea of carrying a bulky coin pouch became less ______ (4) ______ because it attracted robbers. Checks were first created at that time by Greek and Roman traders who purchased goods from distant cities. Because they could only be used by the person whose name was on them, these were not only lightweight but also deterred robberies. In accordance with this concept, banks later issued notes in exchange for ______ (5) ______ gold that could be used as cash. Select the most appropriate option to fill in blank no. 5. Answers",
+      "text": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. In today's world, handling money and making purchases and sales come naturally to us. However, prior to the development of any kind of currency, people ______ (1) ______ in a variety of ways. The barter trade was the simplest of them all. People would trade the things they owned for the things they wanted in this kind of ______ (2) ______. For example, if someone wanted a set of clothes and had a cow left over, he would have to find someone who would want a cow and be willing to give away a set of clothes. However, it wasn't as straightforward as 'give-and-take', and people would be cheated. The ______ (3) ______ of money finally took root in people's minds after many years. The usually erratic barter trade eventually gave way to the monetary method of exchange as such. At first, anything could be used such as hooks, money beads, shells or trinkets. The first gold coins were used as currency near Turkey, and each coin had a different denomination. In the kingdom of Lydia, the value of each coin was first standardised around 700 BC. However, as time passed, the idea of carrying a bulky coin pouch became less ______ (4) ______ because it attracted robbers. Checks were first created at that time by Greek and Roman traders who purchased goods from distant cities. Because they could only be used by the person whose name was on them, these were not only lightweight but also deterred robberies. In accordance with this concept, banks later issued notes in exchange for ______ (5) ______ gold that could be used as cash. Select the most appropriate option to fill in blank no. 5. Answers",
       "options": {
         "a": "contained",
         "b": "collected",
@@ -1704,7 +1840,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is \"deposited.\" Key Points \"Deposited\" means to put something down somewhere. (किसी निर्धारित स्‍थान पर कुछ रखना) In this sentence, \"deposited\" is used to convey the idea that individuals placed their gold in the bank, and in return, the bank issued notes that represented the value of the deposited gold. \"Deposited\" here indicates a formal act of putting money or assets into the bank for safekeeping or exchange. Hence, the answer is option 3. Correct paragraph: ........Because",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Direction: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. In today&#x27;s world, handling money and making purchases and sales come naturally to us. However, prior to the development of any kind of currency, people ______ (1) ______ in a variety of ways. The barter trade was the simplest of them all. People would trade the things they owned for the things they wanted in this kind of ______ (2) ______. For example, if someone wanted a set of clothes and had a cow left over, he would have to find someone who would want a cow and be willing to give away a set of clothes. However, it wasn&#x27;t as straightforward as &#x27;give-and-take&#x27;, and people would be cheated. The ______ (3) ______ of money finally took root in people&#x27;s minds after many years. The usually erratic barter trade eventually gave way to the monetary method of exchange as such. At first, anything could be used such as hooks, money beads, shells or trinkets. The first gold coins were used as currency near Turkey, and each coin had a different denomination. In the kingdom of Lydia, the value of each coin was first standardised around 700 BC. However, as time passed, the idea of carrying a bulky coin pouch became less ______ (4) ______ because it attracted robbers. Checks were first created at that time by Greek and Roman traders who purchased goods from distant cities. Because they could only be used by the person whose name was on them, these were not only lightweight but also deterred robberies. In accordance with this concept, banks later issued notes in exchange for ______ (5) ______ gold that could be used as cash. Select the most appropriate option to fill in blank no. 5. Answers"
     }
   ],
   "pdf_path": "question_papers/2023/2023-07-24_shift-2_english.pdf"

@@ -45,9 +45,9 @@
       "section": "reasoning",
       "text": "Select the option in which the given figure is embedded. (Rotation is NOT allowed)",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2022_2022-12-07_shift-4_english/q1_opt_a.png",
+        "b": "img/papers/2022_2022-12-07_shift-4_english/q1_opt_b.png",
+        "c": "img/papers/2022_2022-12-07_shift-4_english/q1_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -55,7 +55,14 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the option in which the given figure is embedded. (Rotation is NOT allowed)",
+      "question_image": "img/papers/2022_2022-12-07_shift-4_english/q1_question.png",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-07_shift-4_english/q1_opt_a.png",
+        "b": "img/papers/2022_2022-12-07_shift-4_english/q1_opt_b.png",
+        "c": "img/papers/2022_2022-12-07_shift-4_english/q1_opt_c.png"
+      }
     },
     {
       "id": 2,
@@ -72,7 +79,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1- Submerse 2- Sublimity 3- Submerge 4- Submit 5- Submarine"
     },
     {
       "id": 3,
@@ -89,7 +97,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.) (4, 50, 6) (13, 128, 3)"
     },
     {
       "id": 4,
@@ -106,7 +115,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "If A + B means that A is the father of B, A × B means that A is the mother of B, A - B means that A is the brother of B then which of the following expression shows that P is the paternal grandmother of R?"
     },
     {
       "id": 5,
@@ -123,7 +133,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which of the following letters will replace the question mark (?) and complete the letter series? J, D, X, R, L, ?"
     },
     {
       "id": 6,
@@ -140,7 +151,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Three of the following letter-clusters are alike in some manner and hence form a group. Which letter-cluster does not belong to that group?"
     },
     {
       "id": 7,
@@ -157,7 +169,9 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Three different positions of the same dice are shown (figures 1 to 3 ). Find the number on the face opposite to the face having &#x27;5&#x27;.",
+      "question_image": "img/papers/2022_2022-12-07_shift-4_english/q7_question.png"
     },
     {
       "id": 8,
@@ -174,7 +188,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "A + B means &#x27;A is the father of B&#x27; A - B means &#x27;A is the mother of B&#x27; A * B means &#x27;A is the sister of B&#x27; A % B means &#x27;A is the husband of B&#x27; If A % B - C + D * E, then how is A related to E?"
     },
     {
       "id": 9,
@@ -191,7 +206,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "In the following question, four number pairs are given. In each pair the number on left side of (-) is related to the number of the right side of (-) with some Logic/Rule/Relation. Three pairs are similar on basis of same Logic/Rule/Relation. Select the odd one out from the given alternatives. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g.13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)"
     },
     {
       "id": 10,
@@ -208,24 +224,32 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "By interchanging the given two signs which of the following equation will be correct? + and -"
     },
     {
       "id": 11,
       "section": "reasoning",
       "text": "Select the correct mirror image of the given combination when the mirror is placed at 'PQ' as shown below.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2022_2022-12-07_shift-4_english/q11_opt_a.png",
+        "b": "img/papers/2022_2022-12-07_shift-4_english/q11_opt_b.png",
+        "c": "img/papers/2022_2022-12-07_shift-4_english/q11_opt_c.png",
+        "d": "img/papers/2022_2022-12-07_shift-4_english/q11_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the correct mirror image of the given combination when the mirror is placed at &#x27;PQ&#x27; as shown below.",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-07_shift-4_english/q11_opt_a.png",
+        "b": "img/papers/2022_2022-12-07_shift-4_english/q11_opt_b.png",
+        "c": "img/papers/2022_2022-12-07_shift-4_english/q11_opt_c.png",
+        "d": "img/papers/2022_2022-12-07_shift-4_english/q11_opt_d.png"
+      }
     },
     {
       "id": 12,
@@ -242,12 +266,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. MOR, SXE, YGR, EPE, ?"
     },
     {
       "id": 13,
       "section": "reasoning",
-      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: All Tim are Jack. No Jack is Ben. Some Ben is Ruth. Conclusions: I. No Ruth is Jack. II. Some Ben are Jack. III. No Ben is Tim.",
+      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\n\nStatements:\nAll Tim are Jack.\nNo Jack is Ben.\nSome Ben is Ruth.\n\nConclusions:\nI. No Ruth is Jack.\nII. Some Ben are Jack.\nIII. No Ben is Tim.",
       "options": {
         "a": "Only conclusion I and II follow",
         "b": "Only conclusion III follows",
@@ -259,7 +284,8 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>All Tim are Jack.<br>No Jack is Ben.<br>Some Ben is Ruth.<br><br><br><strong>Conclusions:</strong><br>I. No Ruth is Jack.<br>II. Some Ben are Jack.<br>III. No Ben is Tim."
     },
     {
       "id": 14,
@@ -276,7 +302,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In the following question, select the missing number from the given series. 17, 34, 51, ?, 85, 102"
     },
     {
       "id": 15,
@@ -293,16 +320,17 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the word-pair that best represents a similar relationship to the one expressed in the given pair of words. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word) Horizonal ∶ Vertical"
     },
     {
       "id": 16,
       "section": "reasoning",
       "text": "Select the figure that will come next in the following figure series.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2022_2022-12-07_shift-4_english/q16_opt_a.png",
+        "b": "img/papers/2022_2022-12-07_shift-4_english/q16_opt_b.png",
+        "c": "img/papers/2022_2022-12-07_shift-4_english/q16_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -310,7 +338,14 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure that will come next in the following figure series.",
+      "question_image": "img/papers/2022_2022-12-07_shift-4_english/q16_question.png",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-07_shift-4_english/q16_opt_a.png",
+        "b": "img/papers/2022_2022-12-07_shift-4_english/q16_opt_b.png",
+        "c": "img/papers/2022_2022-12-07_shift-4_english/q16_opt_c.png"
+      }
     },
     {
       "id": 17,
@@ -327,7 +362,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Time ∶ Second ∶∶ Electric Current ∶ ?"
     },
     {
       "id": 18,
@@ -344,12 +380,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which two signs and two numbers should be interchanged in the following equation to make it correct? 20 - 10 × 342 ÷ 19 + 51 = 211"
     },
     {
       "id": 19,
       "section": "reasoning",
-      "text": "Select the option that is related to the third number in the same way as the second number is related to the first number and the sixth number is related to the fifth number. 144 ∶ 36 ∶∶ 81 ∶ ? ∶∶ 196 ∶ 42",
+      "text": "Select the option that is related to the third number in the same way as the second number is related to the first number and the sixth number is related to the fifth number. 144 ∶ 36 ∶∶ 81 ∶ ? ∶∶ 196 ∶ 42",
       "options": {
         "a": "30",
         "b": "23",
@@ -361,7 +398,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the third number in the same way as the second number is related to the first number and the sixth number is related to the fifth number. 144 ∶ 36 ∶∶ 81 ∶ ? ∶∶ 196 ∶ 42"
     },
     {
       "id": 20,
@@ -378,7 +416,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding / subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (42, 18, 3) (36, 14, 4)"
     },
     {
       "id": 21,
@@ -395,16 +434,17 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, &#x27;ARTIST&#x27; is written as &#x27;ASTITT&#x27; and &#x27;ADVICE&#x27; is written as &#x27;AEVIDE&#x27;. How will &#x27;ASPECT&#x27; be written in that language?"
     },
     {
       "id": 22,
       "section": "reasoning",
       "text": "Select the figure that will come next in the following figure series.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2022_2022-12-07_shift-4_english/q22_opt_a.png",
+        "b": "img/papers/2022_2022-12-07_shift-4_english/q22_opt_b.png",
+        "c": "img/papers/2022_2022-12-07_shift-4_english/q22_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -412,7 +452,14 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure that will come next in the following figure series.",
+      "question_image": "img/papers/2022_2022-12-07_shift-4_english/q22_question.png",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-07_shift-4_english/q22_opt_a.png",
+        "b": "img/papers/2022_2022-12-07_shift-4_english/q22_opt_b.png",
+        "c": "img/papers/2022_2022-12-07_shift-4_english/q22_opt_c.png"
+      }
     },
     {
       "id": 23,
@@ -429,12 +476,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which two signs should be interchanged to make the given equation correct? 16 + 4 ÷ 2 * 12 - 4 = 40"
     },
     {
       "id": 24,
       "section": "reasoning",
-      "text": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements: I. All F are K. II. All W are K. Conclusions: I. All W are F. II. Some K are not W. III. Some F are W.",
+      "text": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements.\n\nStatements:\nI.\nAll F are K. II.\nAll W are K.\n\nConclusions:\nI. All W are F.\nII. Some K are not W.\nIII. Some F are W.",
       "options": {
         "a": "Both conclusions I and III follows",
         "b": "Both conclusions II and III follows",
@@ -446,7 +494,8 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements.<br><br><br><strong>Statements:</strong><br>I.<br>All F are K. II.<br>All W are K.<br><br><br><strong>Conclusions:</strong><br>I. All W are F.<br>II. Some K are not W.<br>III. Some F are W."
     },
     {
       "id": 25,
@@ -463,7 +512,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, &#x27;NUMEROUS&#x27; is written as &#x27;WPGOQTUW&#x27; and &#x27;OPTIONAL&#x27; is written as &#x27;RQKVPQNC&#x27;. How will &#x27;NOTEBOOK&#x27; be written in that language?"
     },
     {
       "id": 26,
@@ -480,7 +530,8 @@
       "topic": "Geography — Lucent GK Chapter 9-12",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Geography — Lucent GK Chapter 9-12"
+      "lucent_reference": "Geography — Lucent GK Chapter 9-12",
+      "text_html": "Which of the following is a tree found in Mountain vegetation?"
     },
     {
       "id": 27,
@@ -497,7 +548,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Every law enacted by the government has to be in conformity with the _________."
     },
     {
       "id": 28,
@@ -514,7 +566,8 @@
       "topic": "General Science — Lucent GK Chapter 1-3",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3",
+      "text_html": "Chemical formula of bleaching powder is ______."
     },
     {
       "id": 29,
@@ -531,7 +584,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The official enumeration of population done periodically is called _______."
     },
     {
       "id": 30,
@@ -548,7 +602,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which Indian music director was awarded Japan&#x27;s Fukuoka prize - 2016 for his outstanding contribution in creating, preserving and showcasing South Asian traditional fusion music?"
     },
     {
       "id": 31,
@@ -565,7 +620,8 @@
       "topic": "Indian History — Lucent GK Chapter 4-8",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Indian History — Lucent GK Chapter 4-8"
+      "lucent_reference": "Indian History — Lucent GK Chapter 4-8",
+      "text_html": "When did the Indian Independence Act receive the British royal assent?"
     },
     {
       "id": 32,
@@ -582,7 +638,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Wood&#x27;s Despatch is related with ______."
     },
     {
       "id": 33,
@@ -599,7 +656,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "What is the purpose of the Licensing Policy in India?"
     },
     {
       "id": 34,
@@ -616,7 +674,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following region was the capital of the Chalukyas?"
     },
     {
       "id": 35,
@@ -633,7 +692,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who has taken charge as India&#x27;s new Foreign Secretary in May 2022?"
     },
     {
       "id": 36,
@@ -650,7 +710,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "________ was conferred with &#x27;Officier de la Legion d&#x27;Honneur&#x27;, France&#x27;s highest civilian award, in 2009."
     },
     {
       "id": 37,
@@ -667,7 +728,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Rajiv Kumar assumed charge as the _____ Chief Election Commissioner of India in May 2022."
     },
     {
       "id": 38,
@@ -684,7 +746,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following sports was initially known as Poona?"
     },
     {
       "id": 39,
@@ -701,7 +764,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Clove is an _______ indicator."
     },
     {
       "id": 40,
@@ -718,7 +782,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following is potash alum?"
     },
     {
       "id": 41,
@@ -735,7 +800,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Dhondo Keshav Karve was an eminent Indian who championed the cause of ________."
     },
     {
       "id": 42,
@@ -752,7 +818,8 @@
       "topic": "General Science — Lucent GK Chapter 1-3",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3",
+      "text_html": "Identify the correct statement about green algae. pectose. protein and an outer layer of fibre. cellulose and an outer layer of pectose. fat and an outer layer of protein."
     },
     {
       "id": 43,
@@ -769,7 +836,8 @@
       "topic": "Economics — Lucent GK Chapter 17-18",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Economics — Lucent GK Chapter 17-18"
+      "lucent_reference": "Economics — Lucent GK Chapter 17-18",
+      "text_html": "Which of the following functions of government budget is associated with distribution of income? I. Allocation function II. Redistribution function"
     },
     {
       "id": 44,
@@ -786,7 +854,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The birthday of Prophet Muhammad is also celebrated by the name of ________."
     },
     {
       "id": 45,
@@ -803,7 +872,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following became one of the Deputy Chief Ministers of Uttar Pradesh in March 2022?"
     },
     {
       "id": 46,
@@ -820,7 +890,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In which state is the festival of Gudi Padwa specially celebrated?"
     },
     {
       "id": 47,
@@ -837,7 +908,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Who has been elected the 14th Vice President of India?"
     },
     {
       "id": 48,
@@ -854,7 +926,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In rainforests which kind of cultivation practices?"
     },
     {
       "id": 49,
@@ -871,7 +944,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following countries was the host of the ICC Men&#x27;s T20 World Cup, 2021?"
     },
     {
       "id": 50,
@@ -888,7 +962,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following is a characteristic of sedimentary rocks?"
     },
     {
       "id": 51,
@@ -905,7 +980,8 @@
       "topic": "Data Interpretation — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Data Interpretation — Lucent Maths"
+      "lucent_reference": "Data Interpretation — Lucent Maths",
+      "text_html": "The table given below shows the foreign trade by two countries in 5 different years. Country Years P Q Y1 220 95 Y2 200 155 Y3 125 245 Y4 115 225 Y5 85 140 What is the value of average foreign trade by country P in all 5 years?"
     },
     {
       "id": 52,
@@ -922,7 +998,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "If the side of an equilateral triangle is 8 cm, then find the area of the triangle (correct to two decimal places)."
     },
     {
       "id": 53,
@@ -939,7 +1016,8 @@
       "topic": "Number System — Lucent Maths Ch. 1-3",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3",
+      "text_html": "If the HCF of two numbers is 8 , then which of the following can NEVER be their LCM?"
     },
     {
       "id": 54,
@@ -956,7 +1034,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "The average weight of apples in a basket is 50 kg. 6 more apples with the average weight of 60 kg are added in the basket. If the average weight of the basket is increased by 5 kg, then find the number of apples in the basket originally."
     },
     {
       "id": 55,
@@ -973,7 +1052,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Find the simple interest on ₹2,700 for 8 months at 5 paise per rupee per month."
     },
     {
       "id": 56,
@@ -990,7 +1070,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "Find the mean proportional between 27 and 300."
     },
     {
       "id": 57,
@@ -1007,7 +1088,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Ramesh claims that he is selling onions at Rs. 36 per kg, which costs him Rs. 40 per kg, but he gives 800 grams instead of 1 kg. Find Ramesh&#x27;s percentage gain or loss."
     },
     {
       "id": 58,
@@ -1024,7 +1106,9 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "If in a triangle ABC as drawn in the figure, AB = AC and ∠ACD = 130°, then ∠BAC is equal to:",
+      "question_image": "img/papers/2022_2022-12-07_shift-4_english/q58_question.png"
     },
     {
       "id": 59,
@@ -1041,7 +1125,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Three candidates were participating in an election. The person in third place got 20% of the total votes while the difference between the votes of the winner and the first runner-up was 20% of the total votes. If the difference between the votes of the first runner-up and the second runner-up was 37,000, how many votes did the winner receive?"
     },
     {
       "id": 60,
@@ -1058,12 +1143,14 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "In the given figure, O is the centre of the circle and ∠AOC = 140°. Find ∠ABC.",
+      "question_image": "img/papers/2022_2022-12-07_shift-4_english/q60_question.png"
     },
     {
       "id": 61,
       "section": "quant",
-      "text": "Find the remainder when we divide 3x4 - 2x2 + 4x - 1 by 2x - 1.",
+      "text": "Find the remainder when we divide 3x4 - 2x2 + 4x - 1 by 2x - 1.",
       "options": {
         "a": "1.2",
         "b": "3",
@@ -1075,12 +1162,13 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "Find the remainder when we divide 3x4 - 2x2 + 4x - 1 by 2x - 1."
     },
     {
       "id": 62,
       "section": "quant",
-      "text": "Study the table and answer the question. ​ 16 11 ​ 16 15 Maximum Marks → Subjects Students ↓ Chemistry 300 Mathematics 300 Physics 150 Hindi 300 200 Raju 60 85 90 80 65 Shyamu 65 70 60 75 65 Mohan 70 75 80 65 85 Shobh 60 65 60 85 80 Sushil 65 75 70 60 75 Percentage of marks obtained by 5 students in different subjects. Marks obtained by Sushil in English is less/greater than that by Shyamu is:",
+      "text": "Study the table and answer the question. ​ 16 11 ​ 16 15 Maximum Marks → Subjects Students ↓ Chemistry 300 Mathematics 300 Physics 150 Hindi 300 200 Raju 60 85 90 80 65 Shyamu 65 70 60 75 65 Mohan 70 75 80 65 85 Shobh 60 65 60 85 80 Sushil 65 75 70 60 75 Percentage of marks obtained by 5 students in different subjects. Marks obtained by Sushil in English is less/greater than that by Shyamu is:",
       "options": {
         "a": "10 less",
         "b": "15 more",
@@ -1092,7 +1180,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Study the table and answer the question. ​ 16 11 ​ 16 15 Maximum Marks → Subjects Students ↓ Chemistry 300 Mathematics 300 Physics 150 Hindi 300 200 Raju 60 85 90 80 65 Shyamu 65 70 60 75 65 Mohan 70 75 80 65 85 Shobh 60 65 60 85 80 Sushil 65 75 70 60 75 Percentage of marks obtained by 5 students in different subjects. Marks obtained by Sushil in English is less/greater than that by Shyamu is:"
     },
     {
       "id": 63,
@@ -1109,12 +1198,13 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Which of the following statement is correct? I. If , then II. The value of is"
     },
     {
       "id": 64,
       "section": "quant",
-      "text": "The following table shows the production of different types of two wheelers from 1993 to 1998. Number of two wheelers (in 1000s) K + ​ = K 1 12 K + 2 ​ = K2 1 142 k + ​ k − ​ k + ​ k + ​ ( 2 k21 ) ( k 1) ( 4 k41 ) ( k 1) k − 16 ​ k16 1 Year → Type ↓ 1993 1994 1995 1996 1997 1998 A 36 34 40 35 37.5 40 B 20 22 25 23 19.5 18 C 14 22 16 25 29 35 D 60 62 67.5 75 76 80 E 40 45 48 50 80 105 F 45 52 55 60 57.5 56 Total 215 237 251.5 268 299.5 334 In which year is the percentage increase in the total production minimum in comparison to the previous year?",
+      "text": "The following table shows the production of different types of two wheelers from 1993 to 1998. Number of two wheelers (in 1000s) K + ​ = K 1 12 K + 2 ​ = K2 1 142 k + ​ k − ​ k + ​ k + ​ ( 2 k21 ) ( k 1) ( 4 k41 ) ( k 1) k − 16 ​ k16 1 Year → Type ↓ 1993 1994 1995 1996 1997 1998 A 36 34 40 35 37.5 40 B 20 22 25 23 19.5 18 C 14 22 16 25 29 35 D 60 62 67.5 75 76 80 E 40 45 48 50 80 105 F 45 52 55 60 57.5 56 Total 215 237 251.5 268 299.5 334 In which year is the percentage increase in the total production minimum in comparison to the previous year?",
       "options": {
         "a": "1994",
         "b": "1995",
@@ -1126,7 +1216,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The following table shows the production of different types of two wheelers from 1993 to 1998. Number of two wheelers (in 1000s) K + ​ = K 1 12 K + 2 ​ = K2 1 142 k + ​ k − ​ k + ​ k + ​ ( 2 k21 ) ( k 1) ( 4 k41 ) ( k 1) k − 16 ​ k16 1 Year → Type ↓ 1993 1994 1995 1996 1997 1998 A 36 34 40 35 37.5 40 B 20 22 25 23 19.5 18 C 14 22 16 25 29 35 D 60 62 67.5 75 76 80 E 40 45 48 50 80 105 F 45 52 55 60 57.5 56 Total 215 237 251.5 268 299.5 334 In which year is the percentage increase in the total production minimum in comparison to the previous year?"
     },
     {
       "id": 65,
@@ -1143,7 +1234,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If tan θ + cot θ = 12, then tan2 θ + cot2 θ is:"
     },
     {
       "id": 66,
@@ -1160,7 +1252,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Two trains are moving in the same direction at the speed of 36 km/hr and 48 km / hr. The time taken by faster train to cross a man sitting in the slower train is 33 seconds. What will be the length of the faster train?"
     },
     {
       "id": 67,
@@ -1177,7 +1270,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "The radius of a hemisphere is 5.6 cm. What will be its volume?"
     },
     {
       "id": 68,
@@ -1194,12 +1288,13 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "12 men and 12 women can complete a piece of work in 9 days. 6 men and 15 women can complete the same work in 12 days. How long (in days) would it take 9 women to complete half the work?"
     },
     {
       "id": 69,
       "section": "quant",
-      "text": "If (a + 1)2 + (a + 2)2 = 16 then what is the value of 40 + 12a + 4a2?",
+      "text": "If (a + 1)2 + (a + 2)2 = 16 then what is the value of 40 + 12a + 4a2?",
       "options": {
         "a": "56",
         "b": "62",
@@ -1211,7 +1306,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "If (a + 1)2 + (a + 2)2 = 16 then what is the value of 40 + 12a + 4a2?"
     },
     {
       "id": 70,
@@ -1228,7 +1324,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If tan A = 10/15, then what will be the value of cos2 A?"
     },
     {
       "id": 71,
@@ -1245,7 +1342,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "If , find the value of . x + ​ = x 1 7 x + 3 ​ x3 1"
     },
     {
       "id": 72,
@@ -1262,7 +1360,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "The volume of the sphere is 38,808 cm3. What is the surface area of the sphere?"
     },
     {
       "id": 73,
@@ -1279,7 +1378,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The percentage distribution of employees in different categories in a company is shown by the following pie chart. What is the central angle corresponding to the employees of Group-B?"
     },
     {
       "id": 74,
@@ -1296,7 +1396,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If 4 tan θ = 3, then _________."
     },
     {
       "id": 75,
@@ -1313,12 +1414,13 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "At a Christmas sale, all the goods in a shop are on sale at 30% discount. If Jasmine buys a skirt marked at ₹800 , how much would she need to pay? ​ = 4 sin θ+cos θ−1 4 sin θ−cos θ+1 ​ 11 14 ​ 11 12 ​ 11 10 ​ 11 13"
     },
     {
       "id": 76,
       "section": "quant",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Our beautiful ecosystem is being systematically (1)_______ by industrial pollution channelled into rivers like the Ganga and the Yamuna, nuclear wastes from atomic plants muted into the world's oceans, and (2)______ gases such as carbon dioxide mixed with the ozonosphere. Besides, tropical rainforests and green pastures are disappearing (3)______ the pressure of a proliferating population. Dams are being (4)_______ over the rivers like the Narmada to change nature's well- balanced surface equations between flora and fauna, and sloping mountainous terrain is being converted into mini oceans to supply electricity to the ever-starving industrial stomach of our age. Elephants, tigers, the wild rhinos of South Africa and many other forest creatures have become (5)_____ species. Select the most appropriate option to fill in blank number 1.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Our beautiful ecosystem is being systematically (1)_______ by industrial pollution channelled into rivers like the Ganga and the Yamuna, nuclear wastes from atomic plants muted into the world's oceans, and (2)______ gases such as carbon dioxide mixed with the ozonosphere. Besides, tropical rainforests and green pastures are disappearing (3)______ the pressure of a proliferating population. Dams are being (4)_______ over the rivers like the Narmada to change nature's well- balanced surface equations between flora and fauna, and sloping mountainous terrain is being converted into mini oceans to supply electricity to the ever-starving industrial stomach of our age. Elephants, tigers, the wild rhinos of South Africa and many other forest creatures have become (5)_____ species.\n\nSelect the most appropriate option to fill in blank number 1.",
       "options": {
         "a": "damaged",
         "b": "oriented",
@@ -1330,12 +1432,13 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Our beautiful ecosystem is being systematically (1)_______ by industrial pollution channelled into rivers like the Ganga and the Yamuna, nuclear wastes from atomic plants muted into the world&#x27;s oceans, and (2)______ gases such as carbon dioxide mixed with the ozonosphere. Besides, tropical rainforests and green pastures are disappearing (3)______ the pressure of a proliferating population. Dams are being (4)_______ over the rivers like the Narmada to change nature&#x27;s well- balanced surface equations between flora and fauna, and sloping mountainous terrain is being converted into mini oceans to supply electricity to the ever-starving industrial stomach of our age. Elephants, tigers, the wild rhinos of South Africa and many other forest creatures have become (5)_____ species.<br><br><br>Select the most appropriate option to fill in blank number 1."
     },
     {
       "id": 77,
       "section": "quant",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Our beautiful ecosystem is being systematically (1)_______ by industrial pollution channelled into rivers like the Ganga and the Yamuna, nuclear wastes from atomic plants muted into the world's oceans, and (2)______ gases such as carbon dioxide mixed with the ozonosphere. Besides, tropical rainforests and green pastures are disappearing (3)______ the pressure of a proliferating population. Dams are being (4)_______ over the rivers like the Narmada to change nature's well- balanced surface equations between flora and fauna, and sloping mountainous terrain is being converted into mini oceans to supply electricity to the ever-starving industrial stomach of our age. Elephants, tigers, the wild rhinos of South Africa and many other forest creatures have become (5)_____ species. Select the most appropriate option to fill in blank number 2.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Our beautiful ecosystem is being systematically (1)_______ by industrial pollution channelled into rivers like the Ganga and the Yamuna, nuclear wastes from atomic plants muted into the world's oceans, and (2)______ gases such as carbon dioxide mixed with the ozonosphere. Besides, tropical rainforests and green pastures are disappearing (3)______ the pressure of a proliferating population. Dams are being (4)_______ over the rivers like the Narmada to change nature's well- balanced surface equations between flora and fauna, and sloping mountainous terrain is being converted into mini oceans to supply electricity to the ever-starving industrial stomach of our age. Elephants, tigers, the wild rhinos of South Africa and many other forest creatures have become (5)_____ species.\n\nSelect the most appropriate option to fill in blank number 2.",
       "options": {
         "a": "poisonous",
         "b": "useful",
@@ -1347,12 +1450,13 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Our beautiful ecosystem is being systematically (1)_______ by industrial pollution channelled into rivers like the Ganga and the Yamuna, nuclear wastes from atomic plants muted into the world&#x27;s oceans, and (2)______ gases such as carbon dioxide mixed with the ozonosphere. Besides, tropical rainforests and green pastures are disappearing (3)______ the pressure of a proliferating population. Dams are being (4)_______ over the rivers like the Narmada to change nature&#x27;s well- balanced surface equations between flora and fauna, and sloping mountainous terrain is being converted into mini oceans to supply electricity to the ever-starving industrial stomach of our age. Elephants, tigers, the wild rhinos of South Africa and many other forest creatures have become (5)_____ species.<br><br><br>Select the most appropriate option to fill in blank number 2."
     },
     {
       "id": 78,
       "section": "quant",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Our beautiful ecosystem is being systematically (1)_______ by industrial pollution channelled into rivers like the Ganga and the Yamuna, nuclear wastes from atomic plants muted into the world's oceans, and (2)______ gases such as carbon dioxide mixed with the ozonosphere. Besides, tropical rainforests and green pastures are disappearing (3)______ the pressure of a proliferating population. Dams are being (4)_______ over the rivers like the Narmada to change nature's well- balanced surface equations between flora and fauna, and sloping mountainous terrain is being converted into mini oceans to supply electricity to the ever-starving industrial stomach of our age. Elephants, tigers, the wild rhinos of South Africa and many other forest creatures have become (5)_____ species. Select the most appropriate option to fill in blank number 3.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Our beautiful ecosystem is being systematically (1)_______ by industrial pollution channelled into rivers like the Ganga and the Yamuna, nuclear wastes from atomic plants muted into the world's oceans, and (2)______ gases such as carbon dioxide mixed with the ozonosphere. Besides, tropical rainforests and green pastures are disappearing (3)______ the pressure of a proliferating population. Dams are being (4)_______ over the rivers like the Narmada to change nature's well- balanced surface equations between flora and fauna, and sloping mountainous terrain is being converted into mini oceans to supply electricity to the ever-starving industrial stomach of our age. Elephants, tigers, the wild rhinos of South Africa and many other forest creatures have become (5)_____ species.\n\nSelect the most appropriate option to fill in blank number 3.",
       "options": {
         "a": "in",
         "b": "to",
@@ -1364,12 +1468,13 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Our beautiful ecosystem is being systematically (1)_______ by industrial pollution channelled into rivers like the Ganga and the Yamuna, nuclear wastes from atomic plants muted into the world&#x27;s oceans, and (2)______ gases such as carbon dioxide mixed with the ozonosphere. Besides, tropical rainforests and green pastures are disappearing (3)______ the pressure of a proliferating population. Dams are being (4)_______ over the rivers like the Narmada to change nature&#x27;s well- balanced surface equations between flora and fauna, and sloping mountainous terrain is being converted into mini oceans to supply electricity to the ever-starving industrial stomach of our age. Elephants, tigers, the wild rhinos of South Africa and many other forest creatures have become (5)_____ species.<br><br><br>Select the most appropriate option to fill in blank number 3."
     },
     {
       "id": 79,
       "section": "quant",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Our beautiful ecosystem is being systematically (1)_______ by industrial pollution channelled into rivers like the Ganga and the Yamuna, nuclear wastes from atomic plants muted into the world's oceans, and (2)______ gases such as carbon dioxide mixed with the ozonosphere. Besides, tropical rainforests and green pastures are disappearing (3)______ the pressure of a proliferating population. Dams are being (4)_______ over the rivers like the Narmada to change nature's well- balanced surface equations between flora and fauna, and sloping mountainous terrain is being converted into mini oceans to supply electricity to the ever-starving industrial stomach of our age. Elephants, tigers, the wild rhinos of South Africa and many other forest creatures have become (5)_____ species. Select the most appropriate option to fill in blank number 4.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Our beautiful ecosystem is being systematically (1)_______ by industrial pollution channelled into rivers like the Ganga and the Yamuna, nuclear wastes from atomic plants muted into the world's oceans, and (2)______ gases such as carbon dioxide mixed with the ozonosphere. Besides, tropical rainforests and green pastures are disappearing (3)______ the pressure of a proliferating population. Dams are being (4)_______ over the rivers like the Narmada to change nature's well- balanced surface equations between flora and fauna, and sloping mountainous terrain is being converted into mini oceans to supply electricity to the ever-starving industrial stomach of our age. Elephants, tigers, the wild rhinos of South Africa and many other forest creatures have become (5)_____ species.\n\nSelect the most appropriate option to fill in blank number 4.",
       "options": {
         "a": "validated",
         "b": "built",
@@ -1381,12 +1486,13 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Our beautiful ecosystem is being systematically (1)_______ by industrial pollution channelled into rivers like the Ganga and the Yamuna, nuclear wastes from atomic plants muted into the world&#x27;s oceans, and (2)______ gases such as carbon dioxide mixed with the ozonosphere. Besides, tropical rainforests and green pastures are disappearing (3)______ the pressure of a proliferating population. Dams are being (4)_______ over the rivers like the Narmada to change nature&#x27;s well- balanced surface equations between flora and fauna, and sloping mountainous terrain is being converted into mini oceans to supply electricity to the ever-starving industrial stomach of our age. Elephants, tigers, the wild rhinos of South Africa and many other forest creatures have become (5)_____ species.<br><br><br>Select the most appropriate option to fill in blank number 4."
     },
     {
       "id": 80,
       "section": "quant",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Our beautiful ecosystem is being systematically (1)_______ by industrial pollution channelled into rivers like the Ganga and the Yamuna, nuclear wastes from atomic plants muted into the world's oceans, and (2)______ gases such as carbon dioxide mixed with the ozonosphere. Besides, tropical rainforests and green pastures are disappearing (3)______ the pressure of a proliferating population. Dams are being (4)_______ over the rivers like the Narmada to change nature's well- balanced surface equations between flora and fauna, and sloping mountainous terrain is being converted into mini oceans to supply electricity to the ever-starving industrial stomach of our age. Elephants, tigers, the wild rhinos of South Africa and many other forest creatures have become (5)_____ species. Select the most appropriate option to fill in blank number 5.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Our beautiful ecosystem is being systematically (1)_______ by industrial pollution channelled into rivers like the Ganga and the Yamuna, nuclear wastes from atomic plants muted into the world's oceans, and (2)______ gases such as carbon dioxide mixed with the ozonosphere. Besides, tropical rainforests and green pastures are disappearing (3)______ the pressure of a proliferating population. Dams are being (4)_______ over the rivers like the Narmada to change nature's well- balanced surface equations between flora and fauna, and sloping mountainous terrain is being converted into mini oceans to supply electricity to the ever-starving industrial stomach of our age. Elephants, tigers, the wild rhinos of South Africa and many other forest creatures have become (5)_____ species.\n\nSelect the most appropriate option to fill in blank number 5.",
       "options": {
         "a": "accumulated",
         "b": "specified",
@@ -1398,7 +1504,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Our beautiful ecosystem is being systematically (1)_______ by industrial pollution channelled into rivers like the Ganga and the Yamuna, nuclear wastes from atomic plants muted into the world&#x27;s oceans, and (2)______ gases such as carbon dioxide mixed with the ozonosphere. Besides, tropical rainforests and green pastures are disappearing (3)______ the pressure of a proliferating population. Dams are being (4)_______ over the rivers like the Narmada to change nature&#x27;s well- balanced surface equations between flora and fauna, and sloping mountainous terrain is being converted into mini oceans to supply electricity to the ever-starving industrial stomach of our age. Elephants, tigers, the wild rhinos of South Africa and many other forest creatures have become (5)_____ species.<br><br><br>Select the most appropriate option to fill in blank number 5."
     },
     {
       "id": 81,
@@ -1415,7 +1522,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Substitute the underlined words with the option that is closest in meaning to it. Give us some room for improvement."
     },
     {
       "id": 82,
@@ -1432,7 +1540,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "Select the most appropriate ANTONYM of the underlined word. The antonym of a word is sometimes a prefix added to the actual word."
     },
     {
       "id": 83,
@@ -1449,7 +1558,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the sentences that contains no spelling errors."
     },
     {
       "id": 84,
@@ -1466,7 +1576,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. He does not/ know how to/ draw quickly/ and straightly."
     },
     {
       "id": 85,
@@ -1483,7 +1594,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate synonym of the word &#x27;obscene&#x27; from the following sentence. Vijay was suspended from duty because he gave dirty and prejudiced remarks to his female colleagues in the office."
     },
     {
       "id": 86,
@@ -1500,7 +1612,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the correct direct form of the given sentence. We asked them who had called them."
     },
     {
       "id": 87,
@@ -1517,7 +1630,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "Select the most appropriate option that can substitute the underlined segment in the given sentence. Mr. Alfred hasn&#x27;t thought of his friend since he went abroad. Out of sight, out of mind."
     },
     {
       "id": 88,
@@ -1534,7 +1648,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select &#x27;No substitution&#x27;. There are many people in the world who believe that the earth is flat."
     },
     {
       "id": 89,
@@ -1551,7 +1666,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate ANTONYM of the underlined word. An autoimmune disease is a condition in which your immune system mistakenly attacks your body."
     },
     {
       "id": 90,
@@ -1568,7 +1684,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate option that can substitute the underlined segment in the given sentence. The yellow dress purchased by you is not much different than the one I have brought."
     },
     {
       "id": 91,
@@ -1585,7 +1702,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate synonym of the underlined word. Never teach your children to flout the rules and regulations of their educational institution."
     },
     {
       "id": 92,
@@ -1602,7 +1720,8 @@
       "topic": "Data Interpretation — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Data Interpretation — Lucent Maths"
+      "lucent_reference": "Data Interpretation — Lucent Maths",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. unfulfilled."
     },
     {
       "id": 93,
@@ -1619,7 +1738,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. A perfectionist"
     },
     {
       "id": 94,
@@ -1636,7 +1756,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the correct passive form of the given sentence. She will present the paper next week."
     },
     {
       "id": 95,
@@ -1653,7 +1774,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Parts of the following sentence have been given as options. Select the option that contains a grammatical error. He was/ paid handsomely for/ his ability to handle/ the crowd skillful."
     },
     {
       "id": 96,
@@ -1670,7 +1792,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Complete the following collocation. It is easier to make a promise than to _______ a promise."
     },
     {
       "id": 97,
@@ -1687,7 +1810,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the correct active form of the given sentence. How his problems will be fixed by you?"
     },
     {
       "id": 98,
@@ -1704,7 +1828,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "Rectify the sentence by selecting the correct spelling of the underlined word. The nine-tailed fox is a mythicil creature from Japanese culture."
     },
     {
       "id": 99,
@@ -1721,7 +1846,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate option to fill in the blank. The health personnel advised to ________ of unhealthy food habits if we want to maintain our cardio-vascular health."
     },
     {
       "id": 100,
@@ -1738,7 +1864,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate option to fill in the blank. In all her sorrow she must weep or she will ____."
     }
   ],
   "pdf_path": "question_papers/2022/2022-12-07_shift-4_english.pdf"

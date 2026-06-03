@@ -43,7 +43,7 @@
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Which two signs should be interchanged to make the given equation correct? 756 ÷ 252 + 89 × 180 - 63 = 384",
+      "text": "Which two signs should be interchanged to make the given equation correct? 756 ÷ 252 + 89 × 180 - 63 = 384",
       "options": {
         "a": "+ and ×",
         "b": "÷ and -",
@@ -55,7 +55,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The logic followed here is :- By using BODMAS RULE : Option 1) : + and × Given equation is : 756 ÷ 252 + 89 × 180 - 63 = 384 After interchanging the two signs the equation is as follows : 756 ÷ 252 × 89 + 180 - 63 = 384 ⇒ 756 ÷ 252 × 89 + 180 - 63 = 384 ⇒ 3 × 89 + 180 - 63 = 384 ⇒ 267 + 180 - 63 = 384 ⇒ 447 - 63 = 384 ⇒384 = 384 LHS = RHS Option 2) : ÷ and - Given equation is : 756 ÷ 252 + 89 × 180 - 63 = 384 After interchanging the two signs the equation is as follows : 756 - 252 + 89 × 180 ÷ 6",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which two signs should be interchanged to make the given equation correct? 756 ÷ 252 + 89 × 180 - 63 = 384"
     },
     {
       "id": 3,
@@ -72,24 +73,33 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Given :- AESO_WDAE _ _ MWDA_SOM_D_ESOMW_ By checking options and substituting accordingly. 1) MOSEDAW → A E S O M W D - A E O S M W D - A E S O M D D - A E S O M W W 2) MSOEDAW → A E S O M W D - A E S O M W D - A E S O M D D - A E S O M W W 3) MOESWAD → A E S O M W D - A E O E M W D - A S S O M W D - A E S O M W D 4) MSOEWAD → A E S O M W D - A E S O M W D - A E S O M W D - A E S O M W D Here, 'AESOMWD' is repeated. Option (4) gives the pattern of :- A E S O M W D - A E S O M W D - A E S O M W D",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. AESO_WDAE _ _ MWDA_SOM_D_ESOMW_"
     },
     {
       "id": 4,
       "section": "reasoning",
       "text": "Select the correct mirror image of the given figure, when the mirror is placed at MN as shown below.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-19_shift-1_english/q4_opt_a.png",
+        "b": "img/papers/2023_2023-07-19_shift-1_english/q4_opt_b.png",
+        "c": "img/papers/2023_2023-07-19_shift-1_english/q4_opt_c.png",
+        "d": "img/papers/2023_2023-07-19_shift-1_english/q4_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The correct mirror image of the given figure, when the mirror is placed at MN as shown below : Detailed Explanation: The line MN is the mirror. The word 'em2BLKi' ends with second letter 'K'. So, the mirror image should be ' ' ⇒ Option 1 is eliminated. The word 'em2BLKi' ends with third letter 'L'. So, the mirror image will be ' ' ⇒ Option 2 is eliminated. The word 'em2BLKi' starts with third number as '2'. So, the mirror will be ' ' ⇒ Option 4 is eliminated. Hence, the correct answer is \"Option",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the correct mirror image of the given figure, when the mirror is placed at MN as shown below.",
+      "question_image": "img/papers/2023_2023-07-19_shift-1_english/q4_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-19_shift-1_english/q4_opt_a.png",
+        "b": "img/papers/2023_2023-07-19_shift-1_english/q4_opt_b.png",
+        "c": "img/papers/2023_2023-07-19_shift-1_english/q4_opt_c.png",
+        "d": "img/papers/2023_2023-07-19_shift-1_english/q4_opt_d.png"
+      }
     },
     {
       "id": 5,
@@ -106,7 +116,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The logic followed here is :- First number × 3 = Second number 7 : 21 → 7 × 3 = 21 and 14 : 42 → 14 × 3 = 42 Similarly, 18 : ? → 18 × 3 = 54 Hence, the correct answer is \"54\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 7 : 21 :: 14 : 42 :: 18 : ?"
     },
     {
       "id": 6,
@@ -123,33 +134,41 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "The logic followed here is :- Wilt synonym is Droop. Similarly, Thrive synonym is Flourish. Hence, the correct answer is \"Flourish\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Victorious"
     },
     {
       "id": 7,
       "section": "reasoning",
       "text": "Select the option figure in which the given figure is embedded (rotation is NOT allowed).",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-19_shift-1_english/q7_opt_a.png",
         "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "c": "img/papers/2023_2023-07-19_shift-1_english/q7_opt_c.png",
+        "d": "img/papers/2023_2023-07-19_shift-1_english/q7_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Hence, the correct answer is \"Option 3\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the option figure in which the given figure is embedded (rotation is NOT allowed).",
+      "question_image": "img/papers/2023_2023-07-19_shift-1_english/q7_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-19_shift-1_english/q7_opt_a.png",
+        "c": "img/papers/2023_2023-07-19_shift-1_english/q7_opt_c.png",
+        "d": "img/papers/2023_2023-07-19_shift-1_english/q7_opt_d.png"
+      }
     },
     {
       "id": 8,
       "section": "reasoning",
       "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-19_shift-1_english/q8_opt_a.png",
+        "b": "img/papers/2023_2023-07-19_shift-1_english/q8_opt_b.png",
+        "c": "img/papers/2023_2023-07-19_shift-1_english/q8_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -157,7 +176,14 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "After unfolding the given paper the figure formed is as shown below : Hence, the correct answer is \"Option 2\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "question_image": "img/papers/2023_2023-07-19_shift-1_english/q8_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-19_shift-1_english/q8_opt_a.png",
+        "b": "img/papers/2023_2023-07-19_shift-1_english/q8_opt_b.png",
+        "c": "img/papers/2023_2023-07-19_shift-1_english/q8_opt_c.png"
+      }
     },
     {
       "id": 9,
@@ -174,7 +200,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The logic followed here is :- Hence, the correct answer is \"VWY\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which of the following terms will replace the question mark (?) in the given series? BCE, GHJ, LMO, QRT, ?"
     },
     {
       "id": 10,
@@ -191,7 +218,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The logic followed here is :- ∴ Here, 'with power' is coded as 'fu co'. Hence, the correct answer is \"fu co\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, ‘time has come’ is coded as ‘et im ak’; ‘come with money’ is coded as ‘nd ak co’ and ‘money has power’ is coded as ‘fu et nd’. (All the codes are two-letter codes only.) How will ‘with power’ be coded in that language?"
     },
     {
       "id": 11,
@@ -208,7 +236,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The logic followed here is :- Cotton is used to make clothes. Similarly, Sugarcane is used to make sugar. Hence, the correct answer is \"Sugar\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Cotton : Cloth :: Sugarcane : ?"
     },
     {
       "id": 12,
@@ -225,7 +254,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "The logic followed here is: Logic: (1st number ÷ 5) + (2nd number ÷ 3) = 3rd number. Now, For, (15, 21, 10) → (15 ÷ 5) + (21 ÷ 3) → 3 + 7 = 10. For, (25, 36,17) → (25 ÷ 5) + (36 ÷ 3) → 5 + 12 = 17. Similarly, for (100, 33, 31) → (100 ÷ 5) + (33 ÷ 3) → 20 + 11 = 31. Hence, the correct answer is \"Option 2\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 — Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (15, 21, 10) (25, 36,17)"
     },
     {
       "id": 13,
@@ -242,7 +272,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "The logic followed here is :- (First number - Third number)2 (13, 64, 5) → (13 - 5)2 = 82 = 64 and (10, 1, 9) → (10 - 9)2 = 12 =1 Similarly, (16, 49, 9) → (16 - 9)2 = 72 = 49 Hence, the correct answer is \"(16, 49, 9)\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the given set. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 — Operations on 13 such as adding /subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (13, 64, 5) (10, 1, 9)"
     },
     {
       "id": 14,
@@ -259,16 +290,17 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The logic followed here is :- ‘DESIGN’ is coded as 8-10-38-18-14-28. and ‘FOREST’ is coded as 12-30-36-10-38-40. Similarly, ‘PLAYER’ will be coded as : Hence, the correct answer is \"32-24-2-50-10-36\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, ‘DESIGN’ is coded as 8-10-38-18-14-28 and ‘FOREST’ is coded as 12-30-36-10-38-40. How will ‘PLAYER’ be coded in the same language?"
     },
     {
       "id": 15,
       "section": "reasoning",
       "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Fathers, Brothers and Males",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-19_shift-1_english/q15_opt_a.png",
+        "b": "img/papers/2023_2023-07-19_shift-1_english/q15_opt_b.png",
+        "c": "img/papers/2023_2023-07-19_shift-1_english/q15_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -276,24 +308,38 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "The least possible Venn diagram for the given relation is as shown below : Some fathers are brothers. All fathers are males. All brothers are males. Hence, the correct answer is \"Option 2\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Fathers, Brothers and Males",
+      "question_image": "img/papers/2023_2023-07-19_shift-1_english/q15_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-19_shift-1_english/q15_opt_a.png",
+        "b": "img/papers/2023_2023-07-19_shift-1_english/q15_opt_b.png",
+        "c": "img/papers/2023_2023-07-19_shift-1_english/q15_opt_c.png"
+      }
     },
     {
       "id": 16,
       "section": "reasoning",
       "text": "Select the figure that will come in place of the question mark (?) in the following figure series.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-19_shift-1_english/q16_opt_a.png",
         "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "c": "img/papers/2023_2023-07-19_shift-1_english/q16_opt_c.png",
+        "d": "img/papers/2023_2023-07-19_shift-1_english/q16_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The figure that will come in place of the question mark (?) in the following figure series is as shown below : Right side vertical line is placed on bottom step by step horizontal lines. Left side vertical line is placed on bottom step by step horizontal lines. This process repeated alternately from left once and right once from figure to figure. Hence, the correct answer is \"Option 4\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure that will come in place of the question mark (?) in the following figure series.",
+      "question_image": "img/papers/2023_2023-07-19_shift-1_english/q16_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-19_shift-1_english/q16_opt_a.png",
+        "c": "img/papers/2023_2023-07-19_shift-1_english/q16_opt_c.png",
+        "d": "img/papers/2023_2023-07-19_shift-1_english/q16_opt_d.png"
+      }
     },
     {
       "id": 17,
@@ -310,7 +356,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "a",
       "explanation": "The logic followed here is :- By using BODMAS RULE : Option 1) : ×, ÷, -, + Given equation : 36 * 12 * 6 * 12 * 3 = 63 After inserting the mathematical operators in given equation the equation is as follows : 36 × 12 ÷ 6 - 12 + 3 = 63 ⇒ 36 × 12 ÷ 6 - 12 + 3 = 63 ⇒ 36 × 2 - 12 + 3 = 63 ⇒ 72 - 12 + 3 = 63 ⇒ 75 - 12 = 63 ⇒ 63 = 63 LHS = RHS Option 2) : ÷, -, +, × Given equation : 36 * 12 * 6 * 12 * 3 = 63 After inserting the mathematical operators in given equation the equation is as follows : 36 ÷",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the correct combination of mathematical signs that can sequentially replace the * signs and balance the given equation. 36 * 12 * 6 * 12 * 3 = 63"
     },
     {
       "id": 18,
@@ -327,16 +374,20 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Opposite surface of the open dice can be found by the below method:- Alternate surfaces are opposite to each other. No two opposite surface are touched by side or by corners From the positions 1, 2, 3 of Dice the opposite faces identified as : From dice First, second and third: Numbers Opposite 2 4 5 6 3 1 ∴ Here, The opposite side of '3' is '1'. Hence, the correct answer is \"1\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing ‘3&#x27;.",
+      "option_images": {
+        "d": "img/papers/2023_2023-07-19_shift-1_english/q18_opt_d.png"
+      }
     },
     {
       "id": 19,
       "section": "reasoning",
       "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-19_shift-1_english/q19_opt_a.png",
+        "b": "img/papers/2023_2023-07-19_shift-1_english/q19_opt_b.png",
+        "c": "img/papers/2023_2023-07-19_shift-1_english/q19_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -344,24 +395,39 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The figure from among the given options that can replace the question mark (?) in the following series is as shown below : The slant line is added from figure to figure inside triangel. Hence, the correct answer is \"Option 4\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "question_image": "img/papers/2023_2023-07-19_shift-1_english/q19_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-19_shift-1_english/q19_opt_a.png",
+        "b": "img/papers/2023_2023-07-19_shift-1_english/q19_opt_b.png",
+        "c": "img/papers/2023_2023-07-19_shift-1_english/q19_opt_c.png"
+      }
     },
     {
       "id": 20,
       "section": "reasoning",
       "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Clothes, Shirts, Linen Clothes = C Shirts = S Linen = L",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-19_shift-1_english/q20_opt_a.png",
+        "b": "img/papers/2023_2023-07-19_shift-1_english/q20_opt_b.png",
+        "c": "img/papers/2023_2023-07-19_shift-1_english/q20_opt_c.png",
+        "d": "img/papers/2023_2023-07-19_shift-1_english/q20_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "The least possible Venn diagram for the given relations is as shown below : All shirts are clothes. Some shirts are made from Linen. Hence, the correct answer is \"Option 4\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Clothes, Shirts, Linen Clothes = C Shirts = S Linen = L",
+      "question_image": "img/papers/2023_2023-07-19_shift-1_english/q20_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-19_shift-1_english/q20_opt_a.png",
+        "b": "img/papers/2023_2023-07-19_shift-1_english/q20_opt_b.png",
+        "c": "img/papers/2023_2023-07-19_shift-1_english/q20_opt_c.png",
+        "d": "img/papers/2023_2023-07-19_shift-1_english/q20_opt_d.png"
+      }
     },
     {
       "id": 21,
@@ -378,7 +444,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Preparing the family tree using the following symbols: A % B means ‘A is the daughter of B’ A = B means ‘A is the sister of B’ A $ B means ‘A is the father of B’ Symbol % = $ Meaning Daughter Sister Father The given expression is :- 'X % Y = Z % W $ V' → X is daughter of Y, Y is sister of Z, Z is daughter of W, W is father of V. ∴ Here, 'Z' is sister to 'V'. Hence, the correct answer is \"Sister\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "A % B means ‘A is the daughter of B’ A = B means ‘A is the sister of B’ A $ B means ‘A is the father of B’ X % Y = Z % W $ V, then how is Z related to V?"
     },
     {
       "id": 22,
@@ -395,7 +462,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The logic followed here is :- Hence, the correct answer is \"24\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which of the following numbers will replace the question mark (?) in the given series? 3, 12, ?, 39, 57, 78"
     },
     {
       "id": 23,
@@ -412,7 +480,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "The logic followed here is: Logic: (2nd number × 2) - 1st number = 3rd number. (47, 108, 169) ⇒ (108 × 2) - 47 ⇒ 216 - 47 = 169. (22, 83, 144) ⇒ (83 × 2) - 22 ⇒ 166 - 22 = 144. Similarly, (51, 112, 173) ⇒ (112 × 2) - 51 ⇒ 224 - 51 = 173. Hence, the correct answer is \"Option 2\". Alternate Method The logic followed here is :- Second number = First number + 61 Third number = First number + 122 (47, 108, 169) → (47, 47 + 61, 47 + 122) and (22, 83, 144) → (22, 22 + 61, 22 + 122) Similarly, (51, 112, ",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set In which the numbers are related In the same way as are the numbers of the following set. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers Into Its constituent digits. E.g. 13 — Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (47, 108, 169) (22, 83, 144)"
     },
     {
       "id": 24,
@@ -429,7 +498,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "c",
       "explanation": "The logic followed here is :- (First number × 7) - 8 1) 23 : 153 → (23 × 7) - 8 = 161 - 8 = 153 2) 15 : 97 → (15 × 7) - 8 = 105 - 8 = 97 3) 16 : 106 → (16 × 7) - 8 = 112 - 8 = 104 ≠ 106. 4) 26 : 174 → (26 × 7) - 8 = 182 - 8 = 174 Hence, the correct answer is \"16 : 106\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs except one. Find that odd number pair."
     },
     {
       "id": 25,
@@ -446,7 +516,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "The logic followed here is :- 1) HJNU 2) TXBG 3) ACGN 4) PRVC ∴ Here, 'TXBG' is different from other three alternatives. Hence, the correct answer is \"TXBG\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the odd letter-cluster."
     },
     {
       "id": 26,
@@ -463,7 +534,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is NITl Aayog. Key Points National Multidimensional Poverty Index 2021 (MPI):- It is a comprehensive measure of poverty that captures multiple deprivations faced by households across the three macro dimensions of health, education, and living standards. It is the first-of-its-kind index developed for India, and it is based on the latest National Family Health Survey (NFHS-5) data. It was released by NITI Aayog. NITl Aayog:- NITI Aayog, also known as the National Institution fo",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The National Multidimensional Poverty Index 2021 (MPI) was released by which of the following?"
     },
     {
       "id": 27,
@@ -480,7 +552,8 @@
       "topic": "General Science — Lucent GK Chapter 1-3",
       "correct_answer": "d",
       "explanation": "The correct answer is 1925. Key Points Langmuir Trough Experiment:- E Gorter and F Grendel made a breakthrough by examining the surface area of lipids and concluded that the lipid surface surrounding cells must be of two layers in the year 1925. Their experiment involved extracting lipids from red blood cells and then spreading them out on a water surface to form a monolayer. They then measured the area of the monolayer and found that it was twice the area of the surface area of the red blood ce",
-      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3",
+      "text_html": "In which year did E Gorter and F Grendel make a breakthrough by examining the surface area of lipids and concluded that the lipid surface surrounding cells must be of two layers?"
     },
     {
       "id": 28,
@@ -497,7 +570,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Narayana Guru . Key Points Narayana Guru:- He was a great saint and social reformer of India. He preached for religious unity and social equality in Hinduism. He is considered to be one of the greatest religious and social leaders of Kerala. Narayana Guru gave his first sermon in 1884. He preached for religious unity and social equality in Hinduism. He opposed the caste system, discrimination, and other social evils. The ideology of “oru jati, oru matam, oru daivam manushya",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following advocated the ideology of “oru jati, oru matam, oru daivam manushyanu” (one caste, one religion, one god for humankind)?"
     },
     {
       "id": 29,
@@ -514,7 +588,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Donyi Polo Airport. Key Points Donyi Polo Airport, Itanagar:- It is a domestic airport serving Itanagar, the capital city of Arunachal Pradesh, India. It is located at Hollongi, situated 14 km south from the city centre, in the Papum Pare district. The airport is named after Donyi Polo, the supreme deity of the Tani people, the indigenous people of Arunachal Pradesh. The name \"Donyi Polo\" means \"Sun and Moon\" in the Tani language. In November 2022, the Union Cabinet, chaire",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In November 2022, the Union Cabinet, chaired by the Prime Minister Narendra Modi, approved the naming of Greenfield Airport at Hollongi, ltanagar as:"
     },
     {
       "id": 30,
@@ -531,7 +606,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Uttar Pradesh. Key Points 2011 Census of India:- C M Chandramauli was the Registrar General and Census Commissioner of India for the 2011 Indian Census. Uttar Pradesh is the most populous state with a population of 199,812,341. This makes up 16.51% of the total population of India. (Hence option 3 is correct) Maharashtra is the second most populous state in India. The sex ratio in the country was is 943 females per 1000 males. Haryana has the lowest sex ratio with just 877 ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "According to the 2011 Census of India, which state has the highest population in India?"
     },
     {
       "id": 31,
@@ -548,7 +624,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is 28 crores. Key Points e-Shram portal:- It is a national database of unorganized workers, which was launched in August 2021. It is a one-stop shop for unorganized workers to access information and services related to social security schemes. The portal also provides a platform for workers to register themselves and get a Universal Account Number (UAN), which can be used to access various social security schemes. As of July 2022, approximately 28.96 crore unorganized sector w",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "According to a written reply to the Lok Sabha by Government of India, as on 20 July 2022, approximately _______unorganised sector workers are registered on the e-Shram portal."
     },
     {
       "id": 32,
@@ -565,7 +642,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Kerala. Key Points Moplahs:- The Moplahs, also known as Mappilas, are a Muslim community indigenous to the Malabar Coast of Kerala, India. (Hence option 4 is correct) They are believed to have descended from Arab traders who settled in the region in the 9th century and intermarried with the local population. The Moplahs have a distinct culture and language, which is a mix of Malayalam and Arabic. They were one of the leading communities in the Malabar Rebellion of 1921, whi",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Moplahs, or Muslim peasants, created a powerful anti-zamindar movement in:"
     },
     {
       "id": 33,
@@ -582,7 +660,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is i - d, ii - c, iii - b, iv - a. Key Points Jellyfish:- These are gelatinous marine animals with umbrella-shaped bells and trailing tentacles. They are members of the phylum Cnidaria, which also includes corals, sea anemones, and hydras. Jellyfish are found in all of the world's oceans, from the surface to the deep sea. Jellyfish are coelenterates. Coelenterates are a phylum of aquatic animals that are characterized by their radially symmetrical bodies, two layers of cells (",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Match the animals in column A with the phylum they belong to in column B Column-A Column-B i. Jelly fish Mollusca ii. Cray fish Mammal iii. Whale fish Arthropoda iv. Devil fish Coelenterate"
     },
     {
       "id": 34,
@@ -599,7 +678,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "a",
       "explanation": "The correct answer is Part IV. Key Points Part IV of the Indian Constitution deals with Directive Principles of our State Policy (DPSP) It includes Articles 36-51. The provisions contained in this Part cannot be enforced by any court, but these principles are fundamental in the governance of the country and it shall be the duty of the State to apply these principles in making laws. The concept of Directive Principles of State Policy was borrowed from the Irish Constitution. While most of the Fun",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Which part of the Constitution of India incorporates the Directive Principles of State Policy?"
     },
     {
       "id": 35,
@@ -616,7 +696,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Berar. Key Points Berar Sultanate:- It was one of the Deccan sultanates, which was founded by an Indian Muslim. It was established in 1490 following the disintegration of the Bahmani Sultanate. The Imadshahi family ruled Berar for over a century, until it was conquered by the Mughal Empire in 1595. (Hence option 1 is correct) Additional Information Bidar Sultanate:- It is also known as the Barid Shahi dynasty, and was one of the Deccan sultanates of late medieval southern I",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Imadshahi family was known for the foundation of which state?"
     },
     {
       "id": 36,
@@ -633,7 +714,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Janmashtami. Key Points Janmashtami:- Janmashtami is a Hindu festival that celebrates the birth of Lord Krishna, the eighth avatar of Vishnu. The festival is celebrated on the eighth day of the dark moon in the month of Shravan, which usually falls in August or September. The activity of making a human pyramid and putting efforts to break an earthen pot filled with buttermilk is associated with the festival of Janmashtami. (Hence option 2 is correct) Additional Information ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The activity of making a human pyramid and putting efforts to break an earthen pot filled with buttermilk is associated with which festival?"
     },
     {
       "id": 37,
@@ -650,7 +732,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Megasthenes. Key Points The author of 'Indica' was Megasthenes. He was a Greek ambassador sent to the court of Chandragupta Maurya, the founder of the Mauryan Empire, by Seleucus I Nicator. Seleucus I Nicator was one of the generals of Alexander the Great who, after Alexander's death, took control of the eastern part of his empire, which included territories in Asia Minor, Persia, and parts of India. His work 'Indica' is a significant source of information about India, prov",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following was the author of ‘Indica’, an account of India under the reign of the Maurya dynasty?"
     },
     {
       "id": 38,
@@ -667,7 +750,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Rourkela Steel Plant Key Points Rourkela Steel Plant:- RSP is a public sector, integrated steel plant in Rourkela, Odisha state, India. It was established on the 3rd of February 1959 with the help of West German industrial corporations on approximately 19,000 acres of land acquired from tribal inhabitants. The plant is operated by the Steel Authority of India (SAIL), a Central PSU. RSP was the first integrated steel plant in the public sector in India and is one of the larg",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which is the first integrated steel plant in the public sector in India?"
     },
     {
       "id": 39,
@@ -684,7 +768,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is For teaching and propagating Kathak globally Key Points Kamalini Asthana and Nalini Asthana are a sister duo from Agra in Uttar Pradesh known for their great performances of the Banaras Gharana style of Kathak. They are also known for their contributions to the popularisation of the Benaras Gharana style of Kathak both in India and abroad. In 2022, Govt of India conferred the Padma Shri award, the third highest award in the Padma series of awards, on Kamalini Asthana and Na",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Kamalini and Nalini Asthana were conferred the Padma Shri in 2022 for which of the following?"
     },
     {
       "id": 40,
@@ -701,7 +786,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Gross investment Key Points Gross investment:- It is the total expenditure on new capital goods during a period of time. It includes investment in both fixed assets, such as machinery and equipment, and inventory. Gross investment is an important component of economic growth, as it increases the productive capacity of the economy. Net Investment plus Depreciation gives an estimate of Gross i nvestment. Gross investment can be divided into two categories: public investment a",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Net Investment plus Depreciation gives an estimate of which of the following?"
     },
     {
       "id": 41,
@@ -718,7 +804,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Alla Rakha. Key Points Alla Rakha:- It is also known as A.R. Qureshi, was born in 1919 in Phagwal, Jammu, India. He was a renowned tabla player of the Punjab gharana (community of musicians sharing a distinctive musical style). He was also a devoted teacher and founded the Alla Rakha Institute of Music in Bombay in 1985. The Indian classical tabla player who was called ‘Abbaji’ and collaborated with American jazz drummer Buddy Rich to create a music album in 1968 is Alla Ra",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following Indian classical tabla players was called ‘Abbaji’&#x27;? He collaborated with American jazz drummer Buddy Rich to create a music album in 1968."
     },
     {
       "id": 42,
@@ -735,7 +822,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is 8 cheetahs. Key Points Action plan for the introduction of the Cheetah in India:- The first phase of the ‘action plan for the introduction of the Cheetah in India’ witnessed 8 cheetahs being released in the Kuno National Park of Madhya Pradesh in September 2022. These cheetahs were brought from Namibia, and their release marked a historic moment for India, as the cheetah had been declared extinct in the country in 1952. The reintroduction of the cheetah is a significant con",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The first phase of the ‘action plan for introduction of the Cheetah in India’ witnessed ________ being released in the Kuno National Park of Madhya Pradesh in September 2022."
     },
     {
       "id": 43,
@@ -752,7 +840,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is cosmic radiation. Key Points Cosmic Radiation:- These are high-energy particles that travel through space and bombard Earth's atmosphere. They were discovered by Victor Franz Hess in 1912, when he made a series of balloon ascents to measure the ionization of the atmosphere at different altitudes. (Hence option 1 is correct). He found that the ionization increased with altitude, even though the atmosphere becomes less dense at higher altitudes. This led him to conclude that ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The famous physicist Victor Franz Hess is known for the discovery of:"
     },
     {
       "id": 44,
@@ -769,7 +858,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Guls. Key Points Guls:- Guls are diversion channels that are built along the contours of hillsides to collect and transport water from streams and springs to villages and agricultural fields. The most common water harvesting system in the Western Himalayas is the gul, also known as a kul. Guls are typically made of stone or earth and are lined with clay or plastic to prevent leakage. They can be several kilometers long and may have several branches to distribute water to di",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Identify the water harvesting system in Western Himalayas."
     },
     {
       "id": 45,
@@ -786,12 +876,13 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Kerala. Key Points 2022 Santosh Trophy:- It was the 76th edition of the Santosh Trophy, the premier competition in India for teams representing their regional and state football associations. The tournament was held from 23 December 2022 to 4 March 2023, with the final being played at the King Fahd Stadium in Riyadh, Saudi Arabia. The tournament was contested by a total of 36 teams, which were divided into six groups of six teams each. Kerala won the 2022 Santosh Trophy, de",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following states has won the 2022 Santosh Trophy?"
     },
     {
       "id": 46,
       "section": "gk",
-      "text": "Which of the following statements are correct regarding composition of the State Legislative Council? strength of the Assembly. indirectly elected and  members are nominated. challenged in the court.",
+      "text": "Which of the following statements are correct regarding composition of the State Legislative Council? strength of the Assembly. indirectly elected and members are nominated. challenged in the court.",
       "options": {
         "a": "B, C and D only",
         "b": "A, B and D only",
@@ -803,7 +894,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is A, B and C only. Key Points State Legislative Council:- It is referred to as Vidhan Parishad, is the upper house in those states of India that have a bicameral state legislaturewhereasthe lower house is the State Legislative Assembly. There are 6 states that have a State Legislative Council. These are Andhra Pradesh, Karnataka, Telangana, Maharashtra, Bihar, and Uttar Pradesh. The size of the State Legislative Council cannot be more than one-third of the members of the Stat",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following statements are correct regarding composition of the State Legislative Council? strength of the Assembly. indirectly elected and members are nominated. challenged in the court."
     },
     {
       "id": 47,
@@ -820,7 +912,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is138th Session held in Tokyo. Key Points 138th Session held in Tokyo:- Brisbane was voted to host the 2032 Olympics and Paralympics at the 138th IOC Session on 21 July 2021 in Tokyo, Japan. Following changes in the bidding rules, the International Olympic Committee selected and announced Brisbane as the winning bid on 21 July 2021, two days before the start of the 2020 Summer Olympics. Brisbane was first announced as the preferred bid on 24 February 2021, gaining the formal a",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In which of the following Sessions of the IOC Executive Board Meeting was Brisbane voted to host the 2032 Olympics and Paralympics?"
     },
     {
       "id": 48,
@@ -837,7 +930,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is June 1798. Key Points Henry Cavendish:- He was a brilliant scientist who made significant contributions to chemistry and physics. He discovered hydrogen in 1766 and measured the gravitational constant in 1798. His work on the gravitational constant was particularly important, as it provided the first accurate measurement of the force of gravity between masses in the laboratory. He reported the measurement of the gravitational constant with the mass and density of the Earth ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "When did Henry Cavendish report the measurement of the gravitational constant with the mass and density of the Earth? ​6 5 ​6 1"
     },
     {
       "id": 49,
@@ -854,7 +948,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Only A and C Key Points Green Revolution:- The Green Revolution was started in the period 1960s. It commenced in India in the year 1966 under the premiership of Congress leader Lal Bahadur Shastri. It is also known as the Third Agricultural Revolution. In India, Dr. M.S Swaminathan is known as the Father of the Green Revolution. Green Revolution is related to the increase in the production of Foodgrains, especially rice and wheat. (Hence A is correct) It leads to an increas",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following have been characteristics of Green Revolution?"
     },
     {
       "id": 50,
@@ -871,7 +966,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Padma Vibhushan. Key Points Pandit Birju Maharaj:- He was a renowned Indian Kathak dancer, composer, singer, and artist. He was a leading exponent of the Lucknow Kalka-Bindadin Gharana of Kathak dance in India. Birju Maharaj made several important contributions to the field of Kathak dance. He refined the technique and style of the dance, and he helped to popularize Kathak dance to a wider audience. He also choreographed several dance dramas that used Kathak dance as a form",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following awards was received by Pandit Birju Maharaj in 1986?"
     },
     {
       "id": 51,
@@ -888,7 +984,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Calculation : To check the divisibility by 18 we have to check divisibility by 2 and 9. ⇒ 7 + 8 + 2 + 3 + 3 + 2 + 6 + 8 + 6 + 7 + x = 52 + x Now Putting x = 6, 4, 8, 2 We have, ⇒ 52 + 6 = 58 ⇒ 52 + 4 = 56 ⇒ 52 + 8 = 60 ⇒ 52 + 2 = 54 We can see 54 is divided by both 2 and 9 ∴ The correct answer is 2.",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "An 11-digit number 7823326867X is divisible by 18. What is the value of X?"
     },
     {
       "id": 52,
@@ -905,12 +1002,13 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given : (N +18) persons, each working for 7.5 hours a day, can complete 48% of a work in 20 days. (N + 12) persons can complete the remaining work in 30 days, if each of them works for 6.5 hours per day. Calculation : ⇒ (N + 18) × 7.5 × 20/48 = (N + 12) × 30 × 6.5/52 ⇒ (N + 18) × 7800 = (N + 12) × 9360 ⇒ (N + 18) × 780 = (N + 12) × 936 ⇒ 780 N + 14040 = 936N + 11232 ⇒ 156N = 2808 ⇒ N = 2808/156 = 18 ∴ The correct answer is 18.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "(N +18) persons, each working for 7.5 hours a day, can complete 48% of a work in 20 days. (N + 12) persons can complete the remaining work in 30 days, if each of them works for 6.5 hours per day. Determine the value of N."
     },
     {
       "id": 53,
       "section": "quant",
-      "text": "If Mohit can complete rd of a work in 24 days, then in how many days can of the work be complete by him? ​3 2 ​9 1 th",
+      "text": "If Mohit can complete rd of a work in 24 days, then in how many days can of the work be complete by him? ​3 2 ​9 1 th",
       "options": {
         "a": "8",
         "b": "4",
@@ -922,7 +1020,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Given : Mohit can complete rd of a work in 24 days. Calculation : Let the time taken be x, According to question, ⇒ M × 24/2/3 = M × x/1/9 ⇒ M × 24 × 3/2 = M × x × 9 ⇒ 24 × 3/2 = x × 9 ⇒ 12 × 3 = x × 9 ⇒ x = 4 days ∴ The correct answer is 4 days.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "If Mohit can complete rd of a work in 24 days, then in how many days can of the work be complete by him? ​3 2 ​9 1 th"
     },
     {
       "id": 54,
@@ -939,7 +1038,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "If and x &gt; 1, what is the value of ?"
     },
     {
       "id": 55,
@@ -956,7 +1056,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Calculation: ⇒ x + ​ = 2√2 ( x 1) x − ​ ( 6 x6 1 ) ​ = ​ sin x+cos x sin x−cos x 5 2 ​ = ​ sin x−cos x sin x+cos x 2 5 Applying C & D rule, we get ⇒ ⇒ tan x = 7/3 ⇒ cot x = 3/7 Now, the value of ⇒ ⇒ 58/40 ⇒ 1.45 ∴ The correct answer is 1.45",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "If , then the value of is:"
     },
     {
       "id": 56,
@@ -973,7 +1074,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Calculation : ⇒ 100% = 50000 kg ⇒ 1 % = 500 kg ⇒ Difference = 31.07% - 8.11% = 22.96% ⇒ 22.96 × 500 = 11480 ∴ The correct answer is 11480.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Study the given pie-chart and answer the question that follows. The pie-chart displays the percentage of fruits sold (in kg) by a fruit seller in one month. x + ​ = 2 ​ ( x 1) 2 x − ​ ( 6 x61 ) ​ = ​ sin x+cos x sin x−cos x 5 2 ​ 1−cot x 2 1+cot x 2 If the total fruits sold by a frult seller In one month was 50,000 kg, find the approximate difference of the quantity (in kg) of pomegranates and that of berries."
     },
     {
       "id": 57,
@@ -990,7 +1092,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Simplify the given expression, ​ 432×432×432+247×247×247 432×432+247×247−432×247 ​ 450 1 ​ 679 1 ​ 259 1"
     },
     {
       "id": 58,
@@ -1007,7 +1110,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Calculation : ⇒ ⇒ ⇒ ⇒ ⇒ ∴ The correct answer is option 3. ​ 432×432×432+247×247×247 432×432+247×247−432×247 ​ (432) +(247) 3 3 (432) +(247) −432×247 2 2 ​ [(432)+(247)](432 +247 −432×247) 2 2 [(432) +(247) −432×247] 2 2 ​ 432+247 1 ​ 679 1 ​ − ​ + 2b 2 3a+b 3 a−3b ​ 6 3(3a+b)−2(a−3b)+12b ​ 6 9a+3b−2a+6b+12b ​ 6 7a+21b ​ 6 7(a+3b)",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Simplify the following."
     },
     {
       "id": 59,
@@ -1024,7 +1128,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given: Original quotient (Q) = 24 Remainder = 0 Dividend was taken 10% less Divisor was taken 20% less Formulas used: dividend = Q × divisor Calculation: Let the original dividend (D) be 100 units. The correct dividend (D) and divisor (d) result in a quotient of 24 and remainder 0 (i.e., D = 24d), Suhas erroneously took 90% of the dividend (0.9D) and 80% of the divisor (0.8d). The quotient (Q) of these two erroneous values is: Q = 0.9D / 0.8d. Substitute D = 24d Q = 0.9 × 24d / 0.8d Q = 21.6 / 0",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Suhas mistakenly took as dividend a number which was 10% less than the original dividend. He also mistakenly took as divisor a number which was 20% less than the original divisor. If the correct quotient of the original question of division was 24 and the remainder was 0, then what quotient did Suhas obtain, assuming there was no error in his calculations?"
     },
     {
       "id": 60,
@@ -1041,7 +1146,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Formula Used : Speed = Distance/Time Calculation : v = x/t ⇒ Speed = 2.5x/0.75t ⇒ 25/10 × 100/75 × x/t ⇒ 250/75 × x/t By putting v = x/t ⇒ 10v/3 ∴ The correct answer is 10v/3.",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "On day one, with speed v, R covers a distance x, in t time. On the next day, he covers a distance 2.5x in 0.75t time. What is his speed the next day? v ​ 185 1 ​ − ​ + 2b 2 3a+b 3 a−3b ​ 6 5(a+3b) ​ 6 7a+3b ​ 6 7(a+3b) ​ 6 (a+3b) ​3 5 v"
     },
     {
       "id": 61,
@@ -1058,7 +1164,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Calculation: The speed of Mohan = 1170/90 = 13 m/s Raman reaches the final point in 65 seconds, so Mohan covers in 65 sec is = (65 × 13) = 845 m So, the distance by which Raman beats Mohan = 1170 m – 845 m = 325 m ∴ The correct answer is 325 m",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "In a 1170 m race, Raman reaches the final point in 65 seconds and Mohan reaches the final point in 90 seconds. By how much distance does Raman beat Mohan?"
     },
     {
       "id": 62,
@@ -1075,7 +1182,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Given : A can do work in 3 hours. B can do work in 6 hours. Formula Used : Work done = time × efficiency Calculation : Total work = LCM(3, 6) = 6 Efficiency of A = 2 Efficiency of B = 1 Since they work on alternate days starting with A, So, ⇒ 2 hours = 3 units Now to complete 6 units of work ⇒ 2 × 2 hours = 3 × 2 units ⇒ 4 hours = 6 units ∴ The correct answer is 4 hours.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "It takes A and B, 3 and 6 hours, respectively, to complete a certain work. If they work on the alternate hour. How long will it take them to accomplish the task?"
     },
     {
       "id": 63,
@@ -1092,7 +1200,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "c",
       "explanation": "Given : m( ) = 200 mm, m( ) = 120 mm, and m( ) = 160 mm AP AB CP Calculation : Let the length of CD be x. ⇒ AP × BP = CP × DP ⇒ 200 × 80 = 160 × (160 -x) ⇒ 16000 = 160 × (160 -x) ⇒ 16000 = 25600 - 160x ⇒ x = 9600/160 ⇒ x = 60 mm ∴ The correct answer is 60 mm.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "Two chords of a circle, and , meet outside the circle at the point P. If m( ) = 200 mm, m( ) = 120 mm, and m( ) = 160 mm, what is the length of ? ​ 3 10 AB CD AP AB CP CD"
     },
     {
       "id": 64,
@@ -1109,12 +1218,13 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "b",
       "explanation": "Calculation: According to the given picture, O1 and O2 be the centres of the two circles, The line joining the centers O1O2 bisect PQ at R So, the ΔPRO1 is a right-angle triangle, right angle at ∠R From Pythagoras theorem, O1R = √(62 - 52) ⇒ O 1 R = √11 Now, distance between O1 and O2 is 2 × O 1 R = 2√11 cm ∴ The correct answer is 2√11 cm",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "Two circles of same radius 6 cm, intersect each other at P and Q. If PQ = 10 cm, then what is the distance between the centres of the two circles?"
     },
     {
       "id": 65,
       "section": "quant",
-      "text": "Find the value of (sin θ + cos θ)2 + (sin θ - cos θ)2.",
+      "text": "Find the value of (sin θ + cos θ)2 + (sin θ - cos θ)2.",
       "options": {
         "a": "4",
         "b": "0",
@@ -1126,7 +1236,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Formula Used : Sin2θ + Cos2θ = 1 Calculation : ⇒ (sin θ + cos θ)2 + (sin θ - cos θ)2 ⇒ sin2θ + cos2θ + 2sinθcosθ + sin2 θ + cos2 θ - 2sinθcosθ ⇒ 2(sin2θ + cos2θ) ⇒ 2 ∴ The correct answer is 2.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "Find the value of (sin θ + cos θ)2 + (sin θ - cos θ)2."
     },
     {
       "id": 66,
@@ -1143,7 +1254,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given : A grocer claims that he is selling sugar at Rs. 48/kg, which costs him Rs. 50/kg. He is giving 900 g instead of 1000 g. Calculation : According to question, ⇒ 48/50 × 1000/900 ⇒ 480/(50 × 9) ⇒ 480/450 Percentage Profit = 3/45 × 100 = 100/15 = 6.66% ≈ 6.7% ∴ The correct answer is 6.7%.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A grocer claims that he is selling sugar at Rs. 48/kg, which costs him Rs. 50/kg, but he is giving 900 g instead of 1000 g. What will be the approximate percentage profit?"
     },
     {
       "id": 67,
@@ -1160,7 +1272,8 @@
       "topic": "Number System — Lucent Maths Ch. 1-3",
       "correct_answer": "d",
       "explanation": "Calculation : By going through options, ⇒ 8840/36 = 245.55 ⇒ 1542/36 = 42.833 ⇒ 96272/36 = 2674.22 ⇒ 555122/36 = 1542 We can see out of 4 options only fourth option is divisible by 36. ∴ The correct answer is 55512.",
-      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3",
+      "text_html": "Which of the following numbers is divisible by 36 ?"
     },
     {
       "id": 68,
@@ -1177,7 +1290,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "a",
       "explanation": "Given : Diameter = 7 cm Central Angle = 108° Formula Used : Length of the Arc = θ/360° × 2πr Calculation : Length of arc = 108° /360° × 2 × 22/7 × 7/2 ⇒ 2 × 11 × 108°/360° ⇒ 2 × 11 × 12/40 ⇒ 11 × 3/5 ⇒ 33/5 = 6.6 cm ∴ The correct answer is 6.6 cm.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "Find the length of the arc of the sector of a circle of diameter 7 cm with a central angle of 108°. [Use π = 22/7]"
     },
     {
       "id": 69,
@@ -1194,7 +1308,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given : Principal = Rs.6000 Time = 21months Rate = 8% per annum Formula Used : SI = (P × R × T)/100 Calculation : ⇒ SI = 6000 × 21 × 8/(100 × 12) ⇒ 60 × 21 × 8/12 ⇒ 5 × 21 × 8 ⇒ 40 × 21 ⇒ 840 ∴ The correct answer is 840.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "How much simple interest will Rs. 6,000 earn in 21 months at 8% per annum?"
     },
     {
       "id": 70,
@@ -1211,7 +1326,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Given : A = k(B + 18), A = 108, B = 36 Calculation : ⇒ A = k(B + 18) ⇒ 108 = k(36 + 18) ⇒ k = 108/54 = 2 A = 2 × (68 + 18) ⇒ 2 × 86 = 172 ∴ The correct answer is 172.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A varies directly as (B + 18) and A = 108 when B = 36. Find the value of A when B = 68."
     },
     {
       "id": 71,
@@ -1228,7 +1344,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Given : Radius = 7 m Height = 24 m Space occupied by the rice in each bag is 2 m3. Formula Used : Volume = 1/3πr2h Calculation : Volume = ⇒ 1/3 × 22/7 × 7 × 7 × 24 = n × 2 ⇒ 22 × 7 × 8 = 2 × n ⇒ n = 11 × 7 × 8 ⇒ n = 616 ∴ The correct answer is 616.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A conical tent has a radius of 7 m and a vertical height of 24 m. How many full bags of rice can be emptied in it if the space occupied by the rice in each bag is 2 m3?"
     },
     {
       "id": 72,
@@ -1245,7 +1362,9 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Calculation : A = (84 + 71 + 95)/3 = 250/3 = 83.33 B = (93 + 76 + 101)/3 = 270/3 = 90 C = (99 + 79 + 71)/3 = 249/3 = 83 D = (80 + 90 + 94)/3 = 264/3 = 88 E = (88 + 93 + 90)/3 = 271/3 = 90.33 ∴ The correct answer is ‘E’.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "The following figure shows the scores of students in three tests organised by a coaching institution. Who scored the best on average?",
+      "question_image": "img/papers/2023_2023-07-19_shift-1_english/q72_question.png"
     },
     {
       "id": 73,
@@ -1262,12 +1381,13 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Given : A man drives his car for 24 km at a speed of 48 km/h. Next 1.5 hours he drives at a speed of 80 km/h. Formula Used : Average Speed = Total distance travelled/Total time taken Calculation : Time taken for 24 km = 24/48 = 0.5 hours Distance covered in 1.5 hours = 80 × 1.5 = 120 km Average Speed = 120 + 24/(1.5 + 0.5) ⇒ 144/2 = 72 km/hr ∴ The correct answer is 72 km/hr.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A man drives his car for 24 km at a speed of 48 km/h, and for the next 1.5 hours he drives at a speed of 80 km/h. Find his average speed (in km/h) for the entire journey."
     },
     {
       "id": 74,
       "section": "quant",
-      "text": "If , then what will be the value of A? (0° < A < 90°)",
+      "text": "If , then what will be the value of A? (0° < A < 90°)",
       "options": {
         "a": "30°",
         "b": "45°",
@@ -1279,7 +1399,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Calculation : ⇒ = 4 ⇒ = 4 ⇒ 2/cosA = 4 ⇒ cosA = 1/2 ⇒ A = 60° ∴ The correct answer is 60°.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "If , then what will be the value of A? (0° &lt; A &lt; 90°)"
     },
     {
       "id": 75,
@@ -1296,7 +1417,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given : CP = Rs.9000 Discount = 10% Profit = 10% Calculation : ​ (1+sinA)(1−sinA) cosA(1+sinA)+cosA(1−sinA) ​ (1−sinA)(1+sinA) cosA+cosA.sinA+cosA−cosAsinA By going through ratio method, Now by making SP same CP = 90 unit = 9000 ⇒ 1 unit = 100 MP = 110 unit × 100 = 11000 ∴ The correct answer is 11000.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A dealer purchased a washing machine for Rs. 9,000. He allows a discount of 10% on its marked price and still gains 10%. Find the marked price of the machine. ​ + ​ = 4 ( 1−sin A cos A ) ( 1+sin A cos A )"
     },
     {
       "id": 76,
@@ -1313,7 +1435,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is 'The rider who met with the accident was not wearing a helmet, the police said.' Key Points The sentence uses proper grammar and structure. It correctly includes the definite article \"the\" before both \"accident\" and \"police.\" This usage indicates specificity, referring to a particular accident and a particular group of police officers. The sentence is clear and precise in conveying the information about the rider, the accident, and the absence of a helmet. The overall struc",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the grammatically correct sentence. police said. police said. police said. police said."
     },
     {
       "id": 77,
@@ -1330,7 +1453,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is Option no. (1)- Fluency of speech. Key Points The idiom \"gift of the gab\" refers to the ability to speak fluently and persuasively. - It is often used to describe someone who is skilled at public speaking or persuasive communication. - The word \"gift\" in this context refers to a natural talent or ability, rather than a physical present. - The phrase likely originated in Ireland, where \"gab\" is a slang term for talk or conversation. Additional Information Option 2 - Freedom ",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate meaning of the given idiom. Gift of the gab"
     },
     {
       "id": 78,
@@ -1347,7 +1471,11 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is Option no. (2) 'cite'. Key Points 'Cite' means to quote or refer to (a passage, book, or author) as evidence or justification for an argument or statement. In the given sentence, the speaker is talking about mentioning some figures for comparison, which fits the meaning of 'cite'.(उल्लेख करना) Therefore the correct answer is option no.(2) Additional Information The other options have different meanings: - 'Cete' is not a commonly used word in English and does not fit the co",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the correct homonym to fill in the blank in the given sentence. I will just _______ some figures for comparison.",
+      "option_images": {
+        "d": "img/papers/2023_2023-07-19_shift-1_english/q78_opt_d.png"
+      }
     },
     {
       "id": 79,
@@ -1364,7 +1492,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The erroneous part is: and don't finish till 3 p.m. Key Points According to the rules of sub-verb agreement, singular subjects take singular verbs and plural subjects take plural verbs. The subject and verb must agree in number: both must be singular, or both must be plural. In the question, the subject of the sentence \"physics class\" is actually singular (as it refers to one class), but the verb \"don't\" is a contraction of \"do not,\" which is plural. Hence, there is a mismatch in the subject-ver",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. “Do you want to join us for lunch?” / “I&#x27;m sorry / my physics class will start at 1 p.m. / and don&#x27;t finish till 3 p.m.”"
     },
     {
       "id": 80,
@@ -1381,7 +1510,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is Option no. (1) 'Tiresome'. Key Points The word 'Tedious' means too long, slow, or dull; tiresome or monotonous. (थकाऊ) Example:- The journey was too much tedious. The word 'Tiresome' means causing one to feel bored or annoyed. (थकाने वाला) Example:- Weeding is a tiresome but essential job. As both the words Tiresome and Tedious are similar in meaning. Therefore,the correct answer is option no.(1) Additional Information Other options are: Wholesome- conducive to or suggestiv",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the given word. Tedious"
     },
     {
       "id": 81,
@@ -1398,7 +1528,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is Option no. (2) 'agitate'. Key Points Antonym of \"calm down\" is \"agitate.\" - \"Agitate\" means to make someone feel anxious or troubled. The word 'Calm down' means become quiet or calm, especially after a state of agitation. Example: Instead of calming down, the news agitated him even more. As both the words calm down (शांत) and agitate (परेशान) are opposite in meaning. Therefore, the correct answer is option no.(2) Additional Information Option 1: \"Understand\" (समझना) is not ",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate ANTONYM of the underlined word In the given sentence. He just needs to calm down a wee bit."
     },
     {
       "id": 82,
@@ -1415,7 +1546,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is Option no.(1) 'Generous'. Key Points The word 'benevolent' (परोपकारी) means kind and generous. - The synonym of 'benevolent' is 'generous'. 'Generous' (उदार) means showing a readiness to give more of something, especially money, than is strictly necessary or expected Example: The rich merchant's gesture was appreciated by all because he was kind and generous. As both the words benevolent and generous are similar in meaning. Therefore,the correct answer is option no.(1) Addi",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the underlined word. The benevolent gesture of the rich merchant was appreciated by all."
     },
     {
       "id": 83,
@@ -1432,7 +1564,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is option no. (2) \"keen\". Key Points \"Eager\" means enthusiastic, excited, or willing to do something.(इक्छुक) \"Keen\" is a synonym of \"eager\", meaning having a strong desire or interest in something.(चाहत रखने वाला) Grammatically, \"keen\" is an adjective that can describe a person or their feelings. As both the words eager and keen are similar in meaning. Therefore,the correct answer is option no.(2) Additional Information Option 1, \"irksome\", means annoying or irritating.(कष्टप",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the word given in brackets to fill in the blank. He is very _______ (Eager) to join the Air Force."
     },
     {
       "id": 84,
@@ -1449,7 +1582,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is 'Option 2' 'A new product is being launched by the company next month.' Key Points The sentence is in active voice with the subject 'the company' performing the action 'is launching'. To convert it into passive voice, the object 'a new product' becomes the subject, 'is launching' becomes 'is being launched', and the doer 'the company' is added with 'by'. The sentence in passive voice is grammatically correct and conveys the same meaning as the active voice sentence. The cor",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that expresses the given sentence In passive voice. The company is launching a new product next month."
     },
     {
       "id": 85,
@@ -1466,7 +1600,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is (4) 'Involved in a problem' Key Points The idiom \"get into a scrape\" means to become involved in a difficult or unpleasant situation. The word \"scrape\" here refers to a tricky or troublesome situation. The above phrase is often used to describe a situation where someone has done something wrong or foolish and now finds themselves in trouble. The idiom can also be used to describe situations where someone has unintentionally become involved in a difficult or dangerous situat",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate meaning of the given idiom. Get into a scrape"
     },
     {
       "id": 86,
@@ -1483,7 +1618,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is Option no. (2) \"Traitor\". Key Points A traitor is someone who betrays their own country. The word \"traitor\" is a noun and is used to describe someone who commits treason.(देश द्रोही) Other synonyms for traitor include betrayer, turncoat, and renegade. Therefore,the correct answer is option no. (2) Additional Information Option 1, \"Mascot\", refers to a symbol or character that represents a team or organization.(शुभंकर प्रतिक) Option 3, \"Icon\", refers to a symbol or represent",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. Person who betrays his own country."
     },
     {
       "id": 87,
@@ -1500,7 +1636,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is Option no. (1) \"Devide\". Key Points The correct spelling of the word is \"divide\". It is a verb that means to separate into parts or groups. Example: Please divide the pizza into equal slices for everyone. Additional Information Option 2, \"Provide\", is correctly spelled and means to give or supply something. (उपलब्ध कराना) Option 3, \"Subside\", is correctly spelled and means to become less intense or severe.(घट जाना /कम हो जाना) Option 4, \"Confide\", is correctly spelled and m",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the INCORRECTLY spelt word."
     },
     {
       "id": 88,
@@ -1517,7 +1654,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The correct answer is option no. (1) 'DACB'. Key Points Sentence D talks about how knowing the structure and rules of a genre may not necessarily make us enjoy a literary work in the same way. Sentence A adds that reading multiple works of the same genre helps us understand its structure and rules. Sentence C implies that this understanding leads to a different approach to understanding literature, specifically detective fiction. Sentence B defines the essence of suspense in detective fiction. T",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Sentences of a paragraph are given below in jumbled order, Arrange the sentences in the correct order to form a meaningful and coherent paragraph. of the same genre, one naturally comes to know a rough structure of that genre. the criminal before the detective tells who he is. general and detective fiction in particular. D It is found that when one knows a genre and its structure and rules, it may often not make us enjoy a piece of literary work in the same manner as one usually does."
     },
     {
       "id": 89,
@@ -1534,7 +1672,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The correct answer is option no.(3) \"via various forms.\" \"Via\" means \"through\" or \"by many means of.\" - \"Various\" means\"different kinds\" or \"diverse.\" - \"Forms\" refers to the different types or formats of media mentioned in the sentence. This option accurately conveys the idea that information is available through multiple types of media. Additional Information Option 1, \"with quite enough of mechanisms,\" is grammatically incorrect. It should be \"with quite enough mechanisms\" or \"with enough mec",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate option that can substitute the underlined segment in the given sentence. In today&#x27;s digital age, information is widely available to everyone by many means of media such as television, newspapers, films, and social media."
     },
     {
       "id": 90,
@@ -1551,7 +1690,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is Option no. (3), \"Solusion.\" Key Points The correct spelling of the word is \"solution.\" The incorrect spelling in option 3 has an extra letter \"u\" in it. - The word \"solution\" means a means of solving a problem or dealing with a difficult situation. Example: The company found a solution to the issue by implementing a new policy. Additional Information Option 1, \"Bonafide,\" is spelled correctly and means genuine or authentic. Option 2, \"Cultural,\" is spelled correctly and rel",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the INCORRECTLY spelt word."
     },
     {
       "id": 91,
@@ -1568,7 +1708,8 @@
       "topic": "Active/Passive Voice — Lucent English Grammar",
       "correct_answer": "d",
       "explanation": "The correct answer is Option (4) \"Suman's pocket has been picked.\" Key Points The sentence is in passive voice, which means the subject of given sentence will not do any work itself. Instead, the focus is on the object (Suman's pocket) and the action that was done to it (picked). The verb \"picked\" is in the past participle form, which is used in passive voice constructions. It is formed by adding \"-ed\" to regular verbs or using the third form of irregular verbs. The auxiliary verb \"has been\" is ",
-      "lucent_reference": "Active/Passive Voice — Lucent English Grammar"
+      "lucent_reference": "Active/Passive Voice — Lucent English Grammar",
+      "text_html": "Describe how you will tell your friends that someone has picked Suman’s pocket in passive voice."
     },
     {
       "id": 92,
@@ -1585,7 +1726,8 @@
       "topic": "Reading Comprehension — daily RC practice",
       "correct_answer": "b",
       "explanation": "The correct answer is option no. (2) 'Continual.' Key Points \"Habitual\"(लगातार किसी कार्य में लगा हुआ)means something that is done regularly or repeatedly. - \"Continual\"(लगातार) means something that happens frequently or without interruption. Both words have similar meanings, but \"continual\" emphasizes the frequency or uninterrupted nature of the action. Additional Information Stagnant means not moving or changing.(अचल/स्थिर) Temperate means mild or moderate in temperature or behavior.(आत्मसंयमी",
-      "lucent_reference": "English Comprehension — Lucent English section"
+      "lucent_reference": "English Comprehension — Lucent English section",
+      "text_html": "Select the most appropriate option to fill In the blank. ‘Habitual’ may be replaced by &#x27;_______&#x27;."
     },
     {
       "id": 93,
@@ -1602,7 +1744,8 @@
       "topic": "Reading Comprehension — daily RC practice",
       "correct_answer": "b",
       "explanation": "The correct answer is Option (2) \"incessant\". Key Points \"incessant\" means continuous and without interruption.(बिना किसी बाधा के/लगातार) It is the most appropriate option to fill in the blank as it explains why the match schedule was disturbed. - The word is an adjective and modifies the noun \"rains\". The sentence structure is Subject-Verb-Object, with \"due to\" introducing the cause of the disturbance. Additional Information Option 1, \"detestable\"(घ्रिनास्पद), means deserving intense dislike or",
-      "lucent_reference": "English Comprehension — Lucent English section"
+      "lucent_reference": "English Comprehension — Lucent English section",
+      "text_html": "Select the most appropriate option to fill in the blank. The match schedule was disturbed due to _______ rains."
     },
     {
       "id": 94,
@@ -1619,7 +1762,12 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The correct answer is option no. (1) 'DCBA'. Key Points The paragraph talks about N' Pongo, a zoo animal who grew double in size within a year, making it unsafe for humans around him. Due to this, the need to obtain a mate for him arose to avoid serious injuries. N' Pongo became popular among visitors due to his attractive appearance, good manners, and sense of humor. Every afternoon, he was brought out onto the lawn to showcase his skills in front of his admirers. The above sentences describe t",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. became inevitable. need to obtain a mate for him arose, for it becomes unsafe for the humans around. in front of his admirers. a well- developed sense of humor, N&#x27; Pongo soon became the darling of the zoo.",
+      "question_image": "img/papers/2023_2023-07-19_shift-1_english/q94_question.png",
+      "option_images": {
+        "d": "img/papers/2023_2023-07-19_shift-1_english/q94_opt_d.png"
+      }
     },
     {
       "id": 95,
@@ -1636,7 +1784,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is Option no. (3) 'Anthropology'. Key Points Anthropology is the study of human societies, cultures, and development. It includes the study of human evolution, behavior, and physical characteristics. The word is derived from the Greek words \"anthropos\" meaning human and \"logos\" meaning study. - Anthropology is a social science that combines elements of biology, history, and sociology. Additional Information Biology (Option 1) is the study of living organisms and their interact",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. The study of evolution of mankind"
     },
     {
       "id": 96,
@@ -1653,7 +1802,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is option no. (1) 'provides' Key Points Let's take a look at the phrase: This book (1) _______ writing practice to pre- schoolers to help them, Let's take a look at the options: The subject of the sentence is singular (\"Select\"), so we need a singular verb. \"Provides\" is the correct singular form of the verb. - \"Provide\" is the plural form of the verb, so it would be incorrect in this sentence. - \"Is providing\" is the present continuous tense, which suggests an ongoing action.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. This book (1) _______ writing practice to pre-schoolers to help them learn to write (2) _______ of the English alphabet. Directional arrows, (3) _______ with the letters and numbers, guide children in writing. (4) ______ and copying activities encourage children to read and write letters and numbers (5) _______ to count. Select the most appropriate option to fill in blank no. 1."
     },
     {
       "id": 97,
@@ -1670,7 +1820,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is option no. (2), \"letters\". Key Points \"Letters\" is the correct option as it is grammatically correct to use plural form when referring to multiple letters. The use of singular form \"letter\" would be incorrect in this context. - Options 3 and 4, \"phrases\" and \"words\", are not applicable as the question specifically refers to filling in a blank with a certain type of unit. The complete phrase will be: to write letters of the English alphabet. Additional Information Option 1, ",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. This book (1) _______ writing practice to pre-schoolers to help them learn to write (2) _______ of the English alphabet. Directional arrows, (3) _______ with the letters and numbers, guide children in writing. (4) ______ and copying activities encourage children to read and write letters and numbers (5) _______ to count. Select the most appropriate option to fill in blank no. 2."
     },
     {
       "id": 98,
@@ -1687,7 +1838,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is Option no. (1) \"given\". Key Points Let's take a look at the phrase: Directional arrows, (3) _______ with the letters and numbers, guide children in writing. The sentence is in past tense, so the correct option should also be in past tense. \"Given\" is the past participle form of the verb \"give\", which is the correct option in this context. The complete phrase will be:Directional arrows,given with the letters and numbers,guide children in writing. Therefore, the correct answe",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. This book (1) _______ writing practice to pre-schoolers to help them learn to write (2) _______ of the English alphabet. Directional arrows, (3) _______ with the letters and numbers, guide children in writing. (4) ______ and copying activities encourage children to read and write letters and numbers (5) _______ to count. Select the most appropriate option to fill in blank no. 3."
     },
     {
       "id": 99,
@@ -1704,7 +1856,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is option (3), \"Tracing.\" Key Points Let's take a look at the phrase: ______ and copying activities encourage children to read and write letters Tracing\" is the present participle form of the verb \"trace,\" indicating an ongoing action. The sentence suggests that someone or something is in the process of tracing. Grammatically, \"being traced\" (option 2) is also a valid option, but it implies a passive voice rather than an active one. The complete phrase will be: Tracing and cop",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. This book (1) _______ writing practice to pre-schoolers to help them learn to write (2) _______ of the English alphabet. Directional arrows, (3) _______ with the letters and numbers, guide children in writing. (4) ______ and copying activities encourage children to read and write letters and numbers (5) _______ to count. Select the most appropriate option to fill in blank no. 4."
     },
     {
       "id": 100,
@@ -1721,7 +1874,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is Option (1) \"as well as\". Key Points Let's take a look at the phrase: to read and write letters and numbers (5) _______ to count. \"As well as\" is a conjunction that is used to connect two ideas that are of equal importance. It is often used to add additional information to the first idea. Example: John enjoys playing basketball as well as football. The complete phrase will be: to read and write letters and numbers as well as to count. Additional Information Option 2, \"but\", ",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. This book (1) _______ writing practice to pre-schoolers to help them learn to write (2) _______ of the English alphabet. Directional arrows, (3) _______ with the letters and numbers, guide children in writing. (4) ______ and copying activities encourage children to read and write letters and numbers (5) _______ to count. Select the most appropriate option to fill in blank no. 5. Answers"
     }
   ],
   "pdf_path": "question_papers/2023/2023-07-19_shift-1_english.pdf"

@@ -55,7 +55,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The pattern repeats as \"f h g h g h h g\" within the blanks. Placing this sequence sequentially in the blanks completes the series, making option 4 the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that represents the letters which, when sequentially placed from left to right in the blanks below, will complete the letter series. &quot;f h _ h _ g f _ h g _ h _ f f _ g _ h _ f&quot;"
     },
     {
       "id": 2,
@@ -72,7 +73,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The series decreases by two positions for the first letter, one position for the second, and alternates decreasing one and two positions for the remaining letters. Using this logic, the missing term is \"LFSP\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which of the following terms will replace the question mark (?) in the given series? &quot;RLYV, PJWT, NHUR, ?, JDQN&quot;"
     },
     {
       "id": 4,
@@ -89,7 +91,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "In the triad \"16-40-96\", each number is formed using a ratio of 1:2.5:6. Applying this ratio to 24, the second number becomes 24 × 2.5 = 60, and the third becomes 24 × 6 = 144. Hence, the correct answer is option 4.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "P + T * K + B % O"
     },
     {
       "id": 5,
@@ -106,12 +109,16 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "From the two given positions of the dice, it can be deduced that the symbol opposite to \"@\" is \"?\". The adjacent symbols help confirm this relationship, making option 4 the correct answer.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Six symbols %, &amp;, ?, +, $ and @ are written on different faces of a dice. Two positions of this dice are shown in the figure below. Find the symbol on the face opposite to the one having @.",
+      "option_images": {
+        "b": "img/papers/2024_2024-09-13_shift-2_english/q5_opt_b.png"
+      }
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: Some Toys are Plastic. Some Plastic are Metal. No Metal is Chemical. Conclusions: (I) Some Chemicals are Plastic. (II) No Toy is a Chemical.",
+      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\n\nStatements:\nSome Toys are Plastic.\nSome Plastic are Metal.\nNo Metal is Chemical.\n\nConclusions:\n(I) Some Chemicals are Plastic. (II) No Toy is a Chemical.",
       "options": {
         "a": "Both conclusions (I) and (II) follow.",
         "b": "Only conclusion (II) follows.",
@@ -123,7 +130,8 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Conclusion (I) is incorrect because no information is provided connecting Chemicals and Plastic. Conclusion (II) is also incorrect because there is no relationship between Toys and Chemicals. Thus, neither conclusion follows.",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>Some Toys are Plastic.<br>Some Plastic are Metal.<br>No Metal is Chemical.<br><br><br><strong>Conclusions:</strong><br>(I) Some Chemicals are Plastic. (II) No Toy is a Chemical."
     },
     {
       "id": 7,
@@ -140,7 +148,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "a",
       "explanation": "The numbers in each triad decrease consistently by the same value. For example: - 148 − 22 = 126, 126 − 22 = 104. - 98 − 22 = 76, 76 − 22 = 54. Applying the same logic: 157 − 22 = 135, 135 − 22 = 113. Thus, the correct answer is option 1.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the triad in which the numbers are related to each other in the same way as are the numbers of the given triads: (148, 126, 104), (98, 76, 54)"
     },
     {
       "id": 8,
@@ -157,7 +166,8 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "By observing the folds and cuts, the symmetry of the cuts when unfolded matches Figure 2. This correctly represents how the paper would look when unfolded.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "The sequence of folding a paper and the manner in which the folded paper is cut is shown in the following figures. How would this paper look when unfolded?"
     },
     {
       "id": 9,
@@ -174,12 +184,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "When ‘SIGHTED’ is arranged alphabetically as ‘DEGHIST’, the positions of ‘G’ and ‘H’ remain unchanged. Thus, the number of letters that remain in the same position is two.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "The position of how many letters will remain unchanged if each of the letters in the word ‘SIGHTED’ is arranged in the English alphabetical order?"
     },
     {
       "id": 10,
       "section": "reasoning",
-      "text": "Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance with commonly known facts. Decide which conclusion(s) logically follow(s) from the given statements. Statements: All fruit are sour. Some sour are vegetables. Some vegetables are green. Conclusions: (I) All vegetables are sour. (II) Some sour are green.",
+      "text": "Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance with commonly known facts. Decide which conclusion(s) logically follow(s) from the given statements.\n\nStatements:\nAll fruit are sour.\nSome sour are vegetables.\nSome vegetables are green.\n\nConclusions:\n(I) All vegetables are sour. (II) Some sour are green.",
       "options": {
         "a": "Only conclusion (I) follows.",
         "b": "Only conclusion (II) follows.",
@@ -191,7 +202,8 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Conclusion (II) follows because there is an overlap between sour and vegetables, and vegetables and green. Thus, some sour are green. Conclusion (I) does not follow as there is no information to suggest that all vegetables are sour.",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance with commonly known facts. Decide which conclusion(s) logically follow(s) from the given statements.<br><br><br><strong>Statements:</strong><br>All fruit are sour.<br>Some sour are vegetables.<br>Some vegetables are green.<br><br><br><strong>Conclusions:</strong><br>(I) All vegetables are sour. (II) Some sour are green."
     },
     {
       "id": 11,
@@ -208,7 +220,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The pattern involves doubling the previous number and adding an incrementally increasing constant: - 9 × 2 + 8 = 17 - 17 × 2 − 1 = 33 - 33 × 2 − 1 = 65 - 65 × 2 − 1 = 129 - 129 × 2 − 1 = 257. Hence, the correct answer is 257.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "What should come in place of the question mark (?) in the given series? 9, 17, 33, 65, 129, ?"
     },
     {
       "id": 12,
@@ -225,16 +238,17 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Analyzing the pattern of transformation in the series, the missing figure completes the progression seen in the sequence. Figure 2 fits correctly as the missing piece in the series.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series."
     },
     {
       "id": 13,
       "section": "reasoning",
       "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_a.png",
+        "b": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_b.png",
+        "c": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -242,7 +256,14 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "By observing the symmetry of the folds and cuts, Figure 1 is the correct representation of how the paper would look when unfolded.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "question_image": "img/papers/2024_2024-09-13_shift-2_english/q13_question.png",
+      "option_images": {
+        "a": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_a.png",
+        "b": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_b.png",
+        "c": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_c.png"
+      }
     },
     {
       "id": 14,
@@ -259,7 +280,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The pattern involves reversing segments of the word and rearranging the characters. Applying the same logic to 'FIREWALL', we get 'LAWERIFL'.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, ‘RETAINED’ is written as ‘ENIATERD’ and ‘MATURITY’ is written as ‘TIRUTAMY’. How will ‘FIREWALL’ be written in that language?"
     },
     {
       "id": 15,
@@ -276,7 +298,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The coding involves assigning numerical values based on the alphabetical positions of the letters and combining them with a defined logic. Applying the same pattern to 'IMPACT', it translates to '20161328269'.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, &#x27;GLOBAL&#x27; is written as &#x27;221714272817&#x27;, &#x27;FOREST&#x27; is written as &#x27;23141124109&#x27;. How will &#x27;IMPACT&#x27; be written in that language?"
     },
     {
       "id": 16,
@@ -293,7 +316,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The numbers in options 1, 3, and 4 are pairs of consecutive prime numbers. In option 2, 73 and 79 are not consecutive prime numbers as there is another prime (71) between them. Therefore, option 2 does not belong to the group.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Three of the following four number-pairs are alike in a certain way and thus form a group. Which number-pair does NOT belong to that group? (Note: The relation should be found without breaking down the numbers into their constituent digits.)"
     },
     {
       "id": 17,
@@ -310,7 +334,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "After interchanging the operations: Original: 107 + 2028 × 6 – 427 ÷ 7 Becomes: 107 – 2028 ÷ 6 + 427 × 7 Step 1: 2028 ÷ 6 = 338 Step 2: 427 × 7 = 2989 Step 3: 107 – 338 + 2989 = 2758. Hence, the correct answer is 2758.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "What will come in place of the question mark (?) in the following equation, if ‘+’ and ‘–’ are interchanged and ‘×’ and ‘÷’ are interchanged? &quot;107 + 2028 × 6 – 427 ÷ 7 = ?&quot;"
     },
     {
       "id": 18,
@@ -327,7 +352,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "a",
       "explanation": "In options 2, 3, and 4, the letters maintain a consistent alphabetical interval. For example: - EHJK: +3 between consecutive letters. - YBDE: +3 between consecutive letters. - TWYZ: +3 between consecutive letters. In SVXZ, the interval between letters is inconsistent. Thus, SVXZ is the odd one out.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Based on the position in the English alphabetical order, three of the following letter-clusters are alike in some manner, and one is different. Select the odd letter-cluster."
     },
     {
       "id": 19,
@@ -344,7 +370,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "c",
       "explanation": "The word ‘Vacant’ is synonymous with ‘Empty’. Similarly, ‘Crowd’ is synonymous with ‘Throng’, meaning a large, densely packed group of people.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "‘Vacant’ is related to ‘Empty’ in the same way as ‘Crowd’ is related to ______."
     },
     {
       "id": 20,
@@ -361,7 +388,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The pattern involves rearranging the letters: - For READER: Reverse and replace vowels with the next consonant, resulting in ERZWRE. - For SERIAL: Reverse and replace vowels with the next consonant, resulting in ESIRLA. - For JINGLE: Following the same rule, reverse it to ELGNIJ and adjust vowels, resulting in IJMTEL.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and the fourth term is related to the third term. READER : ERZWRE :: SERIAL : ESIRLA :: JINGLE : ?"
     },
     {
       "id": 21,
@@ -378,7 +406,8 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Carefully analyzing the figure, the total number of triangles is 8. Count the smaller triangles first, then combine to find larger ones formed by intersecting lines.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "What is the number of triangles in the following figure?"
     },
     {
       "id": 22,
@@ -395,7 +424,8 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The missing figure completes the symmetry in the given pattern. Figure 1 aligns perfectly with the visual logic of the sequence.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the option figure that will replace the question mark (?) in the figure given below to complete the pattern."
     },
     {
       "id": 23,
@@ -412,7 +442,8 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Analyzing the transformations between Figure 1 and Figure 2, the same transformations apply from Figure 3 to Figure 4. Thus, Figure 2 is the correct answer.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the third figure in the same way as the second figure is related to the first figure. Follow the analogy: Figure 1 : Figure 2 :: Figure 3 : ?"
     },
     {
       "id": 24,
@@ -429,7 +460,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "After replacing the symbols: Original: 42 × 3 ÷ 4 + 9 − 17 Becomes: 42 ÷ 3 + 4 × 9 − 17 Step 1: 42 ÷ 3 = 14 Step 2: 4 × 9 = 36 Step 3: 14 + 36 − 17 = 33. Thus, the correct answer is 33.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "What will come in place of the question mark (?) in the following equation, if ‘×’ is replaced by ‘÷’, ‘÷’ is replaced by ‘+’, ‘+’ is replaced by ‘×’, and ‘−’ remains unchanged? &quot;42 × 3 ÷ 4 + 9 − 17 = ?&quot;"
     },
     {
       "id": 25,
@@ -446,7 +478,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The logic involves multiplying the number by 2 and adding 2. For example: - 16 × 2 + 2 = 30 - 81 × 2 + 2 = 110 - 49 × 2 + 2 = 72. Thus, the correct answer is 72.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "16 is related to 30 following a certain logic. Following the same logic, 81 is related to 110. To which of the following is 49 related, following the same logic? (Note: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.)"
     },
     {
       "id": 26,
@@ -463,7 +496,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The Maukharis emerged in Kannauj, a prominent city in northern India, after the decline of the Gupta Empire. Kannauj served as an important cultural and political center during their reign.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "After the fall of the Guptas, different kingdoms emerged in various parts of India. Among them, the Maukharis emerged in which of the following areas?"
     },
     {
       "id": 27,
@@ -480,7 +514,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "Australia won the ICC World Test Championship in 2023 by defeating India in the final. This marked a significant achievement for the Australian cricket team on the global stage.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following nations won the ICC World Test Championship, defeating India, in 2023?"
     },
     {
       "id": 28,
@@ -497,7 +532,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "India's Duty-Free Tariff Preference (DFTP) Scheme is aimed at least-developed countries (LDCs). Angola, not being classified under this category, is excluded from the benefits of the scheme.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Presently, which of the following countries is NOT a beneficiary of India&#x27;s Duty-Free Tariff Preference (DFTP) Scheme?"
     },
     {
       "id": 29,
@@ -514,7 +550,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "b",
       "explanation": "Article 80 of the Indian Constitution specifies the composition of the Rajya Sabha, including the number of members and their method of election.",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Which of the following Articles deals with the composition of the Rajya Sabha?"
     },
     {
       "id": 30,
@@ -531,7 +568,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "Mahatma Gandhi was born on October 2, 1869. His birth anniversary is commemorated as Gandhi Jayanti, a national holiday in India to honor his contributions to the nation's independence and philosophy of nonviolence.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The birth anniversary of Mahatma Gandhi is celebrated as the national festival of India. In which of the following years was Gandhi ji born?"
     },
     {
       "id": 31,
@@ -548,7 +586,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The Guava plant exhibits opposite phyllotaxy, where two leaves grow at the same node but on opposite sides of the stem.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "What kind of phyllotaxy was examined in the Guava plant?"
     },
     {
       "id": 32,
@@ -565,7 +604,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "Andhra Pradesh instituted the Nandi Awards in 1977 to honor excellence in Telugu cinema, theater, and television, including the category for Best Male Playback Singer.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The Nandi Award for Best Male Playback Singer was instituted by which state in the year 1977?"
     },
     {
       "id": 33,
@@ -582,7 +622,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The Indian Olympic Association (IOA) was established in 1927 to promote and develop the Olympic movement and sports in India. It plays a key role in India's participation in international sports events.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Indian Olympic Association was established in which of the following years?"
     },
     {
       "id": 34,
@@ -599,7 +640,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "Bharat Heavy Electricals Limited (BHEL) is a public sector undertaking (PSU) in India, primarily involved in engineering and manufacturing sectors. Reliance, Tata, and Adani are private sector entities.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following is a public sector industry?"
     },
     {
       "id": 35,
@@ -616,7 +658,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "d",
       "explanation": "A \"full-day discussion\" is not a recognized device of parliamentary proceedings. Devices such as half-an-hour discussions, zero-hour discussions, and short- duration discussions (like two-hour discussions) are commonly used in parliamentary practice.",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Which of the following is NOT a device of parliamentary proceedings?"
     },
     {
       "id": 36,
@@ -633,7 +676,8 @@
       "topic": "Geography — Lucent GK Chapter 9-12",
       "correct_answer": "d",
       "explanation": "The Brahmaputra River defines the easternmost boundary of the Himalayas. It flows through Tibet (China), India, and Bangladesh, marking the Himalayas' eastern limit.",
-      "lucent_reference": "Geography — Lucent GK Chapter 9-12"
+      "lucent_reference": "Geography — Lucent GK Chapter 9-12",
+      "text_html": "Which of the following rivers marks the eastern-most boundary of the Himalayas?"
     },
     {
       "id": 37,
@@ -650,7 +694,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The Phillips curve represents the empirical relationship between the rate of inflation (or wages) and unemployment. It suggests an inverse relationship: as unemployment decreases, inflation increases, and vice versa.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "What is the empirically fitted relationship between the rate of change of money, wage, and rate of unemployment known as?"
     },
     {
       "id": 38,
@@ -667,7 +712,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "Sangeet Natak Akademi is India's national academy for music, dance, and drama. It promotes the growth and preservation of these art forms across the country.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following is India’s national academy of dance?"
     },
     {
       "id": 39,
@@ -684,7 +730,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "Ustad Sabri Khan, a renowned Padma Bhushan awardee, was a maestro of the sarangi, a traditional Indian bowed string instrument.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Padma Bhushan awardee, Ustad Sabri Khan played which of the following musical instruments?"
     },
     {
       "id": 40,
@@ -701,7 +748,8 @@
       "topic": "General Science — Lucent GK Chapter 1-3",
       "correct_answer": "a",
       "explanation": "Transition elements, located in Groups 3-12 of the periodic table, belong to the d- block. They are characterized by the presence of d-electrons and exhibit properties such as variable oxidation states and metallic behavior.",
-      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3",
+      "text_html": "Transition elements are the elements that are found in Groups 3-12 of the modern periodic table, that constitute the _____."
     },
     {
       "id": 41,
@@ -718,7 +766,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "When an object is placed at the focus of a convex lens, the light rays converge and form an image at infinity on the opposite side. The image is highly magnified, real, and inverted.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "A small object is placed on the focus on the left side of a convex lens. Where will the image be formed?"
     },
     {
       "id": 42,
@@ -735,7 +784,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "Rajaraja I, one of the greatest Chola rulers, ruled from 985 AD to 1014 AD. His reign marked a significant expansion of the Chola Empire and development in art and architecture.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "One of the greatest Chola rulers, Rajaraja I, ruled from 985 AD to ______."
     },
     {
       "id": 43,
@@ -752,7 +802,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "James Rennell, often regarded as the \"Father of Indian Geography,\" was asked by Robert Clive to prepare the first accurate map of Hindustan. This initiative was part of the British East India Company's effort to consolidate its control over Indian territories by having detailed and reliable geographical knowledge for administrative and military purposes. Rennell’s work laid the foundation for cartography in India.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who asked James Rennel to prepare the map of Hindustan?"
     },
     {
       "id": 44,
@@ -769,7 +820,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "Deepak Mohanty was appointed as the Chairman of the Pension Fund Regulatory and Development Authority (PFRDA) in March 2023. He succeeded Supratim Bandopadhyay in this role.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following was appointed as the new Chairman of the Pension Fund Regulatory and Development Authority (PFRDA) in March 2023?"
     },
     {
       "id": 45,
@@ -786,7 +838,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The Indian National Army (INA), led by Subhas Chandra Bose, was formed in Singapore during World War II. It aimed to secure India's independence from British rule through armed struggle.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The Indian National Army was formed in which of the following countries?"
     },
     {
       "id": 47,
@@ -803,7 +856,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "b",
       "explanation": "Article 51A (k) of the Indian Constitution mandates parents or guardians to provide opportunities for education to their children aged 6 to 14 years, making it their fundamental duty to ensure schooling.",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Which Article in the fundamental duty applies when a construction worker takes his 8-year-old son to the site rather than sending him to school?"
     },
     {
       "id": 48,
@@ -820,7 +874,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "Exfoliation is a form of physical weathering, where rock layers peel away due to temperature changes and pressure release, often in arid or semi-arid regions.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Exfoliation is a form of ________."
     },
     {
       "id": 49,
@@ -837,7 +892,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "c",
       "explanation": "The Factoring Regulation (Amendment) Bill, 2021, was passed to provide timely working capital to micro, small, and medium enterprises (MSMEs), facilitating their operations and growth.",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Which Bill was passed by the Parliament, in July 2021, to help in the availability of working capital for the micro, small, and medium enterprises sector?"
     },
     {
       "id": 50,
@@ -854,7 +910,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The structural formula for magnesium hydroxide is Mg(OH)2, where one magnesium ion is bonded with two hydroxide ions. It is commonly known as milk of magnesia, used as an antacid and laxative.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Identify the structural formula for magnesium hydroxide."
     },
     {
       "id": 51,
@@ -871,7 +928,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Total number of students in Physics = 420 + 435 + 412 + 285 = 1552. Total number of students in Mathematics = 256 + 310 + 295 + 345 = 1206. The ratio is 1552 : 1206 = 776 : 603 (simplified). Hence, the correct answer is 776 : 603 (option 4).",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "The following table shows the number of students studying three subjects in four colleges. Find the ratio of the total number of students studying Physics to that of students studying Mathematics across all four colleges. Subjects Colleges W Colleges X Colleges Y Colleges Z Physics 420 435 412 285 Chemistry 380 340 315 420 Mathematics 256 310 295 345"
     },
     {
       "id": 52,
@@ -888,7 +946,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "a",
       "explanation": "Radius of the smaller circle (r₁) = 10 cm. Radius of the larger circle (r₂) = 10√2 cm. Area of the annular region = π(r₂² − r₁²) = π(200 − 100) = 100π cm². Hence, the correct answer is 100π (option 1).",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "A chord of the larger among two concentric circles is of length 20 cm and it is tangent to the smaller circle. What is the area (in cm²) of the annular portion between the two circles?"
     },
     {
       "id": 53,
@@ -905,7 +964,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "The percentage of runs scored by hitting fours is 30% (as given in the pie-chart). Calculating 30% of 440 gives: (30/100) × 440 = 132. Thus, the batsman scored 132 runs by hitting fours.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The given pie-chart shows the percentage distribution of runs scored by a batsman in a test innings. Study the chart and answer the question that follows. If the batsman has scored a total of 440 runs, how many runs did he score by hitting fours?"
     },
     {
       "id": 54,
@@ -922,7 +982,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Using a + b = 1: a² + b² + 2ab = 1. The expression becomes: 1⁄a2b2. Thus, the correct answer is (1) 1⁄a2b2.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Let a + b = 1, then the value of (1⁄a2 + 1⁄b2 + 2⁄ab) is:"
     },
     {
       "id": 55,
@@ -939,7 +1000,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "a",
       "explanation": "Height = 2 × radius = 8 units. Volume = πr²h = π(4)²(8) = 128π cubic units. Thus, the correct answer is (1) 128π.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "What is the volume in cubic units of a cylinder with a height equal to the diameter and a radius of 4 units?"
     },
     {
       "id": 56,
@@ -956,7 +1018,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "Simple Interest (SI) for 6 months = ₹9,810 × 9 × 0.5 / 100 = ₹441. Amount payable after 6 months = ₹9,810 − ₹441 = ₹9,405. Hence, the correct answer is ₹9,405.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A trader owes a merchant ₹9,810 due in 1 year, but the trader wants to settle the account after 6 months. If the rate of simple interest is 9% per annum, how much cash (in ₹) should he pay?"
     },
     {
       "id": 57,
@@ -973,7 +1036,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given tan(x)/sec(x) = 1/2, solve for sin(x) and cos(x). Using trigonometric identities, sin(x) = √3/2, cos(x) = 1/2. (sin(x) + cos(x))² = (2 + √3)²/2. Hence, the correct answer is (2).",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If tan(x)⁄sec(x) = 1⁄2, then the value of (sin(x) + cos(x))2 is:"
     },
     {
       "id": 58,
@@ -990,7 +1054,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "d",
       "explanation": "Using the Pythagoras theorem: r² = (25)² + (21)² = 625 + 441 = 1066. Radius = √1066 cm. Hence, the correct answer is √1066 cm.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "A circle&#x27;s center is connected to its 50 cm long chord by a perpendicular that is 21 cm long. Find the circle&#x27;s radius."
     },
     {
       "id": 59,
@@ -1007,7 +1072,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "b",
       "explanation": "Using Pythagoras theorem: Tangent length² = Distance² − Radius² = 17² − 8² = 289 − 64 = 225. Tangent length = √225 = 15 cm. Hence, the correct answer is 15 cm.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "The radius of the circle is 8 cm. The distance of a point lying outside the circle from the centre is 17 cm. The length of the tangent drawn from the outside point to the circle is:"
     },
     {
       "id": 60,
@@ -1024,7 +1090,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Factorize 25a² − 10ab − 48b² = (5a − 8b)(5a + 6b). Simplify: (5a − 8b)(5a + 6b)/(5a + 6b) × (5a + 8b). Result: (5a − 8b)(5a + 8b) = 25a² − 64b². Hence, the correct answer is 25a² − 64b².",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Simplify: 25a2 − 10ab − 48b2⁄5a + 6b × (5a + 8b)."
     },
     {
       "id": 61,
@@ -1041,7 +1108,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given tanA = 5/7, let sinA = 5k and cosA = 7k. From the identity sin²A + cos²A = 1, find k = 1/√74. Simplify the expression: 7sinA − 3cosA⁄7sinA + 3cosA + 4 = 1/4 + 4 = 41⁄4.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If tanA = 5⁄7, then find the value of 7sinA − 3cosA⁄7sinA + 3cosA + 4."
     },
     {
       "id": 62,
@@ -1058,7 +1126,8 @@
       "topic": "Data Interpretation — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Adding the runs scored by all four batsmen as given in the table yields: Runs = (Player 1 runs) + (Player 2 runs) + (Player 3 runs) + (Player 4 runs) = 3270 runs. Thus, the total is 3270.",
-      "lucent_reference": "Data Interpretation — Lucent Maths"
+      "lucent_reference": "Data Interpretation — Lucent Maths",
+      "text_html": "The given table shows the number of runs scored in IPL matches by four Indian batsmen in a particular year. What is the total number of runs scored by all four batsmen? Player Runs scored P 800 Q 620 R 1200 S 650"
     },
     {
       "id": 63,
@@ -1075,7 +1144,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Using weighted average formula: Let the price of the third variety be ₹x/kg. (₹250 × 1 + ₹300 × 1 + ₹x × 2) / 4 = ₹350. Solving gives x = ₹425/kg. Thus, the price of the third variety is ₹425/kg.",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "Two varieties of tea powders worth ₹250/kg and ₹300/kg are mixed with a third variety of tea powder in the ratio 1 : 1 : 2. If the mixture is worth ₹350/kg, find the price of the third variety of tea powder."
     },
     {
       "id": 64,
@@ -1092,7 +1162,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "d",
       "explanation": "sinB = 15/17, cosB = √(1 − sin²B) = 8/17. secB = 1/cosB = 17/8, tanB = sinB/cosB = 15/8. cosB(secB − tanB) = (8/17)(17/8 − 15/8) = 2/17. Hence, the correct answer is 2/17.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If sin B = 15⁄17, what is the value of cos B(sec B − tan B)? Given that 0 &lt; B &lt; π/2:"
     },
     {
       "id": 65,
@@ -1109,7 +1180,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Successive discounts formula: d1 + d2 − (d1 × d2) / 100. = 10 + 16 − (10 × 16) / 100 = 26 − 1.6 = 24.4%. Hence, the single discount equivalent is 24.4%.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A discount series of 10% and 16% on an invoice is the same as a single discount of:"
     },
     {
       "id": 66,
@@ -1126,7 +1198,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "c",
       "explanation": "Triangle △PQR, formed by joining midpoints of an equilateral triangle, has side length half of △ABC. Side length of △PQR = 11/2 = 5.5 cm. Area = (√3/4) × (side)² = (√3/4) × (5.5)² = 121√3⁄16.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "ABC is an equilateral triangle. P, Q, and R are the mid-points of sides AB, BC, and CA, respectively. If the length of the side of the triangle ABC is 11 cm, then the area (in cm2) of △PQR is:"
     },
     {
       "id": 67,
@@ -1143,7 +1216,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Relative speed = 10 m/s + 8 m/s = 18 m/s. Time to meet = Total distance / Relative speed = 1620 / 18 = 90 seconds. Hence, they will meet after 90 seconds.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "P and Q start running in opposite directions on a circular track from the same point. If their speeds are 10 m/s and 8 m/s respectively, after what time will they meet if the length of the track is 1620 m?"
     },
     {
       "id": 68,
@@ -1160,7 +1234,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Convert mixed fractions to improper fractions. Simplify step by step: (4/3) + ((7/4) × (5/3)) ÷ (7/2) = 4/3 + 5/6 = 13/6 = 2 1⁄6. Hence, the correct answer is 2 1⁄6.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Simplify: 1 1⁄3 + 1 3⁄4 × 1 2⁄3 ÷ 3 1⁄2."
     },
     {
       "id": 69,
@@ -1177,7 +1252,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Ratio of A to B in the first container = 252:441 = 4:7. For the second container, apply the same ratio. Quantity of B = (7/11) × 1188 = 756 litres. Hence, the second container contains 756 litres of ingredient B.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Two different quantities of the same solution having ingredients A and B are stored in two different containers. In the first container, there are 252 litres of A and 441 litres of B. In the second container, the total quantity of the solution was 1188 litres. How much of the solution in the second container was made up of ingredient B?"
     },
     {
       "id": 70,
@@ -1194,7 +1270,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "Initially, PR = 6 cm and QR = 4 cm. New PR after a 5% increase = 6 × 1.05 = 6.3 cm. New QR = 10 − 6.3 = 3.7 cm. Percentage decrease in QR = ((4 − 3.7) / 4) × 100 = 7.5%. Hence, the length of QR is decreased by 7.5%.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "P and Q are two fixed points 10 cm apart, and R is a point on PQ such that PR = 6 cm. By what percentage is the length of QR decreased when the length of PR is increased by 5%?"
     },
     {
       "id": 71,
@@ -1211,7 +1288,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Step 1: Calculate the rates of filling and emptying The filling pipe can fill the tank in 5 minutes, so its rate is: Filling rate = 1⁄5 (tank per minute). The emptying pipe can empty the tank in 6 minutes, so its rate is: Emptying rate = 1⁄6 (tank per minute). Step 2: Net rate when both pipes are opened Net rate = Filling rate − Emptying rate = 1⁄5 − 1⁄6. Take the LCM of 5 and 6 (30): Net rate = 6⁄30 − 5⁄30 = 1⁄30 (tank per minute). Step 3: Calculate the time to fill the tank If the net rate is ",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "A pipe can fill an empty tank in 5 minutes, and another pipe can empty it in 6 minutes. If both pipes are opened simultaneously, how long will it take to fill the tank?"
     },
     {
       "id": 72,
@@ -1228,7 +1306,8 @@
       "topic": "Data Interpretation — Lucent Maths",
       "correct_answer": "d",
       "explanation": "In this data, the mean and mode are equal, so the difference is 0.",
-      "lucent_reference": "Data Interpretation — Lucent Maths"
+      "lucent_reference": "Data Interpretation — Lucent Maths",
+      "text_html": "The given graph represents the data on the ages of various children. Study the given graph and answer the question that follows: What is the difference between the mean and mode of the ages?"
     },
     {
       "id": 73,
@@ -1245,7 +1324,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "Selling price per kg = (₹36 ÷ 800 g) × 1000 g = ₹45. Profit = ₹45 − ₹30 = ₹15. Profit percentage = (15 ÷ 30) × 100 = 50%. Hence, the correct answer is 50%.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Ramesh sells rice at ₹36 per kg, which he purchased for ₹30 per kg. Moreover, he gives only 800 g of rice instead of 1 kg while selling. Find the actual profit percentage of Ramesh."
     },
     {
       "id": 74,
@@ -1262,7 +1342,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "b",
       "explanation": "For divisibility by 5, y must be 0. For divisibility by 8, the last three digits \"4x0\" must be divisible by 8. Testing values for x: 440 is divisible by 8. Thus, x = 4 and y = 0. Correct digits are 4 and 0.",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "Which digits should come in the place of x and y, respectively, if the number 62684xy is divisible by both 8 and 5?"
     },
     {
       "id": 75,
@@ -1279,7 +1360,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "b",
       "explanation": "The system has no solution if the coefficients of x and y are proportional but the constants are not. For a = 3 and b ≠ −1, the constants are not proportional. Hence, the correct answer is a = 3, b ≠ −1.",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "For which of the following values of a and b do the given equations have NO solution? x − ay = 2 − a (1 − a)x + 6y = a + b"
     },
     {
       "id": 76,
@@ -1296,7 +1378,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The error is in \"I have the hundred reasons\". The correct sentence is \"I have a hundred reasons\" as the definite article \"the\" is incorrect here.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Parts of the following sentence have been given as options. Select the option that contains an error. &quot;I have the hundred reasons to not attend the meeting tomorrow.&quot;"
     },
     {
       "id": 77,
@@ -1313,7 +1396,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The antonym of \"failed\" is \"passed\". Therefore, the correct word to fill in the blank is \"passed\".",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate ANTONYM of the word in brackets to fill in the blank. Sheila ________ (failed) all her classes."
     },
     {
       "id": 78,
@@ -1330,7 +1414,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The idiom \"straight shooter\" means a person who is honest, upright, and straightforward in their dealings or communication.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate meaning of the underlined idiom. &quot;All his friends admired him because he was a straight shooter.&quot;"
     },
     {
       "id": 79,
@@ -1347,7 +1432,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct one-word substitute is \"Arena\", which describes a large, flat area used for sports or entertainment events.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. &quot;A large, flat area surrounded by seats used for sports or entertainment&quot;"
     },
     {
       "id": 80,
@@ -1364,7 +1450,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The error is in \"After I retire, I started a second career\". The correct sentence should be \"After I retired, I started a second career\" to match the past tense throughout.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. &quot;After I retire, I started a second career as a writer and published several books which allowed me to share my stories and insights with a wider audience.&quot;"
     },
     {
       "id": 81,
@@ -1381,7 +1468,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The synonym of \"Celebrate\" is \"Rejoice\", which means to feel or show great happiness.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the given word. &quot;Celebrate&quot;"
     },
     {
       "id": 82,
@@ -1398,7 +1486,8 @@
       "topic": "Reading Comprehension — daily RC practice",
       "correct_answer": "c",
       "explanation": "The correct homophone is \"floor\", which refers to the part of a building where the candles and chocolates were placed.",
-      "lucent_reference": "English Comprehension — Lucent English section"
+      "lucent_reference": "English Comprehension — Lucent English section",
+      "text_html": "Select the most appropriate homophone to fill in the blank. &quot;The ____________ was decorated with candles and chocolates everywhere.&quot;"
     },
     {
       "id": 83,
@@ -1415,7 +1504,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The word \"Tangiable\" is incorrectly spelled. The correct spelling is \"Tangible\".",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the INCORRECTLY spelt word"
     },
     {
       "id": 84,
@@ -1432,7 +1522,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The word \"Occurence\" is incorrectly spelled. The correct spelling is \"Occurrence\", with two 'r's.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the INCORRECTLY spelt word."
     },
     {
       "id": 85,
@@ -1449,7 +1540,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The antonym of \"hit\" in the context is \"missed\". Therefore, the correct word to fill in the blank is \"missed\".",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate ANTONYM of the word in the brackets to fill in the blank. &quot;She ________ the target by an inch and lost the gold medal.&quot; [hit]"
     },
     {
       "id": 86,
@@ -1466,7 +1558,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The one-word substitute for \"a period of ten years\" is \"Decade\".",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. &quot;A period of ten years&quot;"
     },
     {
       "id": 87,
@@ -1483,7 +1576,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The idiom \"once in a blue moon\" means \"not very often\" or rarely.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate meaning of the underlined idiom. &quot;My uncle lives in New York, so I only see him once in a blue moon.&quot;"
     },
     {
       "id": 88,
@@ -1500,7 +1594,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The one-word substitute for \"one who eats a lot\" is \"Glutton\".",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. &quot;One who eats a lot&quot;"
     },
     {
       "id": 89,
@@ -1517,7 +1612,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The antonym of \"happy\" is \"sad\". Thus, the correct option is \"sad\".",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate ANTONYM of the underlined word. &quot;I was happy to know that Sheila passed her final exams.&quot;"
     },
     {
       "id": 90,
@@ -1534,7 +1630,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The synonym of \"leisure\" in this context is \"recreation\", referring to activities done for enjoyment during free time.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate synonym for the underlined word in the given sentence. &quot;One of Ram’s leisure activities is tennis.&quot;"
     },
     {
       "id": 91,
@@ -1551,7 +1648,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct substitution is \"put off\", which means to postpone. The sentence should read: \"The wedding was put off until January.\"",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate option to substitute the underlined word segment in the given sentence. &quot;The wedding was put on until January.&quot;"
     },
     {
       "id": 92,
@@ -1568,7 +1666,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct passive voice construction is: \"The box has been made by the children.\" This maintains the tense and meaning of the original sentence.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that expresses the given sentence in passive voice. &quot;The children have made the box.&quot;"
     },
     {
       "id": 93,
@@ -1585,7 +1684,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct order is \"DCBA\": \"During the previous week, there had been continuous rain on the upper part of the river.\"",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence."
     },
     {
       "id": 94,
@@ -1602,7 +1702,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The correct passive voice construction is: \"A concert is being organised by them for charity.\"",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that expresses the given sentence in passive voice. &quot;They are organising a concert for charity.&quot;"
     },
     {
       "id": 95,
@@ -1619,12 +1720,13 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct sequence is \"DCBA\": D. Alessandro Volta discovered electric battery. C. He made two strips of different metals. B. These metal strips were put in a sulphuric acid solution. A. When we connect this design with a wire, electricity flows.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Given below are four jumbled sentences. Select the option that gives their correct logical sequence."
     },
     {
       "id": 96,
       "section": "english",
-      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The (5)_________ of an earthquake relies on how much and how far rock cracks and shifts. Select the most appropriate option to fill in blank number 1.",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The (5)_________ of an earthquake relies on how much and how far rock cracks and shifts.\n\nSelect the most appropriate option to fill in blank number 1.",
       "options": {
         "a": "innovative",
         "b": "expansive",
@@ -1636,12 +1738,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is \"abrupt\", which means sudden and unexpected. An earthquake involves the sudden breaking and displacement of the earth's crust.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "<strong>Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth&#x27;s outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The (5)_________ of an earthquake relies on how much and how far rock cracks and shifts.</strong><br><br><br>Select the most appropriate option to fill in blank number 1."
     },
     {
       "id": 97,
       "section": "english",
-      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The (5)_________ of an earthquake relies on how much and how far rock cracks and shifts. Select the most appropriate option to fill in blank number 2.",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The (5)_________ of an earthquake relies on how much and how far rock cracks and shifts.\n\nSelect the most appropriate option to fill in blank number 2.",
       "options": {
         "a": "triggered",
         "b": "subdued",
@@ -1653,12 +1756,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is \"triggered\", which means caused or set into motion. Landslides triggered by earthquakes can result in significant destruction.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "<strong>Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth&#x27;s outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The (5)_________ of an earthquake relies on how much and how far rock cracks and shifts.</strong><br><br><br>Select the most appropriate option to fill in blank number 2."
     },
     {
       "id": 98,
       "section": "english",
-      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The (5)_________ of an earthquake relies on how much and how far rock cracks and shifts. Select the most appropriate option to fill in blank number 3.",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The (5)_________ of an earthquake relies on how much and how far rock cracks and shifts.\n\nSelect the most appropriate option to fill in blank number 3.",
       "options": {
         "a": "interruption",
         "b": "arrest",
@@ -1670,12 +1774,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is \"succession\", which means a series or sequence. Tsunamis are a succession of damaging waves caused by underwater earthquakes.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "<strong>Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth&#x27;s outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The (5)_________ of an earthquake relies on how much and how far rock cracks and shifts.</strong><br><br><br>Select the most appropriate option to fill in blank number 3."
     },
     {
       "id": 99,
       "section": "english",
-      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The (5)_________ of an earthquake relies on how much and how far rock cracks and shifts. Select the most appropriate option to fill in blank number 4.",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The (5)_________ of an earthquake relies on how much and how far rock cracks and shifts.\n\nSelect the most appropriate option to fill in blank number 4.",
       "options": {
         "a": "survival",
         "b": "fatalities",
@@ -1687,12 +1792,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is \"fatalities\", which refers to deaths resulting from an incident. Earthquakes often lead to fatalities due to falling debris.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "<strong>Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth&#x27;s outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The (5)_________ of an earthquake relies on how much and how far rock cracks and shifts.</strong><br><br><br>Select the most appropriate option to fill in blank number 4."
     },
     {
       "id": 100,
       "section": "english",
-      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The (5)_________ of an earthquake relies on how much and how far rock cracks and shifts. Select the most appropriate option to fill in blank number 5. Answers",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The (5)_________ of an earthquake relies on how much and how far rock cracks and shifts.\n\nSelect the most appropriate option to fill in blank number 5. Answers",
       "options": {
         "a": "depth",
         "b": "corpse",
@@ -1704,7 +1810,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is \"magnitude\", which refers to the size or extent of something. The magnitude of an earthquake is determined by the degree of rock displacement.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "<strong>Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth&#x27;s outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The (5)_________ of an earthquake relies on how much and how far rock cracks and shifts.</strong><br><br><br>Select the most appropriate option to fill in blank number 5. Answers"
     }
   ],
   "pdf_path": "question_papers/2024/2024-09-13_shift-2_english.pdf"

@@ -55,7 +55,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "By interchanging the symbols as given: • ‘÷’ becomes ‘–’, ‘–’ becomes ‘÷’, ‘×’ becomes ‘+’, and ‘+’ becomes ‘×’. The equation becomes: 8 × 6 – 51 ÷ 17 + 13 = ? Step-by-step: 1. 8 × 6 = 48 2. 51 ÷ 17 = 3 3. Now, 48 – 3 + 13 = 58. Thus, the correct answer is 58.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "What will come in the place of ‘?’ in the following equation, if ‘÷’ and ‘–’ are interchanged and ‘×’ and ‘+’ are interchanged? 8 + 6 ÷ 51 – 17 × 13 = ?"
     },
     {
       "id": 2,
@@ -72,12 +73,13 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "Given Triads: 8-17-35 and 23-47-95 Pattern Identified: - The second number is obtained by multiplying the first number by 2 and adding 1. - The third number is obtained by multiplying the second number by 2 and adding 1. Check Each Option: Option 1: 9-20-41 20 = 9 × 2 + 2 → Does not match the pattern. Pattern breaks. Option 2: 12-25-51 25 = 12 × 2 + 1 51 = 25 × 2 + 1 Matches the pattern.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the triad in which the numbers are related to each other in the same way as the numbers in the following triads. 8-17-35 23-47-95"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusion/s logically follow/s from the given statements. Statements: All apples are mangoes. All mangoes are lemons. All lemons are kiwis. Conclusions: (I) All apples are lemons. (II) All mangoes are kiwis.",
+      "text": "Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusion/s logically follow/s from the given statements.\n\nStatements:\nAll apples are mangoes.\nAll mangoes are lemons.\nAll lemons are kiwis.\n\nConclusions:\n(I) All apples are lemons. (II) All mangoes are kiwis.",
       "options": {
         "a": "Neither conclusion I nor II follow.",
         "b": "Only conclusion I follows.",
@@ -89,7 +91,8 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "From the statements: • All apples are mangoes, and all mangoes are lemons. Thus, all apples are lemons. • All mangoes are lemons, and all lemons are kiwis. Thus, all mangoes are kiwis. Therefore, both conclusions I and II follow.",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusion/s logically follow/s from the given statements.<br><br><br><strong>Statements:</strong><br>All apples are mangoes.<br>All mangoes are lemons.<br>All lemons are kiwis.<br><br><br><strong>Conclusions:</strong><br>(I) All apples are lemons. (II) All mangoes are kiwis."
     },
     {
       "id": 4,
@@ -106,7 +109,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "c",
       "explanation": "In all the options except Option 3, the second number is a multiple of the first number: • 90 × 1.6 = 144 • 75 × 1.6 = 120 • 65 × 1.6 = 104 In Option 3, 45 × 1.6 = 72, which does not match 70. Hence, Option 3 is the odd one out.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Three of the following numbers are alike in a certain way and one is different. Pick the odd one out. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)"
     },
     {
       "id": 5,
@@ -123,7 +127,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "c",
       "explanation": "Step-by-Step Solution: Identify the Pattern Pattern: First number + (Middle number)2 = Third number Step 1: Analyze the Given Sets Set 1: (34, 15, 64) Square the middle number: 152 = 225 Add to the first number: 34 + 225 = 64 Pattern holds. Set 2: (29, 17, 63) Square the middle number: 172 = 289 Add to the first number: 29 + 289 = 63 Pattern holds. Option 3: (25, 14, 53) Square the middle number: 142 = 196 Add to the first number: 25 + 196 = 53 Pattern holds.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (34, 15, 64) (29, 17, 63) (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)"
     },
     {
       "id": 6,
@@ -140,7 +145,8 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The given series follows a visual or logical progression. Upon analyzing the series carefully, the missing figure aligns with Option 4, as it continues the observed pattern logically.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Identify the figure given in the options which when put in place of the question mark (?) will logically complete the series."
     },
     {
       "id": 7,
@@ -157,7 +163,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Solution: - The 1st letter increases by 2: D → F → H → J → L - The 2nd letter increases by 2: B → E → H → K → N - The 3rd letter increases by 2: O → Q → S → U → W - The 4th letter increases by 2: I → L → O → R → U Missing Term: HHSO Correct Answer: 3. HHSO",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which of the following terms will replace the question mark (?) in the given series? DBOI, FEQL, ?, JKUR, LNWU"
     },
     {
       "id": 8,
@@ -174,7 +181,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Solution: The code represents the number of letters in the word multiplied by 2. - BUZZY → 5 letters → 5 × 2 = 10 - KING → 4 letters → 4 × 2 = 8 - ABROAD → 6 letters → 6 × 2 = 12 Correct Answer: 4. 12",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, ‘BUZZY’ is coded as ‘10’ and ‘KING’ is coded as ‘8’. How will ‘ABROAD’ be coded in that language?"
     },
     {
       "id": 9,
@@ -191,7 +199,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "The second number is derived by subtracting 83 from the first number: 186 - 83 = 103 156 - 83 = 73 Check Options: 83:1 → 83 - 83 = 0 (Incorrect) 208:127 → 208 - 83 = 125 (Incorrect) 119:35 → 119 - 83 = 36 (Incorrect) 95:12 → 95 - 83 = 12 (Correct)",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the option in which the numbers share the same relationship as that shared by the given pair of numbers. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/deleting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) 186 : 103 156 : 73"
     },
     {
       "id": 10,
@@ -208,16 +217,17 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Step-by-Step Solution First term: 3 Formula: 3 × 2² + 4 Calculation: 3 × 4 + 4 = 12 + 4 = 20 Result: 20 Second term: 20 Formula: 20 × 3² + 5 Calculation: 20 × 9 + 5 = 180 + 5 = 121 Result: 121 Third term: 121 Formula: 121 × 4² + 6 Calculation: 121 × 16 + 6 = 1936 + 6 = 604 Result: 604 Fourth term: 604 Formula: 604 × 5² + 7 Calculation: 604 × 25 + 7 = 15100 + 7 = 2417 Result: 2417 Fifth term: 2417 Formula: 2417 × 6² + 8 Calculation: 2417 × 36 + 8 = 87012 + 8 = 7275 Result: 7275",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the number from among the given options that can replace the question mark (?) in the following series. 3, 20, 121, 604, 2417, ?"
     },
     {
       "id": 11,
       "section": "reasoning",
       "text": "Which figure should replace the question mark (?) if the following series were to be continued?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2024_2024-09-11_shift-2_english/q11_opt_a.png",
         "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2024_2024-09-11_shift-2_english/q11_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -225,7 +235,12 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The figures in the series follow a specific visual progression. By carefully analyzing the pattern, it is observed that the next figure logically matches with Option 1, which completes the series.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Which figure should replace the question mark (?) if the following series were to be continued?",
+      "option_images": {
+        "a": "img/papers/2024_2024-09-11_shift-2_english/q11_opt_a.png",
+        "c": "img/papers/2024_2024-09-11_shift-2_english/q11_opt_c.png"
+      }
     },
     {
       "id": 12,
@@ -242,12 +257,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Step-by-Step Solution Step 1: Rewrite the Expression Replace: ‘+’ with ‘–’ and ‘–’ with ‘+’ ‘×’ with ‘÷’ and ‘÷’ with ‘×’ Original Expression: 41 − 54 × 6 ÷ 9 + 7 After Interchanging: 41 + 54 ÷ 6 × 9 − 7 Step 2: Solve the Modified Expression Follow BODMAS (Bracket, Order, Division, Multiplication, Addition, Subtraction): First, perform Division and Multiplication: 54 ÷ 6 = 9 and 9 × 9 = 81 Substitute back into the expression: 41 + 81 − 7 Step 3: Perform Addition and Subtraction 41 + 81 = 122 122",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the number that will come in the place of the question mark (?), if ‘+’ and ‘–’ are interchanged and ‘×’ and ‘÷’ are interchanged. 41 – 54 × 6 ÷ 9 + 7 = ?"
     },
     {
       "id": 13,
       "section": "reasoning",
-      "text": "Three statements are followed by three conclusions numbered I, II and III. You have to consider these statements to be true, even if they seem to be at variance with commonly known facts. Decide which of the given conclusions logically follow/s from the given statements. Statements: All pens are pages. Some pages are pins. Some pins are boards. Conclusions: (I) Some pins are pens. (II) Some boards are pages. (III) Some pens are boards.",
+      "text": "Three statements are followed by three conclusions numbered I, II and III. You have to consider these statements to be true, even if they seem to be at variance with commonly known facts. Decide which of the given conclusions logically follow/s from the given statements.\n\nStatements:\nAll pens are pages.\nSome pages are pins.\nSome pins are boards.\n\nConclusions:\n(I) Some pins are pens. (II) Some boards are pages. (III) Some pens are boards.",
       "options": {
         "a": "Only conclusion I follows.",
         "b": "None of the conclusions follow.",
@@ -259,7 +275,8 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "From the statements: • \"All pens are pages\" does not directly imply that some pins are pens. • \"Some pins are boards\" and \"Some pages are pins\" do not suggest any relationship between boards and pages. • None of the conclusions logically follow the given statements. Thus, the correct answer is: None of the conclusions follow.",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "Three statements are followed by three conclusions numbered I, II and III. You have to consider these statements to be true, even if they seem to be at variance with commonly known facts. Decide which of the given conclusions logically follow/s from the given statements.<br><br><br><strong>Statements:</strong><br>All pens are pages.<br>Some pages are pins.<br>Some pins are boards.<br><br><br><strong>Conclusions:</strong><br>(I) Some pins are pens. (II) Some boards are pages. (III) Some pens are boards."
     },
     {
       "id": 14,
@@ -276,7 +293,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Expression: P − Q + R ÷ S × T P − Q: \"P is the son of Q\" This means P is the son of Q. Q + R: \"Q is the wife of R\" This means Q is the wife of R and R is the husband of Q. R ÷ S: \"R is the father of S\" This means R is the father of S. S × T: \"S is the husband of T\" This means S is the husband of T and T is the wife of S. Combining All Relationships - S is the husband of T, so T is the wife of S. - R is the father of S. - Q is the wife of R. - P is the son of Q, and therefore also the son of R. F",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language: A + B means ‘A is the wife of B’. A – B means ‘A is the son of B’. A × B means ‘A is the husband of B’. A ÷ B means ‘A is the father of B’. Based on the above, how is P related to T if ‘P – Q + R ÷ S × T’?"
     },
     {
       "id": 15,
@@ -293,7 +311,9 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "‘Lavish’ and ‘Austere’ are antonyms. Similarly, the antonym of ‘Prejudiced’ is ‘Impartial’. Thus, the correct answer is: Impartial.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "‘Lavish’ is related to ‘Austere’ in the same way as ‘Prejudiced’ is related to ‘________’. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.)",
+      "question_image": "img/papers/2024_2024-09-11_shift-2_english/q15_question.png"
     },
     {
       "id": 16,
@@ -310,7 +330,8 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "By carefully analyzing the figure (X) and the options, it is observed that Option 3 contains the same figure (X) embedded without any rotation. Thus, Option 3 is correct.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the option figure in which the given figure (X) is embedded (rotation is NOT allowed)."
     },
     {
       "id": 17,
@@ -327,7 +348,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The word ‘JEALOUS’ in alphabetical order becomes ‘AEJLOSU’. Comparing the original and rearranged positions: • J → moved • E → unchanged • A → unchanged • L → unchanged • O → moved • U → moved • S → moved. Thus, the positions of three letters (E, A, and L) remain unchanged. Therefore, the correct answer is **Three**.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "The position of how many letters will remain unchanged if each of the letters in the word ‘JEALOUS’ is arranged in the English alphabetical order?"
     },
     {
       "id": 18,
@@ -344,7 +366,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The given series can be completed by analyzing the alternating and repeating patterns of 'C' and 'W'. By filling the blanks with **WWCWWWCW**, the sequence follows a consistent and logical pattern: 1. _ C → W C 2. _ W → W W 3. _ _ → W C 4. _ C → W. Thus, the correct option is **WWCWWWCW**.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that represents the letters that when sequentially placed from left to right in the blanks below will complete the letter series. _ C _ W _ _ _ C _ W _ _"
     },
     {
       "id": 19,
@@ -361,7 +384,11 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "From the two positions of the dice: • In the first position, the faces adjacent to \"1\" are observed. • In the second position, the opposite face of the number \"1\" is determined logically by eliminating common adjacent faces. It is concluded that the number on the face opposite to \"1\" is 6.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Two different positions of the same dice are given below. Which is the number on the face opposite the face containing 1?",
+      "option_images": {
+        "a": "img/papers/2024_2024-09-11_shift-2_english/q19_opt_a.png"
+      }
     },
     {
       "id": 20,
@@ -378,7 +405,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The relationship between the pairs of words involves shifting each letter forward in the alphabet by a specific pattern: • For TRAINER → VTCIQHU: T → V (+2), R → T (+2), A → C (+2), I → Q (+8), N → H (+6), E → U (+16), R → U (+4). • For RADIANT → TCFIDQW: R → T (+2), A → C (+2), D → F (+2), I → I (0), A → D (+3), N → Q (+3), T → W (+4). Applying the same shifting logic to CUSHION: C → E (+2), U → W (+2), S → U (+2), H → H (0), I → L (+3), O → R (+3), N → Q (+4). Thus, the correct word is **EWUHL",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and fourth term is related to the third term. TRAINER : VTCIQHU :: RADIANT : TCFIDQW :: CUSHION : ?"
     },
     {
       "id": 21,
@@ -395,7 +423,8 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Count triangles in each pentagon A regular pentagon can be divided into 5 triangles by drawing lines from the center to each vertex. Both pentagons (left and right) are divided into 5 triangles each. Total triangles in both pentagons: 10 triangles.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "How many triangles are there in the given figure?"
     },
     {
       "id": 22,
@@ -412,7 +441,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "To decode the pattern: 1. The letters in each word are substituted based on a specific shifting logic in the alphabet. 2. For 'VAIN' → 'OKBY': V → O (-7), A → K (+10), I → B (-7), N → Y (+10). 3. Following the same pattern for 'VERB': V → C, E → T, R → F, B → Y. Thus, 'VERB' is coded as **CTFY**.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, &#x27;VAIN&#x27; is written as &#x27;OKBY&#x27; and &#x27;VAST&#x27; is written as &#x27;UUBY&#x27;. How will &#x27;VERB&#x27; be written in that language?"
     },
     {
       "id": 23,
@@ -429,7 +459,8 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "To determine the correct mirror image: 1. Reflect the figure horizontally along the MN axis. 2. Ensure all elements are inverted accurately as per mirror reflection rules. After careful analysis, the correct mirror image corresponds to **Option 1**.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below."
     },
     {
       "id": 24,
@@ -446,7 +477,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "c",
       "explanation": "The given letter clusters follow specific alphabetical patterns: 1. GDI → Alternating sequence (+2, -2). 2. XUZ → Alphabetical progression with gaps (+2, -2). 3. LKP → Does not follow the same alternating sequence as the others. 4. SPU → Follows a similar alternating sequence. Thus, **LKP** is the odd one out.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Four letter-clusters have been given out of which three are alike in some manner and one is different. Select the one that is different. (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter cluster.)"
     },
     {
       "id": 25,
@@ -463,7 +495,8 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "To determine the unfolded pattern: 1. Visualize the paper folds and cuts symmetrically. 2. Reflect the cuts along the folds to identify the resulting pattern. 3. After unfolding, the cuts form a symmetrical shape matching **Option 3**.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded?"
     },
     {
       "id": 26,
@@ -480,7 +513,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The Taxus wallichiana Zucc, also known as the Himalayan yew, is primarily found in the Himalayan regions of India, particularly in states like Himachal Pradesh and Uttarakhand. It is valued for its medicinal properties, especially for extracting taxol, a drug used in cancer treatment.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Taxus wallichiana Zucc (Himalayan yew) is a medicinal plant found in which of the following states?"
     },
     {
       "id": 27,
@@ -497,7 +531,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The nucleus is primarily responsible for storing genetic material (DNA) and regulating cellular activities like growth, metabolism, and reproduction. Lipid metabolism occurs in other cell organelles, such as the smooth endoplasmic reticulum, not the nucleus. Thus, Option 1 is incorrectly matched.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following pairs is INCORRECTLY matched?"
     },
     {
       "id": 28,
@@ -514,7 +549,8 @@
       "topic": "Indian History — Lucent GK Chapter 4-8",
       "correct_answer": "b",
       "explanation": "The Battle of Plassey (1757) is considered the formal beginning of the British Raj in India because it marked the British East India Company's decisive victory over the Nawab of Bengal, Siraj-ud-Daulah, and his French allies. This victory allowed the British to establish political and economic control over Bengal, which became the foundation for their subsequent expansion and dominance in India. This battle effectively marked the start of British colonial rule in the subcontinent.",
-      "lucent_reference": "Indian History — Lucent GK Chapter 4-8"
+      "lucent_reference": "Indian History — Lucent GK Chapter 4-8",
+      "text_html": "Which of the following battles is considered the formal beginning of the British Raj in India?"
     },
     {
       "id": 29,
@@ -531,7 +567,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "As of 2022, **Mizoram** has the least number of operational airports among the options. Mizoram, being a smaller northeastern state with challenging terrain, has only one operational airport, **Lengpui Airport**.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following Indian states has the least number of operational airports as of 2022?"
     },
     {
       "id": 30,
@@ -548,7 +585,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "c",
       "explanation": "**K C Wheare**, a constitutional expert, praised the amending feature of the Indian Constitution by stating, \"This variety in the amending process is wise but is rarely found.\" He referred to the flexibility and rigidity balance in the amendment provisions under Article 368 of the Indian Constitution.",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Who among the following, while praising the amending feature of the Indian Constitution said that ‘This variety in the amending process is wise but is rarely found’?"
     },
     {
       "id": 31,
@@ -565,7 +603,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "In 2023, **Ustad Zakir Hussain**, the renowned tabla maestro, was honored with the **Padma Vibhushan**, the second-highest civilian award in India. He has made significant contributions to Indian classical music on a global platform.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Tabla player, Ustad Zakir Hussain was awarded which of the following awards by the Government of India in 2023?"
     },
     {
       "id": 32,
@@ -582,7 +621,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "Both **Gangubai Hangal** and **Prabha Atre** were exponents of the **Kirana Gharana**, one of the most prominent schools of Hindustani classical music. The Kirana Gharana is known for its emphasis on melody and vocal techniques.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Gangu Bai Hangal and Prabha Atre were exponents of the ___________ Gharana."
     },
     {
       "id": 33,
@@ -599,7 +639,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "Indian javelin thrower **Neeraj Chopra** won the **Zurich Diamond League final 2022** in September 2022. This victory marked a historic achievement as he became the first Indian to win a Diamond League title.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following famous Indian athletes won the Zurich Diamond League final 2022 in September 2022?"
     },
     {
       "id": 34,
@@ -616,7 +657,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The **19th World Table Tennis Championships** was held in **Mumbai, India, in 1952**. This was a significant event for Indian sports history as it showcased India's capability to host major international sports tournaments.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following Table Tennis World Championship events was held in India?"
     },
     {
       "id": 35,
@@ -633,7 +675,8 @@
       "topic": "English Comprehension — Lucent English section",
       "correct_answer": "a",
       "explanation": "Matching the concepts in column A to their correct descriptions in column B results in the following pairing: a. Devaluation → 5 b. Depreciation → 1 c. Deflation → 2 d. Exchange control → 3 Thus, the correct answer is Option 1.",
-      "lucent_reference": "English Comprehension — Lucent English section"
+      "lucent_reference": "English Comprehension — Lucent English section",
+      "text_html": "Answer: a Explanation: Matching the concepts in column A to their correct descriptions in column B results in the following pairing: Thus, the correct answer is Option 1."
     },
     {
       "id": 36,
@@ -650,7 +693,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "When **haloalkanes**, aryl halides, or vinyl halides react with **magnesium metal** in dry ether, they form the **Grignard reagent**. Grignard reagents are important in organic synthesis for forming carbon-carbon bonds.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "When haloalkanes and aryl and vinyl halides react with magnesium metal they yield which reagent?"
     },
     {
       "id": 37,
@@ -667,7 +711,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "Fishes have a **two-chambered heart**, consisting of one atrium and one ventricle. The blood flows in a single circulatory pathway where deoxygenated blood is pumped to the gills for oxygenation and then circulated to the body.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "How many chambers are there in the heart of fishes?"
     },
     {
       "id": 38,
@@ -684,7 +729,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "According to the **NITI Aayog report of 2023**, **Kerala** has the lowest percentage of its population classified as multidimensionally poor. Kerala's high Human Development Index (HDI) and focus on education and healthcare contribute to this achievement.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "As per the report of the NITI Aayog in 2023, which among the following states in India has the lowest percentage of the total population that is multidimensionally poor?"
     },
     {
       "id": 39,
@@ -701,7 +747,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The diopter (D) is the unit of measurement for the optical power of a lens. Optical power is the reciprocal of the focal length (in meters) of the lens: Power (D) = .",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "What is the unit of measurement for optical power of the lens?"
     },
     {
       "id": 40,
@@ -718,7 +765,8 @@
       "topic": "Economics — Lucent GK Chapter 17-18",
       "correct_answer": "d",
       "explanation": "The Government of India allowed automatic approval of **up to 74%** Foreign Direct Investment (FDI) by the Reserve Bank of India in nine specified categories of industries. This reform aims to attract foreign investments and boost economic growth.",
-      "lucent_reference": "Economics — Lucent GK Chapter 17-18"
+      "lucent_reference": "Economics — Lucent GK Chapter 17-18",
+      "text_html": "The Government of India allowed automatic approval of _____% of FDI by Reserve Bank of India in nine categories of industries."
     },
     {
       "id": 41,
@@ -735,7 +783,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The last Sultan of the Delhi Sultanate was **Ibrahim Lodi**. He was defeated and killed by Babur in the Battle of Panipat (1526), which marked the beginning of the Mughal Empire in India. ​ focal length (in meters) 1",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following was the last sultan of Delhi Sultanate?"
     },
     {
       "id": 42,
@@ -752,7 +801,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The **Durand Cup** is a football tournament, not related to Indian domestic cricket. The other three trophies—**Duleep Trophy**, **Deodhar Trophy**, and **Ranji Trophy**—are prestigious tournaments in Indian domestic cricket.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following cups/trophies is NOT related to the Indian domestic cricket?"
     },
     {
       "id": 43,
@@ -769,7 +819,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "**Neap tides** occur when the **sun and moon are at right angles to each other** relative to the Earth. During this phase, the gravitational forces of the sun and moon partially cancel each other out, causing lower tidal ranges.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In the context of water bodies, Neap Tides occur:"
     },
     {
       "id": 44,
@@ -786,7 +837,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "**Chittani Ramachandra Hegde** was a renowned exponent of **Yakshagana**, a traditional dance-drama art form of Karnataka. He played a crucial role in popularizing and preserving this folk art form.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Chittani Ramachandra Hegde was associated with which of the following dances?"
     },
     {
       "id": 45,
@@ -803,7 +855,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The **Jagannath Temple in Puri** houses the idols of **Jagannath**, **Balabhadra**, and **Subhadra**. Lord Jagannath represents Lord Krishna, Balabhadra represents Balarama, and Subhadra is their sister.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The idols of which three Gods are installed in Jagannath Temple, Puri?"
     },
     {
       "id": 46,
@@ -820,7 +873,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "**Anna Chandy** became the first Indian woman to serve as a judge at a High Court. She was appointed to the **Kerala High Court** in 1959. Her contributions marked a significant milestone for women's representation in the Indian judiciary.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Anna Chandy, the first Indian woman to serve as a judge at a high court, was appointed in which High Court?"
     },
     {
       "id": 47,
@@ -837,7 +891,8 @@
       "topic": "Current Affairs — Lucent + monthly CA",
       "correct_answer": "b",
       "explanation": "The **NIPUN Bharat Scheme** (National Initiative for Proficiency in Reading with Understanding and Numeracy) was launched by the **Ministry of Education** in July 2021. It aims to achieve foundational literacy and numeracy for children in primary schools by 2026-27.",
-      "lucent_reference": "Current Affairs — Lucent + monthly CA"
+      "lucent_reference": "Current Affairs — Lucent + monthly CA",
+      "text_html": "As of July 2021, the NIPUN Bharat Scheme was launched by which of the following Ministries?"
     },
     {
       "id": 48,
@@ -854,7 +909,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "d",
       "explanation": "**Article 57** of the Indian Constitution states that the President of India is eligible for re-election to the office. There is no limit to the number of terms a person can serve as the President of India.",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Which Article of the Constitution of India expressly provides that the President is eligible for re-election?"
     },
     {
       "id": 49,
@@ -871,7 +927,8 @@
       "topic": "Indian History — Lucent GK Chapter 4-8",
       "correct_answer": "d",
       "explanation": "**Champaran**, in Bihar, was the site where Mahatma Gandhi led the **Champaran Satyagraha** in 1917. This was Gandhi’s first significant movement in India, aimed at addressing the grievances of peasants forced to grow indigo under exploitative conditions imposed by British planters.",
-      "lucent_reference": "Indian History — Lucent GK Chapter 4-8"
+      "lucent_reference": "Indian History — Lucent GK Chapter 4-8",
+      "text_html": "In which of the following cities did Mahatma Gandhi lead the peasant movement against the imposed indigo cultivation by the British planters?"
     },
     {
       "id": 50,
@@ -888,7 +945,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "According to the **Ashrama system** of Vedic life, life was divided into four stages: 1. **Brahmacharya** (student life) 2. **Grihastha** (householder life) 3. **Vanaprastha** (hermit stage or retirement) 4. **Sanyasa** (renunciation). Thus, **Vanaprastha** is the third stage of life.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "According to the Ashrama system of Vedic life, which of the following was the third stage of life?"
     },
     {
       "id": 51,
@@ -905,7 +963,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "d",
       "explanation": "When the midpoints of two sides of a triangle are joined, the triangle is divided into four smaller triangles of equal area. Here, M, N, and S are the midpoints of sides PQ, PR, and QR, respectively. The line segments MN, NS, and MS form a smaller triangle MNS and divide △PQR into 4 equal areas. Given: Area of △PQR = 46 cm² Since the triangle is divided into four equal parts: Area of one small triangle = Area of △PQR ÷ 4 = 46 ÷ 4 = 11.5 cm² The quadrilateral MNRQ is formed by removing the centra",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "In ∆ PQR, M, N, and S are the mid-points of sides PQ, PR and QR, respectively. If the area of the ∆ PQR is 46 cm2, what is the area (in cm2) of the quadrilateral MNRQ?"
     },
     {
       "id": 52,
@@ -922,7 +981,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Let the original salary be 100 units. 1. After a 25% increase: . 2. After a 12% decrease: . The net change = . Thus, there is a **10% increase** in the salary.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The salary of a worker is first increased by 25%, then it is decreased by 12%. The percentage change in his salary is:"
     },
     {
       "id": 53,
@@ -939,7 +999,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: Pipe A fills the tank in 6 hours, so its rate of filling = 1/6 tank/hour. Due to the leak, the tank fills in 8 hours. Combined rate = 1/8 tank/hour. Let the leak's emptying rate be L. The combined rate of Pipe A and the leak can be expressed as: Filling rate of A - Leak's emptying rate = Net filling rate (1/6) - L = (1/8) Substitute and simplify: 100 + 25 = 125 units 125 −(12% of 125) = 125 −15 = 110 units 110 −100 = 10 units L = (1/6) - (1/8) Take the LCM of 6 and 8, which is 24: L = (4/",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "Pipe A usually fills a tank in 6 hours. But due to a leak at the bottom of the tank, it takes extra 2 hours to fill the tank. If the tank is full, then how much time will it take to get emptied due to the leak?"
     },
     {
       "id": 54,
@@ -956,7 +1017,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Step 1: Use complementary angle identities From trigonometric identities, we know: 1. cosec(90° − x) = sec(x) and cos(90° − x) = sin(x). Rewrite the terms in the expression: - cosec 56° = sec 34° (since 56° + 34° = 90°). - cos 59° = sin 31° (since 59° + 31° = 90°). The expression becomes: (sec 34° cos 34°) − (sin 31° sec 31°). Step 2: Simplify the terms - sec 34° cos 34° = 1 (since sec x × cos x = 1). - sin 31° sec 31° = 1 (since sec x = 1/cos x and sin x/cos x = tan x). The expression simplifie",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "Evaluate the value of (cosec56∘ cos34∘−cos59∘ cosec31∘)."
     },
     {
       "id": 55,
@@ -973,7 +1035,8 @@
       "topic": "Data Interpretation — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Difference in Total Sales Step 1: Total Sales of Manufacturer M2 (2016 to 2019) From the table, the sales for M2 are: 2016: 160 2017: 170 2018: 180 2019: 190 Add these values: 160 + 170 + 180 + 190 = 700 (in hundreds) = 70,000 Step 2: Total Sales of Manufacturer M4 (2016 to 2019) From the table, the sales for M4 are: 2016: 200 2017: 210 2018: 220 2019: 230 Add these values: 200 + 210 + 220 + 230 = 860 (in hundreds) = 86,000 Step 3: Difference in Sales Now, subtract the total sales of M2 from M4:",
-      "lucent_reference": "Data Interpretation — Lucent Maths"
+      "lucent_reference": "Data Interpretation — Lucent Maths",
+      "text_html": "The following table shows the sale of cars of five manufacturers from 2016 to 2020. (All the figures are in hundreds) Manufacturer 2016 2017 2018 2019 2020 M1 180 190 200 210 220 M2 160 170 180 190 200 M3 190 200 210 220 230 M4 200 210 220 230 240 M5 210 220 230 240 250 What is the difference between the total number of sales of manufacturer M2 and the total number of sales of manufacturer M4 during the years 2016 to 2019?"
     },
     {
       "id": 56,
@@ -990,7 +1053,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Highest Marks Percentage To determine the subject where Akshay scored the highest percentage, calculate the percentage for each subject using the formula: Percentage = (Marks Obtained / Total Marks) × 100 Step-by-Step Calculations: English: Percentage = (73 / 100) × 100 = 73% Hindi: Percentage = (56 / 80) × 100 = 70% Science: Percentage = (45 / 75) × 100 = 60% Mathematics: Percentage = (90 / 125) × 100 = 72% IT: Percentage = (45 / 60) × 100 = 75% Conclusion: Akshay scored the highest percentage ",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The following table shows scores in different subjects obtained by Akshay in school. Study the table and answer the question. In which subject did he score the highest marks (in %)? Subject Marks Obtained 73 100 Hindi 56 80 Science 45 75 Mathematics 90 125 IT 45 60"
     },
     {
       "id": 57,
@@ -1007,7 +1071,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "To calculate the time, we use the simple interest formula: . 1. Total amount = Principal + Simple Interest → . Thus, . 2. Substitute values into the formula: . Simplify for : . Thus, the correct answer is **6 years**.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "How many years will it take for ₹8,400 to amount to ₹11,928 at a simple interest rate of 7% per annum?"
     },
     {
       "id": 58,
@@ -1024,7 +1089,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "d",
       "explanation": "The formula for the area of a square in terms of its diagonal is: , where is the diagonal. 1. Given diagonal . 2. Substitute the value into the formula: . Thus, the correct answer is **11.52 m2**.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "Find the area of a square, one of whose diagonals is 4.8 m long."
     },
     {
       "id": 59,
@@ -1041,7 +1107,8 @@
       "topic": "Number System — Lucent Maths Ch. 1-3",
       "correct_answer": "a",
       "explanation": "A number divisible by both 2 and 5 must end in **0** (a common multiple of 2 and 5). SI = ​ 100 P×R×T 11, 928 = 8, 400 + SI SI = 11, 928 −8, 400 = 3, 528 3, 528 = ​ 100 8,400×7×T T T = ​ = 8,400×7 3,528×100 6 years Area = ​ 2 d2 d d = 4.8 m Area = ​ = 2 (4.8)2 ​ = 2 23.04 11.52 m2 1. Checking the options: 63840 → Ends in 0, divisible by both 2 and 5. 20792 → Ends in 2, not divisible by 5. 37915 → Ends in 5, not divisible by 2. 37254 → Ends in 4, not divisible by 5. Thus, the correct answer is **",
-      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3",
+      "text_html": "Which of the following numbers is divisible by both 2 and 5?"
     },
     {
       "id": 60,
@@ -1058,7 +1125,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Step 1: Convert the mixed fraction to an improper fraction 7⅕ = (7 × 5 + 1) ÷ 5 = 36 ÷ 5 Step 2: Find the mean proportional of 36 ÷ 5 and 245 The formula for the mean proportional of two numbers, a and b, is: Mean Proportional = √(a × b) Here, a = 36 ÷ 5, and b = 245. Mean Proportional = √(36 ÷ 5 × 245) = √(36 × 245) ÷ √5 = √8820 ÷ √5 Step 3: Simplify the mean proportional The mean proportional simplifies to 42. Step 4: Divide by the even prime number The only even prime number is 2. Quotient = ",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "Find the quotient, when the mean proportional of 71/5 and 245 is divided by an even prime number."
     },
     {
       "id": 61,
@@ -1075,7 +1143,8 @@
       "topic": "Data Interpretation — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Step 1: Growth Rate from October to November October circulation = 200189 November circulation = 204913 Growth Rate = (204913 - 200189) ÷ 200189 × 100 Growth Rate = 4724 ÷ 200189 × 100 ≈ 2.36% Step 2: Growth Rate from November to December November circulation = 204913 December circulation = 211885 Growth Rate = (211885 - 204913) ÷ 204913 × 100 Growth Rate = 6972 ÷ 204913 × 100 ≈ 3.40% Step 3: Average Growth Rate To find the average growth rate for October to December: Average Growth Rate = (Grow",
-      "lucent_reference": "Data Interpretation — Lucent Maths"
+      "lucent_reference": "Data Interpretation — Lucent Maths",
+      "text_html": "The following bar graph shows the circulation growth of a magazine ABC from July 2022 to December 2022. During October to December, there was an even growth rate, the average of which is (correct up to one decimal place)."
     },
     {
       "id": 62,
@@ -1092,7 +1161,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Step 1: Simplify the expression inside the brackets Expression = [4/3 of (26 + 4) − 11⅔] (26 + 4) = 30 11⅔ = (11 × 3 + 2) ÷ 3 = 35 ÷ 3 Expression = 4/3 of 30 − 35 ÷ 3 = (4 ÷ 3) × 30 − 35 ÷ 3 = 120 ÷ 3 − 35 ÷ 3 = (120 − 35) ÷ 3 = 85 ÷ 3 Step 2: Divide 1020 by the simplified value 1020 ÷ (85 ÷ 3) = 1020 × (3 ÷ 85) = (1020 × 3) ÷ 85 = 3060 ÷ 85 = 36 Thus, the correct answer is (2) 36.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Simplify: 1020 ÷ [4/3 of (26 + 4) − 11⅔]."
     },
     {
       "id": 63,
@@ -1109,7 +1179,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "a",
       "explanation": "The ratio of the areas of two similar triangles is equal to the square of the ratio of their corresponding sides. Let the ratio of the corresponding sides be . Then: . Taking the square root on both sides: . Thus, the ratio of their corresponding sides is **5 : 12**.",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "If the ratio of the areas of two similar triangles is 25 : 144, the ratio of their corresponding sides is:"
     },
     {
       "id": 64,
@@ -1126,7 +1197,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "x : y ​ = ( y x) 2 ​ 144 25 ​ = y x ​ = ​ 144 ​ 25 ​ 12 5 Step 1: Calculate the total number of plastic bats for each company Plastic bats = Total bats − Wooden bats For each company, the calculation is as follows: P: 1,00,000 − 65% of 1,00,000 = 1,00,000 − 65,000 = 35,000 Q: 1,00,000 − 70% of 1,00,000 = 1,00,000 − 70,000 = 30,000 R: 1,00,000 − 60% of 1,00,000 = 1,00,000 − 60,000 = 40,000 S: 1,00,000 − 70% of 1,00,000 = 1,00,000 − 70,000 = 30,000 T: 1,00,000 − 50% of 1,00,000 = 1,00,000 − 50,000",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Five different companies, P, Q, R, S, and T, manufacture plastic and wooden bats. These bats are labelled as Brand A or Brand B. The table below shows the percentage of wooden bats out of the total bats manufactured by each company and the ratio of plastic bats labelled as Brand A to Brand B. Each company manufactures 1,00,000 bats. Study the table carefully and answer the question that follows: Company Wooden bats Brand A : Brand B P 65% 3 : 7 Q 70% 7 : 8 R 60% 19 : 6 S 70% 7 : 8 T 50% 2 : 3 Taking all companies together, how many plastic bats of Brand B have been manufactured?"
     },
     {
       "id": 65,
@@ -1143,7 +1215,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "The prime numbers between 50 and 76 are: **53, 59, 61, 67, 71, and 73**. To find the average, sum up these numbers: . Number of prime numbers = 6. 53 + 59 + 61 + 67 + 71 + 73 = 384 Average = . Thus, the correct answer is **64**.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Find the average of the prime numbers lying between 50 and 76."
     },
     {
       "id": 66,
@@ -1160,7 +1233,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "d",
       "explanation": "Step 1: Understand the given information We have a right triangle △ABC where ∠ABC = 90°, and sin(A) = 1⁄2. By definition, sin(A) = Opposite side ÷ Hypotenuse. Step 2: Assign sides based on sin(A) Let the hypotenuse = 2 and the opposite side to ∠A = 1 (since sin(A) = 1 ÷ 2). Step 3: Find the adjacent side using Pythagoras theorem Hypotenuse2 = Opposite2 + Adjacent2 22 = 12 + Adjacent2 4 = 1 + Adjacent2 Adjacent2 = 3 Adjacent = √3. Step 4: Calculate cos(C) For ∠C, cos(C) = Adjacent side (to ∠C) ÷ ",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "In a triangle △ABC, the ∠ABC = 90°. If sin(A) = 1⁄2, then cos(C) is equal to:"
     },
     {
       "id": 67,
@@ -1177,7 +1251,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "​ = Count Sum of numbers ​ = 6 384 64 Step 1: Recall the identity for cubes The numerator follows the identity: a3 − b3 = (a − b)(a2 + ab + b2) Here, a = 4.2 and b = 1.2. Numerator = (4.2 − 1.2)((4.2)2 + (4.2 × 1.2) + (1.2)2) = (3)((4.2)2 + (4.2 × 1.2) + (1.2)2). Step 2: Simplify the numerator (4.2)2 = 17.64, (4.2 × 1.2) = 5.04, (1.2)2 = 1.44. Numerator = (3)(17.64 + 5.04 + 1.44) = (3)(24.12) = 72.36. Step 3: Simplify the denominator Denominator = (4.2)2 + 5.04 + (1.2)2 = 17.64 + 5.04 + 1.44 = 2",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Simplify: (4.2)3 − (1.2)3⁄(4.2)2 + 5.04 + (1.2)2"
     },
     {
       "id": 68,
@@ -1194,7 +1269,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Step 1: Rewrite the equations Equation 1: 0.4x + 0.16y = 1.7 Equation 2: 0.3x + 0.12y = 3.4 Step 2: Simplify the equations Divide Equation 1 by 0.4 and Equation 2 by 0.3 to express them in a simpler form: Equation 1: x + 0.4y = 4.25 Equation 2: x + 0.4y = 11.33 Step 3: Compare the two simplified equations Both equations have the same left-hand side (x + 0.4y), but the right-hand sides (4.25 and 11.33) are not equal. This indicates that the system of equations is inconsistent and has no solution.",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "If 0.4x + 0.16y = 1.7 and 0.3x + 0.12y = 3.4, then which of the following is correct?"
     },
     {
       "id": 69,
@@ -1211,7 +1287,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "Step 1: Understand the problem Let the borrowed amount be P. R receives an 8% return on the principal, which means R earns 8% of P. If R had invested the same amount directly in the scheme, he would have earned 13% (8% + 5%) on P. Step 2: Calculate the gain The percentage gain for R would be 13% on the principal amount P if invested directly. Thus, the correct answer is 13%.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "S borrowed some amount from R and promised to pay him 8% interest. Then S invested the borrowed amount in a scheme, upon which he earned a profit of 5% after paying R, the principal amount with interest. How much percentage R would have gained if he had invested in the scheme directly?"
     },
     {
       "id": 70,
@@ -1228,7 +1305,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Step 1: Simplify the terms We use trigonometric identities: tan 60° = √3, cot 60° = 1/√3, sec 30° = 2/√3, sin 60° = √3/2, cos 30° = √3/2, and cos 60° = 1/2. Substitute these values: Numerator = (4/3)(√3)2 + 3(√3/2)2 − 2(2/√3)2 − (3/4)(1/√3)2 = (4/3)(3) + 3(3/4) − 2(4/3) − (3/4)(1/3) = 4 + 9/4 − 8/3 − 1/4 Denominator = sin 60° cos 30° − cos 60° sin 30° = (√3/2)(√3/2) − (1/2)(1/2) = 3/4 − 1/4 = 2/4 = 1/2. Step 2: Divide numerator by denominator Simplify to get 6 2⁄3.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "Find the value of: ⅔ tan260° + 3 cos230° − 2 sec230° − 3⁄4 cot260°⁄[sin 60° cos 30° − cos 60° sin 30°]"
     },
     {
       "id": 71,
@@ -1245,7 +1323,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "a",
       "explanation": "Step 1: Understand the properties of an isosceles triangle AB = AC implies ∠B = ∠C. In any triangle, the sum of the angles is 180°. Step 2: Solve for ∠B ∠B + ∠C + ∠A = 180° ∠B + ∠B + 80° = 180° 2∠B = 100° ∠B = 50°. Thus, the correct answer is 50°.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "In a triangle △ABC, AB = AC and ∠A = 80°, then find ∠B."
     },
     {
       "id": 72,
@@ -1262,7 +1341,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "Step 1: Define the variables Let the marked price = 100 units. Cost price = 75% of the marked price = 75 units. Selling price = Marked price − 15% discount = 100 − 15 = 85 units. Step 2: Calculate the gain percentage Gain = Selling price − Cost price = 85 − 75 = 10 units. Gain percentage = (Gain/Cost price) × 100 = (10/75) × 100 = 13.33%. Thus, the correct answer is 13.33%.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The cost price of a bat is 75% of the marked price. Calculate the gain percentage after allowing a discount of 15%."
     },
     {
       "id": 73,
@@ -1279,7 +1359,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Step 1: Understand congruence and corresponding sides When two triangles are congruent, their corresponding sides and angles are equal. Here, △ABC is congruent to △RPQ, so: AB corresponds to RP, BC corresponds to PQ, and AC corresponds to RQ. Step 2: Identify the side corresponding to PQ From the correspondence, the side of △ABC that matches PQ is BC. Thus, the correct answer is BC.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "△ABC and △RPQ are congruent, then the side of △ABC that corresponds to PQ is:"
     },
     {
       "id": 74,
@@ -1296,7 +1377,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Step 1: Calculate the relative speed The relative speed of the policeman with respect to the thief = (11 − 10) km/h = 1 km/h. Convert the relative speed to m/min: 1 km/h = 1000 m/60 min = 50/3 m/min. Step 2: Calculate the distance covered by the policeman relative to the thief In 9 minutes, the relative distance covered = Relative speed × Time = (50/3) × 9 = 150 m. Step 3: Determine the remaining distance Initial distance between them = 200 m. Distance after 9 minutes = 200 − 150 = 50 m. Thus, t",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "A thief is noticed by a policeman from a distance of 200 m. The thief starts running and the policeman chases him. The thief and the policeman run at the rate of 10 km/h and 11 km/h, respectively. How long will it take for the policeman to catch the thief?"
     },
     {
       "id": 75,
@@ -1313,7 +1395,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Step 1: Recall the identity The expression (1.552 + 0.552 + 1.55 × 0.55) follows the formula: (a2 + b2 + ab) = (a + b)(a2 − ab + b2). Step 2: Apply the formula Here, a = 1.55 and b = 0.55. Simplify: (1.552 + 0.552 + 1.55 × 0.55) = (1.55 + 0.55)((1.55)2 − (1.55)(0.55) + (0.55)2). Step 3: Expand and simplify (1.55 + 0.55) = 2. The expanded form simplifies to: 2((1.55)2 − (1.55)(0.55) + (0.55)2) = 1.553 − 0.553. Thus, the correct answer is 1.553 − 0.553.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "The value of the expression (1.552 + 0.552 + 1.55 × 0.55) is equal to:"
     },
     {
       "id": 76,
@@ -1330,7 +1413,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The error is in the phrase **\"as his health is not more good\"**. The correct phrase should be **\"as his health is not good anymore\"** or **\"as his health is not better\"**. Thus, the correct answer is **Option 4**.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. Neither my brother nor my brothers-in-law / attended the meeting / as his health is not more good."
     },
     {
       "id": 77,
@@ -1347,7 +1431,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The correct sequence is **QRPO**: - Q: \"in a world that can be\" - R: \"harsh and challenging\" - P: \"kindness and empathy\" - O: \"bring light and positivity\". The sentence becomes: **\"In a world that can be harsh and challenging, kindness and empathy bring light and positivity.\"** Thus, the correct answer is **Option 3**.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Parts of a sentence are given below in jumbled order. Select the option that arranges the parts in the correct sequence to form a meaningful sentence. (P) kindness and empathy (Q) in a world that can be (O) bring light and positivity (R) harsh and challenging"
     },
     {
       "id": 78,
@@ -1364,7 +1449,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The word **\"recieved\"** is incorrectly spelt. The correct spelling is **\"received\"**. Thus, the correct answer is **Option 1**.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the INCORRECTLY spelt word from the given sentence. She recieved an award for her outstanding performance."
     },
     {
       "id": 79,
@@ -1381,7 +1467,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The idiom **\"To read between the lines\"** means to **understand more than what the words suggest** or to find hidden meanings. Thus, the correct answer is **Option 4**.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate meaning of the given idiom: To read between the lines"
     },
     {
       "id": 80,
@@ -1398,7 +1485,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The word **\"Deficient\"** means **lacking** or **insufficient**. The opposite of this would be **\"Ample\"**, which means **plentiful** or **sufficient**. Thus, the correct answer is **Option 3**.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the word OPPOSITE in meaning to the given word: Deficient"
     },
     {
       "id": 81,
@@ -1415,7 +1503,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The word **\"Meander\"** means to wander aimlessly or move in a winding manner. The antonym of \"meander\" is **\"Direct\"**, which means to proceed in a straight path or act without deviation. Thus, the correct answer is **Option 4**.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate ANTONYM of the given word: Meander"
     },
     {
       "id": 82,
@@ -1432,7 +1521,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The word **\"jeopardise\"** means to put someone or something in danger. The antonym of \"jeopardise\" is **\"Safeguard\"**, which means to protect or ensure safety. Thus, the correct answer is **Option 1**.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate ANTONYM of the underlined word in the following sentence: **In Shakespeare&#x27;s The Merchant of Venice, Shylock&#x27;s connivance aimed to jeopardise Antonio&#x27;s life.**"
     },
     {
       "id": 83,
@@ -1449,7 +1539,8 @@
       "topic": "Reading Comprehension — daily RC practice",
       "correct_answer": "c",
       "explanation": "The correct word to complete the sentence is **\"pursuit\"**, which means the act of chasing or seeking to catch someone. The fugitives avoided being chased or pursued by the police. Thus, the correct answer is **Option 3**.",
-      "lucent_reference": "English Comprehension — Lucent English section"
+      "lucent_reference": "English Comprehension — Lucent English section",
+      "text_html": "Select the most appropriate option to fill in the blank: Two of the fugitives managed to remain free by adeptly avoiding the ____________ of the police."
     },
     {
       "id": 84,
@@ -1466,7 +1557,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct spelling is **\"Conscientious\"**, which means being diligent, careful, or governed by one's conscience. The other options contain incorrect spellings. Thus, the correct answer is **Option 3**.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the correctly spelt word."
     },
     {
       "id": 85,
@@ -1483,7 +1575,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct sentence is: **\"The programme on TV was now showing the blurred faces of the inmates of the rehabilitation centre.\"** - \"Was now showing\" is the correct tense and structure. - \"Blurred faces\" is the appropriate phrase instead of \"blurring faces,\" which is grammatically incorrect. Thus, the correct answer is Option 2.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that can replace the underlined phrase and make the sentence grammatically correct: The programme on TV was now shown the blurring faces of the inmates of the rehabilitation centre. rehabilitation centre. rehabilitation centre. rehabilitation centre. rehabilitation centre."
     },
     {
       "id": 86,
@@ -1500,7 +1593,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The correct sequence is **DCAB**: - D: \"Cod liver oil is a nutritional supplement.\" - C: \"This supplement is made from the liver of cod fish.\" - A: \"It contains high levels of Vitamin A and D.\" - B: \"Cod liver oil is thus used to treat arthritis.\" This order presents the information logically. Thus, the correct answer is **Option 3**.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Given below are four jumbled sentences. Select the option that gives their correct logical sequence."
     },
     {
       "id": 87,
@@ -1517,7 +1611,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The one-word substitute for **\"a person who is trained to travel in a spacecraft\"** is **\"Astronaut\"**. - An **Anthropologist** studies human societies and cultures. - An **Alchemist** practices ancient chemical science. - A **Curator** manages a museum or collection. Thus, the correct answer is **Option 1**.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words: A person who is trained to travel in a spacecraft."
     },
     {
       "id": 88,
@@ -1534,7 +1629,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The word **\"Merit\"** means **a quality deserving praise or reward**. A synonym for \"merit\" is **\"Virtue\"**, which means moral excellence or goodness. - \"Fatigue\" means tiredness. - \"Oblique\" means indirect or slanted. - \"Residue\" means remaining part. Thus, the correct answer is **Option 3**.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the given word: Merit"
     },
     {
       "id": 89,
@@ -1551,7 +1647,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The word **\"Jovial\"** means **cheerful, happy, and good-humored**. A synonym for \"jovial\" is **\"Cheerful\"**. - \"Miserable\" means very unhappy. - \"Solemnity\" refers to being serious or grave. - \"Profane\" refers to something irreverent or unholy. Thus, the correct answer is **Option 3**.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the given word: Jovial"
     },
     {
       "id": 90,
@@ -1568,7 +1665,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "To change the sentence **\"Each candidate was making tall promises\"** into passive voice: 1. The object \"tall promises\" becomes the subject. 2. \"Was making\" (past continuous tense) changes to \"were being made\" in passive voice. 3. The agent \"by each candidate\" is added. Thus, the correct answer is **Option 1**.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that expresses the given sentence in passive voice: Each candidate was making tall promises."
     },
     {
       "id": 91,
@@ -1585,7 +1683,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The idiom **\"Jump the gun\"** means **to do something too soon or act prematurely**, often before the proper time or before being instructed to begin. Thus, the correct answer is **Option 4**.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate meaning of the given idiom: Jump the gun"
     },
     {
       "id": 92,
@@ -1602,7 +1701,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The word **\"consort\"** means **a companion, spouse, or partner**, especially in a royal context. - \"Foe\" means an enemy. - \"Alcoholic\" is unrelated to the sentence. - \"Enemy\" means an adversary. Thus, the synonym of \"consort\" is **\"Partner\"** (Option 4).",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate synonym of the underlined word in the given sentence: Layla is the Sultan’s consort."
     },
     {
       "id": 93,
@@ -1619,7 +1719,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The error is in the phrase **\"he is as smarter as\"**. The correct comparative structure is **\"he is as smart as\"**, since \"as...as\" requires the positive degree of the adjective. Thus, the correct answer is **Option 2**.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Parts of the following sentence have been given as options. Select the option that contains an error: Rahul thinks he is as smarter as his friends in the class."
     },
     {
       "id": 94,
@@ -1636,7 +1737,8 @@
       "topic": "English Comprehension — Lucent English section",
       "correct_answer": "d",
       "explanation": "Rearranged: QOPSR Q: \"Among the world’s poorest countries\" — This sets the context for the statement. O: \"population is expected to triple in\" — Continues with what will happen in these countries. P: \"the next 50 years\" — Specifies the timeline for the population increase. S: \"whereas many rich countries will see\" — Introduces a contrasting idea. R: \"population shrinkage in that period\" — Completes the contrast. Final Statement: \"Among the world’s poorest countries, population is expected to tri",
-      "lucent_reference": "English Comprehension — Lucent English section"
+      "lucent_reference": "English Comprehension — Lucent English section",
+      "text_html": "In the given question, a statement divided into different segments is given. Rearrange all the segments to form a coherent statement: O: population is expected to triple in P: the next 50 years Q: among the world’s poorest countries R: population shrinkage in that period S: whereas many rich countries will see"
     },
     {
       "id": 95,
@@ -1653,12 +1755,13 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "To convert the sentence **\"The car was repaired by the mechanic\"** into active voice: 1. The subject \"The mechanic\" comes first. 2. The verb \"was repaired\" (past tense passive) changes to \"repaired\" (past tense active). Thus, the correct answer is **Option 4**.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that expresses the following sentence in active voice: The car was repaired by the mechanic."
     },
     {
       "id": 96,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn't make (1) _________ about a man's character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ . Select the most appropriate option to fill in blank number 1:",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn't make (1) _________ about a man's character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ .\n\nSelect the most appropriate option to fill in blank number 1:",
       "options": {
         "a": "ascend",
         "b": "derivations",
@@ -1670,12 +1773,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct word is **\"assumptions\"**, which means making judgments or guesses without sufficient evidence. Thus, the correct answer is **Option 4**.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn&#x27;t make (1) _________ about a man&#x27;s character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ .<br><br><br>Select the most appropriate option to fill in blank number 1:"
     },
     {
       "id": 97,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn't make (1) _________ about a man's character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ . Select the most appropriate option to fill in blank number 2.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn't make (1) _________ about a man's character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ .\n\nSelect the most appropriate option to fill in blank number 2.",
       "options": {
         "a": "admits",
         "b": "shows",
@@ -1687,12 +1791,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct word is **\"looks\"**, which fits the context of the sentence referring to a man's outward appearance. Thus, the correct answer is **Option 4**.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn&#x27;t make (1) _________ about a man&#x27;s character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ .<br><br><br>Select the most appropriate option to fill in blank number 2."
     },
     {
       "id": 98,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn't make (1) _________ about a man's character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ . Select the most appropriate option to fill in blank number 3.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn't make (1) _________ about a man's character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ .\n\nSelect the most appropriate option to fill in blank number 3.",
       "options": {
         "a": "grumpy",
         "b": "ecstatic",
@@ -1704,12 +1809,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct word is **\"grumpy\"**, which means irritable or bad-tempered. Thus, the correct answer is **Option 1**.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn&#x27;t make (1) _________ about a man&#x27;s character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ .<br><br><br>Select the most appropriate option to fill in blank number 3."
     },
     {
       "id": 99,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn't make (1) _________ about a man's character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ . Select the most appropriate option to fill in blank number 4.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn't make (1) _________ about a man's character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ .\n\nSelect the most appropriate option to fill in blank number 4.",
       "options": {
         "a": "bitterest",
         "b": "strangest",
@@ -1721,12 +1827,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct word is **\"kindest\"**, which contrasts the \"rough exteriors\" with their considerate and kind nature. Thus, the correct answer is **Option 4**.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn&#x27;t make (1) _________ about a man&#x27;s character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ .<br><br><br>Select the most appropriate option to fill in blank number 4."
     },
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn't make (1) _________ about a man's character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ . Select the most appropriate option to fill in blank number 5. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn't make (1) _________ about a man's character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ .\n\nSelect the most appropriate option to fill in blank number 5. Answers",
       "options": {
         "a": "within",
         "b": "personality",
@@ -1738,7 +1845,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct word is **\"within\"**, which means having inner beauty or goodness that is not dependent on outward appearance. Thus, the correct answer is **Option 1**.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn&#x27;t make (1) _________ about a man&#x27;s character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ .<br><br><br>Select the most appropriate option to fill in blank number 5. Answers"
     }
   ],
   "pdf_path": "question_papers/2024/2024-09-11_shift-2_english.pdf"

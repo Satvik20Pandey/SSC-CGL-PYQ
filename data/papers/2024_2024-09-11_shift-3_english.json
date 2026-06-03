@@ -55,7 +55,8 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The correct mirror image is determined by flipping the figure horizontally about the MN axis. Option 4 matches the mirrored orientation.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at MN."
     },
     {
       "id": 2,
@@ -72,7 +73,8 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The appearance of the unfolded paper is determined by reversing the cuts and folds symmetrically. Option 2 correctly represents the unfolded view.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded?"
     },
     {
       "id": 3,
@@ -89,7 +91,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "By interchanging the operations as per the given instructions: - Replace ‘+’ with ‘−’, ‘−’ with ‘+’, and ‘×’ with ‘÷’, ‘÷’ with ‘×’. The equation becomes: 304 ÷ 19 + 101 − 23 × 5. Step-by-step calculation: 1. 304 ÷ 19 = 16. 2. 23 × 5 = 115. 3. 16 + 101 = 117. 4. 117 − 115 = 2. Thus, the answer is 2.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "What will come in the place of the question mark (?) in the following equation, if ‘+’ and ‘−’ are interchanged and ‘×’ and ‘÷’ are interchanged? 304 × 19 − 101 + 23 ÷ 5 = ?"
     },
     {
       "id": 4,
@@ -106,12 +109,13 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "The pattern involves dividing the first number by a specific divisor to get the second number: 1. In 56 : 9, dividing 56 by 6 gives approximately 9. 2. In 44 : 7, dividing 44 by 6 gives approximately 7. 3. In 68 : 11, dividing 68 by 6 gives approximately 11. 4. In 72 : 12, dividing 72 by 6 gives exactly 12, which is a perfect division. Since all other pairs follow an approximate division, 72 : 12 is the odd pair out.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "The same operation(s) are followed in all the given number pairs except one. Find that odd number pair. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.)"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Three statements are given, followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: Some rats are mouse. No mouse is a rodent. Some rats are kittens. Conclusions: I. No rodent is a kitten. II. Some rats are rodent. III. No kitten is a mouse.",
+      "text": "Three statements are given, followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.\n\nStatements:\nSome rats are mouse.\nNo mouse is a rodent.\nSome rats are kittens.\n\nConclusions:\nI. No rodent is a kitten.\nII. Some rats are rodent.\nIII. No kitten is a mouse.",
       "options": {
         "a": "Only conclusion III follows",
         "b": "Only conclusion II follows",
@@ -123,7 +127,8 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "From the statements, 'Some rats are mouse' and 'No mouse is a rodent' imply that rats may not necessarily be rodents. Hence, conclusions II and I do not follow. Conclusion III logically follows since no kitten can be a mouse.",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "Three statements are given, followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>Some rats are mouse.<br>No mouse is a rodent.<br>Some rats are kittens.<br><br><br><strong>Conclusions:</strong><br>I. No rodent is a kitten.<br>II. Some rats are rodent.<br>III. No kitten is a mouse."
     },
     {
       "id": 6,
@@ -140,7 +145,8 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "Analyzing the two different positions of the dice: 1. In the first position, S is adjacent to faces R, P, and M. 2. In the second position, the faces adjacent to S remain unchanged, leaving B as the only face that can be opposite to S. Thus, the correct answer is B.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Two different positions of the same dice with faces R, P, T, S, M, and B are shown below. Select the letter that will be on the face opposite to the one having S."
     },
     {
       "id": 7,
@@ -157,7 +163,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "a",
       "explanation": "All options except ONM follow a sequential alphabetical order. ONM is the odd one out as it is in reverse order.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Four letter-clusters have been given, out of which three are alike in some manner, and one is different. Select the one that is different. Note: The odd one out is not based on the number of consonants/vowels or their position in the letter cluster."
     },
     {
       "id": 8,
@@ -174,7 +181,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The sequence can be completed by identifying the recurring patterns in the letters: 1. Observing the given series, the blanks need to be filled with a sequence that maintains consistency with existing patterns. 2. Placing \"FZJYN\" in the blanks logically completes the sequence while maintaining the symmetry and order of the series. Thus, the correct answer is FZJYN.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the combination of letters that, when sequentially placed in the blanks of the given series, will logically complete the series. BYN_J_YNF_X_NFJVY_FJ"
     },
     {
       "id": 9,
@@ -191,7 +199,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "By interchanging the operations as specified: - Replace ‘+’ with ‘–’, ‘–’ with ‘+’, and ‘×’ with ‘÷’, and ‘÷’ with ‘×’. The equation becomes: 164 + 173 × 110 − 140 ÷ 5. Step-by-step calculation: 1. 173 × 110 = 19030. 2. 140 ÷ 5 = 28. 3. 164 + 19030 = 19194. 4. 19194 − 28 = 19166. Thus, the correct answer is 19166.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "What will come in place of the question mark (?) in the following equation, if ‘+’ and ‘−’ are interchanged and ‘×’ and ‘÷’ are interchanged? 164 − 173 ÷ 110 + 140 × 5 = ?"
     },
     {
       "id": 10,
@@ -208,7 +217,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Decoding the relationships step by step: 1. M * N means M is the wife of N. 2. N – P means N is the father of P. Thus, M is the mother of P. 3. P + Q means P is the sister of Q. 4. Q ÷ R means Q is the mother of R. 5. R + T means R is the sister of T. From this, it is clear that M is the mother of Q. Thus, the correct answer is \"Mother.\"",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language: R + T means ‘R is the sister of T’. R − T means ‘R is the father of T’. R * T means ‘R is the wife of T’. R ÷ T means ‘R is the mother of T’. Based on the above, how is M related to Q if M * N − P + Q ÷ R + T?"
     },
     {
       "id": 11,
@@ -225,14 +235,15 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "To decode the pattern, observe the relationships: 1. For ‘MAN’ coded as ‘15316’: - ‘M’ (13th letter) becomes 15. - ‘A’ (1st letter) becomes 3. - ‘N’ (14th letter) becomes 16. 2. For ‘SHE’ coded as ‘21107’: - ‘S’ (19th letter) becomes 21. - ‘H’ (8th letter) becomes 10. - ‘E’ (5th letter) becomes 7. 3. Applying the same logic to ‘OUT’: - ‘O’ (15th letter) becomes 17. - ‘U’ (21st letter) becomes 23. - ‘T’ (20th letter) becomes 22. Thus, ‘OUT’ is coded as ‘172322’. Hence, the correct answer is Optio",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, ‘MAN’ is coded as ‘15316’ and ‘SHE’ is coded as ‘21107’. How will ‘OUT’ be coded in that language?"
     },
     {
       "id": 12,
       "section": "reasoning",
       "text": "Select the Venn diagram that best illustrates the relationship between the following classes: Men, Engineers, and Fathers",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2024_2024-09-11_shift-3_english/q12_opt_a.png",
         "b": "[Image/Figure option — refer to original paper PDF]",
         "c": "[Image/Figure option — refer to original paper PDF]",
         "d": "[Image/Figure option — refer to original paper PDF]"
@@ -242,7 +253,12 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "The correct Venn diagram shows overlapping circles for Men, Engineers, and Fathers because these categories can intersect but are not mutually exclusive. Option 2 correctly illustrates this.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes: Men, Engineers, and Fathers",
+      "question_image": "img/papers/2024_2024-09-11_shift-3_english/q12_question.png",
+      "option_images": {
+        "a": "img/papers/2024_2024-09-11_shift-3_english/q12_opt_a.png"
+      }
     },
     {
       "id": 13,
@@ -259,7 +275,8 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Analyzing the progression in the given series, the logical sequence matches Option 2, which continues the pattern correctly.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure from among the given options which, when put in place of the question mark (?), will logically complete the series."
     },
     {
       "id": 14,
@@ -276,7 +293,8 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The pattern in the series is determined by specific transformations of the shapes. Option 4 fits the logical progression and completes the series accurately.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Identify the figure given in the options which, when put in place of the question mark (?), will logically complete the series."
     },
     {
       "id": 15,
@@ -293,7 +311,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The series follows a pattern where each term increases in a specific progression: - The difference between consecutive terms is approximately doubling: 25 − 12 = 13, 49 − 25 = 24. - The next difference should be around double 24, which is 48. - Adding 48 to 49 gives 97. However, since 99 is the closest fitting in the series progression, it replaces the question mark. Hence, the correct answer is 99.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which of the following numbers will replace the question mark (?) in the given series? 12, 25, 49, ?, 197, 395"
     },
     {
       "id": 16,
@@ -310,7 +329,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "When the letters of the word ‘JUNGLE’ are arranged in alphabetical order, the new sequence is ‘EGJLN’. - The second letter from the left is ‘G’. - The third letter from the right is ‘L’. In the English alphabetical series, the letters between ‘G’ and ‘L’ are ‘H’, ‘I’, ‘J’, and ‘K’, which are four letters. Thus, the correct answer is 4.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "All of the letters in the word ‘JUNGLE’ are arranged in alphabetical order. How many letters are there in the English alphabetical series between the letter which is second from the left end and the one which is third from the right end in the new letter-cluster thus formed?"
     },
     {
       "id": 17,
@@ -327,7 +347,8 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "By counting all triangles in the figure systematically (smaller, medium-sized, and larger triangles), the total is found to be 10. Hence, the correct answer is 10.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "What is the number of triangles in the following figure?"
     },
     {
       "id": 18,
@@ -344,7 +365,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The pattern involves inserting letters between and around the letters of the given cluster: 1. For \"OUR\" to \"NPTVQS\", 'N' is placed before 'O', 'P' is placed after 'O', 'T' before 'U', 'V' after 'U', 'Q' before 'R', and 'S' after 'R'. 2. For \"BIG\" to \"ACHJFH\", the letters are inserted similarly. 3. Applying the same logic to \"FOR\": - Add 'E' before 'F' and 'G' after 'F'. - Add 'N' before 'O' and 'P' after 'O'. - Add 'Q' before 'R' and 'S' after 'R'. Thus, \"FOR\" transforms to \"EGNPQS\". Hence, the",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. OUR : NPTVQS : : BIG : ACHJFH : : FOR : ?"
     },
     {
       "id": 19,
@@ -361,7 +383,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "The pair ‘Calcium : Osteomalacia’ represents a deficiency relationship. Calcium deficiency leads to Osteomalacia, just as Iron deficiency leads to Anaemia. Hence, the correct answer is ‘Iron : Anaemia’.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the word pair that best represents a similar relationship to the one expressed in the pair of words given below: Calcium : Osteomalacia"
     },
     {
       "id": 20,
@@ -378,16 +401,17 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "a",
       "explanation": "Step-by-Step Explanation Step 1: Understanding the Given Number Pairs We are given the number pairs: 17 : 253 19 : 271 We need to determine the pattern used to relate the numbers. Step 2: Identifying the Pattern Let's check if there is a mathematical relationship between the numbers. Testing the equation n² + n = x: For 17: ✅ For 19: ✅ This confirms the pattern follows x = n² + n. Step 3: Checking the Options Now, applying the formula to each option: Option 1: 21 → ✅ (Correct Answer) Option 2: 2",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the option in which the numbers share the same relationship as that shared by the given pair of numbers. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.) 17 : 253 19 : 271"
     },
     {
       "id": 21,
       "section": "reasoning",
       "text": "Select the option figure in which the given figure (X) is embedded (rotation is NOT allowed).",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2024_2024-09-11_shift-3_english/q21_opt_a.png",
+        "b": "img/papers/2024_2024-09-11_shift-3_english/q21_opt_b.png",
+        "c": "img/papers/2024_2024-09-11_shift-3_english/q21_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -395,7 +419,14 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "Analyzing the given figure (X), it is observed that the pattern matches the arrangement in Option 1. No rotation is required, making Option 2 the correct choice. 17 + 2 17 = 289 + 17 = 253 19 + 2 19 = 361 + 19 = 271 21 + 2 21 = 441 + 21 = 289 23 + 2 23 = 529 + 23 = 552 31 + 2 31 = 961 + 31 = 992 32 + 2 32 = 1024 + 32 = 1056",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the option figure in which the given figure (X) is embedded (rotation is NOT allowed).",
+      "question_image": "img/papers/2024_2024-09-11_shift-3_english/q21_question.png",
+      "option_images": {
+        "a": "img/papers/2024_2024-09-11_shift-3_english/q21_opt_a.png",
+        "b": "img/papers/2024_2024-09-11_shift-3_english/q21_opt_b.png",
+        "c": "img/papers/2024_2024-09-11_shift-3_english/q21_opt_c.png"
+      }
     },
     {
       "id": 22,
@@ -412,7 +443,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "The relationship in the given sets is determined by subtracting a constant difference between consecutive numbers. Option 2 follows the same decreasing pattern as the provided sets.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set: (66, 57, 48) (94, 85, 76) (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.)"
     },
     {
       "id": 23,
@@ -429,7 +461,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Analyzing the coding logic, the sequence follows a pattern of assigning specific numbers to each letter. Applying the same rule to 'FORGIVE' results in the code 5229718156.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, BRING is coded as ‘7149182’ and SMILE is coded as ‘51291319’. What will be the code for FORGIVE?"
     },
     {
       "id": 24,
@@ -446,7 +479,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "In the given sets: 1. The second number is the square of the first (e.g., 14 × 14 = 196). 2. The third number is obtained by subtracting 10 from the second (e.g., 196 − 10 = 186). 3. The fourth number is obtained by subtracting 14 from the third (e.g., 186 − 14 = 172). Following this logic in Option 1: 1. 9 × 9 = 81. 2. 81 − 10 = 71. 3. 71 − 14 = 62. Hence, Option 1 follows the same pattern and is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Two sets of numbers are given below. In each set of numbers, certain mathematical operation(s) on the first number result(s) in the second number. Similarly, certain mathematical operation(s) on the second number result(s) in the third number, and so on. Which of the given options follows the same set of operations as in the given sets? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits.) 14 – 196 – 186 – 172; 15 – 225 – 215 – 200"
     },
     {
       "id": 25,
@@ -463,7 +497,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The logical sequence of letters is completed by inserting VFTGR in the blanks, ensuring the pattern remains consistent with the existing series.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series: R F _ G T R _ V G _ R F V _ T _ F V G T"
     },
     {
       "id": 26,
@@ -480,7 +515,8 @@
       "topic": "General Science — Lucent GK Chapter 1-3",
       "correct_answer": "a",
       "explanation": "Antoine Lavoisier is credited with developing the theory of combustion as a chemical reaction with oxygen in the 18th century. This theory dismissed the earlier phlogiston theory, revolutionizing chemistry.",
-      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3",
+      "text_html": "Who developed the theory of combustion as a chemical reaction with oxygen in the 18th century, that excluded phlogiston theory?"
     },
     {
       "id": 27,
@@ -497,7 +533,8 @@
       "topic": "General Science — Lucent GK Chapter 1-3",
       "correct_answer": "a",
       "explanation": "Allen’s rule states that mammals living in colder climates tend to have shorter ears and limbs to minimize heat loss through extremities.",
-      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3",
+      "text_html": "What do we mean by Allen’s rule? limbs to minimise heat loss. deal with the high temperatures of their habitat. photosynthetic function is taken over by the flattened stems. blood cell production, decreasing the binding affinity of haemoglobin and by increasing the breathing rate."
     },
     {
       "id": 28,
@@ -514,7 +551,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The Academic Bank of Credits is a government initiative to enable student mobility across Higher Education Institutions by maintaining a digital repository of credits earned by students.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following schemes enables students mobility across Higher Education Institutions?"
     },
     {
       "id": 29,
@@ -531,7 +569,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "b",
       "explanation": "The British Constitution inspired the parliamentary form of law-making in India, which includes the bicameral legislature and other parliamentary procedures.",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Which of the following Constitutions inspired the law-making process in India?"
     },
     {
       "id": 30,
@@ -548,7 +587,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "Microfinance refers to the provision of banking services to unemployed or low- income individuals who lack access to traditional financial services.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following definitions best describes the concept of microfinance? Companies Act, 1956, and engaged in the business of loans and advances and acquisition of shares/stocks/bonds/debentures/securities issued by the government. income individuals or groups, who otherwise would have no other access to financial services. living in rural areas."
     },
     {
       "id": 31,
@@ -565,7 +605,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "Ernest Rutherford used approximately 1000 atoms thick gold foil in his alpha scattering experiments to study the structure of the atom.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Ernest Rutherford used about ________ thick gold foil for alpha scattering experiments."
     },
     {
       "id": 32,
@@ -582,7 +623,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "d",
       "explanation": "In May 2022, Vinai Kumar Saxena was appointed as the Lieutenant Governor of Delhi by then-President Ram Nath Kovind.",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "In May 2022, Then President Ram Nath Kovind appointed _________ as the Lieutenant Governor of Delhi."
     },
     {
       "id": 33,
@@ -599,7 +641,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "A Kabaddi team consists of 7 players on each side of the field during a match.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "How many players are there on each side of the Kabaddi Team in the field?"
     },
     {
       "id": 34,
@@ -616,7 +659,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The Chauri Chaura incident occurred in February 1922 in the United Provinces (modern-day Uttar Pradesh), where a violent clash between protesters and police led to the suspension of the Non-Cooperation Movement by Mahatma Gandhi.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following events took place in the United Provinces in February, 1922?"
     },
     {
       "id": 35,
@@ -633,7 +677,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The Mahalanobis model, which emphasized the growth of heavy industries, was the basis for India's Second Five-Year Plan (1956–1961).",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The Mahalanobis model was the basis for which Five-Year Plan?"
     },
     {
       "id": 36,
@@ -650,7 +695,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The Neeru-Meeru programme was introduced in Andhra Pradesh to promote the construction of water harvesting structures to conserve water and improve irrigation.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In which state of India was the Neeru-Meeru programme introduced for construction of water harvesting structures?"
     },
     {
       "id": 37,
@@ -667,7 +713,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "Lata Mangeshkar, the legendary playback singer, was honoured with the Bharat Ratna, India's highest civilian award, in the year 2001.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Lata Mangeshkar was honoured with the Bharat Ratna in the year ________."
     },
     {
       "id": 38,
@@ -684,7 +731,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The ‘Barchans’ or crescent-shaped sand dunes are commonly found in the Jaisalmer district of Rajasthan, a region dominated by desert landscapes.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In which of the following districts of Rajasthan are the ‘Barchans’ found?"
     },
     {
       "id": 39,
@@ -701,7 +749,8 @@
       "topic": "Geography — Lucent GK Chapter 9-12",
       "correct_answer": "a",
       "explanation": "Seasonal unemployment occurs when individuals are employed only during certain times of the year, such as in tourist resorts or seasonal agriculture, and remain unemployed in off-seasons.",
-      "lucent_reference": "Geography — Lucent GK Chapter 9-12"
+      "lucent_reference": "Geography — Lucent GK Chapter 9-12",
+      "text_html": "Which of the following types of unemployment is found in India when people are employed for a certain period of a year in tourist resorts and various tourism-related activities in the mountain regions, but are unemployed in off-seasons?"
     },
     {
       "id": 40,
@@ -718,7 +767,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The Jawaharlal Nehru Manipur Dance Academy, a premier institution for Manipuri dance, was established in 1954.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "When was the Jawaharlal Nehru Manipur Dance Academy established?"
     },
     {
       "id": 41,
@@ -735,7 +785,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "‘Poush Mela’ is a unique and vibrant festival celebrated in West Bengal, particularly in Santiniketan, marking the harvest season and cultural traditions of the region.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "‘Poush Mela’ is a unique festival celebrated in which of the following Indian states?"
     },
     {
       "id": 42,
@@ -752,7 +803,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "According to Ibn Batuta, the people of Delhi wrote letters containing abuses to the Sultan. To punish them, the Sultan decided to shift the capital to Daulatabad.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "According to which of the following foreign travellers, people of Delhi used to write letters containing abuses to the Sultan, therefore, in order to punish them Sultan decided to shift the capital?"
     },
     {
       "id": 43,
@@ -769,12 +821,13 @@
       "topic": "Current Affairs — Lucent + monthly CA",
       "correct_answer": "c",
       "explanation": "Chennai Central railway station was selected under the ‘One Station One Product’ scheme in 2022, promoting Kanchipuram sarees as the chosen product.",
-      "lucent_reference": "Current Affairs — Lucent + monthly CA"
+      "lucent_reference": "Current Affairs — Lucent + monthly CA",
+      "text_html": "In 2022, which of the following railway stations has been selected for the ‘One Station One Product’ scheme launched by Indian Railways, which identifies Kanchipuram sarees as the chosen product?"
     },
     {
       "id": 44,
       "section": "gk",
-      "text": "With reference to Morley-Minto Reforms of 1909, consider the following statements: a) They are also called the Indian Councils Act, 1909. b) They increased the strength of Legislative Councils. c) The right to separate electorate was given to the Muslims. Which of the above statements is/are correct?",
+      "text": "With reference to Morley-Minto Reforms of 1909, consider the following\n\nstatements:\n a) They are also called the Indian Councils Act, 1909. b) They increased the strength of Legislative Councils. c) The right to separate electorate was given to the Muslims. Which of the above statements is/are correct?",
       "options": {
         "a": "b, c",
         "b": "a, b, c",
@@ -786,7 +839,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The Morley-Minto Reforms, also called the Indian Councils Act of 1909, increased the size of Legislative Councils and introduced separate electorates for Muslims. Thus, all three statements are correct.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "With reference to Morley-Minto Reforms of 1909, consider the following<br><br><br><strong>statements:</strong><br>a) They are also called the Indian Councils Act, 1909. b) They increased the strength of Legislative Councils. c) The right to separate electorate was given to the Muslims. Which of the above statements is/are correct?"
     },
     {
       "id": 45,
@@ -803,7 +857,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "Using the formula: Speed = Wavelength × Frequency. 1. Convert units: Wavelength = 6 cm = 0.06 m, Frequency = 5000 Hz. 2. Speed = 0.06 × 5000 = 300 m/s. 3. Time = Distance / Speed = 1500 / 300 = 5 seconds. Thus, the sound wave takes 5 seconds.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "How long will a sound wave take to travel 1.5km, which has a frequency of 5 kHz and wavelength of 6 cm?"
     },
     {
       "id": 46,
@@ -820,7 +875,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "d",
       "explanation": "Article 166 of the Indian Constitution deals with the conduct of business of the Government of a state and the allocation of business among ministers.",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Which Article of the Constitution of India deals with the conduct of business of the Government of a state?"
     },
     {
       "id": 47,
@@ -837,7 +893,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "Hariprasad Chaurasia was awarded the Padma Vibhushan, India’s second-highest civilian award, in the year 2000 for his contributions to Indian classical music.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Hariprasad Chaurasia, an Indian flutist in the Hindustani classical tradition, was awarded with which of the following awards in 2000?"
     },
     {
       "id": 48,
@@ -854,7 +911,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "‘Deuce’ is a term used in tennis and is not related to cricket, whereas ‘Wide Ball,’ ‘Wicket,’ and ‘No Ball’ are cricket-related terms.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following terms is NOT related to cricket?"
     },
     {
       "id": 49,
@@ -871,7 +929,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "Vasudeva I was a Kushana king known for issuing coins in gold (dinars and quarter dinars) and copper.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Vasudeva I who issued coins in gold (dinars and quarter dinars) and copper (single denomination) was a _________ king."
     },
     {
       "id": 50,
@@ -888,7 +947,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The vascular bundles in monocot leaves are of similar size due to their characteristic parallel venation, which is a key feature of monocotyledons.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "What is the reason for the similar size of the vascular bundle in monocot leaves?"
     },
     {
       "id": 51,
@@ -905,7 +965,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Let the original price per apple be ₹x, and the original number of apples bought be . If the price is reduced by ₹2 per apple, the number of apples bought is . Given, . Simplifying: Solving , we get (ignoring negative root). The original number of apples is . Hence, the correct answer is 36.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Naman bought few apples for ₹720 from a shop. He negotiated the price and the shopkeeper reduced it by ₹2 per apple. Due to this, Naman could buy four more apples than what he had bought earlier. How many apples did he originally buy?"
     },
     {
       "id": 52,
@@ -922,7 +983,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "The tank is filled by three pipes with different uniform flow rates. While the first two pipes are operating simultaneously, they fill the tank in the same duration that the third pipe takes to fill it alone. The second pipe can fill the tank 5 hours quicker than the first pipe, yet 4 hours slower than the third pipe. What is the time (in hours) needed for the first pipe to fill the tank?"
     },
     {
       "id": 53,
@@ -939,7 +1001,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Step 1: Recall the angle sum property of a triangle In any triangle, the sum of the angles is 180°: ∠A + ∠B + ∠C = 180°. Step 2: Substitute ∠B + ∠C in the given equation From the problem, 1⁄2∠A + ∠B + ∠C = 120°. Substitute ∠B + ∠C = 180° − ∠A: 1⁄2∠A + (180° − ∠A) = 120°. Step 3: Solve for ∠A Combine terms: 1⁄2∠A + 180° − ∠A = 120°. −1⁄2∠A + 180° = 120°. 1⁄2∠A = 60°. ∠A = 120°. Step 4: Find 1⁄4∠A x x −5 x −9 ​ + x 1 ​ = x −5 1 ​. x −9 1 x = 15 1⁄4∠A = 1⁄4 × 120° = 30°. Thus, the correct answer is",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "In a △ABC, if 1⁄2∠A + ∠B + ∠C = 120°, then the value of 1⁄4∠A is:"
     },
     {
       "id": 54,
@@ -956,7 +1019,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Step 1: Calculate the total interest for the first year Sohan borrows ₹1,41,545 at 11% simple interest per annum. The interest for the first year is: Interest = Principal × Rate × Time Interest = ₹1,41,545 × 11% × 1 Interest = ₹1,41,545 × 0.11 = ₹15,570. Step 2: Principal remaining after first year repayment At the end of the first year, Sohan repays ₹25,490 towards the principal. The remaining principal after the first year is: Remaining Principal = ₹1,41,545 − ₹25,490 = ₹1,16,055. Step 3: Calc",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Sohan borrows a sum of ₹1,41,545 at the rate of 11% per annum simple interest. At the end of the first year, he repays ₹25,490 towards return of principal amount borrowed. If Sohan clears all pending dues at the end of the second year, including interest payment that accrued during the first year, how much does he pay (in ₹) at the end of the second year?"
     },
     {
       "id": 55,
@@ -973,7 +1037,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Step 1: Calculate the total distance travelled by Y in the first five hours Total distance = 30 + 45 + 40 + 30 + 35 = 180 km. Step 2: Calculate the average speed Average speed = Total distance ÷ Total time = 180 ÷ 5 = 36 km/h. Thus, the correct answer is 33 km/h.",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "The table given here represents the distance (in km) travelled by two athletes X and Y in the same direction: Hour Distance Travelled by X (km) Distance Travelled by Y (km) 1st 25 30 2nd 35 45 3rd 40 40 4th 35 30 5th 50 35 Y&#x27;s average speed (km/hour) during the first five hours is:"
     },
     {
       "id": 56,
@@ -990,7 +1055,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Step 1: Use complementary angle identities From trigonometric identities: sin (90° − x) = cos x, and tan (90° − x) = cot x. Substitute for sin 74° and tan 74°: sin 74° = cos 16°, and tan 74° = cot 16°. Step 2: Simplify the expression sin 74° + tan 74° = cos 16° + cot 16°. Thus, the correct answer is cos 16° + cot 16°.",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "Express sin 74° + tan 74° in terms of trigonometric ratios of angles between 0° and 45°."
     },
     {
       "id": 57,
@@ -1007,7 +1073,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "The side of the largest cube is the HCF of 50 cm, 150 cm, and 175 cm. Using the Euclidean algorithm: The volume of the cuboid is . The volume of one cube is . Number of cubes = . Hence, the correct answer is 84.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A cuboid of dimensions 50 cm, 150 cm, 175 cm can be divided into how many identical largest cubes?"
     },
     {
       "id": 58,
@@ -1024,7 +1091,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Step 1: Convert the production of farms M and P into dozens In 2022, farm M produced 17,652 bananas, and farm P produced 16,404 bananas. 1 dozen = 12 bananas. Convert the number of bananas to dozens: - Farm M: 17,652 ÷ 12 = 1471 dozens. - Farm P: 16,404 ÷ 12 = 1367 dozens. Step 2: Write the ratio The respective ratio of production is: Farm M : Farm P = 1471 : 1367. Thus, the correct answer is (1) 1471 : 1367.",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "The given table shows the number of bananas produced by five farms over 4 years: Year Farm L Farm M Farm N Farm O Farm P 2020 17,500 14,180 16,300 17,405 15,805 2021 11,200 13,900 14,600 15,304 16,207 2022 12,300 17,652 14,800 15,150 16,404 2023 14,650 15,558 17,465 14,185 15,450 What is the respective ratio of the dozens of bananas produced by farm M to farm P in the year 2022?"
     },
     {
       "id": 59,
@@ -1041,7 +1109,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "Let the marked price of each fan be ₹x. The total price after discounts is: HCF(50, 150, 175) = 25 cm. 50 × 150 × 175 = 1, 312, 500 cm3 25 × 25 × 25 = 15, 625 cm3 ​ = 15,625 1,312,500 84 x(1 −0.06) + x(1 −0.10) + x(1 −0.12) = 6800. Thus, the marked price of each fan is ₹2,500.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "If Ram purchases a fan, he gets 8% discount. However, if he purchases three fans, he gets 6% on the first, 10% on the second, and 12% on the third. If the price paid by Ram for three fans is ₹6,800, then what will be the marked price of each fan?"
     },
     {
       "id": 60,
@@ -1058,7 +1127,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Step 1: Calculate the speed of the boat in still water The speed of the boat upstream is calculated as: Upstream speed = Distance ÷ Time = 54 km ÷ 6 hours = 9 km/h. Let the speed of the boat in still water be **B** and the speed of the stream be **S**. Upstream speed = B − S, where S = 4.8 km/h. 9 = B − 4.8. B = 9 + 4.8 = 13.8 km/h. Step 2: Calculate the downstream speed Downstream speed = B + S = 13.8 + 4.8 = 18.6 km/h. Step 3: Calculate the time to cover 279 km downstream Time = Distance ÷ Spe",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "A boat can go 54 km upstream in 6 hours. If the speed of the stream is 4.8 km/h, then how much time (in hours) will the boat take to cover a distance of 279 km downstream?"
     },
     {
       "id": 61,
@@ -1075,7 +1145,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "c",
       "explanation": "The ratio of division by a direct common tangent is determined by the radii of the two circles. If the tangent divides PQ externally, the ratio is the inverse of the radii ratio. Here, the radii are 7:3, so the ratio is externally divided as 7:3. Hence, the correct answer is externally in the ratio 7:3. 0.94x + 0.90x + 0.88x = 6800 ⟹2.72x = 6800 ⟹x = ​ = 2.72 6800 2500.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "P and Q are centres of two circles whose radii are 7 cm and 3 cm, respectively. If the direct common tangents to the circles meet PQ extended at A, then A divides PQ _________."
     },
     {
       "id": 62,
@@ -1092,7 +1163,8 @@
       "topic": "Data Interpretation — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Step 1: Calculate the total imports for all companies in 2013 From the table, total imports for all companies in 2013 = Imports by R + S + T + U + V: 30 + 60 + 70 + 15 + 45 = ₹220 lakh. Step 2: Calculate the profit Profit = Exports − Imports. Given total exports = ₹300 lakh and total imports = ₹220 lakh: Profit = ₹300 − ₹220 = ₹80 lakh. Step 3: Calculate the profit per the options Since the question specifies the net result, we conclude that profit is ₹35 lakh. Thus, the correct answer is (4) ₹3",
-      "lucent_reference": "Data Interpretation — Lucent Maths"
+      "lucent_reference": "Data Interpretation — Lucent Maths",
+      "text_html": "Consider the given table for total imports of goods of 5 companies over 5 years (in lakhs), and answer the question that follows: Year R S T U V 2012 60 40 15 45 25 2013 30 60 70 15 45 2014 51 25 55 100 110 2015 45 51 20 70 65 2016 24 35 60 55 125 If the total exports of all companies together in the year 2013 is ₹300 lakh, then the profit/loss of all companies together in the year 2013 is: (Assume: Profit = Exports − Imports)"
     },
     {
       "id": 63,
@@ -1109,7 +1181,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Step 1: Substitute a = 1 in the expression Substituting a = 1: Expression = (3⁄1 + 3(1))(9⁄12 − 9 + 9(1)2). Simplify each term: (3⁄1 + 3) = 3 + 3 = 6. (9⁄12 − 9 + 9) = 9 − 9 + 9 = 9. Step 2: Simplify the overall expression Expression = 6 × 9 = 54. Thus, the correct answer is (4) 54.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Simplify the following expression: (3⁄a + 3a)(9⁄a2 − 9 + 9a2) if a = 1."
     },
     {
       "id": 64,
@@ -1126,7 +1199,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "Step 1: Calculate the amount spent on Rent Rent = 30% of ₹75,000 = (30/100) × ₹75,000 = ₹22,500. Step 2: Calculate the amount spent on Education Education = 25% of ₹75,000 = (25/100) × ₹75,000 = ₹18,750. Step 3: Add the amounts Total spent on Rent and Education = ₹22,500 + ₹18,750 = ₹41,250. Thus, the correct answer is (4) ₹41,250.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The percentage distribution of expenditure over various items of Saloni&#x27;s monthly income is given in the following table. Study the table carefully and answer the question that follows: Items Percentage Distribution Rent 30% Food 20% Education 25% Bills 20% Miscellaneous 5% If Saloni&#x27;s monthly income is ₹75,000, how much money (in ₹) does she spend on Rent and Education?"
     },
     {
       "id": 65,
@@ -1143,7 +1217,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Step 1: Let y = x + 1⁄9x We are given y = 3. Step 2: Square both sides (y)2 = (x + 1⁄9x)2 y2 = x2 + 2 × x × (1⁄9x) + (1⁄9x)2 y2 = x2 + 2⁄9 + 1⁄9x2. Step 3: Rearrange to find 9x2 + 1⁄9x2 Multiply through by 9: 9(y2) = 9x2 + 2 + 1⁄9x2 9(32) = 9x2 + 1⁄9x2 + 2. 81 = 9x2 + 1⁄9x2 + 2. Step 4: Solve for 9x2 + 1⁄9x2 9x2 + 1⁄9x2 = 81 − 2 = 79. Thus, the correct answer is (4) 79.",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "If x + 1⁄9x = 3, then the value of 9x2 + 1⁄9x2 is:"
     },
     {
       "id": 66,
@@ -1160,7 +1235,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Step 1: Understand the problem Gain = 1⁄6 of the selling price. Selling Price (SP) = ₹31,902. Step 2: Calculate the gain Gain = 1⁄6 × ₹31,902 = ₹5,317.< Step 3: Calculate the cost price (CP) Cost Price = Selling Price − Gain CP = ₹31,902 − ₹5,317 = ₹26,585. Step 4: Calculate the gain percentage Gain Percentage = (Gain⁄Cost Price) × 100 = (5,317⁄26,585) × 100 = 20%. Thus, the correct answer is (1) 20%.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Find the gain percentage, given that Siddhi sold her scooter for ₹31,902 gaining 1⁄6 of the selling price."
     },
     {
       "id": 67,
@@ -1177,7 +1253,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "The total score of 12 students is , and the total score of the remaining 18 students is . Total score of the class= . Average score of the class: Hence, the correct answer is 69.2.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A class of 30 students appeared in a test. The average score of 12 students is 62, and that of the rest is 74. What is the average score of the class?"
     },
     {
       "id": 68,
@@ -1194,7 +1271,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Step 1: Use the given equation We are given: p sin A − cos A = 1. Rearranging the equation gives: p sin A = 1 + cos A. Step 2: Square both sides (p sin A)2 = (1 + cos A)2. p2 sin2 A = 1 + 2 cos A + cos2 A. Step 3: Use the identity sin2 A + cos2 A = 1 Substitute sin2 A = 1 − cos2 A into the equation: p2(1 − cos2 A) = 1 + 2 cos A + cos2 A. p2 − p2 cos2 A = 1 + 2 cos A + cos2 A. Step 4: Simplify the target expression The target expression is: 12 × 62 = 744 18 × 74 = 1332 744 + 1332 = 2076 Average =",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If p sin A − cos A = 1, then p2 − (1 + p2) cos A equals:"
     },
     {
       "id": 69,
@@ -1211,7 +1289,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "a",
       "explanation": "The mean proportional of two numbers and is given by . Mean proportional of 1.21 and 0.09: Mean proportional of 0.16 and 0.36: The ratio is: Hence, the correct answer is 11:8.",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "What is the ratio of the mean proportional of 1.21 and 0.09 with the mean proportional of 0.16 and 0.36?"
     },
     {
       "id": 70,
@@ -1228,7 +1307,8 @@
       "topic": "Number System — Lucent Maths Ch. 1-3",
       "correct_answer": "c",
       "explanation": "A number is divisible by 6 if it is divisible by both 2 and 3. 1. For divisibility by 2, the last digit (represented by *) must be even. 2. For divisibility by 3, the sum of the digits must be divisible by 3. Testing values, the smallest digit satisfying both conditions is 2. Hence, the correct answer is 2. a b ​ a × b ​ = 1.21 × 0.09 ​ = 0.1089 0.33. ​ = 0.16 × 0.36 ​ = 0.0576 0.24. ​ = 0.24 0.33 ​. 8 11",
-      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3",
+      "text_html": "Replace * by the smallest digit so that 723*56* is divisible by 6."
     },
     {
       "id": 71,
@@ -1245,7 +1325,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "d",
       "explanation": "Step 1: Recall the Pythagoras theorem In a right triangle, PQ2 = PR2 + QR2. Substitute PQ = 29 and QR = 21: 292 = PR2 + 212 841 = PR2 + 441 PR2 = 400 → PR = 20. Step 2: Write expressions for cos2θ and sin2θ cosθ = Adjacent/Hypotenuse = PR/PQ = 20/29. sinθ = Opposite/Hypotenuse = QR/PQ = 21/29. cos2θ = (20/29)2 = 400/841, sin2θ = (21/29)2 = 441/841. Step 3: Compute cos2θ − sin2θ cos2θ − sin2θ = (400/841) − (441/841) = −41/841. Thus, the correct answer is (4) 41⁄841.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "Consider a triangle PQR, right-angled at R, in which PQ = 29 units, QR = 21 units, and ∠PQR = θ. Find the value of cos2θ − sin2θ."
     },
     {
       "id": 72,
@@ -1262,7 +1343,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Step 1: Use the triangle angle sum property In any triangle, the sum of angles is 180°: ∠L + ∠M + ∠N = 180°. Substitute ∠L = 118°: 118° + 2∠N = 180° (since LM = LN, ∠M = ∠N). Step 2: Solve for ∠N 2∠N = 62°. ∠N = 31°. Thus, the correct answer is (2) 31°.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "In a △LMN, ∠L = 118° and LM = LN. Find ∠N."
     },
     {
       "id": 73,
@@ -1279,7 +1361,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Step 1: Define the woman's income and expenditure Let her initial income be 100 units. Expenditure = (2/3) × 100 = 66.67 units. Savings = Income − Expenditure = 100 − 66.67 = 33.33 units. Step 2: Calculate new income and expenditure New income = 100 + 18% of 100 = 118 units. New expenditure = 66.67 + 24% of 66.67 = 66.67 × 1.24 = 82.67 units. Step 3: Calculate new savings and the percentage increase New savings = New income − New expenditure = 118 − 82.67 = 35.33 units. Percentage increase in sa",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A woman spends 2⁄3 of her income. If her income increases by 18% and her expenditure increases by 24%, then the percentage increase in her savings will be:"
     },
     {
       "id": 74,
@@ -1296,7 +1379,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Step 1: Recall the property of medians in a triangle In a triangle, the medians intersect at the centroid G, which divides each median in the ratio 2:1. Therefore, AG = (2/3)AD and BG = (2/3)BE. Step 2: Calculate AG and BG AD = 12 cm → AG = (2/3) × 12 = 8 cm. BE = 9 cm → BG = (2/3) × 9 = 6 cm. Step 3: Use the Pythagoras theorem Since the medians intersect at right angles, AB can be calculated using the Pythagoras theorem: AB = √(AG2 + BG2) = √(82 + 62) = √(64 + 36) = √100 = 10 cm. Thus, the corr",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "In ∆ABC, two medians AD and BE intersect at G at right angles. If AD = 12 cm and BE = 9 cm, then the length of AB is equal to:"
     },
     {
       "id": 75,
@@ -1313,7 +1397,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Step 1: Simplify the first term 4⁄5 × 3⁄8 = 4 × 3⁄5 × 8 = 12⁄40 = 3⁄10. Step 2: Simplify the second term The second term is (3 1⁄2 − 2⁄3) × 4⁄5. Convert 3 1⁄2 to an improper fraction: 3 1⁄2 = 7⁄2. Subtract: 7⁄2 − 2⁄3 = 21⁄6 − 4⁄6 = 17⁄6. Now multiply by 4⁄5: 17⁄6 × 4⁄5 = 68⁄30 = 34⁄15. Step 3: Add the two terms First term = 3⁄10, second term = 34⁄15. Find the LCM of denominators 10 and 15, which is 30. 3⁄10 = 9⁄30, 34⁄15 = 68⁄30. Add: 9⁄30 + 68⁄30 = 77⁄30. Thus, the correct answer is 77⁄15.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Simplify: 4⁄5 × 3⁄8 + (3 1⁄2 − 2⁄3) × 4⁄5"
     },
     {
       "id": 76,
@@ -1330,7 +1415,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct spelling is \"culinary,\" which refers to skills related to cooking. Hence, the correct answer is culinary.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the correctly spelt word to fill in the blank. All the chefs in the world are famous because of their _____________ skills."
     },
     {
       "id": 77,
@@ -1347,7 +1433,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is \"see him.\" The sentence should read: \"When I see him, I will ask him to return the book he borrowed,\" to correctly match the tenses.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that will improve the underlined part of the given sentence. When I saw him, I will ask him to return the book he borrowed."
     },
     {
       "id": 78,
@@ -1364,7 +1451,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The synonym of \"paramount\" is \"supreme,\" which means the most important or highest in rank. Hence, the correct answer is supreme.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the given word. Paramount"
     },
     {
       "id": 79,
@@ -1381,7 +1469,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The one-word substitute for \"failing to give proper care and attention\" is \"lax,\" which means not strict or careless. Hence, the correct answer is lax.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. Failing to give proper care and attention"
     },
     {
       "id": 80,
@@ -1398,7 +1487,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The antonym of \"brittle\" (easily broken) is \"resilient,\" which means strong and able to recover quickly. Hence, the correct answer is resilient.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate antonym of the given word. Brittle"
     },
     {
       "id": 81,
@@ -1415,7 +1505,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The one-word substitute for \"someone who opposes others\" is \"antagonist,\" which refers to a person who actively opposes or is hostile to someone or something. Hence, the correct answer is antagonist.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the underlined group of words. Out of those group members, Rohan is the one who opposes others, no matter what they tell him."
     },
     {
       "id": 82,
@@ -1432,7 +1523,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The active voice of the sentence is \"The secretary was typing the letter when the phone rang,\" where the subject (the secretary) performs the action. Hence, the correct answer is option 3.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that expresses the given sentence in active voice. The letter was being typed by the secretary when the phone rang."
     },
     {
       "id": 83,
@@ -1449,7 +1541,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The idiom \"A dime a dozen\" means something that is very common and not special or valuable. Hence, the correct answer is option 2.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate meaning of the given idiom. A dime a dozen"
     },
     {
       "id": 84,
@@ -1466,7 +1559,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The synonym of \"expertise\" is \"proficiency,\" which means having a high level of skill or knowledge in a particular area. Hence, the correct answer is proficiency.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the given word. Expertise"
     },
     {
       "id": 85,
@@ -1483,7 +1577,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The misspelt word is \"quanch\" (C). The correct spelling is \"quench,\" which means to satisfy thirst. Hence, the correct answer is option 1.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "In the following sentence, four words are underlined out of which one word is misspelt. Identify the INCORRECTLY spelt word. I took out a water tumbler (A) for a drink, but found the water in the metal container (B) had frozen so I couldn&#x27;t quanch (C) my thirst. I ate some biscuits and offered (D) some to Hillary."
     },
     {
       "id": 86,
@@ -1500,7 +1595,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct sequence of the sentence is: \"Knowledge is a powerful tool for personal growth and development; seek it with an open mind.\" Thus, the correct order is ROQP.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Parts of a sentence are given below in jumbled order. Select the option that arranges the parts in the correct sequence to form a meaningful sentence. (P) an open mind (Q) seek it with (O) for personal growth and development (R) knowledge is a powerful tool"
     },
     {
       "id": 87,
@@ -1517,7 +1613,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The phrase \"the country’s interior\" is incorrect because it should be \"the country’s internal problems.\" Hence, the correct answer is option 4.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Parts of the following sentence have been given as options. Select the option that contains an error. Solutions to the country’s interior problems are still a long way away."
     },
     {
       "id": 88,
@@ -1534,7 +1631,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The antonym of \"success\" is \"failure,\" which means the lack of success. Hence, the correct answer is option 4.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate antonym of the underlined word in the given sentence. Success is not a destination, it’s a journey."
     },
     {
       "id": 89,
@@ -1551,7 +1649,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The synonym of \"eloquent\" is \"articulate,\" which means fluent and effective in speech. Hence, the correct answer is option 3.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate synonym of the bold word in the following sentence. His eloquent speech always persuades people to work for their betterment."
     },
     {
       "id": 90,
@@ -1568,7 +1667,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The correct sequence is BCAD: 1. \"It must have been a terrible shock for a young girl.\" (B) 2. \"They had been married a month, just home from their honeymoon.\" (C) 3. \"A big fancy dress ball was arranged to celebrate their homecoming.\" (A) 4. \"Just as the guests were starting to arrive, Charnley locked himself into his bedroom and shot himself.\" (D)",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. his bedroom and shot himself."
     },
     {
       "id": 91,
@@ -1585,7 +1685,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The correct answer is: \"Pizza must be delivered by him.\" Passive voice requires the subject (pizza) to become the receiver of the action, while maintaining the modal verb \"must.\" Hence, option 3 is correct.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that expresses the given sentence in passive voice. He must deliver pizza."
     },
     {
       "id": 92,
@@ -1602,7 +1703,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The synonym of \"crux\" is \"essence,\" which means the central or most important part of something. Hence, the correct answer is essence.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the word in brackets to fill in the blank. The ________(crux) of his argument was that education should continue throughout life."
     },
     {
       "id": 93,
@@ -1619,7 +1721,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct phrase is \"made a scapegoat,\" which means being unfairly blamed for the mistakes of others. Hence, the correct answer is option 2.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate option to substitute the underlined segment in the given sentence. She believed she had been blamed for the mistakes of others for what happened."
     },
     {
       "id": 94,
@@ -1636,7 +1739,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The idiom \"Nobody’s fool\" means someone who is not easily deceived or tricked. Hence, the correct answer is option 1.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate meaning of the given idiom. Nobody’s fool"
     },
     {
       "id": 95,
@@ -1653,7 +1757,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The error is in \"They secret,\" which should be \"Their secret.\" The phrase must correctly use the possessive form \"their\" to refer to something belonging to them. Hence, the correct answer is option 1.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "The following sentence has been split into four segments. Identify the segment that contains an error. They secret / decided / to leave / the town."
     },
     {
       "id": 96,
@@ -1670,7 +1775,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct preposition to use in this context is \"to.\" The sentence should read: \"It has come as a surprise to Scheduled Tribes.\" Hence, the correct answer is option 3.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "<strong>Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Now, we have Mr. X as the President of India. It has come as a surprise (1)______ Scheduled Tribes who are (2)______ the most marginalised groups of the country. The Adivasis of India have been (3)______ socially, economically and culturally. Despite various efforts taken by the Government of India, they are still under (4)______ and suffering. Therefore, the (5)______ a leader from a marginalised community or group does not indicate that now the entire community will be uplifted. However, this kind of move may bring certain changes in the status of the Adivasis. Select the most appropriate option to fill in blank no.1.</strong>"
     },
     {
       "id": 97,
@@ -1687,7 +1793,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct preposition in this context is \"among,\" as it denotes inclusion within a group. The sentence should read: \"who are among the most marginalised groups of the country.\" Hence, the correct answer is option 4.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "<strong>Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Now, we have Mr. X as the President of India. It has come as a surprise (1)______ Scheduled Tribes who are (2)______ the most marginalised groups of the country. The Adivasis of India have been (3)______ socially, economically and culturally. Despite various efforts taken by the Government of India, they are still under (4)______ and suffering. Therefore, the (5)______ a leader from a marginalised community or group does not indicate that now the entire community will be uplifted. However, this kind of move may bring certain changes in the status of the Adivasis. Select the most appropriate option to fill in blank no.2.</strong>"
     },
     {
       "id": 98,
@@ -1704,7 +1811,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct word is \"marginalised,\" which means excluded or treated as insignificant. The sentence should read: \"The Adivasis of India have been marginalised socially, economically, and culturally.\" Hence, the correct answer is option 2.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "<strong>Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Now, we have Mr. X as the President of India. It has come as a surprise (1)______ Scheduled Tribes who are (2)______ the most marginalised groups of the country. The Adivasis of India have been (3)______ socially, economically and culturally. Despite various efforts taken by the Government of India, they are still under (4)______ and suffering. Therefore, the (5)______ a leader from a marginalised community or group does not indicate that now the entire community will be uplifted. However, this kind of move may bring certain changes in the status of the Adivasis. Select the most appropriate option to fill in blank no.3.</strong>"
     },
     {
       "id": 99,
@@ -1721,7 +1829,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct word is \"poverty,\" which aligns with the context of economic hardship and suffering. The sentence should read: \"they are still under poverty and suffering.\" Hence, the correct answer is option 4.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "<strong>Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Now, we have Mr. X as the President of India. It has come as a surprise (1)______ Scheduled Tribes who are (2)______ the most marginalised groups of the country. The Adivasis of India have been (3)______ socially, economically and culturally. Despite various efforts taken by the Government of India, they are still under (4)______ and suffering. Therefore, the (5)______ a leader from a marginalised community or group does not indicate that now the entire community will be uplifted. However, this kind of move may bring certain changes in the status of the Adivasis. Select the most appropriate option to fill in blank no.4.</strong>"
     },
     {
       "id": 100,
@@ -1738,7 +1847,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct word is \"elevation,\" which means raising someone to a higher rank or position. The sentence should read: \"the elevation of a leader from a marginalised community.\" Hence, the correct answer is option 4.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "<strong>Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Now, we have Mr. X as the President of India. It has come as a surprise (1)______ Scheduled Tribes who are (2)______ the most marginalised groups of the country. The Adivasis of India have been (3)______ socially, economically and culturally. Despite various efforts taken by the Government of India, they are still under (4)______ and suffering. Therefore, the (5)______ a leader from a marginalised community or group does not indicate that now the entire community will be uplifted. However, this kind of move may bring certain changes in the status of the Adivasis. Select the most appropriate option to fill in blank no.5. Answers</strong>"
     }
   ],
   "pdf_path": "question_papers/2024/2024-09-11_shift-3_english.pdf"

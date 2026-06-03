@@ -55,33 +55,41 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Logic : Square of (2nd number - 1) = 1st number So, 169 : 14 = 169 = 169 169 = 169 (LHS = RHS) And, 289 : 18 = 289 = 289 289 = 289 (LHS = RHS) Similarly, ? : 16 = ? = ? 225 = ? Hence, \"225\" is the correct answer. (14 −1)2 (13)2 (18 −1)2 (17)2 (16 −1)2 (15)2",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fourth term in the same way as the first term is related to the second term and the fifth term is related to the sixth term. 169 : 14 :: ? : 16 :: 289 : 18"
     },
     {
       "id": 2,
       "section": "reasoning",
       "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-25_shift-2_english/q2_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-2_english/q2_opt_b.png",
         "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-25_shift-2_english/q2_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "According to given figure: The figure will appear when it is opened as follows: Hence, \"Option - (1)\" is the correct answer.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "question_image": "img/papers/2023_2023-07-25_shift-2_english/q2_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-25_shift-2_english/q2_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-2_english/q2_opt_b.png",
+        "d": "img/papers/2023_2023-07-25_shift-2_english/q2_opt_d.png"
+      }
     },
     {
       "id": 3,
       "section": "reasoning",
       "text": "Select the correct mirror image of the given figure when the mirror is placed at AB.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-25_shift-2_english/q3_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-2_english/q3_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-2_english/q3_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -89,7 +97,14 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The correct mirror image of the given figure when mirror is placed at AB is as shown below: Hence, the correct answer is \"Option - (2)\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at AB.",
+      "question_image": "img/papers/2023_2023-07-25_shift-2_english/q3_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-25_shift-2_english/q3_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-2_english/q3_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-2_english/q3_opt_c.png"
+      }
     },
     {
       "id": 4,
@@ -106,7 +121,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Given Statement : Pointing to a lady, Suman (a lady) said \"She is the grandmother of the son of my father-in-law's wife.\" As only grandmother is given therefore there are two possibilities i. e. it can either paternal or maternal grandmother. Case - (1) : Case - (2) : Thus, according to the final family tree the lady is husband's either maternal or paternal grandmother of Suman. Hence, \"Husband's grandmother\" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Pointing to a woman, Suman (a woman) said “She is the grandmother of my father-in-law&#x27;s wife&#x27;s son.” How is the woman related to Suman?"
     },
     {
       "id": 5,
@@ -123,7 +139,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "Logic : Opposite letter according to English alphabetic series is written. So, MAP : NZK And, HOZ:SLA Similarly, WQK : ? Hence, \"DJP \" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. MAP : NZK :: HOZ:SLA :: WQK : ?"
     },
     {
       "id": 6,
@@ -140,7 +157,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "According to the sequence in the dictionary: 5. Carnival 4. Carousel 6. Carriage 2. Carrier 3. Carrying 1. Cartoon Hence, the correct option is \"5, 4, 6, 2, 3, 1\" .",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Carriage"
     },
     {
       "id": 7,
@@ -157,7 +175,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "Logic : (1st number × 2nd number) = (3rd number ÷ 3) So, (6, 1, 18) 6 × 1 = 18 ÷ 3 6 = 6 (LHS = RHS) And, (5, 4, 60) 5 × 4 = 60 ÷ 3 20 = 20 (LHS = RHS) Similarly, (6, 2, ?) 6 × 2 = ? ÷ 3 12 × 3 = ? 36 = ? Hence, \"36\" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. (6, 1, 18) (5, 4, 60) (6, 2, ?) (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)"
     },
     {
       "id": 8,
@@ -174,24 +193,32 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "a",
       "explanation": "Given statement : 18 * 3 * 12 * 9 * 3 * 111 According to the question, after replacing the * signs : So, Option - (1) : ÷, +, ×, –, = 18 * 3 * 12 * 9 * 3 * 111 ⇒ 18 ÷ 3 + 12 × 9 - 3 = 111 6 + 12 × 9 - 3 = 111 6 + 108 - 3 = 111 114 - 3 = 111 111 = 111 (LHS = RHS) Option - (2) : ×, +, ÷, –, = 18 * 3 * 12 * 9 * 3 * 111 ⇒ 18 × 3 + 12 ÷ 9 - 3 = 111 18 × 3 + 1.33 - 3 = 111 54 + 1.33 - 3 = 111 55.33 - 3 = 111 52.33 ≠ 111 (LHS ≠ RHS) Option - (3) : ×, –, ×, +, = 18 * 3 * 12 * 9 * 3 * 111 ⇒ 18 × 3 - 12 ×",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. 18 * 3 * 12 * 9 * 3 * 111"
     },
     {
       "id": 9,
       "section": "reasoning",
       "text": "Select the corner mirror image of the given figure when the mirror is placed at the right side of the figure.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-25_shift-2_english/q9_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-2_english/q9_opt_b.png",
         "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-25_shift-2_english/q9_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The correct mirror image of the given figure when mirror is placed at MN is as shown below: Hence, the correct answer is \"Option - (3)\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the corner mirror image of the given figure when the mirror is placed at the right side of the figure.",
+      "question_image": "img/papers/2023_2023-07-25_shift-2_english/q9_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-25_shift-2_english/q9_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-2_english/q9_opt_b.png",
+        "d": "img/papers/2023_2023-07-25_shift-2_english/q9_opt_d.png"
+      }
     },
     {
       "id": 10,
@@ -208,12 +235,13 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "Logic : (1st number × 3) + 3 = 2nd number So, Option - (1) : 2 : 9 2 × 3 + 3 = 9 6 + 3 = 9 9 = 9 (LHS = RHS) Option - (2) : 6 : 21 6 × 3 + 3 = 21 18 + 3 = 21 21 = 21 (LHS = RHS) Option - (3) : 10 : 33 10 × 3 + 3 = 33 30 + 3 = 33 33 = 33 (LHS = RHS) Option - (4) : 8 : 29 8 × 3 + 3 = 29 24 + 3 = 29 27≠29(LHS ≠ RHS) Hence, \"Option - (4)\" is the correct answer.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "The second number in the given number-pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) is/are followed in all the number-pairs except one. Find that odd number-pair."
     },
     {
       "id": 11,
       "section": "reasoning",
-      "text": "Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: Some teachers are scientists. All scientists are doctors. All doctors are engineers. Conclusions: I. Some doctors are teachers. II. Some engineers are teachers. III. Some doctors are scientists.",
+      "text": "Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.\n\nStatements:\nSome teachers are scientists.\nAll scientists are doctors.\nAll doctors are engineers.\n\nConclusions:\nI. Some doctors are teachers.\nII. Some engineers are teachers.\nIII. Some doctors are scientists.",
       "options": {
         "a": "Only conclusions II and III follow",
         "b": "Only conclusions I and III follow",
@@ -225,7 +253,8 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The least possible Venn diagram for the given statement is: Conclusions: I. Some doctors are teachers → Follow (As, some teachers are scientists and all scientists are doctors. So, as whole scientists comes in doctors and have some part common with teachers therefore it is definitely true.) II. Some engineers are teachers → Follow (As, s ome teachers are scientists, all scientists are doctors and all doctors are engineers. So, as whole scientists comes in doctors which whole comes in engineers a",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>Some teachers are scientists.<br>All scientists are doctors.<br>All doctors are engineers.<br><br><br><strong>Conclusions:</strong><br>I. Some doctors are teachers.<br>II. Some engineers are teachers.<br>III. Some doctors are scientists."
     },
     {
       "id": 12,
@@ -242,7 +271,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Logic : (6) is added to the position value according to English alphabetic series. So, Hence, \"YBX \" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which of the following letter-clusters will replace the question mark (?) in the given series to make it logically complete? ADZ, GJF, MPL, SVR, ?"
     },
     {
       "id": 13,
@@ -259,7 +289,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Logic : Sum of the position values of opposites according to English alphabetic series is written. So, ‘RPD’ is written as ‘43’ And, ‘FCL’ is written as ‘60' Similarly, ‘QTS’ will be written as : Hence, \"25 \" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, if ‘RPD’ is written as ‘43’ and ‘FCL’ is written as ‘60’, how will ‘QTS’ be written in the same code language?"
     },
     {
       "id": 14,
@@ -276,12 +307,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Given Statement : Looking at the family picture, Smriti said, \"She is my father’s father-in-law’s wife’s son’s only sister.\" Thus, according to the final family tree that person in the photo is wife of Smriti's father. Hence, \"Wife\" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Looking at the family picture, Smriti said, &quot;She is my father’s father-in-law’s wife’s son’s only sister.&quot; How is the person in the photo related to Smriti’s father?"
     },
     {
       "id": 15,
       "section": "reasoning",
-      "text": "Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: Some colours are rainbows. Some paints are rainbows. All rainbows are drawings. Conclusions: I. Some drawings are colours. II. All paints are drawings. III. Some drawings are rainbows.",
+      "text": "Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.\n\nStatements:\nSome colours are rainbows.\nSome paints are rainbows.\nAll rainbows are drawings.\n\nConclusions:\nI. Some drawings are colours.\nII. All paints are drawings.\nIII. Some drawings are rainbows.",
       "options": {
         "a": "Only conclusions I and II follow",
         "b": "Only conclusions I and III follow",
@@ -293,7 +325,8 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The least possible Venn diagram for the given statement is: Conclusions: I. Some drawings are colours → Follow (As, some colours are rainbows and all rainbows are drawings. So, as whole rainbows comes in drawings and have some part common with colours therefore it is definitely true.) II. All paints are drawings → Does not Follow (As, some paints are rainbows and a ll rainbows are drawings. So, it is possible but not definitely true) III. Some drawings are rainbows → Follow (As, a ll rainbows ar",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>Some colours are rainbows.<br>Some paints are rainbows.<br>All rainbows are drawings.<br><br><br><strong>Conclusions:</strong><br>I. Some drawings are colours.<br>II. All paints are drawings.<br>III. Some drawings are rainbows."
     },
     {
       "id": 16,
@@ -310,24 +343,33 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "Logic : (1st number + 2nd number) = (3rd number ÷ 3) Given : (2, 7, 27) 2 + 7 = 27 ÷ 3 9 = 9 (LHS = RHS) (6, 15, 63) 6 + 15 = 63 ÷ 3 21 = 21 (LHS = RHS) So, Option - (1) : (3, 21, 24) 3 + 21 = 24 ÷ 3 24 ≠ 8 (LHS ≠ RHS) Option - (2) : (9, 8, 50) 9 + 8 = 50 ÷ 3 17 ≠ 16.67 (LHS ≠ RHS) Option - (3) : (12, 4, 40) 12 + 4 = 40 ÷ 3 16 ≠ 13.33 (LHS ≠ RHS) Option - (4) : (8, 8, 48) 8 + 8 = 48 ÷ 3 16 = 16 (LHS ≠ RHS) Hence, \"Option - (4)\" is the correct answer.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (2, 7, 27) (6, 15, 63)"
     },
     {
       "id": 17,
       "section": "reasoning",
       "text": "Select the correct mirror image of the given figure when the mirror is placed at AB.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-25_shift-2_english/q17_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-2_english/q17_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-2_english/q17_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-2_english/q17_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The correct mirror image of the given figure when mirror is placed at AB is as shown below: Hence, the correct answer is \"Option - (3)\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at AB.",
+      "question_image": "img/papers/2023_2023-07-25_shift-2_english/q17_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-25_shift-2_english/q17_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-2_english/q17_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-2_english/q17_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-2_english/q17_opt_d.png"
+      }
     },
     {
       "id": 18,
@@ -344,7 +386,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Given : C _ R C _ R _ A R _ A _ C A _ By checking options : 1. R A C A C A → C R R C A R C A R A A C C A A → (It doesn't Follows the pattern) 2. R A C A A C → C R R C A R C A R A A R C A C → (It doesn't Follows the pattern) 3. A C R A C R → C A R C C R R A R A A C C A R → (It doesn't Follows the pattern) 4. A A C C R R → C A R C A R C A R C A R C A R → (It follows the pattern of : CAR - CAR - CAR - CAR - CAR ) ⇒Option - (4) gives the pattern of \"C A R C A R C A R C A R C A R\" Hence, \"A A C C R R",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that represents the letters that, when placed from left to right in the blanks below, will complete the letter series. C _ R C _ R _ A R _ A _ C A _"
     },
     {
       "id": 19,
@@ -361,16 +404,17 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Logic : Addition of consecutive prime number is followed here. So, the series here is :- 3 + 5 = 8 8 + 7 = 15 15 + 11 = 26 26 + 13 = 39 39 + 17 = 56 Hence, \"56\" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which of the following numbers will replace the question mark (?) in the given series? 3, 8, 15, 26, 39, ?"
     },
     {
       "id": 20,
       "section": "reasoning",
       "text": "Select the figure that will come in place of the question mark (?) in the following figure series.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-25_shift-2_english/q20_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-2_english/q20_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-2_english/q20_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -378,7 +422,14 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For 'M' element → Shifting in the clockwise direction along with replacing with the consecutive next letter series according to English alphabetic series. 2) For 'N' element → → Shifting in the clockwise direction along with replacing with the consecutive next letter series according to English alphabetic series . 3) For ' ' element → Decreasing in number from to increasing in number to right sid",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure that will come in place of the question mark (?) in the following figure series.",
+      "question_image": "img/papers/2023_2023-07-25_shift-2_english/q20_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-25_shift-2_english/q20_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-2_english/q20_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-2_english/q20_opt_c.png"
+      }
     },
     {
       "id": 21,
@@ -395,24 +446,32 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Logic : (1st number ÷ 2nd number) = (2nd number × 2) So, 98 : 7 98 ÷ 7 = 7 × 2 14 = 14 (LHS = RHS) And, 162 : 9 162 ÷ 9 = 9 × 2 18 = 18 (LHS = RHS) Similarly, 242 : ? 242 ÷ ? = ? × 2 242 ÷ 2 = ? 11 = ? Hence, \"11\" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 98 : 7 :: 162 : 9 :: 242 : ?"
     },
     {
       "id": 22,
       "section": "reasoning",
       "text": "Select the figure that will replace the question mark (?) in the following figure series.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-25_shift-2_english/q22_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-2_english/q22_opt_b.png",
         "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-25_shift-2_english/q22_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) Pattern is followed diagonally i.e : 1st box → Moving forward diagonally and no change in rest of the elements. 2nd box → Moving forward diagonally and no change in rest of the elements. 3rd box → Moving forward diagonally and no change in rest of the elements. 4th box → Moving forward diagonally and no change in rest of the elements. Final series is (?)2 ​ 121 Hence, ‘option - (4)’ is the correc",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "question_image": "img/papers/2023_2023-07-25_shift-2_english/q22_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-25_shift-2_english/q22_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-2_english/q22_opt_b.png",
+        "d": "img/papers/2023_2023-07-25_shift-2_english/q22_opt_d.png"
+      }
     },
     {
       "id": 23,
@@ -429,7 +488,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Given : _ _ MSDRTM _ _ R _ _ SD _ TM _ D By checking options : 1. RSTDTMRS → RS MSDRTM TD R TM SD R TM S D → (It doesn't Follows the pattern) 2. RTSDMTRS → RT MSDRTM SD R MT SD R TM S D → (It doesn't Follows the pattern) 3. RTSDMTSR → RT MSDRTM SD R MT SD S TM R D → (It doesn't Follows the pattern) 4. RTSDTMRS → RT MSDRTM SD R TM SD R TM S D → (It follows the pattern of : RTMSD - RTMSD - RTMSD - RTMSD ) ⇒Option - (4) gives the pattern of \"RT MSD - RTM SD - R TM SD - R TM S D\" Hence, \"RTSDTMRS \" ",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. _ _ MSDRTM _ _ R _ _ SD _ TM _ D"
     },
     {
       "id": 24,
@@ -446,7 +506,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Logic : Vowels ⇒ (2) is added to position value according to English alphabetic series. Consonants ⇒ No change So, ‘DISCIPLINE’ is written as ‘DKSCKPLKNG’ And, ‘REVOLUTION’ is written as ‘RGVQLWTKQN’ Similarly, ‘UNIVERSITY’ will be written as : Hence, \"WNKVGRSKTY \" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, ‘DISCIPLINE’ is written as ‘DKSCKPLKNG’, ‘REVOLUTION’ is written as ‘RGVQLWTKQN’. How will ‘UNIVERSITY’ be written in that language?"
     },
     {
       "id": 25,
@@ -463,7 +524,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "According to the question, Symbol < ! > $ Meaning - × + ÷ Given that: 183 > 39 $ 13 ! 6 < 26 After replacing the symbols with their meanings, we get :- = 183 + 39 ÷ 13 × 6 - 26 = 183 + 3 × 6 - 26 = 183 + 18 - 26 = 201 - 26 = 175 Hence, the correct answer is \"175 \".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "If ‘&lt;’ means ‘−’, ‘!’ means ‘×’, ‘&gt;’ means ‘+’ and ‘$’ means ‘÷’, then what is the value of the following expression? 183 &gt; 39 $ 13 ! 6 &lt; 26"
     },
     {
       "id": 26,
@@ -480,7 +542,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is lok nritya. Key Points Padma Shri is a civilian award in India, given to individuals who have made significant contributions in various fields such as arts, literature, science, sports, social work, etc. Guru Shashadhar Acharya is a renowned folk dance exponent from Odisha, known for his contribution to the promotion and preservation of traditional folk dances of the state. He was awarded with padma shree in 2020. Additional Information Vadya Yantra Vadan refers to playing ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Guru Shashadhar Acharya was awarded the Padma Shri in 2020 for his contribution in which of the following fields?"
     },
     {
       "id": 27,
@@ -497,7 +560,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Pandit Shiv Kumar Sharma. Key Points Pandit Shiv Kumar Sharma is an Indian classical musician and a renowned Santoor player. Under the pseudonym Shiv–Hari, he worked as a music composer with Indian flautist Hariprasad Chaurasia, creating scores for popular Indian movies like Faasle (1985), Chandni (1989), and Lamhe (1991). In addition to the Padma Shri and Padma Vibhushan in 1991 and 2001, Sharma received the Sangeet Natak Akademi Award in 1986. Additional Information Alaud",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following musicians is associated with the instrument santoor?"
     },
     {
       "id": 28,
@@ -514,7 +578,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Diatomic. Key Points Chlorine exists as a diatomic molecule, which means it consists of two atoms of chlorine joined by a covalent bond. The symbol for chlorine is Cl, and its atomic number is 17, which means it has 17 protons and 17 electrons in its nucleus and shells, respectively. Chlorine is a halogen, and it is a highly reactive nonmetal that can form compounds with many other elements. Additional Information Tetra-atomic is a rare type of molecule that consists of fou",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "What is the atomicity of Chlorine?"
     },
     {
       "id": 29,
@@ -531,7 +596,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is 119. Key Points The Legislative Assembly of Telangana was formed in 2014 after the state of Telangana was carved out of Andhra Pradesh. The term of the assembly is 5 years, and the last state elections were held in December 2018. The assembly has a total of 119 seats, out of which 119 are elected members and 1 is a nominated member from the Anglo-Indian community. The current Chief Minister of Telangana is K. Chandrashekar Rao, who is also the founder of the Telangana Rasht",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "How many elected members are there in the Legislative Assembly of Telangana till December 2022?"
     },
     {
       "id": 30,
@@ -548,7 +614,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is 10. Key Points The Ministry of Health and Family Welfare announced the National Suicide Prevention Strategy in 2022 with the aim of reducing the suicide mortality rate by 10% by 2030. Suicide is a major public health concern in India, with the country accounting for 17.8% of global suicide deaths in 2019. The National Suicide Prevention Strategy aims to address the risk factors associated with suicide, such as mental health issues, substance abuse, and social isolation, thr",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In the year 2022, the Ministry of Health and Family Welfare announced a National Suicide Prevention Strategy to reduce suicide mortality rate by ________ percent by 2030."
     },
     {
       "id": 31,
@@ -565,7 +632,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Chhattisgarh. Key Points Chhattisgarh is where Raut Nacha is a famous folk dance performed by the Yadav community during Holi and other festive occasions. Yadavas see it as a sign of their devotion to Krishna. On the occasion of \"dev udhni ekadashi,\" they dance. Hindu panchang holds that after a brief nap, the gods are now believed to be awakening. Additional Information Punjab is known for its Bhangra dance, which is performed during harvest festivals and weddings. Other d",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Raut Naach is famous in which of the following states?"
     },
     {
       "id": 32,
@@ -582,7 +650,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is President of India. Key Points President of India takes the salute during the march-past of various regiments of the armed forces on the occasion of Republic Day. The President of India is the Commander-in-Chief of the Indian Armed Forces, and hence, it is a tradition for him to take the salute during the Republic Day parade. Additional Information The President of India is elected by an Electoral College consisting of elected members of both houses of the Parliament of Ind",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who, being the Commander-in-Chief of the Indian Armed Forces, takes the salute of various regiments of the Armed Forces during the march- past on the occasion of Republic Day?"
     },
     {
       "id": 33,
@@ -599,7 +668,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Mahendrapal. Key Points Rajasekhar was a famous poet and playwright in the Telugu language. He lived during the 16th century and was a court poet of the Vijayanagara Empire. Rajasekhar is best known for his plays, which are still performed in modern times. His most famous work is the play \"Kandukuri Veeresalingam,\" which is considered a masterpiece of Telugu literature. Rajasekhar mentions Mahendrapal as one of the court poets in his play \"Karpuramanjari.\" Additional Inform",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The famous poet and playwright Rajashekhar was the court poet in the court of which of the following Pratihara kings?"
     },
     {
       "id": 34,
@@ -616,7 +686,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is 1825. Key Points Michael Faraday discovered benzene in illuminating gas in the year 1825. He collected compressed illuminating gas cylinders from the pyrolysis of whale oil and used them to extract benzene. This newly found liquid hydrogen was dubbed a bicarburet of hydrogen by Faraday. German chemist Eilhardt Mitscherlich created benzene in 1834 by heating benzoic acid and lime. A.W. von Hofmann, a German chemist, separated benzene from coal tar in 1845. Additional Informa",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In which year did an English scientist named Michael Faraday discover benzene in illuminating gas?"
     },
     {
       "id": 35,
@@ -633,7 +704,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Vaishya. Key Points Vaishyas were the merchant class in ancient India and were mainly involved in agriculture, trade, and commerce. They were considered the backbone of the economy as they were responsible for producing and distributing goods. They were employed in trade, agriculture, and pastoral work, as well as in productive labor. Their way of life required learning, selflessness, and almsgiving. Additional Information Kshatriyas were the warrior class. They were respon",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In the later Vedic period, which of the following varnas were mainly involved in farming, animal husbandry and trade?"
     },
     {
       "id": 36,
@@ -650,7 +722,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Very hot during summers and very cold during winters. Key Points Continentality refers to the degree of temperature variation within a landmass. Continentality is influenced by factors such as latitude, altitude, ocean currents, and prevailing winds. Continental climates are often found in the interior regions of large landmasses, such as North America and Eurasia. Additional Information Polar climates are found in regions near the Earth's poles, while tropical wet climates",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Identify the meaning of continentality."
     },
     {
       "id": 37,
@@ -667,7 +740,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Odisha, 2020. Key Points The first Khelo India University Games were held in Odisha in 2020. The event was organized by the Ministry of Youth Affairs and Sports and the Government of Odisha. The games were aimed at promoting sports culture and excellence among university students in India. Over 3,000 athletes from more than 150 universities participated in the event. The games included 17 disciplines, including athletics, badminton, basketball, football, and swimming. Addit",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Where and when were the first Khelo India University Games held?"
     },
     {
       "id": 38,
@@ -684,7 +758,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is 28. Key Points The 'Bharatmala Pariyojana' is a centrally sponsored and funded road and highways project aimed at improving the connectivity of various regions and promoting economic growth. The project has identified 28 cities for the development of ring roads under phase I. The development of ring roads in these cities is expected to reduce traffic congestion, increase the efficiency of transportation, and promote regional connectivity, which will have a positive impact o",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "(As of November 2021) How many cities have been identified for ring roads under Phase-I of the &#x27;Bharatmala Project&#x27; to ease traffic in various cities across India?"
     },
     {
       "id": 39,
@@ -701,7 +776,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Sundari. Key Points Sundari is scientifically known as Heritiera fomes. Sundari is a mangrove species found in the Sundarbans of India and Bangladesh. It is an important species for the ecosystem as it provides habitat to a variety of fauna and helps in protecting the coast from natural disasters such as cyclones and tsunamis. Additional Information Kachnar is a flowering tree found in India and Southeast Asia. Because of its anti-inflammatory and antioxidant characteristic",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which species of mangrove tree found in the Sunderbans of India and Bangladesh is scientifically known as &#x27;Heritiera formes&#x27;?"
     },
     {
       "id": 40,
@@ -718,7 +794,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Lord Cornwallis. Key Points Lord Cornwallis introduced the Zamindari Settlement in 1793 as a measure of land revenue administration in British India. The Zamindari Settlement was a system of land revenue collection where the East India Company granted the zamindars (landlords) the right to collect revenue from the peasants in exchange for a fixed amount of revenue paid to the Company. The system was criticized for its exploitation of peasants by the zamindars and for perpet",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who introduced the Zamindari Settlement as a measure of land revenue administration?"
     },
     {
       "id": 41,
@@ -735,7 +812,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Dibyendu Barua. Key Points Viswanathan Anand is a famous Indian chess player who has won several international championships and tournaments. After Viswanathan Anand, the second Indian chess player to become a Grandmaster is Dibyendu Barua. Dibyendu Barua achieved the Grandmaster title in 1991 and has won several national and international tournaments. Additional Information P. Harikrishna is a five-time Indian chess champion. In 2001, he won the Commonwealth, in 2004 the W",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following is the second Grand Master of India after Viswanathan Anand?"
     },
     {
       "id": 42,
@@ -752,7 +830,8 @@
       "topic": "Current Affairs — Lucent + monthly CA",
       "correct_answer": "a",
       "explanation": "The correct option is Ministry of Micro, Small and Medium Enterprises. Key Points The Pradhan Mantri Rozgar Srijan Yojana (PMEGP) scheme was initiated by the Ministry of Micro, Small and Medium Enterprises (MSME). The PMEGP is a credit-linked subsidy scheme launched by the Indian government in 2008 to provide financial assistance to entrepreneurs setting up micro-enterprises in the manufacturing and service sectors. Additional Information The Ministry of Micro, Small and Medium Enterprises (MSME",
-      "lucent_reference": "Current Affairs — Lucent + monthly CA"
+      "lucent_reference": "Current Affairs — Lucent + monthly CA",
+      "text_html": "Prime Minister&#x27;s Employment Generation Program (PMEGP) scheme was launched by which ministry of the Government of India?"
     },
     {
       "id": 43,
@@ -769,7 +848,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "b",
       "explanation": "The correct answer is 395. Key Points The Indian Constitution originally consisted of 395 articles. This number has since been amended several times, and currently the Indian Constitution has 448 articles. Important sections of the Indian Constitution, legislatures, executive branches, schedules, constitutional bodies, statutory bodies, fundamental rights, and more are covered in each set of articles. Additional Information The Indian Constitution is the longest written constitution of any sover",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "The Indian Constitution originally consisted of ________ Articles."
     },
     {
       "id": 44,
@@ -786,7 +866,8 @@
       "topic": "General Science — Lucent GK Chapter 1-3",
       "correct_answer": "d",
       "explanation": "The correct answer is Schwann cells. Key Points Schwann cells are the main glial cells in the PNS. They provide myelin sheath around the axons of neurons, which helps in faster conduction of nerve impulses. Schwann cells also play a crucial role in the regeneration of damaged axons. They are also involved in the maintenance of the ionic environment around the neurons. Additional Information Bipolar cells are specialized neurons found in the retina of the eye, which help in transmitting signals f",
-      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3",
+      "text_html": "Which cells, also called neurilemma cells, are the main glial cells in the PNS and play an essential role in the survival and functions of neurons?"
     },
     {
       "id": 45,
@@ -803,7 +884,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is 300. Key Points The recommended daily intake of cholesterol for adults and children over four years of age, according to the guidelines provided by healthcare professionals, is RDA 300mg/day. Cholesterol is an essential component of cell membranes and is also involved in the production of hormones, vitamin D, and bile acids. High levels of cholesterol in the blood can increase the risk of heart disease and stroke. Additional Information Cholesterol is a type of fat that is ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "According to dietary guidelines recommended by physicians, the RDA for cholesterol intake in healthy adults and children over four years of age. (RDA) is ________ mg/day."
     },
     {
       "id": 46,
@@ -820,7 +902,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Arun Goel. Key Points Arun Goel assumed charge as the new Election Commissioner (EC) of India on 21 November 2022. He succeeded Sushil Chandra who retired from the post on 20 November 2022. Arun Goel is a 1984-batch Indian Administrative Service (IAS) officer of Punjab cadre. He has served in various positions in the state and central governments, including as Secretary in the Ministry of Culture. Arun Goel's appointment as the new EC was made by the President of India on t",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "On 21 November 2022, who assumed charge as the new Election Commissioner (EC) of India?"
     },
     {
       "id": 47,
@@ -837,7 +920,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Use of organic manures. Key Points The use of organic manures is not one of the characteristics of the new agricultural strategy. The following are the characteristics of the new agricultural strategy: Use of chemical fertilisers: The new agricultural strategy promotes the use of chemical fertilisers to increase crop yield and improve soil fertility. Chemical fertilisers provide essential nutrients to plants and help in their growth and development. Use of hybrid seeds: The",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following is NOT one of the characteristics of the new agricultural strategy?"
     },
     {
       "id": 48,
@@ -854,7 +938,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Muhammad Yunus. Key Points Muhammad Yunus is a Nobel Prize winner and also known as the father of microfinance. Microfinance refers to providing small loans to people who are unable to access traditional banking services, especially in developing countries. Muhammad Yunus pioneered this concept and founded Grameen Bank in Bangladesh in 1983. Additional Information Amartya Sen is an Indian economist and philosopher who won the Nobel Prize in Economics in 1998 for his work on",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following is a Nobel laureate, also known as the father of micro finance systems?"
     },
     {
       "id": 49,
@@ -871,7 +956,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is 1905. Key Points Lord Curzon was the Viceroy of India from 1899 to 1905 and he announced the partition of Bengal in 1905. The partition of Bengal was a British colonial policy that aimed to weaken the nationalist movement in India by dividing Bengal into two provinces, one Hindu-majority and the other Muslim-majority. The partition was widely opposed by Indian nationalists, who saw it as a deliberate attempt to divide and rule the country. The partition was eventually revok",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In ________, Lord Curzon, the Viceroy of India, announced the partition of Bengal."
     },
     {
       "id": 50,
@@ -888,7 +974,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is R Venkataramani. Key Points R Venkataramani is appointed as the new Attorney General for India in September 2022. R Venkataramani is a senior advocate in the Madras High Court and has served as the Additional Solicitor General of India in the past. He has also been the Advocate General of Tamil Nadu and has handled several high-profile cases in his career. As the Attorney General for India, he will be the chief legal advisor to the government and will represent the governme",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following is appointed as new Attorney General for India in September 2022?"
     },
     {
       "id": 51,
@@ -905,7 +992,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Formula used: Tan (- θ) = - tan θ Tan (360 + θ) = tan θ Calculation: Tan (−1125°) = - tan 1125° ⇒ - tan 1125° = - tan {(360 × 3) + 45) ⇒ - tan {1080 + 45} = - tan 45° = - 1 ∴ The correct answer is -1.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "Find the value of tan (−1125°)."
     },
     {
       "id": 52,
@@ -922,12 +1010,13 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Calculation: Total number of appeared students = 1800 student ⇒ 360° = 1800 ⇒ 1° = 1800/360 = 5 students Appeared students of section A = 42° = 42 × 5 = 210 students Appeared students of section B = 50° = 50 × 5 = 250 students Required difference = (250 - 210) = 40 students ∴ The correct answer is 40 students.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "The following pie charts show the data of the number of appeared and passed students of class 12 in sections A, B, C, D and E. ​2 1 Find the difference between the number of students who appeared for the exam in sections A and B. 53. secθ ​ =? 1 −sin θ 2"
     },
     {
       "id": 54,
       "section": "quant",
-      "text": "The angles of a triangle are in the ratio 2 ∶ 3 ∶ 7. What is the measure of the largest angle of the triangle?",
+      "text": "The angles of a triangle are in the ratio 2 ∶ 3 ∶ 7. What is the measure of the largest angle of the triangle?",
       "options": {
         "a": "45°",
         "b": "105°",
@@ -939,7 +1028,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: The angles of a triangle are in the ratio 2 ∶ 3 ∶ 7 Concept used: The sum of all angle in triangle = 180° Calculation: Let the first angle = 2x The second angle = 3x The third angle = 7x Now, ⇒ 2x + 3x + 7x = 180° ⇒ 12x = 180° ⇒ x = 15° The largest angle = 7x = 7 × 15 = 105° ∴ The correct answer is 105°.",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "The angles of a triangle are in the ratio 2 ∶ 3 ∶ 7. What is the measure of the largest angle of the triangle?"
     },
     {
       "id": 55,
@@ -956,7 +1046,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Given: (P + Q) complete a job = 4 = 22/5 (R + S) complete a job = 4 = 44/9 Formula used: Total work = efficiency × time Calculation: Efficiency Person Time Total work 10 (P + Q) 22/5 44 9 (R + S) 44/9 Now, Total time taken by P, Q, R, and S together to complete the work: ⇒ 44/19 = 2 days ∴ The correct answer is 2 days.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "P and Q together complete a job in days. R and S complete the same job in days. If P, Q, R and S work together, how many days do they need to complete the same job?"
     },
     {
       "id": 56,
@@ -973,7 +1064,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Given: A can finish a work = 60 days Formula used: Total work = efficiency × time Calculation: ​5 2 ​9 8 ​ 19 6 ​ 19 6 According to the question: ⇒ (A × 60) = (A × 15) + (B × 48) ⇒ (A × 45) = (B × 48) ⇒ A/B = 48/45 = 16/15 Total work = (A × 60) = 16 × 60 = 960 units Total time taken by A and B working together = 960/(16 + 15) ⇒ 960/31 ∴ The correct answer is 960/31.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A can finish a work in 60 days. He works at it for 15 days and then B alone finishes the remaining work in 48 days. In how much time can A and B working together finish the work? days days 4 ​5 2 4 ​9 8 2 ​ 18 7 1 ​ 18 7 1 ​ 19 6 2 ​ 19 6 ​ 37 171 ​ 31 960"
     },
     {
       "id": 57,
@@ -990,12 +1082,13 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Calculation: Sin 90° = cos 0° = tan 45° = 1 But sec 60° = 2 ∴ The correct option is 2.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "The value of which of the following is different from the other options?"
     },
     {
       "id": 58,
       "section": "quant",
-      "text": "A can complete  of a work in 7 days and B can complete   of the same work in 10 days. In how many days can both A and B together complete the work?",
+      "text": "A can complete of a work in 7 days and B can complete of the same work in 10 days. In how many days can both A and B together complete the work?",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
         "b": "[Image/Figure option — refer to original paper PDF]",
@@ -1007,7 +1100,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Given: A can complete a work = 7 × 3 = 21 days B can complete a work = 10 × (7/2) = 35 days Formula used: Total work = efficiency × time Calculation: Efficiency Person Time Total work 5 A 21 105 3 B 35 Now, Time taken by A and B together to complete the work = 105/8 ⇒ 13 days ∴ The correct answer is 13 days.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A can complete of a work in 7 days and B can complete of the same work in 10 days. In how many days can both A and B together complete the work?"
     },
     {
       "id": 59,
@@ -1024,12 +1118,13 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Given: Speed of Ramesh for 1st 250 km = 75 km/h Speed of R amesh for 2nd 250 km = 85 km/h Formula used: Average speed = Total distance/total time taken Calculation: Total distance = 250 + 250 = 500 km Total time taken = (250/75) + (250/85) ​8 1 ​8 1 ⇒ 250 × (1/75 + 1/85) ⇒ 250 × {(17 + 15)/1275} ⇒ 320/51 Average speed = Total distance/total time taken ⇒ 500/(320/51) = (500 × 51)/320 ⇒ (25 × 51)/16 = 79.68 km/h ∴ The correct answer is 79.68 km/h. Alternate Method Calculation: Time Speed Distance ",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Ramesh, on his way to his hometown, travelled the first 250 km at a speed of 75 km/h and the next 250 km at a speed of 85 km/h. Find the average speed for the whole journey(correct to 2 decimal places). ​3 1 ​7 2 12 ​8 3 11 ​8 7 13 ​8 1 15 ​7 1"
     },
     {
       "id": 60,
       "section": "quant",
-      "text": "A can do  of a piece of work in 32 days, B can do % of the same work in 24 days, while C can do 60% of the same work in 48 days. B and C together started and worked for x days. After x days, B left the work and A joined C and both completed the remaining work in (x + 8) days. If the ratio of the work done by (B + C) together to the work done by (A + C) together is 9 ∶ 11, then what fraction of the same work can be completed by C alone in 3.5x days?",
+      "text": "A can do of a piece of work in 32 days, B can do % of the same work in 24 days, while C can do 60% of the same work in 48 days. B and C together started and worked for x days. After x days, B left the work and A joined C and both completed the remaining work in (x + 8) days. If the ratio of the work done by (B + C) together to the work done by (A + C) together is 9 ∶ 11, then what fraction of the same work can be completed by C alone in 3.5x days?",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
         "b": "[Image/Figure option — refer to original paper PDF]",
@@ -1041,7 +1136,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given: A can do a piece of work = 96 days B can do a piece of work = (24 × 200)/75 = 64 days C can do a piece of work = (48 × 100)/60 = 80 days Formula used: Total work = efficiency × time Calculation: Efficiency Person Time Total work 10 A 96 960 15 B 64 12 C 80 According to the question: ⇒ (B + C) × x + (A + C) × (x + 8) = 960 ⇒ 27 × x + 22 × (x + 8) = 960 ⇒ 27x + 22x + 176 = 960 ⇒ 49x = 784 ⇒ x = 784/49 = 16 days Total work done by C in 3.5x days = 3.5 × 16 × 12 = 672 Required fraction = 672/",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A can do of a piece of work in 32 days, B can do % of the same work in 24 days, while C can do 60% of the same work in 48 days. B and C together started and worked for x days. After x days, B left the work and A joined C and both completed the remaining work in (x + 8) days. If the ratio of the work done by (B + C) together to the work done by (A + C) together is 9 ∶ 11, then what fraction of the same work can be completed by C alone in 3.5x days?"
     },
     {
       "id": 61,
@@ -1058,7 +1154,8 @@
       "topic": "Number System — Lucent Maths Ch. 1-3",
       "correct_answer": "c",
       "explanation": "Concept used: Divisibility rule of 8: If the last three digits of a number are divisible by 8 then the number is also divisible by 8. Calculation: We need to check it through the options: Option 1: Number = 18718 The last three digits = 718 718 is not divisible by 8. So the number is not divisible by 8. Option 2: Number = 18716 The last three digits = 716 716 is not divisible by 8. So the number is not divisible by 8. Option 3: Number = 18712 The last three digits = 712 712 is divisible by 8. So",
-      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3",
+      "text_html": "Which of the following numbers is divisible by 8?"
     },
     {
       "id": 62,
@@ -1075,7 +1172,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "b",
       "explanation": "Calculation: If the three sides of two triangles are equal, then their area must be equal. ∴ The correct option is 2.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "The three sides of two triangles are 4, 5 and 6 cm. Select the INCORRECT statement. greater. ​3 1 37 ​2 1 ​ 25 18 ​5 4 ​ 10 7 ​4 3"
     },
     {
       "id": 63,
@@ -1092,7 +1190,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "c",
       "explanation": "Given: RP and RQ are the two tangents of a circle. ∠POQ = 120° Concept used: The tangent makes a right angle with the radius of a circle at the point of contact. The sum of all angles of a quadrilateral = 360° Calculation: In the figure: OP ⊥ PR and OQ ⊥ RQ ∠OPR = ∠OQR = 90° In quadrilateral POQR ⇒ ∠OPR + ∠OQR + ∠POQ + ∠PRQ = 360 ⇒ 90 + 90 + 120 + ∠PRQ = 360 ⇒ ∠PRQ = (360 - 300) = 60° ∴ The correct answer is 60°.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "If RP and RQ are two tangents to a circle with centre O such that ∠POQ = 120°, where P and Q are the points on the circle and R is a point outside the circle then ∠PRQ is equal to:"
     },
     {
       "id": 64,
@@ -1109,12 +1208,13 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: Length of the hall = 10 m Breadth of the hall = 20 m Height of the hall = 15 m Rate of whitewashing of walls = Rs.10.20/m2 Formula used: Area of rectangle = L × B Area of four walls = 2 × H × (L + B) Where, L = length; B = breadth; H = height Calculation: The total area of the hall = Area of four walls + area of the ceiling ⇒ 2 × H × (L + B) + (L × B) ⇒ 2× 15 × (10 + 20) + (10 × 20) ⇒ 2 × 15 × 30 + 200 ⇒ 900 + 200 = 1100 m2 Total cost = 1100 × 10.20 = Rs.11220 ∴ The correct answer is Rs.1",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "The length, breadth and height of a hall are 10 m, 20 m and 15 m respectively. Find the cost of whitewashing the walls of the inside of the hall and ceiling at the rate of Rs. 10.20/m2"
     },
     {
       "id": 65,
       "section": "quant",
-      "text": "If p + q + r = pqr = , then find p3 + q3 + r3. ​ + ​ + ​ = 1 p 1 q 1 r 1",
+      "text": "If p + q + r = pqr = , then find p3 + q3 + r3. ​ + ​ + ​ = 1 p 1 q 1 r 1",
       "options": {
         "a": "1",
         "b": "-1",
@@ -1126,7 +1226,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Given: p + q + r = p × q × r = Formula used: (a + b + c)2 = a2 + b2 + c2 + 2 × (ab + bc + ca) a3 + b3 + c3 = (a + b + c) × (a2 + b2 + c2 - ab - bc - ca) + 3abc Calculation: ⇒ (qr + pr + pq)/pqr = 1 ⇒ (qr + pr + pq) = 1 p + q + r = 1 squaring both sides: ⇒ (p + q + r)2 = 12 ⇒ p2 + q2 + r2 + 2 × (pq + qr + pr) = 1 ​ + ​ + ​ = 1 p 1 q 1 r 1 ​ + + ​ = 1 p 1 q 1 r 1 ⇒ p2 + q2 + r2 + 2 × 1 = 1 ⇒ p2 + q2 + r2 = 1 - 2 = - 1 p3 + q3 + r3 = (p + q + r) × (p2 + q2 + r2 - pq - qr - pr ) + 3pqr ⇒ 1 × (- 1 - ",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "If p + q + r = pqr = , then find p3 + q3 + r3. ​ + ​ + ​ = 1 p 1 q 1 r 1"
     },
     {
       "id": 66,
@@ -1143,7 +1244,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given: Marked price (M.P) = Rs.50000 Formula used: Effective discount = D1 + D2 - (D 1 × D 2)/100 Calculation: First case: D 1 = 25% and D 2 = 15% Effective discount = 25 + 15 - (25 × 15)/100 ⇒ 40 - 3.75 = 36.25% Second case: D1 = 20% and D2 = 20% Effective discount = 20 + 20 - (20 × 20)/100 ⇒ 40 - 4 = 36% Third case: D1 = 30% and D2 = 10% Effective discount = 30 + 10 - (30 × 10)/100 ⇒ 40 - 3 = 37% ∴ The correct option is 3.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The marked price of an article is Rs. 50,000. Of three shopkeepers, the first one allows two successive discounts of 25% and 15%.The second one allows two successive discounts 20% and 20%. The third shopkeeper allows two successive discounts of 30% and 10%. From which shopkeeper does the customer get more profit?"
     },
     {
       "id": 67,
@@ -1160,7 +1262,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: Cost price of two sets of jewellery = Rs.4000 each Profit on 1st set of jewellery = 8% Loss on 2nd set of jewellery = 6% Calculation: Total profit = 4000 × (8 - 6)% ⇒ 4000 × 2% = Rs.80 ∴ The correct answer is Rs.80.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Mona purchased two sets of jewellery for Rs. 4,000 each. She sold these sets of jewellery, gaining 8% on one and loosing 6% on the other. Calculate her total loss or gain in this whole transaction."
     },
     {
       "id": 68,
@@ -1177,7 +1280,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given: Total distance = 12 km Time taken to cover the upstream distance = 1 hour Time taken to cover the downstream distance = 45 minutes Concept used: Upstream speed = U - V Downstream speed = U + V Where, U = speed of boat in still water and V = speed of stream Calculation: Upstream speed = 12/1 = 12km/h Downstream speed = (12 × 60)/45 = 16 km/h Speed of boat in still water (U) = (12 + 16)/2 = 28/2 = 14km/h Speed of stream (V) = (16 - 12)/2 = 4/2 = 2 km/h ∴ The correct option is 3.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "A boat covers a distance of 12 km in 1 hour upstream and in 45 minutes downstream. Find the speed of the boat and the stream (in km/h)."
     },
     {
       "id": 69,
@@ -1194,7 +1298,8 @@
       "topic": "Number System — Lucent Maths Ch. 1-3",
       "correct_answer": "b",
       "explanation": "Concept used: If a number is divisible by 9 and 11 then the number is divisible by 99. Divisibility rule of 9: If the sum of the digits is divisible by 9, then the number is divisible by 9. Divisibility rule of 11: If the difference between the sum of odd place and even place digits is either 0 or a multiple of 11, then the number is divisible by 11. Calculation: We need to check it by options: Option 1: Number = 31548 The sum of digits = 3 + 1 + 5 + 4 + 8 = 21 21 is not divisible by 9. So the n",
-      "lucent_reference": "Number System — Lucent Maths Ch. 1-3"
+      "lucent_reference": "Number System — Lucent Maths Ch. 1-3",
+      "text_html": "Which of the following numbers is divisible by 99?"
     },
     {
       "id": 70,
@@ -1211,7 +1316,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Calculation: ⇒ (256x4 - 16y4)/(1280x4 + 320x2y2 - 320x2 y2 - 80y4) ⇒ (256x4 - 16y4 )/(1280x4 - 80y4 ) ⇒ (256x4 - 16y4 )/5 × (256x4 - 16y4 ) ⇒ 1/5 ∴ The correct answer is 1/5.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Simplify ."
     },
     {
       "id": 71,
@@ -1228,7 +1334,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Calculation: The number of families having income range 0f Rs.(19000 - 22000) = 50 - 33 = 17 ∴ The correct answer is 17.",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "The given table represents the monthly income of 100 families of a locality. ​ (80x −20y )(16x +4y ) 2 2 2 2 256x −16y 4 4 ​5 2 ​5 1 ​ 20 1 Monthly income range (in Rs.) Number of families Income more than Rs. 10,000 100 Income more than Rs. 13,000 85 Income more than Rs. 16,000 69 Income more than Rs. 19,000 50 Income more than Rs. 22,000 33 Income more than Rs. 25,000 15 The number of families having income range (in Rs.) 19000 - 22000 is:"
     },
     {
       "id": 72,
@@ -1245,7 +1352,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: The monthly income of the family = Rs.35000 ​ (80x −20y )(16x +4y ) 2 2 2 2 256x −16y 4 4 Saving after expenditure = 35000 × 8% = 2800 Expenditure = (35000 - 2800) = Rs.32200 Expenditure on food : expenditure on health = 100 : 150 = 2 : 3 Expenditure on food : expenditure on entertainment = 3 : 1 Expenditure on health : expenditure on education = 1 : 2 Expenditure on rent : combined expenditure of (food + health + education) = 1 : 3 Concept used: A : B = P : Q; B : C = R : S A : B : C = P",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A family income is Rs. 35,000 in a month. The family spends the income on various expenditures, viz., food, health, education, entertainment, and rent. After incurring all the expenditures, 8% is saved every month. The expenditure on health is 50% more than that of food. While food is three times of the expenditure on entertainment, the expenditure on health is half of the expenditure on education. The expenditure on rent is one-third of the combined expenditure on food, health and education. How much expenditure (in Rs.) is incurred on education?"
     },
     {
       "id": 73,
@@ -1262,7 +1370,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Calculation: We need to convert the ratio into decimal ⇒ 8/19 = 0.42 ⇒ 15/38 = 0.39 ⇒ 17/38 = 0.44 ⇒ 13/19 = 0.68 ∴ The correct option is 2.",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "Which of the following is the lowest ratio?"
     },
     {
       "id": 74,
@@ -1279,7 +1388,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Given: 7a - (7/a) = - 4 Formula used: If a + (1/a) = P ⇒ a3 - (1/a3) = P3 + 3P Calculation: 7a - (7/a) = - 4 ⇒ a - (1/a) = (- 4/7) ⇒ a3 - (1/a3 ) = (- 4/7)3 + 3 × (- 4/7) ⇒ (- 64/343) - 12/7 ⇒ (- 64 - 588)/343 ⇒ a3 - (1/a3 ) = (- 652/343) a3 - (1/a3 ) - 1 ⇒ - 652/343 - 1 ⇒ (- 652 - 343)/343 ⇒ - 995/343 ∴ The correct answer is (- 995/343).",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "If , then find . 7a − ​ + 4 = 0 a 7 a − ​ −1 3 a31 ​ 343 −995 ​ 248 −875 ​ 315 −694 ​ 262 −765"
     },
     {
       "id": 75,
@@ -1296,7 +1406,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Given: Principal = Rs.8500 Time = 6 years Amount = Rs.11050 Formula used: Amount = S.I + P S.I = (P × R × T)/100 Where, P = principal; T = time; R = rate Calculation: S.I for 6 years = 11050 - 8500 = Rs.2550 Rate = (S.I × 100)/(P × T) ⇒ (2550 × 100)/(8500 × 6) ⇒ 425/85 = 5% New rate % = 5 × 1.8 = 9% S.I = (P × R × T)/100 ⇒ (8500 × 9 × 5)/100 ⇒ 85 × 9 × 5 = Rs.3825 Amount = 8500 + 3825 = Rs.12325 ∴ The correct answer is Rs.12325.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Rs. 8,500 becomes Rs. 11,050 in 6 years at a certain rate of simple interest. If the rate becomes 1.8 times of itself, the amount of the same principal in 5 years will be:"
     },
     {
       "id": 76,
@@ -1313,7 +1424,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is: Sympathetic Key Points Gentle means kind, mild, or tender. (दयालु, सौम्य या कोमल) Example: She spoke to the scared child in a gentle voice, trying to calm him down. Marked option Sympathetic means showing understanding or compassion. (समझ या करुणा दिखाना) Example: She was always sympathetic towards others' struggles. So, it is clear that 'Sympathetic' is the appropriate synonym for 'Gentle'. Thus, the correct answer is option 4. Additional Information Fierce means aggressi",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the given word. Gentle"
     },
     {
       "id": 77,
@@ -1330,7 +1442,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is: \"are visiting\". Key Points The subject of the sentence is \"My friend Meera and her mother\", which is plural. Therefore, the verb must also be plural to agree with the subject. \"Are visiting\" is the correct verb form for a plural subject. Using \"is visiting\" with a plural subject is grammatically incorrect. Thus, option 4 is the correct answer. Corrected sentence: My friend Meera and her mother are visiting me this weekend.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate option that can substitute the underlined segment in the given sentence. My friend Meera and her mother is visiting me this weekend."
     },
     {
       "id": 78,
@@ -1347,7 +1460,11 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is: DACB Key Points Sentence D sets the initial tone by contrasting the serene beauty of the countryside with the harsh reality of the crowded city. Sentence A follows, providing a personal reflection on the speaker's visits to the impoverished areas, expressing indignation at the stark contrast in living conditions. Sentence C elaborates on the plight of the poor, specifically focusing on the children in grimy alleys, highlighting their physical and emotional struggles. Sente",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. and I grow hot and indignant to think that good people should be content to live in fine houses and become strong and beautiful, while others are condemned to live in hideous, sunless tenements and grow ugly, withered and cringing. constant sense of pain. shrink away from your outstretched hand as if from a blow. saddened by the cruel struggle for mere existence that goes on in the crowded city.",
+      "option_images": {
+        "d": "img/papers/2023_2023-07-25_shift-2_english/q78_opt_d.png"
+      }
     },
     {
       "id": 79,
@@ -1364,7 +1481,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is: Cleaned. Key Points In the sentence, the action 'Dusted' refers to sprinkling a fine layer of sugar onto the muffin. It implies adding or applying a light coating. (हल्का लेप लगाना) Example: The chef dusted the freshly baked pastries with a light layer of powdered sugar. The opposite action would involve removing or cleaning off such a layer. Therefore, \"cleaned\" is the opposite word, as it suggests removing particles or substances, in contrast to the action of adding a la",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Identify from the given options the word OPPOSITE in meaning to the underlined word according to its meaning in the following sentence. The confectioner dusted a fine layer of sugar on the muffin."
     },
     {
       "id": 80,
@@ -1381,7 +1499,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is: \"With an opposition.\" Key Points The part of the sentence that contains the error is \"with an opposition.\" It should be replaced with \"with the opposition.\" The use of the definite article \"the\" is appropriate before a singular noun like \"opposition\" when referring to a specific group or entity. In this case, it is not just any opposition but a particular one, and therefore, \"the\" should precede \"opposition\" to indicate that it is a specific group with which the relations ",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. Anti-party activities / improved my relations / with an opposition."
     },
     {
       "id": 81,
@@ -1398,7 +1517,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is: Voluntary. Key Points Compulsory means required or mandatory. (आवश्यक या अनिवार्य) Example: Wearing a seatbelt is compulsory for all passengers. Marked option Voluntary means optional or done by choice. (वैकल्पिक या पसंद से किया गया) Example: Joining the after-school club is voluntary; students can choose whether to participate. Therefore, the antonym of compulsory is voluntary. Thus, the correct answer is option 3. Additional Information Obligatory: Required, usually due ",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate ANTONYM of the given word. Compulsory"
     },
     {
       "id": 82,
@@ -1415,7 +1535,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is: \"Disagreeing with each other's ideas.\" Key Points \"At cross purposes\" is an idiom that means to have conflicting or opposing goals or intentions. (परस्पर विरोधी या विरोधी लक्ष्य या इरादे रखना) Example: Their conversation was at cross purposes because she thought they were discussing a business proposal, while he believed they were talking about vacation plans. When people are \"at cross purposes,\" they are not working together effectively because they are not on the same pa",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate meaning of the given idiom. At cross purposes"
     },
     {
       "id": 83,
@@ -1432,7 +1553,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is: Dedicated Key Points Committed means fully pledged or devoted. (पूर्णतः प्रतिज्ञाबद्ध या समर्पित) Example: She is committed to finishing the project on time. Marked option Dedicated means devoted and focused on a particular purpose. (किसी विशेष उद्देश्य के प्रति समर्पित और केंद्रित) Example: The team is dedicated to achieving excellence in their work. Hence, it is clear that 'Committed' and 'dedicated' are synonyms Therefore, the correct answer is option 2. Additional Info",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the underlined word. The Department of Educational Policy is committed to the study of educational policy, analyse, and evaluate educational programmes, to identify trends, understand outcomes and guide policy and practice, towards finding solutions to current problems in educational governance and management."
     },
     {
       "id": 84,
@@ -1449,7 +1571,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is: Monotonous. Key Points Monotonous means lacking in variety and therefore boring. (विविधता का अभाव और इसलिए उबाऊ) Example: The monotonous hum of the engine during the long drive made the journey seem endless and dull. It is a one-word substitute for the given group of words. It is an adjective that describes something that is unchanging and repetitive. Therefore, the correct answer is option 4. Additional Information Outdated means no longer in use or fashion. (अब उपयोग या ",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. Never changing and therefore boring."
     },
     {
       "id": 85,
@@ -1466,7 +1589,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The correct answer is: \"You did not make the painting.\" Key Points Active voice means the subject performs the action of the verb. In this sentence, the subject is \"you\" and the verb is \"make.\" To change to active voice, we need to make \"you\" the subject and \"make\" the verb. The correct active voice sentence is \"You did not make the painting.\" Therefore, option 3 is the correct answer.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that expresses the given sentence in active voice. The painting was not made by you."
     },
     {
       "id": 86,
@@ -1483,7 +1607,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is: \"Robert come to clean the stable.\" Key Points The part of the sentence that contains the error is \"Robert come to clean the stable.\" The verb \"come\" is in the present tense, whereas it should be in the past tense \"came\" to match the past tense of \"behaved.\" It should be corrected to \"Robert came to clean the stable.\" The verb \"come\" should be changed to \"came\" to maintain proper verb tense consistency. \"Came\" is the past tense of the verb \"come\" and is appropriate in this ",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. All the horses, except one, always / behaved in a rough manner when / Robert come to clean the stable."
     },
     {
       "id": 87,
@@ -1500,7 +1625,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The correct answer is: \"a lot of homework\". Key Points \"Homeworks\" is not a correct usage of the word; it should be \"homework\". The word \"homework\" is generally considered an uncountable noun, and it does not usually take a plural form. When referring to a large amount of homework, it is more appropriate to use \"a lot of homework\" rather than \"a lot of homeworks.\" The use of \"a lot of homework\" maintains proper grammar and accurately conveys the idea of having a significant amount of schoolwork ",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate option to substitute the underlined segment in the given sentence. If no substitution is required, select ‘No substitution’. I’ve got a lot of homeworks this weekend."
     },
     {
       "id": 88,
@@ -1517,7 +1643,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is: \"His father praised him.\" Key Points The sentence is in passive voice, where the subject (he) is receiving the action (praise) from the object (his father). To convert it to active voice, we need to make the subject (his father) the doer of the action and the object (him) the receiver of the action. Therefore, \"His father praised him\" is the correct active voice version of the given sentence. Thus, the correct answer is option 4.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that expresses the given sentence in active voice. He was praised by his father."
     },
     {
       "id": 89,
@@ -1534,7 +1661,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is: \"Steady.\" Key Points Bumpy means having irregularities or rough surfaces. (अनियमितताएं या खुरदुरी सतह होना) Example: The bumpy road made the journey uncomfortable. Marked option Steady means stable, constant, or without fluctuations. (स्थिर, निरंतर, या बिना उतार-चढ़ाव के) Example: The athlete maintained a steady pace throughout the race. Therefore, the correct answer is option 4. Additional Information Jerky: Characterized by sudden, abrupt movements. (धक्रका देनेवाला) Une",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate ANTONYM of the underlined word. He was riding his bike on a bumpy surface."
     },
     {
       "id": 90,
@@ -1551,7 +1679,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is: \"a pipe dream\" Key Points The idiom \"a pipe dream\" means an unrealistic hope or fantasy. (एक अवास्तविक आशा या कल्पना) Example: Investing all his money in a get-rich-quick scheme turned out to be a pipe dream. It is used to describe something that is unlikely to happen or achieve. The phrase originated from the idea of smoking opium, which creates dream- like hallucinations. In the given sentence, the speaker is telling someone not to participate in a marathon without any t",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the correct idiom that can substitute the italicised group of words in the given sentence. You must not participate in the marathon this year without any training. It is an unreal hope on your part!"
     },
     {
       "id": 91,
@@ -1568,7 +1697,9 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is: DBCA Key Points Sentence D introduces the main topic by providing information about bamboo, describing it as a variety of grass with a woody, many-jointed stem. Sentence B follows, expanding on the structure of the bamboo stem and its connection to a network of rhizomes beneath the soil. Sentence C further elaborates on the role of roots growing from this network of rhizomes, explaining how they assist in absorbing and distributing essential nutrients from the soil. Senten",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. which spreads out beneath the surface of the soil. absorb and distribute food and water from the soil.",
+      "question_image": "img/papers/2023_2023-07-25_shift-2_english/q91_question.png"
     },
     {
       "id": 92,
@@ -1585,7 +1716,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The correct answer is: \"broke into.\" Key Points \"Broke into\" means to enter a place forcibly or illegally. (किसी स्थान पर जबरन या अवैध रूप से प्रवेश करना) Example: Last night, someone broke into our house by smashing a window. In the given sentence, the commanders forcefully entered the terrorists' camp, so \"broke into\" is the most appropriate option. Therefore, the correct answer is option 3. Additional Information \"Broke down\" means to stop working or functioning. (काम करना बंद कर देना) \"Broke",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate option that can substitute the underlined segment in the given sentence. The commanders entered by force into terrorists’ camp."
     },
     {
       "id": 93,
@@ -1602,7 +1734,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The correct answer is: \"Making healthcare more affordable is something I would do as President.\" Key Points The correct spelling of \"healthcare\" is with two \"e's\" and not \"ea\". The correct spelling of \"President\" is with a capital \"P\" and not \"p\". \"Affordable\" is spelled correctly in all options. The sentence is grammatically correct with no other errors. Thus, option 3 is the correct answer.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Sentences with spelling errors are given. Select the sentence with NO error. Prescident. President. President. Prescident."
     },
     {
       "id": 94,
@@ -1619,7 +1752,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is: \"Harrasment\". Key Points The correct spelling of the word is \"Harassment\". The word means the act of persistently annoying or attacking someone. (किसी को लगातार परेशान करने या हमला करने की क्रिया) It is a noun and can be used in sentences like \"She faced harassment at her workplace\" or \"The harassment needs to stop immediately\". Therefore, the correct answer is option 3. Additional Information \"Receipt\", is spelled correctly and means a written or printed statement confirm",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the INCORRECTLY spelt word."
     },
     {
       "id": 95,
@@ -1636,12 +1770,13 @@
       "topic": "Reading Comprehension — daily RC practice",
       "correct_answer": "d",
       "explanation": "The correct answer is: \"pair\". Key Points \"Pair\" means two things that are the same and used together, such as a pair of shoes or a pair of earrings. (दो चीजें जो एक जैसी हैं और एक साथ उपयोग की जाती हैं) Example: She found the perfect pair of shoes for the party. In this context, the speaker ate a certain number of apples, and \"pair\" is the most appropriate option to indicate that number. Therefore, the correct answer is option 4. Complete sentence: Yesterday, I ate only a pair of apples for my ",
-      "lucent_reference": "English Comprehension — Lucent English section"
+      "lucent_reference": "English Comprehension — Lucent English section",
+      "text_html": "Select the most appropriate option to fill in the blank. Yesterday, I ate only a ________ of apples for my dinner."
     },
     {
       "id": 96,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Since the 17th century, manure has been utilised in agriculture. In those days, they didn't know how plants got the (1) ________ they needed. They would toss wood debris, fish remains and other side-effects in an unfilled land to dispose of them. However, it wasn't long before people began to notice that the grass, bushes and shrubs there were beginning to (2) ________. They came to the conclusion that the soil supplied the plants with the nutrients they needed, and that organic remains could aid in this process. Because manure is (3) ________ from animals and plants, it not only provides a wide range of plant nutrients but also improves the structure of the soil. Farmers gradually began using fertilisers as well because they understood that if their farmlands were treated in a similar manner, the growth of their crops would also improve. It bonds the soil particles together to form soil crumbs, which are necessary for cultivating soil. Additionally, the addition of manure to the soil aids in the prevention of soil erosion and the loss of plant nutrients during precipitation. Commercial fertilisers, in contrast to manure, are inorganic (4) ________ that do not alter the structure of the soil. Their function is to provide the sprouting plants with additional nutrients. A farmer ought to know when and how to apply a particular kind of fertiliser. When the plants require a particular nutrient the most, use it. If fertilisers haven't been added correctly to the soil, their roots won't be able to take in a lot. Rainwater could wash away these fertilisers, or they could end up (5) ________ the plants instead, costing the farmer money. Select the most appropriate option to fill in blank no.1.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Since the 17th century, manure has been utilised in agriculture. In those days, they didn't know how plants got the (1) ________ they needed. They would toss wood debris, fish remains and other side-effects in an unfilled land to dispose of them. However, it wasn't long before people began to notice that the grass, bushes and shrubs there were beginning to (2) ________. They came to the conclusion that the soil supplied the plants with the nutrients they needed, and that organic remains could aid in this process. Because manure is (3) ________ from animals and plants, it not only provides a wide range of plant nutrients but also improves the structure of the soil. Farmers gradually began using fertilisers as well because they understood that if their farmlands were treated in a similar manner, the growth of their crops would also improve. It bonds the soil particles together to form soil crumbs, which are necessary for cultivating soil. Additionally, the addition of manure to the soil aids in the prevention of soil erosion and the loss of plant nutrients during precipitation. Commercial fertilisers, in contrast to manure, are inorganic (4) ________ that do not alter the structure of the soil. Their function is to provide the sprouting plants with additional nutrients. A farmer ought to know when and how to apply a particular kind of fertiliser. When the plants require a particular nutrient the most, use it. If fertilisers haven't been added correctly to the soil, their roots won't be able to take in a lot. Rainwater could wash away these fertilisers, or they could end up (5) ________ the plants instead, costing the farmer money. Select the most appropriate option to fill in blank no.1.",
       "options": {
         "a": "maintenance",
         "b": "nutrients",
@@ -1653,12 +1788,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is: Nutrients Key Points Nutrients refer to the substances that provide nourishment to living organisms. (पोषण प्रदान करें) Example: Fruits and vegetables are rich sources of essential nutrients, such as vitamins and minerals. This option is the most appropriate because it fits the context of the sentence, which seems to be related to the upkeep of something (maintenance) that requires a supply of essential substances (nutrients). Therefore, the correct answer is option 2. Add",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Since the 17th century, manure has been utilised in agriculture. In those days, they didn&#x27;t know how plants got the (1) ________ they needed. They would toss wood debris, fish remains and other side-effects in an unfilled land to dispose of them. However, it wasn&#x27;t long before people began to notice that the grass, bushes and shrubs there were beginning to (2) ________. They came to the conclusion that the soil supplied the plants with the nutrients they needed, and that organic remains could aid in this process. Because manure is (3) ________ from animals and plants, it not only provides a wide range of plant nutrients but also improves the structure of the soil. Farmers gradually began using fertilisers as well because they understood that if their farmlands were treated in a similar manner, the growth of their crops would also improve. It bonds the soil particles together to form soil crumbs, which are necessary for cultivating soil. Additionally, the addition of manure to the soil aids in the prevention of soil erosion and the loss of plant nutrients during precipitation. Commercial fertilisers, in contrast to manure, are inorganic (4) ________ that do not alter the structure of the soil. Their function is to provide the sprouting plants with additional nutrients. A farmer ought to know when and how to apply a particular kind of fertiliser. When the plants require a particular nutrient the most, use it. If fertilisers haven&#x27;t been added correctly to the soil, their roots won&#x27;t be able to take in a lot. Rainwater could wash away these fertilisers, or they could end up (5) ________ the plants instead, costing the farmer money. Select the most appropriate option to fill in blank no.1."
     },
     {
       "id": 97,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Since the 17th century, manure has been utilised in agriculture. In those days, they didn't know how plants got the (1) ________ they needed. They would toss wood debris, fish remains and other side-effects in an unfilled land to dispose of them. However, it wasn't long before people began to notice that the grass, bushes and shrubs there were beginning to (2) ________. They came to the conclusion that the soil supplied the plants with the nutrients they needed, and that organic remains could aid in this process. Because manure is (3) ________ from animals and plants, it not only provides a wide range of plant nutrients but also improves the structure of the soil. Farmers gradually began using fertilisers as well because they understood that if their farmlands were treated in a similar manner, the growth of their crops would also improve. It bonds the soil particles together to form soil crumbs, which are necessary for cultivating soil. Additionally, the addition of manure to the soil aids in the prevention of soil erosion and the loss of plant nutrients during precipitation. Commercial fertilisers, in contrast to manure, are inorganic (4) ________ that do not alter the structure of the soil. Their function is to provide the sprouting plants with additional nutrients. A farmer ought to know when and how to apply a particular kind of fertiliser. When the plants require a particular nutrient the most, use it. If fertilisers haven't been added correctly to the soil, their roots won't be able to take in a lot. Rainwater could wash away these fertilisers, or they could end up (5) ________ the plants instead, costing the farmer money. Select the most appropriate option to fill in blank no. 2.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Since the 17th century, manure has been utilised in agriculture. In those days, they didn't know how plants got the (1) ________ they needed. They would toss wood debris, fish remains and other side-effects in an unfilled land to dispose of them. However, it wasn't long before people began to notice that the grass, bushes and shrubs there were beginning to (2) ________. They came to the conclusion that the soil supplied the plants with the nutrients they needed, and that organic remains could aid in this process. Because manure is (3) ________ from animals and plants, it not only provides a wide range of plant nutrients but also improves the structure of the soil. Farmers gradually began using fertilisers as well because they understood that if their farmlands were treated in a similar manner, the growth of their crops would also improve. It bonds the soil particles together to form soil crumbs, which are necessary for cultivating soil. Additionally, the addition of manure to the soil aids in the prevention of soil erosion and the loss of plant nutrients during precipitation. Commercial fertilisers, in contrast to manure, are inorganic (4) ________ that do not alter the structure of the soil. Their function is to provide the sprouting plants with additional nutrients. A farmer ought to know when and how to apply a particular kind of fertiliser. When the plants require a particular nutrient the most, use it. If fertilisers haven't been added correctly to the soil, their roots won't be able to take in a lot. Rainwater could wash away these fertilisers, or they could end up (5) ________ the plants instead, costing the farmer money. Select the most appropriate option to fill in blank no. 2.",
       "options": {
         "a": "cherish",
         "b": "raise",
@@ -1670,12 +1806,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is: Flourish. Key Points Flourish means to grow or develop in a healthy or vigorous way. (स्वस्थ या सशक्त तरीके से बढ़ना या विकसित होना) Example: After implementing sustainable practices, the small business began to flourish. It is the most appropriate option to fill in the blank. The sentence would mean that something is thriving or doing well. Therefore, the correct answer is option 3. Additional Information Cherish means to hold dear or treasure something. (किसी चीज़ को प्र",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Since the 17th century, manure has been utilised in agriculture. In those days, they didn&#x27;t know how plants got the (1) ________ they needed. They would toss wood debris, fish remains and other side-effects in an unfilled land to dispose of them. However, it wasn&#x27;t long before people began to notice that the grass, bushes and shrubs there were beginning to (2) ________. They came to the conclusion that the soil supplied the plants with the nutrients they needed, and that organic remains could aid in this process. Because manure is (3) ________ from animals and plants, it not only provides a wide range of plant nutrients but also improves the structure of the soil. Farmers gradually began using fertilisers as well because they understood that if their farmlands were treated in a similar manner, the growth of their crops would also improve. It bonds the soil particles together to form soil crumbs, which are necessary for cultivating soil. Additionally, the addition of manure to the soil aids in the prevention of soil erosion and the loss of plant nutrients during precipitation. Commercial fertilisers, in contrast to manure, are inorganic (4) ________ that do not alter the structure of the soil. Their function is to provide the sprouting plants with additional nutrients. A farmer ought to know when and how to apply a particular kind of fertiliser. When the plants require a particular nutrient the most, use it. If fertilisers haven&#x27;t been added correctly to the soil, their roots won&#x27;t be able to take in a lot. Rainwater could wash away these fertilisers, or they could end up (5) ________ the plants instead, costing the farmer money. Select the most appropriate option to fill in blank no. 2."
     },
     {
       "id": 98,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Since the 17th century, manure has been utilised in agriculture. In those days, they didn't know how plants got the (1) ________ they needed. They would toss wood debris, fish remains and other side-effects in an unfilled land to dispose of them. However, it wasn't long before people began to notice that the grass, bushes and shrubs there were beginning to (2) ________. They came to the conclusion that the soil supplied the plants with the nutrients they needed, and that organic remains could aid in this process. Because manure is (3) ________ from animals and plants, it not only provides a wide range of plant nutrients but also improves the structure of the soil. Farmers gradually began using fertilisers as well because they understood that if their farmlands were treated in a similar manner, the growth of their crops would also improve. It bonds the soil particles together to form soil crumbs, which are necessary for cultivating soil. Additionally, the addition of manure to the soil aids in the prevention of soil erosion and the loss of plant nutrients during precipitation. Commercial fertilisers, in contrast to manure, are inorganic (4) ________ that do not alter the structure of the soil. Their function is to provide the sprouting plants with additional nutrients. A farmer ought to know when and how to apply a particular kind of fertiliser. When the plants require a particular nutrient the most, use it. If fertilisers haven't been added correctly to the soil, their roots won't be able to take in a lot. Rainwater could wash away these fertilisers, or they could end up (5) ________ the plants instead, costing the farmer money. Select the most appropriate option to fill in blank no. 3.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Since the 17th century, manure has been utilised in agriculture. In those days, they didn't know how plants got the (1) ________ they needed. They would toss wood debris, fish remains and other side-effects in an unfilled land to dispose of them. However, it wasn't long before people began to notice that the grass, bushes and shrubs there were beginning to (2) ________. They came to the conclusion that the soil supplied the plants with the nutrients they needed, and that organic remains could aid in this process. Because manure is (3) ________ from animals and plants, it not only provides a wide range of plant nutrients but also improves the structure of the soil. Farmers gradually began using fertilisers as well because they understood that if their farmlands were treated in a similar manner, the growth of their crops would also improve. It bonds the soil particles together to form soil crumbs, which are necessary for cultivating soil. Additionally, the addition of manure to the soil aids in the prevention of soil erosion and the loss of plant nutrients during precipitation. Commercial fertilisers, in contrast to manure, are inorganic (4) ________ that do not alter the structure of the soil. Their function is to provide the sprouting plants with additional nutrients. A farmer ought to know when and how to apply a particular kind of fertiliser. When the plants require a particular nutrient the most, use it. If fertilisers haven't been added correctly to the soil, their roots won't be able to take in a lot. Rainwater could wash away these fertilisers, or they could end up (5) ________ the plants instead, costing the farmer money. Select the most appropriate option to fill in blank no. 3.",
       "options": {
         "a": "extracted",
         "b": "constructed",
@@ -1687,12 +1824,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is: Derived Key Points Derived means to obtain or receive something from a source or origin. (किसी स्रोत या मूल से कुछ प्राप्त करना) The word fits the context of the sentence, as something is being obtained or received from a certain process. Example: The scientist derived a new formula from the raw materials. Therefore, the correct answer is option 3. Additional Information Extracted means to remove or take out something, usually from a larger whole. (किसी चीज़ को हटाना या नि",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Since the 17th century, manure has been utilised in agriculture. In those days, they didn&#x27;t know how plants got the (1) ________ they needed. They would toss wood debris, fish remains and other side-effects in an unfilled land to dispose of them. However, it wasn&#x27;t long before people began to notice that the grass, bushes and shrubs there were beginning to (2) ________. They came to the conclusion that the soil supplied the plants with the nutrients they needed, and that organic remains could aid in this process. Because manure is (3) ________ from animals and plants, it not only provides a wide range of plant nutrients but also improves the structure of the soil. Farmers gradually began using fertilisers as well because they understood that if their farmlands were treated in a similar manner, the growth of their crops would also improve. It bonds the soil particles together to form soil crumbs, which are necessary for cultivating soil. Additionally, the addition of manure to the soil aids in the prevention of soil erosion and the loss of plant nutrients during precipitation. Commercial fertilisers, in contrast to manure, are inorganic (4) ________ that do not alter the structure of the soil. Their function is to provide the sprouting plants with additional nutrients. A farmer ought to know when and how to apply a particular kind of fertiliser. When the plants require a particular nutrient the most, use it. If fertilisers haven&#x27;t been added correctly to the soil, their roots won&#x27;t be able to take in a lot. Rainwater could wash away these fertilisers, or they could end up (5) ________ the plants instead, costing the farmer money. Select the most appropriate option to fill in blank no. 3."
     },
     {
       "id": 99,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Since the 17th century, manure has been utilised in agriculture. In those days, they didn't know how plants got the (1) ________ they needed. They would toss wood debris, fish remains and other side-effects in an unfilled land to dispose of them. However, it wasn't long before people began to notice that the grass, bushes and shrubs there were beginning to (2) ________. They came to the conclusion that the soil supplied the plants with the nutrients they needed, and that organic remains could aid in this process. Because manure is (3) ________ from animals and plants, it not only provides a wide range of plant nutrients but also improves the structure of the soil. Farmers gradually began using fertilisers as well because they understood that if their farmlands were treated in a similar manner, the growth of their crops would also improve. It bonds the soil particles together to form soil crumbs, which are necessary for cultivating soil. Additionally, the addition of manure to the soil aids in the prevention of soil erosion and the loss of plant nutrients during precipitation. Commercial fertilisers, in contrast to manure, are inorganic (4) ________ that do not alter the structure of the soil. Their function is to provide the sprouting plants with additional nutrients. A farmer ought to know when and how to apply a particular kind of fertiliser. When the plants require a particular nutrient the most, use it. If fertilisers haven't been added correctly to the soil, their roots won't be able to take in a lot. Rainwater could wash away these fertilisers, or they could end up (5) ________ the plants instead, costing the farmer money. Select the most appropriate option to fill in blank no. 4.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Since the 17th century, manure has been utilised in agriculture. In those days, they didn't know how plants got the (1) ________ they needed. They would toss wood debris, fish remains and other side-effects in an unfilled land to dispose of them. However, it wasn't long before people began to notice that the grass, bushes and shrubs there were beginning to (2) ________. They came to the conclusion that the soil supplied the plants with the nutrients they needed, and that organic remains could aid in this process. Because manure is (3) ________ from animals and plants, it not only provides a wide range of plant nutrients but also improves the structure of the soil. Farmers gradually began using fertilisers as well because they understood that if their farmlands were treated in a similar manner, the growth of their crops would also improve. It bonds the soil particles together to form soil crumbs, which are necessary for cultivating soil. Additionally, the addition of manure to the soil aids in the prevention of soil erosion and the loss of plant nutrients during precipitation. Commercial fertilisers, in contrast to manure, are inorganic (4) ________ that do not alter the structure of the soil. Their function is to provide the sprouting plants with additional nutrients. A farmer ought to know when and how to apply a particular kind of fertiliser. When the plants require a particular nutrient the most, use it. If fertilisers haven't been added correctly to the soil, their roots won't be able to take in a lot. Rainwater could wash away these fertilisers, or they could end up (5) ________ the plants instead, costing the farmer money. Select the most appropriate option to fill in blank no. 4.",
       "options": {
         "a": "contents",
         "b": "substances",
@@ -1704,12 +1842,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is: Substances. Key Points Substances refer to the physical matter or material that makes up something. (वह भौतिक पदार्थ या सामग्री जिससे कोई चीज़ बनती है) Example: The scientist carefully measured the remaining sugar substance in the test tube. It is the most appropriate option to fill in the blank in the given sentence. Therefore, the correct answer is option 2. Additional Information Contents: This refers to what is contained within something, such as the contents of a book",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Since the 17th century, manure has been utilised in agriculture. In those days, they didn&#x27;t know how plants got the (1) ________ they needed. They would toss wood debris, fish remains and other side-effects in an unfilled land to dispose of them. However, it wasn&#x27;t long before people began to notice that the grass, bushes and shrubs there were beginning to (2) ________. They came to the conclusion that the soil supplied the plants with the nutrients they needed, and that organic remains could aid in this process. Because manure is (3) ________ from animals and plants, it not only provides a wide range of plant nutrients but also improves the structure of the soil. Farmers gradually began using fertilisers as well because they understood that if their farmlands were treated in a similar manner, the growth of their crops would also improve. It bonds the soil particles together to form soil crumbs, which are necessary for cultivating soil. Additionally, the addition of manure to the soil aids in the prevention of soil erosion and the loss of plant nutrients during precipitation. Commercial fertilisers, in contrast to manure, are inorganic (4) ________ that do not alter the structure of the soil. Their function is to provide the sprouting plants with additional nutrients. A farmer ought to know when and how to apply a particular kind of fertiliser. When the plants require a particular nutrient the most, use it. If fertilisers haven&#x27;t been added correctly to the soil, their roots won&#x27;t be able to take in a lot. Rainwater could wash away these fertilisers, or they could end up (5) ________ the plants instead, costing the farmer money. Select the most appropriate option to fill in blank no. 4."
     },
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Since the 17th century, manure has been utilised in agriculture. In those days, they didn't know how plants got the (1) ________ they needed. They would toss wood debris, fish remains and other side-effects in an unfilled land to dispose of them. However, it wasn't long before people began to notice that the grass, bushes and shrubs there were beginning to (2) ________. They came to the conclusion that the soil supplied the plants with the nutrients they needed, and that organic remains could aid in this process. Because manure is (3) ________ from animals and plants, it not only provides a wide range of plant nutrients but also improves the structure of the soil. Farmers gradually began using fertilisers as well because they understood that if their farmlands were treated in a similar manner, the growth of their crops would also improve. It bonds the soil particles together to form soil crumbs, which are necessary for cultivating soil. Additionally, the addition of manure to the soil aids in the prevention of soil erosion and the loss of plant nutrients during precipitation. Commercial fertilisers, in contrast to manure, are inorganic (4) ________ that do not alter the structure of the soil. Their function is to provide the sprouting plants with additional nutrients. A farmer ought to know when and how to apply a particular kind of fertiliser. When the plants require a particular nutrient the most, use it. If fertilisers haven't been added correctly to the soil, their roots won't be able to take in a lot. Rainwater could wash away these fertilisers, or they could end up (5) ________ the plants instead, costing the farmer money. Select the most appropriate option to fill in blank no. 5. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Since the 17th century, manure has been utilised in agriculture. In those days, they didn't know how plants got the (1) ________ they needed. They would toss wood debris, fish remains and other side-effects in an unfilled land to dispose of them. However, it wasn't long before people began to notice that the grass, bushes and shrubs there were beginning to (2) ________. They came to the conclusion that the soil supplied the plants with the nutrients they needed, and that organic remains could aid in this process. Because manure is (3) ________ from animals and plants, it not only provides a wide range of plant nutrients but also improves the structure of the soil. Farmers gradually began using fertilisers as well because they understood that if their farmlands were treated in a similar manner, the growth of their crops would also improve. It bonds the soil particles together to form soil crumbs, which are necessary for cultivating soil. Additionally, the addition of manure to the soil aids in the prevention of soil erosion and the loss of plant nutrients during precipitation. Commercial fertilisers, in contrast to manure, are inorganic (4) ________ that do not alter the structure of the soil. Their function is to provide the sprouting plants with additional nutrients. A farmer ought to know when and how to apply a particular kind of fertiliser. When the plants require a particular nutrient the most, use it. If fertilisers haven't been added correctly to the soil, their roots won't be able to take in a lot. Rainwater could wash away these fertilisers, or they could end up (5) ________ the plants instead, costing the farmer money. Select the most appropriate option to fill in blank no. 5. Answers",
       "options": {
         "a": "wounding",
         "b": "harming",
@@ -1721,7 +1860,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is: Harming Key Points Harming means causing damage or injury to someone or something. (किसी को या किसी चीज़ को क्षति या चोट पहुँचाना) Example: The reckless driver caused a serious accident, harming several pedestrians. The sentence suggests that the action being done is causing harm to someone or something. Grammatically, 'harming' is the correct option as it fits in the context of the sentence. Therefore, the correct answer is option 2. Additional Information Wounding means ",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Since the 17th century, manure has been utilised in agriculture. In those days, they didn&#x27;t know how plants got the (1) ________ they needed. They would toss wood debris, fish remains and other side-effects in an unfilled land to dispose of them. However, it wasn&#x27;t long before people began to notice that the grass, bushes and shrubs there were beginning to (2) ________. They came to the conclusion that the soil supplied the plants with the nutrients they needed, and that organic remains could aid in this process. Because manure is (3) ________ from animals and plants, it not only provides a wide range of plant nutrients but also improves the structure of the soil. Farmers gradually began using fertilisers as well because they understood that if their farmlands were treated in a similar manner, the growth of their crops would also improve. It bonds the soil particles together to form soil crumbs, which are necessary for cultivating soil. Additionally, the addition of manure to the soil aids in the prevention of soil erosion and the loss of plant nutrients during precipitation. Commercial fertilisers, in contrast to manure, are inorganic (4) ________ that do not alter the structure of the soil. Their function is to provide the sprouting plants with additional nutrients. A farmer ought to know when and how to apply a particular kind of fertiliser. When the plants require a particular nutrient the most, use it. If fertilisers haven&#x27;t been added correctly to the soil, their roots won&#x27;t be able to take in a lot. Rainwater could wash away these fertilisers, or they could end up (5) ________ the plants instead, costing the farmer money. Select the most appropriate option to fill in blank no. 5. Answers"
     }
   ],
   "pdf_path": "question_papers/2023/2023-07-25_shift-2_english.pdf"

@@ -45,17 +45,25 @@
       "section": "reasoning",
       "text": "Select the figure that will replace the question mark (?) in the following figure series.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-25_shift-1_english/q1_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-1_english/q1_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-1_english/q1_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-1_english/q1_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For 'F' element → Shifting in a cross pattern. 2) For 'X' element → Shifting in a cross pattern and after reaching the center position it replaced by '2' element. 3) For ' ' element → Shifting in a cross pattern. 4) For ' ' element → Shifting in a cross pattern. 5) For ' ' element → Shifting in a cross pattern. 6) For 'U ' element → Moving forward and backward subsequently. 7) For 'T ' element → ",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "question_image": "img/papers/2023_2023-07-25_shift-1_english/q1_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-25_shift-1_english/q1_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-1_english/q1_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-1_english/q1_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-1_english/q1_opt_d.png"
+      }
     },
     {
       "id": 2,
@@ -72,33 +80,41 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "Given statement : 784 ÷ 6 × 9 - 30 + 14 = 528 According to the question, after replacing the signs and numbers : So, Option - (1) : 14 and 6, + and - 784 ÷ 6 × 9 - 30 + 14 = 528 ⇒ 784 ÷ 14 × 9 + 30 - 6 = 528 56 × 9 + 30 - 6 = 528 504 + 30 - 6 = 528 534 - 6 = 528 528 = 528 (LHS = RHS) Option - (2) : 784 and 30, + and x 784 ÷ 6 × 9 - 30 + 14 = 528 ⇒ 30 ÷ 6 + 9 - 784 x 14 = 528 5 + 9 - 784 x 14 = 528 5 + 9 - 10976 = 528 14 - 10976 = 528 -10962 ≠ 528 (LHS ≠ RHS) Option - (3) : 784 and 6, × and - 784",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which two signs and two numbers should be interchanged to make the following equation correct? 784 ÷ 6 × 9 - 30 + 14 = 528"
     },
     {
       "id": 3,
       "section": "reasoning",
       "text": "Which of the given figures when placed in the 5th position would continue the series that is established by the first four figures?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-25_shift-1_english/q3_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-1_english/q3_opt_b.png",
         "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-25_shift-1_english/q3_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For ' ' element → Rotating 90º in the clockwise direction. Final series is Hence, ‘option - (2)’ is the correct answer.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Which of the given figures when placed in the 5th position would continue the series that is established by the first four figures?",
+      "question_image": "img/papers/2023_2023-07-25_shift-1_english/q3_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-25_shift-1_english/q3_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-1_english/q3_opt_b.png",
+        "d": "img/papers/2023_2023-07-25_shift-1_english/q3_opt_d.png"
+      }
     },
     {
       "id": 4,
       "section": "reasoning",
       "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Graduates, Educated, Unemployed",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-25_shift-1_english/q4_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-1_english/q4_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-1_english/q4_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -106,7 +122,14 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "The correct Venn diagram representation is : ⇒As all educated are graduates and some graduates are unemployed. Therefore all educated should come in graduates and some part of graduates should be common with unemployed. ⇒Some educated are also unemployed, therefore some educated can be unemployed. Hence, \"Option - (2)\" is the correct answer",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Graduates, Educated, Unemployed",
+      "question_image": "img/papers/2023_2023-07-25_shift-1_english/q4_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-25_shift-1_english/q4_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-1_english/q4_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-1_english/q4_opt_c.png"
+      }
     },
     {
       "id": 6,
@@ -123,7 +146,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "c",
       "explanation": "Logic : First three letters → Written diagonally Last three letters → Written diagonally So, DISMAY : SIDYAM And, DRIVER : IRDREV Similarly, SAFARI : ? Hence, \"FASIRA \" is the correct answer.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Monsoon"
     },
     {
       "id": 7,
@@ -140,29 +164,38 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "Given Statement : Looking at the family picture, Rajan said, \"She is my wife's son's father's mother's husband's daughter.' Thus, according to the final family tree the girl is the sister of Rajan. Hence, \"Sister \" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Looking at the family picture, Rajan said, &quot;She is my wife&#x27;s son&#x27;s father&#x27;s mother&#x27;s husband&#x27;s daughter.&#x27; How is the girl in the photo related to Rajan?"
     },
     {
       "id": 8,
       "section": "reasoning",
       "text": "Select the correct mirror image of the given figure when the mirror is placed at PQ as shown below.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-25_shift-1_english/q8_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-1_english/q8_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-1_english/q8_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-1_english/q8_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The correct mirror image of the given combination when mirror is placed at PQ is as shown below: Detailed Explanation: The line PQ is the mirror The word \"ZVBCWP\" the mirror image should be flipped horizontally instead of vertically ⇒ Option 1 is eliminated. The word \"ZVBCWP\" the third letter is \"B\". So, the mirror image should be \" \" ⇒ Option 2 is eliminated.. The word \"ZVBCWP\" the sixth letter is \"P\". So, the mirror image should be \" \" ⇒ Option 3 is eliminated. Hence, the correct answer is \"Op",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at PQ as shown below.",
+      "question_image": "img/papers/2023_2023-07-25_shift-1_english/q8_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-25_shift-1_english/q8_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-1_english/q8_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-1_english/q8_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-1_english/q8_opt_d.png"
+      }
     },
     {
       "id": 9,
       "section": "reasoning",
-      "text": "Three Statements are given followed by Three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All pens are newspapers. Some newspapers are novels. No novel is a book. Conclusions: I. Some books are pens. II. Some novels are pens. III. No book is a pen.",
+      "text": "Three Statements are given followed by Three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.\n\nStatements:\nAll pens are newspapers.\nSome newspapers are novels.\nNo novel is a book.\n\nConclusions:\nI. Some books are pens.\nII. Some novels are pens.\nIII. No book is a pen.",
       "options": {
         "a": "Either conclusion I or III follows.",
         "b": "Both conclusions II and III follow.",
@@ -174,7 +207,8 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The least possible Venn diagram for the given statement is: Conclusions: I. Some books are pens → Does not Follow (As, all pens are newspapers, some newspapers are novels and no novel is a book. So, it is possible but not definitely true.) II. Some novels are pens → Does not Follow (As, all pens are newspapers and s ome newspapers are novels. So, it is possible but not definitely true.) III. No book is a pen → Does not Follow (As, all pens are newspapers, s ome newspapers are novels and n o nove",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "Three Statements are given followed by Three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>All pens are newspapers.<br>Some newspapers are novels.<br>No novel is a book.<br><br><br><strong>Conclusions:</strong><br>I. Some books are pens.<br>II. Some novels are pens.<br>III. No book is a pen."
     },
     {
       "id": 10,
@@ -191,7 +225,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "Logic : (2nd number × 2) = (3rd number + 1st number) Given : (9, 20, 31) 20 × 2 = 31 + 9 40 = 40 (LHS = RHS) (38, 49, 60) 49 × 2 = 60 + 38 98 = 98 (LHS = RHS) So, Option - (1) : (63, 60, 65) 60 × 2 = 65 + 63 120 ≠ 128 (LHS ≠ RHS) Option - (2) : (15, 20, 31) 20 × 2 = 31 + 15 40 ≠ 46 (LHS ≠ RHS) Option - (3) : (25, 69, 45) 69 × 2 = 45 + 25 138 ≠ 70 (LHS ≠ RHS) Option - (4) : (14, 24, 34) 24 × 2 = 34 + 14 48 = 48 (LHS = RHS) Hence, \"Option - (4)\" is the correct answer.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (9, 20, 31) (38, 49, 60)"
     },
     {
       "id": 11,
@@ -208,7 +243,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "Logic : (1st number + 3rd number) = (2nd number ÷ 5) Given : (7, 150, 23) 7 + 23 = 150 ÷ 5 30 = 30 (LHS = RHS) (11, 75, 4) 11 + 4 = 75 ÷ 5 15 = 15 (LHS = RHS) So, Option - (1) : (4, 108, 16) 4 + 16 = 108 ÷ 5 20 ≠ 21.6 (LHS ≠ RHS) Option - (2) : (8, 90, 11) 8 + 11 = 90 ÷ 5 19 ≠ 18 (LHS ≠ RHS) Option - (3) : (9, 80, 11) 9 + 11 = 80 ÷ 5 20 ≠ 16 (LHS ≠ RHS) Option - (4) : (15, 140, 13) 15 + 13 = 140 ÷ 5 28 = 28 (LHS = RHS) Hence, \"Option - (4)\" is the correct answer.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.) (7, 150, 23) (11, 75, 4)"
     },
     {
       "id": 12,
@@ -225,7 +261,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Logic : Sum of the position values according to English alphabetic series are written. So, 'RAT' is coded as '39' And, 'MICE' is coded as '30' Similarly, 'ZEBRA' will be coded as : Hence, \"52 \" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, &#x27;RAT&#x27; is coded as &#x27;39&#x27; and &#x27;MICE&#x27; is coded as &#x27;30&#x27;. How will &#x27;ZEBRA&#x27; be coded in that language?"
     },
     {
       "id": 13,
@@ -242,7 +279,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "The logic followed here is :- First and second letter - Difference between the position value according to English alphabetic series is (1). Second and third letter - Difference between the position value according to English alphabetic series is (2 ). So, Option - (1) : ONL Option - (2) : RQO Option - (3) : HGE Option - (4) : DCB Thus, out of all the options 'DCB' is the odd one out as the difference between first and the second letter and second and third letter are (1) and (1) respectively. H",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Three of the following four letter-clusters are alike in a certain way and one is different. Pick the odd one out."
     },
     {
       "id": 14,
@@ -259,7 +297,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Logic : First and third letter → (2) and (1) are added to the position value of first and third letter according to English alphabetic series respectively. Second and fourth letter → (2) and (1) are subtracted the position value of second and fourth letter according to English alphabetic series respectively. So, Hence, \"FVXP \" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which letter-cluster will replace the question mark (?) to complete the given series? BZVR, DXWQ, ?, HTYO, JRZN"
     },
     {
       "id": 15,
@@ -276,24 +315,33 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "Given : Z Y R _ Z _ R R Z Y _ R _ Y R _ By checking options : 1. R Y R Z R → Z Y R R Z Y R R Z Y R R Z Y R R → (It follows the pattern of : ZYRR - ZYRR - ZYRR - ZYRR) 2. Z R Y Z R → Z Y R Z Z R R R Z Y Y R Z Y R R → (It doesn't Follows the pattern) 3. R Z R Y Z → Z Y R R Z Z R R Z Y R R Y Y R Z → (It doesn't Follows the pattern) 4. Z R R Y Z → Z Y R Z Z R R R Z Y R R Y Y R Z→ (It doesn't Follows the pattern) ⇒Option - (1) gives the pattern of \"Z Y R R - Z Y R R - Z Y R R - Z Y R R\" Hence, \"R Y R",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that represents the letters that, when placed from left to right in the blanks below, will complete the letter series. Z Y R _ Z _ R R Z Y _ R _ Y R _"
     },
     {
       "id": 16,
       "section": "reasoning",
       "text": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-25_shift-1_english/q16_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-1_english/q16_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-1_english/q16_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-1_english/q16_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Given: The image must not to be rotated Hence, the correct answer is \"Option - (4)\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
+      "question_image": "img/papers/2023_2023-07-25_shift-1_english/q16_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-25_shift-1_english/q16_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-1_english/q16_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-1_english/q16_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-1_english/q16_opt_d.png"
+      }
     },
     {
       "id": 17,
@@ -310,7 +358,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "c",
       "explanation": "The logic followed here is: Logic: (2nd number)2× 2 = 1st number. Now, Option - (1) : 128 : 8 → (8)2 × 2 → 64 × 2 = 128. Option - (2) : 288 : 12 → (12)2 × 2 → 144 × 2 = 288. Option - (3) : 350 : 15 → (15)2 × 2 → 225 × 2 = 450 ≠ 350. Option - (4) : 18 : 3 → (3)2 × 2 → 9 × 2 = 18. Hence, \"Option - (3)\" is the correct answer.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "The second number in the given number-pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) is/are followed in all the number-pairs except one. Find that odd number-pair."
     },
     {
       "id": 18,
@@ -327,7 +376,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Logic : (1st number × 1.25) = (3rd number - 2nd number) So, First row: 16, 15, 35 16 × 1.25 = 35 - 15 20 = 20 (LHS = RHS) And, Second row: 12, 18, 33 12 × 1.25 = 33 - 18 15 = 15 (LHS = RHS) Similarly, Third row: 8, 17, ? 8 × 1.25 = ? - 17 10 + 17 = ? 27 = ? Hence, \"27\" is the correct answer. Alternate Method Logic: (1st number ÷ 4) + (1st number + 2nd number) = 3rd number. First row: 16, 15, 35 → (16 ÷ 4) + (16 + 15) → 4 + 31 = 35. Second row: 12, 18, 33 → (12 ÷ 4) + (12 + 18) → 3 + 30 = 33. Sim",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. First row: 16, 15, 35 Second row: 12, 18, 33 Third row: 8, 17, ? (NOTE: Operations should be performed on the whole numbers, without breaking down the number into its constituent digits. For example, 13 - Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)"
     },
     {
       "id": 19,
@@ -335,16 +385,23 @@
       "text": "Select the correct mirror image of the given figure when the mirror is placed at the right side of the figure.",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "b": "img/papers/2023_2023-07-25_shift-1_english/q19_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-1_english/q19_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-1_english/q19_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The correct mirror image of the given figure when mirror is placed at MN is as shown below: Hence, the correct answer is \"Option - (1)\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at the right side of the figure.",
+      "question_image": "img/papers/2023_2023-07-25_shift-1_english/q19_question.png",
+      "option_images": {
+        "b": "img/papers/2023_2023-07-25_shift-1_english/q19_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-1_english/q19_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-1_english/q19_opt_d.png"
+      }
     },
     {
       "id": 20,
@@ -361,7 +418,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Logic : (1st number ÷ 3) = Cube of 2nd number So, 1029 : 7 1029 ÷ 3 = 343 = 343 (LHS = RHS) And, 2187 : 9 2187 ÷ 3 = 729 = 729 (LHS = RHS) Similarly, 24 : ? 24 ÷ 3 = = ? 2 = ? (7)3 (9)3 (?)3 ​8 Hence, \"2\" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 1029 : 7 :: 2187 : 9 :: 24 : ?"
     },
     {
       "id": 21,
@@ -378,7 +436,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Given word : FOREFOOT According to the question : 1) Each vowel is changed to the following letter in the English alphabetical series ⇒ Vowels is the word 'FOREFOOT' :- Vowels O E Change to the following letter (+1) (+1) Changed letter P F Here, the transformation will be \"FPRFFPPT\" 2) Each consonant is changed to the previous letter in the English alphabetical series ⇒ Consonants is the word 'FOREFOOT' :- Consonants F R T Change to the previous letter (-1) (-1) (-1) Changed letter E Q S Here, t",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Each vowel in the word &quot;FOREFOOT&quot; is changed to the following letter in the previous letter in the English alphabetical series. In the newly formed word, how many alphabets are there in the English alphabetical series between the alphabet which is 2nd from the left and 1st from the right?"
     },
     {
       "id": 22,
@@ -395,7 +454,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Logic : Consecutive prime number series is added to each number subsequently. Hence, \"51\" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which of the following numbers will replace the question mark (?) in the given series? 27, 38, ?, 68, 87, 110"
     },
     {
       "id": 23,
@@ -412,24 +472,33 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Logic : Position value of opposite letter according to English alphabetic series is written. Double digit position values are added within the number to make a single digit number. So, 'CAKE' is written as '6874' And, 'EASY' is written as '4882' Similarly, 'MAKE' will be written as: Hence, \"5874 \" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, &#x27;CAKE&#x27; is written as &#x27;6874&#x27;, &#x27;EASY&#x27; is written as &#x27;4882&#x27;. How will &#x27;MAKE&#x27; be written in that language?"
     },
     {
       "id": 24,
       "section": "reasoning",
       "text": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-25_shift-1_english/q24_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-1_english/q24_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-1_english/q24_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-1_english/q24_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The correct mirror image of the given combination when mirror is placed at PQ is as shown below: Detailed Explanation: The line MN is the mirror The word \"Wj32kp\" the first letter is \"W\". So, the mirror image should be \" \" ⇒ Option 1 is eliminated. The word \"Wj32kp\" the first letter is \"W\". So, the mirror image should be \" \" ⇒ Option 2 is eliminated.. The word \"Wj32kp\" the third digit is \"3\". So, the mirror image should be \" \" ⇒ Option 4 is eliminated. Hence, the correct answer is \"Option - (3)\"",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
+      "question_image": "img/papers/2023_2023-07-25_shift-1_english/q24_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-25_shift-1_english/q24_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-1_english/q24_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-1_english/q24_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-1_english/q24_opt_d.png"
+      }
     },
     {
       "id": 25,
@@ -446,7 +515,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Given statement : 3 × 12 - 6 ÷ 2 + 12 = 16 According to the question, after interchanging the signs : So, Option - (1) : ÷ and + 3 × 12 - 6 ÷ 2 + 12 = 16 ⇒ 3 × 12 - 6 + 2 ÷ 12 = 16 3 × 12 - 6 + 0.16 = 16 36 + 0.16 - 6 = 16 36.16 - 6 = 16 30.16 ≠ 16 (LHS ≠ RHS) Option - (2) : × and ÷ 3 × 12 - 6 ÷ 2 + 12 = 16 ⇒ 3 ÷ 12 - 6 × 2 + 12 = 16 0.25 - 6 × 2 + 12 = 16 0.25 +12 - 12 = 16 12.25 - 12 = 16 0.25 ≠ 16 (LHS ≠ RHS) Option - (3) : - and ÷ 3 × 12 - 6 ÷ 2 + 12 = 16 ⇒ 3 × 12 ÷ 6 - 2 + 12 = 16 3 × 2 - 2",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which two signs should be interchanged to make the given equation correct? 3 × 12 - 6 ÷ 2 + 12 = 16"
     },
     {
       "id": 26,
@@ -463,7 +533,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is 382 persons/sq km. Key Points The density of population in India is calculated by dividing the total population of India by the total area of the country. As per the 2011 Census, the total population of India was 1.21 billion and the total area was 3.17 million sq km. Therefore, the density of population in India in 2011 was 382 persons/sq km. This density is relatively high, considering the fact that India is the second- most populous country in the world after China. Addi",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "As per the Census data, What was the density of population in India in 2011?"
     },
     {
       "id": 27,
@@ -480,7 +551,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Maharana Kumbha. Key Points The Maharana of Mewar who composed a book on music called 'Sangeet Raj' was Maharana Kumbha. Maharana Kumbha was a great patron of art and culture and contributed significantly to the development of music, dance, and literature in Mewar. 'Sangeet Raj' is a treatise on music that covers various aspects of Indian classical music, including the theory of ragas, musical instruments, and the art of singing. Maharana Kumbha was also a prolific writer a",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following was the Maharana of Mewar and composed a book on music called &#x27;Sangeet Raj&#x27;? e. Maharana Sanga"
     },
     {
       "id": 28,
@@ -497,7 +569,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is 8. Key Points India won a total of 19 medals in the Tokyo Paralympic 2020, out of which 5 were gold, 8 were silver, and 6 were bronze. India's performance in the Tokyo Paralympic 2020 was historic as it was their best-ever performance in the Paralympic games. They finished 24th in the overall medal tally, which is a significant improvement from their 43rd rank in Rio Paralympic 2016. Additional Information The Tokyo 2020 Paralympic Games were an international multi-sport pa",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "How many silver medals was won by India in Tokyo Paralympic 2020?"
     },
     {
       "id": 29,
@@ -514,7 +587,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is i - d, ii - c, iii - b, iv - a. Key Points The common names mentioned in column A are the names of the groups in the Modern Periodic Table. Alkali metals are highly reactive metals that belong to Group 1 of the Modern Periodic Table. Alkaline earth metals are also highly reactive metals that belong to Group 2 of the Modern Periodic Table. Halogens are non-metals that are highly reactive and belong to Group 17 of the Modern Periodic Table. Noble gases are non-reactive gases ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Match the columns. Column-A (Common name) Column-B (Group number in the Modern Periodic Table) i. Alkali metals 18 ii. Alkaline earth metals 17 iii. Halogens 2 iv. Noble gases 1"
     },
     {
       "id": 30,
@@ -531,7 +605,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Galacturonic acid. Key Points Pectin is a complex carbohydrate that is found in the cell walls of plants and is responsible for the firmness and softness of fruits. The main acid unit that makes up pectin is galacturonic acid, which is a sugar acid that is derived from glucose. Pectin is made up of complex polysaccharides, which are widely distributed in the green parts of terrestrial plants and found in the primary cell walls of plants. The main element of the middle lamel",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Pectin, which is responsible for the firmness and softness of fruits, is mainly composed of which acid unit?"
     },
     {
       "id": 31,
@@ -548,7 +623,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Vascular plants. Key Points The sporophyte stage is the dominant phase in vascular plants, which includes all plants except bryophytes (mosses, liverworts, and hornworts). In bryophytes, the gametophyte stage is the dominant phase, while the sporophyte is dependent on the gametophyte for survival. Algae do not have a well-defined alternation of generations, and their life cycles can vary greatly depending on the type of algae. Pteridophytes, which include ferns and horsetai",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Sporophyte stage is dominant in which plant group?"
     },
     {
       "id": 32,
@@ -565,7 +641,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is greater than unity. Key Points Devaluation is the reduction in the value of a country's currency relative to other currencies. The elasticity of demand refers to the responsiveness of demand for a good or service to a change in its price. When the sum of elasticity of demand for exports and imports is greater than unity, a devaluation can improve the balance of payments. This is because a devaluation makes exports cheaper and imports more expensive, which can increase the d",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The country can improve its balance of payments by devaluation when the sum of elasticity of demand for exports and imports is ______."
     },
     {
       "id": 33,
@@ -582,7 +659,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Chennai Super Kings. Key Points Chennai Super Kings (CSK) is a cricket franchise that participates in the Indian Premier League (IPL). As of 30 January 2022, CSK became India's first sports unicorn with a market capitalization of Rs. 7,600 crores. A unicorn is a term used for a startup or a company that has a valuation of over $1 billion. CSK has been one of the most successful teams in the IPL, having won the tournament five times and reaching the finals eight times. The t",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "______ became India&#x27;s first sports unicorn with its market cap having touched a high of Rs. 7,600 crores as of 30 January 2022."
     },
     {
       "id": 34,
@@ -599,7 +677,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Malegam Committee. Key Points The Micro Finance Institution (MFI) sector in India faced a crisis in 2010 due to high interest rates and coercive recovery practices leading to borrower suicides. The Reserve Bank of India (RBI) constituted the Malegam Committee in 2010 to study the issues and concerns in the MFI sector and suggest regulatory measures. The Malegam Committee recommended a cap on the interest rates charged by MFIs, a code of conduct for recovery practices, and t",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following committees was constituted to study the issues and concerns in the Micro Finance Institution in 2010?"
     },
     {
       "id": 35,
@@ -616,7 +695,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "b",
       "explanation": "The correct answer is Irish. Key Points DPSP stands for Directive Principles of State Policy, which are guidelines for the government to ensure social and economic justice in India. The Indian Constitution borrowed the concept of DPSP from the Irish Constitution, which had similar provisions. The Irish Constitution's DPSP was influenced by the Catholic social teachings and the ideas of social justice. Additional Information The Australian Constitution has no DPSP, but it has provisions related t",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "India borrowed the DPSP from the ______ Constitution."
     },
     {
       "id": 36,
@@ -633,7 +713,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Arunachal Pradesh. Key Points Tamladu is a festival celebrated by the Buddhist community of Arunachal Pradesh. The festival is celebrated to appease the local deities and seek their blessings for a bountiful harvest. Tamladu is celebrated on the 15th day of the Tibetan calendar, which usually falls in the month of February or March. During the festival, people offer prayers and perform traditional dances and rituals to honor their ancestors and seek their blessings. The fes",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Tamladu is a festival celebrated by the Buddhist community of which Indian state?"
     },
     {
       "id": 37,
@@ -650,7 +731,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Magadha. Key Points The rise of Magadha kingdom was attributed to the iron mines in Jharkhand. The iron ore available in Jharkhand region was of high quality and was extensively used for making weapons and tools. Magadha kingdom used this to its advantage and became a powerful kingdom in ancient India. The iron industry also led to the growth of other industries like agriculture, trading, and metallurgy in the region. Additional Information Kuru kingdom was located in the n",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Iron mines in Jharkhand attributed to the rise of which of the following kingdoms in ancient India?"
     },
     {
       "id": 38,
@@ -667,7 +749,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is It is the most common sedimentary rock. Key Points Granite is indeed the most abundant rock in the continental crust. Granite is not a sedimentary rock, but an igneous rock. Granite forms from hot, molten rock that solidifies over time. Granite is composed mainly of quartz and feldspar with minor amounts of mica. Additional Information Granite is an intrusive igneous rock, which means it forms from magma that cools and solidifies beneath the Earth's surface. It is commonly ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following statements is INCORRECT about granite? and solidifies. amounts of mica."
     },
     {
       "id": 39,
@@ -684,7 +767,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Punjab. Key Points Luddi is a popular folk dance of Punjab, especially among the youth and is performed at weddings and other celebrations. It involves energetic and lively movements with rhythmic clapping and singing. The dance form originated in the Sandal Bar region of Punjab and is believed to have been performed by the Lohars, a community of blacksmiths, to celebrate their victories and achievements. Additional Information Manipur is known for its traditional dance for",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "&#x27;Luddi&#x27; is a folk dance of which of the following states of India?"
     },
     {
       "id": 40,
@@ -701,7 +785,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Birmingham. Key Points The Commonwealth Games 2022 was held in Birmingham, England, from 28 July to 8 August 2022. This was the third time that the United Kingdom hosted the Commonwealth Games, following London in 1934 and Manchester in 2002. The event featured 19 sports, including the debut of women's T20 cricket, mixed synchronized diving, and wheelchair basketball 3x3. Over 4,500 athletes from 72 Commonwealth nations and territories participated in the Games. The next Co",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Commonwealth Games 2022 was held in ______."
     },
     {
       "id": 41,
@@ -718,7 +803,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Arya Samaj. Key Points The slogan \"Back to Vedas\" was raised by the Arya Samaj, a Hindu reform movement founded by Swami Dayanand Saraswati in 1875. The Arya Samaj aimed to purify Hinduism by returning to the original teachings of the Vedas and rejecting later additions and corruptions. The movement emphasized the importance of education, particularly for women, and promoted social reforms such as the abolition of child marriage and the caste system. The Arya Samaj also pla",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "&#x27;Back to Vedas&#x27; was the slogan of which Reform Movement?"
     },
     {
       "id": 42,
@@ -735,7 +821,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "c",
       "explanation": "The correct answer is A and C only. Key Points Statement A is correct because it defines the concept of judicial review and its scope in India. Statement B is incorrect because there is no provision in the Indian Constitution that describes the compulsion of judicial review in the Fundamental Rights in Part III. Statement C is correct because the power of judicial review is significantly vested upon the High Courts and the Supreme Court of India. Additional Information Judicial review is an impo",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Which among the following statements about judicial review in India are correct? the validity of legislative as well as other governmental action with reference to the provisions of the Constitution. review was described in the Fundamental Rights in Part III. and the Supreme Court of India."
     },
     {
       "id": 43,
@@ -752,7 +839,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is New India Literacy Programme. Key Points New India Literacy Programme aligns with the National Education Policy and covers all aspects of adult education for the next five years. The New India Literacy Programme aims to achieve 100% literacy rate in India by providing functional literacy and basic education to all adults who lack these skills. Financially, it will cost Rs. 10,379.90 crore and be implemented between FYs 2022–2023 and 2026–2027, following the National Educati",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The Ministry of Education (MoE) in February 2022 approved a new scheme ______ for the next five years to cover all the aspects of adult education to align with new the National Education Policy (NEP)."
     },
     {
       "id": 44,
@@ -769,7 +857,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is 21.67%. Key Points The total forest cover in India 0.2167. The nation is covered in forests covering 7,13,789 square kilometers. This represents the total forest cover in India as per the India State of Forest Report 2019. Additional Information The India State of Forest Report is a biennial publication by the Forest Survey of India (FSI) that provides information on the forest cover of India. The forest cover includes all lands more than 1 hectare in area, with a tree cano",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "According to India State of Forest Report 2019, what is the total forest cover in India?"
     },
     {
       "id": 45,
@@ -786,7 +875,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Manipur. Key Points Ras-Lila is a traditional dance form of Manipur. Ras-Lila is a form of classical dance that depicts the love story of Lord Krishna and Radha. The dance form is performed by both male and female dancers wearing traditional Manipuri attire. The dance is accompanied by traditional Manipuri music and instruments like pung, pena, and harmonium. Additional Information Manipur is also known for other traditional dance forms like Nata Sankirtana, Thang-Ta, and P",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "&#x27;Ras-Lila&#x27; recognised as one of the classical dance forms of India belongs to which of the following states?"
     },
     {
       "id": 46,
@@ -803,7 +893,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Lord Curzon. Key Points Lord Curzon served as the Viceroy of India from 1899 to 1905 and was known for his interest in preserving historical monuments. Lord Curzon established the Archaeological Survey of India in 1902, which was responsible for the conservation and restoration of ancient monuments and archaeological sites. Under his leadership, several important monuments including the Taj Mahal, Qutub Minar, and Fatehpur Sikri were restored and preserved for future genera",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The Viceroy who took keen interest in the restoration and protection of historical monuments was ______."
     },
     {
       "id": 47,
@@ -820,7 +911,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is military commanders. Key Points The Amara-Nayakas were military commanders in the Vijayanagara Empire. They were appointed to govern and protect various regions of the empire. The term \"Amara-Nayaka\" literally means \"commander of an army\". They were responsible for maintaining law and order in their respective regions and also for collecting taxes. Additional Information Forced labourers were usually prisoners of war or people who were forced to work on public projects. Fin",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The Amara-Nayakas were ______ in Vijayanagara Empire."
     },
     {
       "id": 48,
@@ -837,7 +929,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is yellow. Key Points When unsaturated hydrocarbons burn, they produce a yellow flame due to the presence of carbon particles in the flame. Unsaturated hydrocarbons are hydrocarbons that contain at least one double or triple bond between carbon atoms in their molecular structure. Some examples of unsaturated hydrocarbons include alkenes and alkynes. Additional Information Blue is the color of the flame when alkanes, which are saturated hydrocarbons, burn. This is because alkan",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "What is the colour of the flame when unsaturated hydrocarbons burn?"
     },
     {
       "id": 49,
@@ -854,7 +947,8 @@
       "topic": "Current Affairs — Lucent + monthly CA",
       "correct_answer": "c",
       "explanation": "The correct answer is Government of India . Key Points The Jal Kranti Abhiyan is a campaign launched by the Government of India to create awareness about the importance of water conservation and management in the country. The campaign aimed to promote the conservation of water resources and to ensure the optimal utilization of water through various measures like rainwater harvesting, watershed development, and water resource management. The campaign was launched with the objective of making wate",
-      "lucent_reference": "Current Affairs — Lucent + monthly CA"
+      "lucent_reference": "Current Affairs — Lucent + monthly CA",
+      "text_html": "The &#x27;Jal Kranti Abhiyan&#x27; was launched by which government during the financial year 2015-2016?"
     },
     {
       "id": 50,
@@ -871,7 +965,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Justice SK Kaul. Key Points Justice SK Kaul was in news in 2022 for recusing himself from hearing a plea against the ED chief's tenure extension. The plea was filed by a lawyer who alleged that the extension granted to the ED chief was illegal and arbitrary. Justice Kaul recused himself from the case citing personal reasons. The ED chief is the head of the Enforcement Directorate, which is responsible for investigating economic offenses in India. Additional Information Just",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following Supreme Court judges was in news in 2022 for recusing himself from hearing a plea against the ED chief&#x27;s tenure extension?"
     },
     {
       "id": 51,
@@ -888,7 +983,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: Simple interest (S.I) = (principal - 13500) Rate = 12.5%; time = 6 years Formula used: S.I = (P × R × T)/100 Where, P = principal; R = rate; T = time; Calculation: ⇒ S.I = (P × R × T)/100 ⇒ (P - 13500) = (P × 12.5 × 6)/100 ⇒ (P - 13500) = (3/4) × P ⇒ 4P - (13500 × 4) = 3P ⇒ 4P - 3P = 54000 ⇒ P = Rs.54000 Simple Interest (S.I) = (P - 13500) ⇒ (54000 - 13500) = Rs.40500 ∴ The correct answer is Rs.40500.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The simple interest on a certain sum at the rate of 12.5% per annum for 6 years is Rs. 13,500 less than the principal. Find the simple interest."
     },
     {
       "id": 52,
@@ -905,12 +1001,13 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Concept used: Cosec 45° = √2 ; sec 45° = √2 Cosec 30° = 2 ; sec 30° = (2/√3) Calculation: Cosec 75° = cosec (45 + 30) cosec (45 + 30) = (sec 45 × sec 30 × cosec 45 × cosec 30)/{(sec 45 × cosec 30) + (cosec 45 × sec 30)} ⇒ (√2 × (2/√3) × √2 × 2)/{(√2 × 2) + (√2 × (2/√3))} ⇒ (8/√3)/{2√2 + (2√2/√3)} ⇒ (8/√3)/{(2√6 + 2√2)/√3 } ⇒ 8/(2√6 + 2√2) By rationalizing the term ⇒ 8 × (2√6 - 2√2)/{(2√6 + 2√2) × (2√6 - 2√2)} ⇒ (16√6 - 16√2)/{(2√6)2 - (2√2)2} ⇒ 16 × (√6 - √2)/{24 - 8 } ⇒ 16 × (√6 - √2)/16 = (√6 ",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "Using cosec , find the value of cosec75°."
     },
     {
       "id": 53,
       "section": "quant",
-      "text": "Ram has an average score of 65 runs in 19 innings in cricket matches. Find out how many runs are to be scored by him in the 20th innings to raise the average score to 67. (α + β) = ​ secα×cosecβ+cosecα×secβ secα×secβ×cosecα×cosecβ ​ 4 ​+ ​ 6 2 ​ 4 ​− ​ 6 2 ​ − 6 ​ 2 ​ + 6 2",
+      "text": "Ram has an average score of 65 runs in 19 innings in cricket matches. Find out how many runs are to be scored by him in the 20th innings to raise the average score to 67. (α + β) = ​ secα×cosecβ+cosecα×secβ secα×secβ×cosecα×cosecβ ​ 4 ​+ ​ 6 2 ​ 4 ​− ​ 6 2 ​ − 6 ​ 2 ​ + 6 2",
       "options": {
         "a": "135",
         "b": "105",
@@ -922,7 +1019,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: Average score of 19 innings = 65 runs Formula used: Total run = average run × number of innings Calculation: Total score in 19th innings = 65 × 19 = 1235 runs Total run after 20th innings = 67 × 20 = 1340 runs Total run scored in 20th inning = (1340 - 1235) = 105 runs ∴ The correct answer is 105 runs.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "Ram has an average score of 65 runs in 19 innings in cricket matches. Find out how many runs are to be scored by him in the 20th innings to raise the average score to 67. (α + β) = ​ secα×cosecβ+cosecα×secβ secα×secβ×cosecα×cosecβ ​ 4 ​+ ​ 6 2 ​ 4 ​− ​ 6 2 ​ − 6 ​ 2 ​ + 6 2"
     },
     {
       "id": 54,
@@ -939,7 +1037,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Given: Side of a large cube = 12 cm Size of 1st small cube = 6 cm Size of 2nd small cube = 8 cm Concept used: Volume of large cube = total volume of small cubes Formula used: Volume of cube = (side)3 Calculation: Let the side of 3rd cube = x Volume of large cube = total volume of three cubes ⇒ (12)3 = (6)3 + (8)3 + (x)3 ⇒ 1728 = 216 + 512 + x3 ⇒ x3 = 1728 - 728 ⇒ x = 3√1000 = 10 cm ∴ The correct answer is 10 cm.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A metallic cube has each of its side of length 12 cm. It is melted and recast into three small cubes. Out of these cubes, two have their sides as 6 cm and 8 cm, respectively. The length of each side of the third cube is:"
     },
     {
       "id": 55,
@@ -956,7 +1055,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: Distance between policeman and thief = 600 m Speed of policeman = 9 km/h Speed of thief = 8 km/h Formula used: Distance = relative speed × time Calculation: Distance = relative speed × time ⇒ 600 = (9 - 8) × (5/18) × time ⇒ Time = (600 × 18)/5 = 120 × 18 ⇒ Time = 2160 sec = (2160/3600) hours Distance covered by policeman = 9 × (2160/3600) ⇒ (9 × 3)/5 = 5.4 km/h ∴ The correct answer is 5.4 km/h.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "A policeman starts chasing a thief when he was already 600 m ahead. If the policeman is running at a speed of 9 km/h and the thief at 8 km/h, then the thief would be caught at a distance of:"
     },
     {
       "id": 56,
@@ -973,7 +1073,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: Cost price (C.P) = Rs.3600 Overall profit on apples = 27% Concept used: If profit P% occurred then Selling price (S.P) = C.P × (100 + P)% Where, P = profit% Calculation: Let the price of one apple = Rs.1 Quantity of apples = 3600 According to the question: ⇒ 3600 × (1/5) × (- 10%) + 2880 × (1/4) × (- 5%) + 2160 × (2/3) × 15% + 720 × (x%) = 3600 × 27% ⇒ - 7200 - 3600 + 21600 + 720x = 3600 × 27 ⇒ - 720 - 360 + 2160 + 72x = 360 × 27 ⇒ 72 × (- 10 - 5 + 30 + x) = 360 × 27 ⇒ 15 + x = 5 × 27 ⇒ x",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A shopkeeper bought certain number of apples for Rs. 3,600. He sold one- fifth of them at a loss of 10%, one-fourth of the remaining apples at a loss of 5%, and two-third of the rest at a profit of 15%. At what price (in Rs.) should he sell the remaining apples to earn a profit of 27% overall?"
     },
     {
       "id": 57,
@@ -990,7 +1091,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Given: (4 men + 6 women) can complete a work = 8 days (3 men + 7 women) can complete a work = 10 days Formula used: Total work = efficiency × time Calculation: ⇒ (4 men + 6 women) × 8 = (3 men + 7 women) × 10 ⇒ 2 men = 22 women ⇒ Men/women = 11/1 Total work = (3 men + 7 women) × 10 ⇒ {(3 × 11) + (7 × 1)} × 10 ⇒ (33 + 7) × 10 = 400 Time taken by 25 women to complete the work = 400/25 = 16 days ∴ The correct answer is 16 days.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "4 men and 6 women can complete a work in 8 days, while 3 men and 7 women can complete it in 10 days. In how many days will 25 women complete it?"
     },
     {
       "id": 58,
@@ -1007,7 +1109,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Calculation: Total sales of 6th branch for both year = 70 + 80 = 150 Total sales of 3rd branch for both year = 95 + 110 = 205 Required percentage = (150 × 100)/205 = (30 × 100)/41 = 73.17% ∴ The correct answer is 73.17%.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The following bar graph shows the sales of books (in thousands) from six branches of a publishing company during two consecutive years 2018 and 2019. Total sales of 6th branch for both the years is what percentage of the total sales of 3rd branch for both the years? (rounded off to two decimal places)"
     },
     {
       "id": 59,
@@ -1024,7 +1127,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Given: Dividend = 88 + 6 Divisor = 7 Concept used: (Dividend)n/Divisor = (remainder)n Calculation: ⇒ ⇒ {(1)8 + 6}/7 = 7/7 Remainder = 0 ∴ The correct answer is 0.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Find the remainder when 88 + 6 is divided by 7."
     },
     {
       "id": 60,
@@ -1041,7 +1145,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given: ​ 7 8 +6 8 Calculation: ⇒ ⇒ ⇒ ⇒ 3y/(2 - y) = 2 ⇒ 3y = 4 - 2y ⇒ 5y = 4 ⇒ y = 4/5 ∴ The correct answer is 4/5.",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "What value of &#x27;y&#x27; will satisfy the following equation?"
     },
     {
       "id": 61,
@@ -1058,7 +1163,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Given: Divisor = 13 × quotient Divisor = 6 × remainder Remainder = 39 Formula used: Dividend = (divisor × quotient) + remainder Calculation: Divisor = 6 × remainder ​ = 1+ ​ 1+ ​ 1−y y 1 3y 2 ​ = 1+ ​ 1+ ​ 1−y y 1 3y 2 ​ = 1+ ​ ​ 1−y 1−y+y 1 3y 2 ​ = 1+1−y 3y 2 ⇒ 6 × 39 = 234 Divisor = 13 × quotient Quotient = 234/13 = 18 Now, Dividend = (divisor × quotient) + remainder ⇒ (234 × 18) + 39 ⇒ 4251 ∴ The correct answer is 4251.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "In a division sum, the divisor is 13 times the quotient and 6 times the remainder. If the remainder is 39, then the dividend is: ​ = 1+ ​ 1+ ​ 1−y y 1 3y 2 ​3 2 ​4 5 ​5 4 ​2 3"
     },
     {
       "id": 62,
@@ -1075,7 +1181,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given: Tan α = 6 Concept used: Tan θ = P/B Sec θ = H/B Where, P = perpendicular; B = base; H = hypotenuse Formula used: Pythagorean theorem: H2 = P2 + B2 Where, P = perpendicular; B = base; H = hypotenuse Calculation: Tan α = 6/1 = P/B Using Pythagorean theorem: ⇒ H2 = P2 + B2 ⇒ H2 = (6)2 + (1)2 ⇒ H = √37 Sec α = H/B = √37 ∴ The correct answer is √37.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If tan α = 6, then sec α equals to:"
     },
     {
       "id": 63,
@@ -1092,7 +1199,8 @@
       "topic": "Data Interpretation — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Calculation: Import in the year 1977 = 3600 thousand tonnes Import in the year 1976 = 2700 thousand tonnes According to the question: Import in the year 1976 × X = Import in the year 1977 ⇒ 2700 × X = 3600 ⇒ X = 3600/2700 = 1.33 ∴ The correct answer is 1.33.",
-      "lucent_reference": "Data Interpretation — Lucent Maths"
+      "lucent_reference": "Data Interpretation — Lucent Maths",
+      "text_html": "Study the given graph carefully and answer the question that follows. The imports in 1977 were approximately how many times that of the year 1976? ​7 ​5 ​ 37 ​ 35"
     },
     {
       "id": 64,
@@ -1109,7 +1217,9 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "c",
       "explanation": "Given: Radius of large circle = 25 cm Radius of small circle = 4 cm Formula used: Direct common tangent = 2 × √(R × r) Calculation: Direct common tangent (AB) = 2 × √(R × r) ⇒ 2 × √(25 × 4) ⇒ 2 × 10 = 20 cm ∴ The correct answer is 20 cm.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "In the following figure, there are two circles that touch each other externally. The radius of the first circle with centre P is 25 cm. The radius of the second circle with centre Q is 4 cm. Find the length of their direct common tangent AB. Figure is not to scale and is only for representational purpose",
+      "question_image": "img/papers/2023_2023-07-25_shift-1_english/q64_question.png"
     },
     {
       "id": 65,
@@ -1126,7 +1236,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Given: y - (1/y) = 4 Formula used: If y - (1/y) = P then, y + (1/y) = √(P2 + 4) If y + (1/y) = P then, y3 + (1/y3) = P3 - 3P Calculation: y - (1/y) = 4 ⇒ y + (1/y) = √(42 + 4) = √20 ⇒ y + (1/y) = 2√5 Now, y3 + (1/y3 ) = (2√5)3 - 3 × 2√5 ⇒ 40√5 - 6√5 = 34√5 y3 + (1/y3 ) = 34 √5 Squaring both sides ⇒ {y3 + (1/y3 )}2 = (34 √5)2 ⇒ y6 + (1/y6) + 2 = 1156 × 5 ⇒ y6 + (1/y6) = (5780 - 2) = 5778 ∴ The correct answer is 5778.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "If , find the value of . (y − ​) = y 1 4 (y + 6 ​) y61"
     },
     {
       "id": 66,
@@ -1143,7 +1254,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Formula used: Length of an arc = (2 × π × r × θ)/360 Calculation: Let the angle subtends at centre = θ ​ × π × diameter 360∘ Angle of arc at centre ⇒ (θ/360) × π × 2 × r = (2 × π × r × θ)/360 Length of an arc = (2 × π × r × θ)/360 ∴ The correct option is 4.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "The following formula is used to calculate which of the following?"
     },
     {
       "id": 67,
@@ -1160,7 +1272,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given: Distance between policeman and thief = 400 m Speed of policeman = 18 km/h Speed of thief = 16 km/h Formula used: Distance = relative speed × time Calculation: Distance = relative speed × time ⇒ 400 = (18 - 16) × (5/18) × time ⇒ Time = (400 × 18)/(2 × 5) ⇒ Time = 720 sec Distance covered by thief before being caught = 16 × (5/18) × 720 ⇒ 16 × 200 = 3200 m ∴ The correct answer is 3200 m.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "A thief seeing a policeman from a distance of 400 m started running at a speed of 16 km/h. The policeman chased him immediately with a speed of 18 km/h and the thief was caught. What is the distance run by the thief before he was caught by the policeman?"
     },
     {
       "id": 68,
@@ -1177,7 +1290,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: A group of men decided to do a job in 13 days. Formula used: Total work = efficiency × time Sum of n terms = n/2 × [a + l] Where, n = number of terms; a = first term; l = last term Calculation: Let the number of person in group initially = x 9 men left work after each day. So it becomes an A.P series. ⇒ x + (x -9) + (x - 18)............ (x - 135) = x × 13 ⇒ (16/2) × [x + x - 135] = 13x ⇒ 8 × [2x - 135 ] = 13x ⇒ 16x - (135 × 8) = 13x ⇒ 16x - 13x = 135 × 8 ⇒ x = (135 × 8)/3 = 45 × 8 = 360 p",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "A group of men decided to do a job in 13 days but 9 men left the work after each day. The work, as a result, got completed in 16 days. How many men were initially in the group? ​ × π × diameter 360∘ Angle of arc at centre"
     },
     {
       "id": 69,
@@ -1194,7 +1308,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: Marked price (M.P) = Rs.50000 Discount (D)% = 40% Two successive discounts: Discount (D1) = 36% ; Discount (D2) = 4% Formula used: Effective discount (Ds) = D 1 + D 2 - (D 1 × D 2 )/100 Calculation: Effective discount (D s ) = D 1 + D 2 - (D 1 × D 2 )/100 ⇒ 36 + 4 - (36 × 4)/100 ⇒ 40 - 1.44 = 38.56% Difference in the bill after discount = 50000 × (40 - 38.56)% ⇒ 50000 × 1.44% = Rs.720 ∴ The correct answer is Rs.720.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Applied to a bill for Rs. 50,000, the difference between a discount of 40% and two successive discounts of 36% and 4%, is:"
     },
     {
       "id": 70,
@@ -1211,7 +1326,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Given: (Raju + Rajat) together complete the work = 5 days Raju alone can complete the work = 7 days. Formula used: Total work = efficiency × time Calculation: Efficiency Person Time Total work 7 Raju + Rajat 5 35 5 Raju 7 Now, Efficiency of Rajat = (7 - 5) = 2 unit/day Time taken to complete the work by Rajat = 35/2 = 17.5 days ∴ The correct answer is 17.5 days.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Raju and Rajat working together take 5 days to complete a piece of work. If Raju alone can do this work in 7 days, how long would Rajat take to complete the same work?"
     },
     {
       "id": 71,
@@ -1228,7 +1344,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given: Total wasted toffees = (1/10) × Total toffees Toffees got by S = 35% of remaining toffees Toffees got by N = (1/8) of total toffees Calculation: Let the total toffees = 200 units Total wasted toffees = 200 × (1/10) = 20 units Remaining toffees = (200 - 20) = 180 units Total toffees S had = 180 × 35% = 63 units Total toffees N had = (1/8) × 200 = 25 units According to the question: ⇒ (25 - 20) units = 5 units = 10 toffees ⇒ 1 units = 2 toffees Total toffees S had = 63 units = 63 × 2 = 126 ",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Out of the total toffees, are wasted. 35% of the rest are given to S and of the total are given to N. If the toffees with N are 10 more than the wasted toffees, then how many toffees were given to S? ​ 10 1 ​8 1"
     },
     {
       "id": 72,
@@ -1245,7 +1362,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Given: Length of field = 150 m Breadth of field = 80 m Formula used: Perimeter of rectangle = 2 × (L + B) Diagonal of rectangle = √(L2 + B2) Where, L = length; B = breadth Calculation: Diagonal of rectangle × (X) = perimeter of rectangle ⇒ √{(150)2 + (80)2 } × (X) = 2 × (150 + 80) ⇒ √{(22500 + 6400} × (X) = 2 × 230 ⇒ √28900 X = 460 ⇒ X = 460/170 = 2.7 ∴ The correct answer is 2.7.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A field is 150 m long and 80 wide. How many times (rounded off to 1 decimal place) is its perimeter to the length of its diagonal?"
     },
     {
       "id": 73,
@@ -1262,7 +1380,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "d",
       "explanation": "Given: Radius of 1st circle = r1 Radius of 2nd circle = r2 Distance between the centre of circle = d Calculation: Length of common transverse tangent = ∴ The correct option is 4.",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "When two circles of radii r1 and r2 have their centres at a distance d apart, then length of the common transverse tangent is:"
     },
     {
       "id": 74,
@@ -1279,12 +1398,13 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: cot A = 1; sin B = 1/√2 Formula used: ​ d −(r ​ + r ​) 2 1 2 2 Cot 45° = 1; cot 90° = 0 Sin 45° = 1/√2; sin 90° = 1 Calculation: Cot A = 1 ⇒ Cot A = cot 45° ⇒ A = 45° sin B = 1/√2 ⇒ Sin B = sin 45° ⇒ B = 45° Now, sin(A + B) - cot(A + B) ⇒ sin(45 + 45) - cot(45 + 45) ⇒ sin 90° - cot 90° ⇒ 1 - 0 = 1 ∴ The correct answer is 1.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If cot A = 1, sin B = , then find the value of sin(A + B) - cot(A + B). ​ d −(r ​ −r ​) 2 1 2 2 ​ d + (r ​ −r ​) 2 1 2 2 ​ d −(r ​ −r ​) 1 2 2 ​ d −(r ​ + r ​) 2 1 2 2 ​ ​2 1 1 − ​2 ​2 1"
     },
     {
       "id": 75,
       "section": "quant",
-      "text": "If x2 - 15x + 1 = 0, what is the value of x4 - 223x2 + 6?",
+      "text": "If x2 - 15x + 1 = 0, what is the value of x4 - 223x2 + 6?",
       "options": {
         "a": "9",
         "b": "5",
@@ -1296,7 +1416,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: x2 - 15x + 1 = 0 Concept used: if x + 1/x = P then x2 + 1/x2 = P2 - 2 Calculation: x2 - 15x + 1 = 0 Divide by x on both sides ⇒ x - 15 + 1/x = 0 ⇒ x + 1/x = 15 Now, ⇒ x2 + 1/x2 = 152 - 2 ⇒ x2 + 1/x2 = 223 Now putting the value in the given expression ⇒ x4 - 223x2 + 6 ⇒ x4 - (x2 + 1/x2) × x2 + 6 ⇒ x4 - x4 - 1 + 6 ⇒ 5 ∴ The correct answer is 5.",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "If x2 - 15x + 1 = 0, what is the value of x4 - 223x2 + 6?"
     },
     {
       "id": 76,
@@ -1313,7 +1434,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is: Epilogue. Key Points An Epilogue is a speech given by an actor at the end of a play. (किसी नाटक के अंत में किसी अभिनेता द्वारा दिया गया भाषण) Example: The novel's epilogue provided closure to the story, revealing the characters' futures beyond the main narrative. It is the concluding part of a literary work. Thus, option 3 is the correct answer. Additional Information Prologue: An introductory part of a literary work, especially a play. (किसी साहित्यिक कृति, विशेषकर नाटक क",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. A speech by an actor at the end of a play"
     },
     {
       "id": 77,
@@ -1330,7 +1452,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is: Dexterous. Key Points Incompetent means lacking the necessary skills or ability to do something. (कुछ करने के लिए आवश्यक कौशल या क्षमता का अभाव) Example: The employee's incompetent performance led to multiple errors and delays in the project. Marked option Dexterous means having or showing skill, especially with the hands. (कौशल रखना या दिखाना, विशेषकर हाथों से) Example: The dexterous musician effortlessly played a complex piece on the piano, impressing the audience with p",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that is OPPOSITE in meaning to the given word. Incompetent"
     },
     {
       "id": 78,
@@ -1347,7 +1470,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is: Recluse. Key Points A recluse is someone who lives in solitude or seclusion. (कोई व्यक्ति जो एकांत या एकांत में रहता हो) Example: The writer lived as a recluse in a secluded cabin, finding solace in the quietude of nature. The word 'solitude' means the state of being alone or isolated. The grammatical point here is the use of the noun 'recluse' to describe someone who prefers to live alone. Therefore, the correct answer is option 3. Additional Information Metropolitan refe",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. Someone who lives in solitude"
     },
     {
       "id": 79,
@@ -1364,7 +1488,9 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is: BADC Key Points The paragraph talks about the worship of Lord Ganesha and Goddess Lakshmi on Diwali. Sentence B mentions that in many households, Diwali is celebrated by worshipping goddess Lakshmi and Lord Ganesha. This worship is a way of seeking blessings for prosperity and success in the coming year. Sentence A talks about Lord Ganesha being revered as the deity who removes obstacles and brings intelligence. Worshipping him on Diwali is seen as a way to overcome challe",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. and brilliance. account books.",
+      "question_image": "img/papers/2023_2023-07-25_shift-1_english/q79_question.png"
     },
     {
       "id": 80,
@@ -1381,7 +1507,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The correct answer is: 'Apple pie order'. Key Points 'Apple pie order' means everything is in perfect order or arranged neatly. (सब कुछ सही क्रम में है या बड़े करीने से व्यवस्थित है) Example: After cleaning and organizing, the kitchen was in apple pie order. This idiom is used to describe a situation where everything is well organized and in order. Therefore, option 1 is the correct answer. Additional Information 'Apple of discord' means a cause of quarrel or disagreement. (झगड़े या असहमति का का",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Identify the option that can be substituted as the correct idiom for the underlined part of the given sentence. As soon as the principal came to know about the inspection in the school, he put everything in perfect order."
     },
     {
       "id": 81,
@@ -1398,7 +1525,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is: \"chewing the cud\". Key Points \"Chewing the cud\" means to think carefully and slowly about something before making a decision. (निर्णय लेने से पहले किसी चीज़ के बारे में सावधानीपूर्वक और धीरे-धीरे सोचना) Example: After receiving the job offer, he spent the weekend chewing the cud before deciding to accept it, weighing all the pros and cons carefully. This idiom comes from the way cows chew their food, regurgitating it and chewing it again to fully digest it. In the given se",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the correct idiom that can substitute the italicised group of words in the given sentence. Shelley has been contemplating for a few days but still has not decided to quit the job."
     },
     {
       "id": 82,
@@ -1415,7 +1543,8 @@
       "topic": "Reading Comprehension — daily RC practice",
       "correct_answer": "d",
       "explanation": "The correct answer is: \"troupe\". Key Points Troupe is a group of actors or performers who work together regularly. (अभिनेताओं या कलाकारों का एक समूह जो नियमित रूप से एक साथ काम करते हैं) It is the most appropriate option to fill the blank, as it fits the context of stage plays. Example: Raghav joined a troupe of actors to perform in the local theatre production. Therefore, the correct answer is option 4. Complete sentence: Raghav had a good troupe for stage plays. Additional Information Trip ref",
-      "lucent_reference": "English Comprehension — Lucent English section"
+      "lucent_reference": "English Comprehension — Lucent English section",
+      "text_html": "Select the most appropriate option to fill in the blank. Raghav had a good ______ for stage plays."
     },
     {
       "id": 83,
@@ -1432,7 +1561,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The correct answer is: We hardly knew nothing Key Points The phrase \"We hardly knew nothing\" contains a double negative, which results in a grammatically incorrect construction. When \"hardly\" is used, it already implies a negative sense, so adding \"nothing\" creates redundancy. Double negatives are grammatically incorrect and should be avoided in English. It is better to use positive words instead of negative words to avoid confusion and errors in communication. To convey the intended meaning tha",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don&#x27;t find any error, mark &#x27;No error&#x27; as your answer. We hardly knew nothing / about the manager / who had recently joined."
     },
     {
       "id": 84,
@@ -1449,7 +1579,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The correct answer is: Come Key Points The error in the given sentence is the use of the conjugated verb \"come\" instead of the base form \"comes.\" The correct form is \"Here comes the bus for Lucknow,\" where \"comes\" appropriately follows the adverb \"here\" to convey the idea that the bus is arriving. In English, when using the structure \"here comes\" to indicate the arrival of something, the verb \"comes\" should be used in its base form, without any conjugation. It is a form of inversion commonly use",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. Here / come / the bus / for Lucknow."
     },
     {
       "id": 85,
@@ -1466,7 +1597,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is: Sandwitch Key Points The correct spelling of the word is \"sandwich\". The correct pronunciation is \"sand-wich\". The word refers to a food item consisting of two slices of bread with a filling between them. (ब्रेड के दो टुकड़े होते हैं जिनके बीच में भरावन होता है) Example: For lunch, I enjoyed a delicious turkey and cheese sandwich. Thus, option 3 is the correct answer. Additional Information 'Tour' is spelt correctly and refers to a trip or journey taken for pleasure or edu",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the INCORRECTLY spelt word."
     },
     {
       "id": 86,
@@ -1483,7 +1615,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is: By 2040, the Indian government will have controlled the growing population of India. Key Points The sentence is in passive voice, with the subject (the growing population of India) receiving the action. To convert it to active voice, we need to make the subject the doer of the action. The Indian government is the doer of the action, so it should be the subject of the sentence in active voice. We also need to change the verb tense from future perfect passive to future perfe",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that expresses the given sentence in active voice. The growing population of India will have been controlled by the Indian government by 2040. uncontrollably population of India. growing population of India."
     },
     {
       "id": 87,
@@ -1500,7 +1633,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is: Philanthropist. Key Points Philanthropist is a noun that refers to a person who loves mankind and seeks to promote the welfare of others, especially by donating money to good causes. (लोकोपकारक) The word comes from the Greek roots phil- (love) and anthropos (man). Example: Bill Gates is known for his philanthropy and has donated billions of dollars to improve global health and education. Thus, option 4 is the correct answer. Additional Information Atheist: A person who doe",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. One who loves mankind"
     },
     {
       "id": 88,
@@ -1517,7 +1651,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is: Allimony. Key Points The correct spelling of the word is 'Alimony'. Alimony refers to the financial support paid by one spouse to another after a divorce. (तलाक के बाद एक पति या पत्नी द्वारा दूसरे को दी जाने वाली वित्तीय सहायता) Example: He pays alimony monthly to his ex-wife as part of the divorce settlement. Therefore, the correct answer is option 1. Additional Information Structural is spelled correctly. It means relating to the structure of something. (किसी चीज़ की संर",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the INCORRECTLY spelt word."
     },
     {
       "id": 89,
@@ -1534,7 +1669,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is: Sensible. Key Points Judicious means having or showing good judgment or sense. (अच्छा निर्णय या समझ रखना) Example: The judge made a judicious decision by carefully considering all the evidence presented in the trial before reaching a verdict. Marked option Sensible means having or showing good sense or practical judgment. (अच्छी समझ या व्यावहारिक निर्णय दिखाना) Example: The CEO made a sensible decision to invest in new technology to improve efficiency. So, Sensible is a sy",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the given word. Judicious"
     },
     {
       "id": 90,
@@ -1551,7 +1687,8 @@
       "topic": "Reading Comprehension — daily RC practice",
       "correct_answer": "a",
       "explanation": "The correct answer is: Route Key Points Route is a noun that means the way or path taken to reach a destination. (रास्ता) Example: We took a scenic route through the mountains to reach the remote village. Therefore, option 1 is the correct answer. Complete sentence: Which route do you usually take to reach your office? Additional Information Root is a noun that refers to the part of a plant that typically lies below the surface of the soil and absorbs water and minerals. (जड़, मूल) Rout is a mis",
-      "lucent_reference": "English Comprehension — Lucent English section"
+      "lucent_reference": "English Comprehension — Lucent English section",
+      "text_html": "Select the most appropriate option to fill in the blank. Which ______ do you usually take to reach your office?"
     },
     {
       "id": 91,
@@ -1568,7 +1705,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is: Praise. Key Points Extol means to praise or glorify. (प्रशंसा या महिमा करना) It is a verb that is often used to express admiration or high regard for someone or something. Synonyms for \"extol\" include \"praise,\" \"commend,\" \"laud,\" and \"applaud.\" Example: The coach would often extol the hard work and dedication of his players. Therefore, the correct answer is option 4. Additional Information Reward means to give something to someone in recognition of their good work or behav",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the given word. Extol"
     },
     {
       "id": 92,
@@ -1585,7 +1723,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is: Preface Key Points A preface is a short introductory statement written by the author of a book, explaining its purpose, scope, and background. (किसी पुस्तक के लेखक द्वारा लिखा गया एक संक्षिप्त परिचयात्मक वक्तव्य, जो उसके उद्देश्य, दायरे और पृष्ठभूमि को समझाता है) It usually appears at the beginning of the book, before the main text. A preface can also include acknowledgements, dedications, and other information related to the book's creation. Example: The author wrote a he",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. Author&#x27;s explanatory remarks at the beginning of a book"
     },
     {
       "id": 93,
@@ -1602,7 +1741,8 @@
       "topic": "Active/Passive Voice — Lucent English Grammar",
       "correct_answer": "c",
       "explanation": "The correct answer is: The victims of the violence were treated very carefully by the doctor. Key Points The sentence is in the passive voice as the subject (the victims of the violence) is receiving the action of the verb (treated), instead of performing it. The sentence follows the passive voice structure: Object + auxiliary verb (were) + past participle of main verb (treated) + by + subject (the doctor). The sentence emphasizes the action of treating the victims carefully, rather than the doc",
-      "lucent_reference": "Active/Passive Voice — Lucent English Grammar"
+      "lucent_reference": "Active/Passive Voice — Lucent English Grammar",
+      "text_html": "Identify how will you say that &quot;The doctor treated the victims of the violence very carefully&quot;, in the passive voice. e. Question Not Attempted"
     },
     {
       "id": 94,
@@ -1619,7 +1759,11 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is: BCDA Key Points Let's arrange the sentences in the correct order: S1 (He sat in his seat): This is the starting point. B (Beside the bed): This provides additional information about his location. C (Gazing sternly): This describes what he was doing while sitting beside the bed. D (At the patient's face): This adds further detail to his actions, specifying where he was looking. A (Hardly showing any signs of hearing): This sentence adds a bit of contrast or surprise, indica",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Sentences of a paragraph are given below. While the first and the last sentences (S1 and S6) are in the correct order, the sentences in between are jumbled up. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. S1. He sat in his seat S6. what they were saying to him.",
+      "option_images": {
+        "d": "img/papers/2023_2023-07-25_shift-1_english/q94_opt_d.png"
+      }
     },
     {
       "id": 95,
@@ -1636,12 +1780,13 @@
       "topic": "Reading Comprehension — daily RC practice",
       "correct_answer": "d",
       "explanation": "The correct answer is: Recession. Key Points Recession refers to a period of economic decline, where there is a decrease in economic activity and businesses may struggle financially. (व्यापारिक मंदी) Example: Many businesses struggled to survive during the economic recession. The sentence suggests that during this period, many firms went bankrupt. Therefore, the correct answer is option 4. Complete sentence: Hundreds of firms went bankrupt during the recession. Additional Information Recission i",
-      "lucent_reference": "English Comprehension — Lucent English section"
+      "lucent_reference": "English Comprehension — Lucent English section",
+      "text_html": "Select the most appropriate option to fill in the blank. Hundreds of firms went bankrupt during the ______."
     },
     {
       "id": 96,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Changes to the earth's climate, driven by increased (1) ______ of heat- trapping greenhouse gases, are already having widespread effects on the environment. Shrinking of glaciers and ice sheets, occurrence of shifts in flower/plant blooming times, etc., are creating an overall (2) ______ in the natural ecosystem. Conditions like the rise in sea-levels and saltwater intrusion have advanced to the point where whole (3) ______ have had to relocate, while protracted droughts are putting people at risk of (4) ______. The effects of human-caused global warming are (5) ______ for people alive today and will worsen as long as humans keep feeding greenhouse gases into the atmosphere. Select the most appropriate option to fill in blank number 1.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Changes to the earth's climate, driven by increased (1) ______ of heat- trapping greenhouse gases, are already having widespread effects on the environment. Shrinking of glaciers and ice sheets, occurrence of shifts in flower/plant blooming times, etc., are creating an overall (2) ______ in the natural ecosystem. Conditions like the rise in sea-levels and saltwater intrusion have advanced to the point where whole (3) ______ have had to relocate, while protracted droughts are putting people at risk of (4) ______. The effects of human-caused global warming are (5) ______ for people alive today and will worsen as long as humans keep feeding greenhouse gases into the atmosphere.\n\nSelect the most appropriate option to fill in blank number 1.",
       "options": {
         "a": "emission",
         "b": "feeding",
@@ -1653,12 +1798,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is: Emission Key Points Emission means the release of something, usually gas or radiation. (किसी चीज़ का निकलना, आमतौर पर गैस या विकिरण) Example: The factory implemented measures to reduce carbon emissions. The word is commonly used in the context of emissions from vehicles or factories. In this question, the blank is asking for a noun that fits with the options given, and emission is the most appropriate choice. Therefore, the correct answer is option 1. Additional Informatio",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Changes to the earth&#x27;s climate, driven by increased (1) ______ of heat- trapping greenhouse gases, are already having widespread effects on the environment. Shrinking of glaciers and ice sheets, occurrence of shifts in flower/plant blooming times, etc., are creating an overall (2) ______ in the natural ecosystem. Conditions like the rise in sea-levels and saltwater intrusion have advanced to the point where whole (3) ______ have had to relocate, while protracted droughts are putting people at risk of (4) ______. The effects of human-caused global warming are (5) ______ for people alive today and will worsen as long as humans keep feeding greenhouse gases into the atmosphere.<br><br><br>Select the most appropriate option to fill in blank number 1."
     },
     {
       "id": 97,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Changes to the earth's climate, driven by increased (1) ______ of heat- trapping greenhouse gases, are already having widespread effects on the environment. Shrinking of glaciers and ice sheets, occurrence of shifts in flower/plant blooming times, etc., are creating an overall (2) ______ in the natural ecosystem. Conditions like the rise in sea-levels and saltwater intrusion have advanced to the point where whole (3) ______ have had to relocate, while protracted droughts are putting people at risk of (4) ______. The effects of human-caused global warming are (5) ______ for people alive today and will worsen as long as humans keep feeding greenhouse gases into the atmosphere. Select the most appropriate option to fill in blank number 2.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Changes to the earth's climate, driven by increased (1) ______ of heat- trapping greenhouse gases, are already having widespread effects on the environment. Shrinking of glaciers and ice sheets, occurrence of shifts in flower/plant blooming times, etc., are creating an overall (2) ______ in the natural ecosystem. Conditions like the rise in sea-levels and saltwater intrusion have advanced to the point where whole (3) ______ have had to relocate, while protracted droughts are putting people at risk of (4) ______. The effects of human-caused global warming are (5) ______ for people alive today and will worsen as long as humans keep feeding greenhouse gases into the atmosphere.\n\nSelect the most appropriate option to fill in blank number 2.",
       "options": {
         "a": "despondence",
         "b": "imbalance",
@@ -1670,12 +1816,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is: Imbalance. Key Points The word 'imbalance' means lack of proportion or uneven distribution. (अनुपात का अभाव या असमान वितरण) Example: The sudden increase in demand created an imbalance in the supply chain. In the given context, 'imbalance' could refer to an unequal distribution of resources or opportunities, leading to negative consequences. Grammatically, 'imbalance' is a noun. Therefore, the correct answer is option 2. Additional Information Despondence means a state of l",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Changes to the earth&#x27;s climate, driven by increased (1) ______ of heat- trapping greenhouse gases, are already having widespread effects on the environment. Shrinking of glaciers and ice sheets, occurrence of shifts in flower/plant blooming times, etc., are creating an overall (2) ______ in the natural ecosystem. Conditions like the rise in sea-levels and saltwater intrusion have advanced to the point where whole (3) ______ have had to relocate, while protracted droughts are putting people at risk of (4) ______. The effects of human-caused global warming are (5) ______ for people alive today and will worsen as long as humans keep feeding greenhouse gases into the atmosphere.<br><br><br>Select the most appropriate option to fill in blank number 2."
     },
     {
       "id": 98,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Changes to the earth's climate, driven by increased (1) ______ of heat- trapping greenhouse gases, are already having widespread effects on the environment. Shrinking of glaciers and ice sheets, occurrence of shifts in flower/plant blooming times, etc., are creating an overall (2) ______ in the natural ecosystem. Conditions like the rise in sea-levels and saltwater intrusion have advanced to the point where whole (3) ______ have had to relocate, while protracted droughts are putting people at risk of (4) ______. The effects of human-caused global warming are (5) ______ for people alive today and will worsen as long as humans keep feeding greenhouse gases into the atmosphere. Select the most appropriate option to fill in blank number 3.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Changes to the earth's climate, driven by increased (1) ______ of heat- trapping greenhouse gases, are already having widespread effects on the environment. Shrinking of glaciers and ice sheets, occurrence of shifts in flower/plant blooming times, etc., are creating an overall (2) ______ in the natural ecosystem. Conditions like the rise in sea-levels and saltwater intrusion have advanced to the point where whole (3) ______ have had to relocate, while protracted droughts are putting people at risk of (4) ______. The effects of human-caused global warming are (5) ______ for people alive today and will worsen as long as humans keep feeding greenhouse gases into the atmosphere.\n\nSelect the most appropriate option to fill in blank number 3.",
       "options": {
         "a": "mobs",
         "b": "people",
@@ -1687,12 +1834,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is: Communities. Key Points The correct word to fill in the blank is \"communities\". \"Communities\" is a noun that refers to a group of people living in the same area or sharing a common interest. (एक ही क्षेत्र में रहने वाले या समान हित साझा करने वाले लोगों का समूह) Example: Communities often come together to support local initiatives and projects. The sentence is talking about a group of people, so \"communities\" is the most appropriate option. Therefore, the correct answer is ",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Changes to the earth&#x27;s climate, driven by increased (1) ______ of heat- trapping greenhouse gases, are already having widespread effects on the environment. Shrinking of glaciers and ice sheets, occurrence of shifts in flower/plant blooming times, etc., are creating an overall (2) ______ in the natural ecosystem. Conditions like the rise in sea-levels and saltwater intrusion have advanced to the point where whole (3) ______ have had to relocate, while protracted droughts are putting people at risk of (4) ______. The effects of human-caused global warming are (5) ______ for people alive today and will worsen as long as humans keep feeding greenhouse gases into the atmosphere.<br><br><br>Select the most appropriate option to fill in blank number 3."
     },
     {
       "id": 99,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Changes to the earth's climate, driven by increased (1) ______ of heat- trapping greenhouse gases, are already having widespread effects on the environment. Shrinking of glaciers and ice sheets, occurrence of shifts in flower/plant blooming times, etc., are creating an overall (2) ______ in the natural ecosystem. Conditions like the rise in sea-levels and saltwater intrusion have advanced to the point where whole (3) ______ have had to relocate, while protracted droughts are putting people at risk of (4) ______. The effects of human-caused global warming are (5) ______ for people alive today and will worsen as long as humans keep feeding greenhouse gases into the atmosphere. Select the most appropriate option to fill in blank number 4.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Changes to the earth's climate, driven by increased (1) ______ of heat- trapping greenhouse gases, are already having widespread effects on the environment. Shrinking of glaciers and ice sheets, occurrence of shifts in flower/plant blooming times, etc., are creating an overall (2) ______ in the natural ecosystem. Conditions like the rise in sea-levels and saltwater intrusion have advanced to the point where whole (3) ______ have had to relocate, while protracted droughts are putting people at risk of (4) ______. The effects of human-caused global warming are (5) ______ for people alive today and will worsen as long as humans keep feeding greenhouse gases into the atmosphere.\n\nSelect the most appropriate option to fill in blank number 4.",
       "options": {
         "a": "pregnancy",
         "b": "famine",
@@ -1704,12 +1852,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is: Famine Key Points The blank requires a word that fits in the context of the other options, which all relate to negative situations. Famine fits in the context of negative situations and relates to the idea of scarcity or lack of resources. (अनाहार) Example: The prolonged drought led to a severe famine in the region. Therefore, the correct answer is option 2. Additional Information Pregnancy: The state of being pregnant. (गर्भावस्था) Overpopulation: The condition of having ",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Changes to the earth&#x27;s climate, driven by increased (1) ______ of heat- trapping greenhouse gases, are already having widespread effects on the environment. Shrinking of glaciers and ice sheets, occurrence of shifts in flower/plant blooming times, etc., are creating an overall (2) ______ in the natural ecosystem. Conditions like the rise in sea-levels and saltwater intrusion have advanced to the point where whole (3) ______ have had to relocate, while protracted droughts are putting people at risk of (4) ______. The effects of human-caused global warming are (5) ______ for people alive today and will worsen as long as humans keep feeding greenhouse gases into the atmosphere.<br><br><br>Select the most appropriate option to fill in blank number 4."
     },
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Changes to the earth's climate, driven by increased (1) ______ of heat- trapping greenhouse gases, are already having widespread effects on the environment. Shrinking of glaciers and ice sheets, occurrence of shifts in flower/plant blooming times, etc., are creating an overall (2) ______ in the natural ecosystem. Conditions like the rise in sea-levels and saltwater intrusion have advanced to the point where whole (3) ______ have had to relocate, while protracted droughts are putting people at risk of (4) ______. The effects of human-caused global warming are (5) ______ for people alive today and will worsen as long as humans keep feeding greenhouse gases into the atmosphere. Select the most appropriate option to fill in blank number 5. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Changes to the earth's climate, driven by increased (1) ______ of heat- trapping greenhouse gases, are already having widespread effects on the environment. Shrinking of glaciers and ice sheets, occurrence of shifts in flower/plant blooming times, etc., are creating an overall (2) ______ in the natural ecosystem. Conditions like the rise in sea-levels and saltwater intrusion have advanced to the point where whole (3) ______ have had to relocate, while protracted droughts are putting people at risk of (4) ______. The effects of human-caused global warming are (5) ______ for people alive today and will worsen as long as humans keep feeding greenhouse gases into the atmosphere.\n\nSelect the most appropriate option to fill in blank number 5. Answers",
       "options": {
         "a": "heart breaking",
         "b": "contradictory",
@@ -1721,7 +1870,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is: Irreversible. Key Points Irreversible means something that cannot be changed or undone. (कुछ ऐसा जिसे बदला या पूर्वत नहीं किया जा सकता) It is the most appropriate option to fill in the blank, as the other options do not fit the context of the sentence. Example: Once the damage to the environment is done, it is often irreversible. Therefore, the correct answer is option 3. Additional Information Heartbreaking means causing great sadness or distress. (दुःख या संकट) Contradic",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Changes to the earth&#x27;s climate, driven by increased (1) ______ of heat- trapping greenhouse gases, are already having widespread effects on the environment. Shrinking of glaciers and ice sheets, occurrence of shifts in flower/plant blooming times, etc., are creating an overall (2) ______ in the natural ecosystem. Conditions like the rise in sea-levels and saltwater intrusion have advanced to the point where whole (3) ______ have had to relocate, while protracted droughts are putting people at risk of (4) ______. The effects of human-caused global warming are (5) ______ for people alive today and will worsen as long as humans keep feeding greenhouse gases into the atmosphere.<br><br><br>Select the most appropriate option to fill in blank number 5. Answers"
     }
   ],
   "pdf_path": "question_papers/2023/2023-07-25_shift-1_english.pdf"

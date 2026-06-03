@@ -55,7 +55,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "Given :- C _ B N _ _ V_ _ H C _ B _ H By checking options and substituting accordingly. 1) VHCBNVN → C V B N H - C V B N H - C V B N H Here \"CVBNH\" is repeated. 2) HVCNBVN → C H B N V - C V N B H - C V B N H 3) VCBHNVN → C V B N C - B V H N H - C V B N H 4) VHBNCHV → C V B N H - B V N C H - C H B V H Option (1) gives the pattern of :- C V B N H - C V B N H - C V B N H Hence, the correct answer is \"VHCBNVN\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series. C _ B N _ _ V_ _ H C _ B _ H"
     },
     {
       "id": 2,
@@ -72,7 +73,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The logic followed here is :- In a column (Second number + First number) × (Second number - First number ) = Third number Column 1) : 11 14 75 = (14 + 11) × (14 - 11) = 25 × 3 = 75 Column 2) : 15 16 31 = (16 + 15) × (16 - 15) = 31 × 1 = 31 Column 3) : 9 ? 88 ⇒ (? + 9) × (? - 9) = 88 ⇒ ? 2 - 9 2 = 88 ⇒ ?2 = 88 + 81 ⇒ ? 2 = 169 ⇒ ? = √ 169 ⇒ ? = 13 Hence, the correct answer is \"13\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Study the given pattern carefully and select the number from among the given options that can replace the question mark (?) in it. 11 15 9 14 16 ? 75 31 88"
     },
     {
       "id": 3,
@@ -89,7 +91,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The logic followed here is :- By using BODMAS RULE : Option 1) : 22 + 11 × 8 ÷ 3 = 19 After interchanging the symbols '+' and '÷' the equation is as follows : 22 ÷ 11 × 8 + 3 = 19 ⇒ 22 ÷ 11 × 8 + 3 = 19 ⇒ 2 × 8+ 3 = 19 ⇒ 16 + 3= 19 ⇒ 19 = 19 LHS = RHS Option 2) : 24 – 12 ÷ 6 + 3 = 20 After interchanging the symbols '+' and '÷' the equation is as follows : 24 - 12 + 6 ÷ 3 = 20 ⇒ 24 - 12 +6 ÷ 3= 20 ⇒ 24- 12+ 2= 20 ⇒ 26 - 12 = 20 ⇒ 14 ≠ 20 LHS ≠ RHS Option 3) : 12 + 4 – 8 ÷ 3 = 11 After interchangi",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "If the signs ‘+’ and ‘÷ &#x27; are interchanged, then which of the following equations can be correctly balanced?"
     },
     {
       "id": 4,
@@ -106,7 +109,13 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "In the second and third dice 1, and 3 are common in both dice. The second dice is rotated 180 0 clockwise on the other adjacent side of 1, 3 is '4'. In the first and third dice 1, and 4 are common in both dice. The first dice rotated 90 0 anti-clockwise the other adjacent side of 1,4 is '3'. The opposite faces of given cubes are : Numbers Opposite numbers 6 4 2 3 1 5 ∴ Here, the opposite face of '5' is '1'. Hence, the correct answer is \"1\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Three different positions of the same dice are shown, the six faces of which are numbered from 1 to 6. Select the number that will be on the face opposite to the face having the number &#x27;5&#x27;.",
+      "question_image": "img/papers/2021_2022-04-12_shift-1_english/q4_question.png",
+      "option_images": {
+        "c": "img/papers/2021_2022-04-12_shift-1_english/q4_opt_c.png",
+        "d": "img/papers/2021_2022-04-12_shift-1_english/q4_opt_d.png"
+      }
     },
     {
       "id": 5,
@@ -123,7 +132,9 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The logic followed here is :- Hence, the correct answer is \"JXWE\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. HDMS, OVVI, VNEY, CFNO, ?",
+      "question_image": "img/papers/2021_2022-04-12_shift-1_english/q5_question.png"
     },
     {
       "id": 6,
@@ -140,7 +151,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "PEN is written as 17717. Similarly, CAP will be written as : Hence, the correct answer is \"4319\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a code language, if PEN is written as 17717, then how will CAP be written in the same language?"
     },
     {
       "id": 7,
@@ -157,12 +169,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The logic followed here is :- By using BODMAS RULE : A denotes ‘addition’, B denotes ‘multiplication’, C denotes ‘subtraction’, and D denotes ‘division’, Alphabet A B C D Symbol + × - ÷ Given equation : 46 C (6 A 7) B 5 A 24 D 6 B (27 D (9 D 3)) After inserting the symbols in given equation the equation is as follows : 46 - (6 + 7) × 5 + 24 ÷ 6 × (27 ÷ (9 ÷ 3)) = 46 - (6 + 7) × 5 + 24 ÷ 6 × (27 ÷(9 ÷ 3)) = 46 -(6 + 7) × 5 + 24 ÷ 6 ×(27 ÷ 3) = 46 - 13 × 5 +24 ÷ 6 × 9 = 46 -13 × 5+4 × 9 = 46- 65+ ",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "If A denotes ‘addition’, B denotes ‘multiplication’, C denotes ‘subtraction’, and D denotes ‘division’, then what will be the value of the following expression? 46 C (6 A 7) B 5 A 24 D 6 B (27 D (9 D 3))"
     },
     {
       "id": 8,
       "section": "reasoning",
-      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: All fruits are leaves. Some mangoes are rotten. All rotten are fruits. Conclusions: I. Some leaves are rotten. II. Some mangoes are fruits. III. All leaves are either rotten or mangoes.",
+      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\n\nStatements:\nAll fruits are leaves.\nSome mangoes are rotten.\nAll rotten are fruits.\n\nConclusions:\nI. Some leaves are rotten.\nII. Some mangoes are fruits.\nIII. All leaves are either rotten or mangoes.",
       "options": {
         "a": "Only conclusions I and II follow",
         "b": "All the conclusions follow",
@@ -174,16 +187,17 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The least possible Venn diagram for the given statements is as shown below : Conclusions: I. Some leaves are rotten → True (As All rotten are fruits and All fruits are leaves so, Some leaves are rotten is true ) II. Some mangoes are fruits → True (As All rotten are fruits and Some mangoes are rotten so, Some mangoes are fruits is true) III. All leaves are either rotten or mangoes → False (As All rotten are fruits and All fruits are leaves and Some mangoes are rotten so, All leaves are either rot",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>All fruits are leaves.<br>Some mangoes are rotten.<br>All rotten are fruits.<br><br><br><strong>Conclusions:</strong><br>I. Some leaves are rotten.<br>II. Some mangoes are fruits.<br>III. All leaves are either rotten or mangoes."
     },
     {
       "id": 10,
       "section": "reasoning",
       "text": "The sequence of folding a piece of paper and the manner in which the folded paper bas been cut is shown in the following figures. How would this paper look when unfolded?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2021_2022-04-12_shift-1_english/q10_opt_a.png",
+        "b": "img/papers/2021_2022-04-12_shift-1_english/q10_opt_b.png",
+        "c": "img/papers/2021_2022-04-12_shift-1_english/q10_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -191,7 +205,14 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "After unfolding the paper the figure formed is as shown below : Hence, the correct answer is \"Option 2\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "The sequence of folding a piece of paper and the manner in which the folded paper bas been cut is shown in the following figures. How would this paper look when unfolded?",
+      "question_image": "img/papers/2021_2022-04-12_shift-1_english/q10_question.png",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-12_shift-1_english/q10_opt_a.png",
+        "b": "img/papers/2021_2022-04-12_shift-1_english/q10_opt_b.png",
+        "c": "img/papers/2021_2022-04-12_shift-1_english/q10_opt_c.png"
+      }
     },
     {
       "id": 11,
@@ -208,16 +229,17 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "a",
       "explanation": "The logic followed here is :- 1) UWZBI 2) NPSWB 3) ACFJO 4) TVYCH ∴ Here, 'UWZBI' is different from other three alternatives. Hence, the correct answer is \"UWZBI\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the letter-cluster that is different."
     },
     {
       "id": 12,
       "section": "reasoning",
       "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2021_2022-04-12_shift-1_english/q12_opt_a.png",
+        "b": "img/papers/2021_2022-04-12_shift-1_english/q12_opt_b.png",
+        "c": "img/papers/2021_2022-04-12_shift-1_english/q12_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -225,7 +247,14 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The figure that replace the ? in the given series is as shown below : The inner polygon of first figure moved to outer polygon of second figure and repeats same until fourth figure. Hence, the correct answer is \"Option 3\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "question_image": "img/papers/2021_2022-04-12_shift-1_english/q12_question.png",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-12_shift-1_english/q12_opt_a.png",
+        "b": "img/papers/2021_2022-04-12_shift-1_english/q12_opt_b.png",
+        "c": "img/papers/2021_2022-04-12_shift-1_english/q12_opt_c.png"
+      }
     },
     {
       "id": 13,
@@ -242,7 +271,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Preparing the family tree using the following symbols: According to the given information, A is Symbol # % @ & Meaning Father Mother Sister Son Of B The given expression is : ‘G # M # T % S @ H & R & W @ U’, → G is father of M, M is the father of T, T is mother of S, S is sister of H, H is the son of R, R is the son of W, W is the sister of U. 1) G is the paternal grandfather of T → True (As G is father of M and M is the father of T so, G is the paternal grandfather of T is true) 2) W is the mat",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "‘A # B’ means ‘A is the father of B’. ‘A % B’ means ‘A is the mother of B’. ‘A @ B’ means ‘A is the sister of B’. ‘A &amp; B’ means ‘A is the son of B’. If ‘G # M # T % S @ H &amp; R &amp; W @ U’, then which of the following statements is NOT correct?"
     },
     {
       "id": 14,
@@ -259,7 +289,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Given A is 25 years younger than B. ⇒ A = B - 25 ............. (i) Age of B would be double the age of C after 15 years. ⇒ (B + 15) = 2(C + 15) ⇒ B + 15 = 2C + 30 ............ (ii) The current age of B is three times the current age of C. ⇒ B = 3C ........... (iii) By solving equations (ii) & (iii) we get, ⇒ 3C + 15 = 2C + 30 ⇒ C = 15 years ∴ From equation (iii), B = 3C ⇒ B = 3 × 15 ⇒ B = 45 years By substituting B age in equation (i) we get, ⇒ A = B - 25 ⇒ A = 45 - 25 ⇒ A = 20 years ∴ Here, the",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "A is 25 years younger than B. The age of B would be double the age of C after 15 years. The current age of B is three times the current age of C. What is the current age of A?"
     },
     {
       "id": 15,
@@ -276,16 +307,17 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The logic followed here is :- SOUP is written as TNVO. Similarly, BOWL will be written as : Hence, the correct answer is \"CNXK\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a code language, SOUP is written as TNVO. How will BOWL be written in that language?"
     },
     {
       "id": 16,
       "section": "reasoning",
       "text": "Select the option that is NOT embedded in the given figure (X) (rotation is NOT allowed).",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2021_2022-04-12_shift-1_english/q16_opt_a.png",
+        "b": "img/papers/2021_2022-04-12_shift-1_english/q16_opt_b.png",
+        "c": "img/papers/2021_2022-04-12_shift-1_english/q16_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -293,7 +325,14 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The image not embedded in given figure is as shown below : Hence, the correct answer is \"Option 3\".",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the option that is NOT embedded in the given figure (X) (rotation is NOT allowed).",
+      "question_image": "img/papers/2021_2022-04-12_shift-1_english/q16_question.png",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-12_shift-1_english/q16_opt_a.png",
+        "b": "img/papers/2021_2022-04-12_shift-1_english/q16_opt_b.png",
+        "c": "img/papers/2021_2022-04-12_shift-1_english/q16_opt_c.png"
+      }
     },
     {
       "id": 17,
@@ -310,24 +349,36 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The logic followed here is :- Hence, the correct answer is \"107\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the number from among the given options that can replace the question mark (?) in the following series. 16, 35, ?, 217, 653, 1309",
+      "option_images": {
+        "c": "img/papers/2021_2022-04-12_shift-1_english/q17_opt_c.png"
+      }
     },
     {
       "id": 18,
       "section": "reasoning",
       "text": "Select the correct mirror image of the given combination when the mirror is placed at 'PQ' as shown.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2021_2022-04-12_shift-1_english/q18_opt_a.png",
+        "b": "img/papers/2021_2022-04-12_shift-1_english/q18_opt_b.png",
+        "c": "img/papers/2021_2022-04-12_shift-1_english/q18_opt_c.png",
+        "d": "img/papers/2021_2022-04-12_shift-1_english/q18_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The correct mirror image of the given combination when the mirror is placed at PQ is as shown below :- Detailed Explanation: The line PQ is the mirror. The word \"cxYLRgb\" the last letter is \"b\". So, the mirror should be \" \" ⇒ Option 1 is eliminated. The word \"cxYLRgb\" the second last letter is \"g\". So, the mirror image should be \" \" ⇒ Option 4 is eliminated. The word \"cxYLRgb\" the third last letter is \"R\". So, the mirror image should be \" \" ⇒ Option 2 is eliminated. Hence, the correct answer is ",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the correct mirror image of the given combination when the mirror is placed at &#x27;PQ&#x27; as shown.",
+      "question_image": "img/papers/2021_2022-04-12_shift-1_english/q18_question.png",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-12_shift-1_english/q18_opt_a.png",
+        "b": "img/papers/2021_2022-04-12_shift-1_english/q18_opt_b.png",
+        "c": "img/papers/2021_2022-04-12_shift-1_english/q18_opt_c.png",
+        "d": "img/papers/2021_2022-04-12_shift-1_english/q18_opt_d.png"
+      }
     },
     {
       "id": 19,
@@ -344,7 +395,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The logic followed here is :- Consonants are added + 1. Vowels are subtracted - 1. FRONTIER : GSNOUHDS Similarly, CLOSING : ? Hence, the correct answer is \"DMNTHOH\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the third term in the same way as the second term is related to the first term. FRONTIER : GSNOUHDS :: CLOSING : ?"
     },
     {
       "id": 20,
@@ -361,12 +413,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The logic followed here is :- ∴ Here, Srinija is '11km' from her initial position. Hence, the correct answer is \"11km\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Srinija walked 9 km towards the west from her home, then turned towards the south and walked 11 km. Then she walked 13 km towards the east, and finally walked 4 km towards the west. How far is Srinija from her initial position?"
     },
     {
       "id": 21,
       "section": "reasoning",
-      "text": "Select the option that is related to the third number in the same way as the second number is related to the first number. 52 ∶ 91 : : 72 ∶ ?",
+      "text": "Select the option that is related to the third number in the same way as the second number is related to the first number. 52 ∶ 91 : : 72 ∶ ?",
       "options": {
         "a": "138",
         "b": "109",
@@ -378,7 +431,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The logic followed here is :- In 52 ∶ 91 → = (13 × 4) : (13 × 7) Similarly; In 72 ∶ ? → = (18 × 4) : (18 × 7) = 72 : 126. Hence, the correct answer is \"126\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the third number in the same way as the second number is related to the first number. 52 ∶ 91 : : 72 ∶ ?"
     },
     {
       "id": 22,
@@ -386,16 +440,23 @@
       "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Planets, Mars, Venus",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "b": "img/papers/2021_2022-04-12_shift-1_english/q22_opt_b.png",
+        "c": "img/papers/2021_2022-04-12_shift-1_english/q22_opt_c.png",
+        "d": "img/papers/2021_2022-04-12_shift-1_english/q22_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "The least possible Venn diagram for the given relation is as shown below : Mars and Venus are planets in solar system. Hence, the correct answer is \"Option 4\".",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Planets, Mars, Venus",
+      "question_image": "img/papers/2021_2022-04-12_shift-1_english/q22_question.png",
+      "option_images": {
+        "b": "img/papers/2021_2022-04-12_shift-1_english/q22_opt_b.png",
+        "c": "img/papers/2021_2022-04-12_shift-1_english/q22_opt_c.png",
+        "d": "img/papers/2021_2022-04-12_shift-1_english/q22_opt_d.png"
+      }
     },
     {
       "id": 23,
@@ -412,7 +473,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The logic followed here is :- Hence, the correct answer is \"113\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the number from among the given options that can replace the question mark (?) in the following series. 62, 74, 80, 86, 95, ?, 158"
     },
     {
       "id": 24,
@@ -429,7 +491,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Eight north-facing restaurants named P, Q, R, S, T, U, V and W are located in a straight line. 1) S is second to the left of T and S is third to the left of V. 2) T is between P and V. 3) W is third to the left of P and W is to the immediate right of U. 4) R is third to the right of P. ∴ Here, 'R' is sitting fourth to the right of 'S'. Hence, the correct answer is \"R\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Eight north-facing restaurants named P, Q, R, S, T, U, V and W are located in a straight line. S is second to the left of T. W is third to the left of P. T is between P and V. S is third to the left of V. W is to the immediate right of U. R is third to the right of P. Who is sitting fourth to the right of S?"
     },
     {
       "id": 25,
@@ -446,7 +509,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The logic followed here is :- ∴ Here, 'pay' is coded as 'ruw'. Hence, the correct answer is \"ruw\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, &#x27;your attention please&#x27; is written as &#x27;puw cuw zuw&#x27;, &#x27;kind attention&#x27; is written as &#x27;muw zuw&#x27;, and &#x27;please pay attention&#x27; is written as &#x27;puw zuw ruw&#x27;. How will &#x27;pay&#x27; be written in that language?"
     },
     {
       "id": 26,
@@ -463,7 +527,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Doha. Key Points Asian games are also called Asiad and it is held every four years among athletes from all over Asia. The first Asian Games was hosted by New Delhi . Important Points Year Host Country 1951 (1st) New Delhi, India. 1954 (2nd) Manila, Philippines. 1958 Tokyo, Japan. 1962 Jakarta, Indonesia. 1966 Bangkok, Thailand. 2018 Jakarta, Indonesia. It was planned to be held in Vietnam in 2019 but this plan was withdrawn and it was held in Indonesia in 2018. 2022 (19th) ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following cities won the hosting rights of the 2030 Asian Games in December 2020?"
     },
     {
       "id": 27,
@@ -480,7 +545,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Petiole. Key Points Petiole is like a stem that attaches the leaf blade to the stem. Long thin flexible petioles allow leaf blades to flutter in wind, thereby cooling the leaf and bringing fresh air to leaf surface. Additional Information Pistil: The pistil is the innermost part of the flower. It is the female part of the flower. Stamen : The stamen is the male part of the flower. Petals : The petal is the coloured part of the flower that gives it a unique shape. Sepals : T",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following is NOT a part of a flower?"
     },
     {
       "id": 28,
@@ -497,7 +563,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Hima Das. Key Points Indian Sprinter Hima Das was appointed by the Assam government as the Deputy Superintendent of Police. In 400 meters with a timing of 50.79 s, she holds the new Indian national record that she clocked at the 2018 Asian Games in Jakarta, Indonesia. She is the first Indian athlete to win a gold medal at the IAAF World U20 Championships in a track meet. Currently training at the NIS-Patiala, the 21-year-old from Assam, referred to as 'Dhing Express' referr",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following athletes was appointed as the Deputy Superintendent of Police by the Assam Government in February 2021?"
     },
     {
       "id": 29,
@@ -514,7 +581,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "c",
       "explanation": "The correct answer isTwenty-fourth Amendment. Key Points The Twenty-fourth Amendment of the Constitution of India, officially known as The Constitution (Twenty-fourth Amendment) Act, 1971, enables Parliament to dilute Fundamental Rights through Amendments of the Constitution. It also amended Article 368 to provide expressly that Parliament has the power to amend any provision of the Constitution. The 24th Amendment modified Articles 13 and 368 to authorize Parliament to freely amend the Fundamen",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Which of the following Amendments of the Constitution of India declared that the Parliament has the power to abridge or take away any of the Fundamental Rights under Article 368 and such an Act, will NOT be a law under the meaning of Article 13?"
     },
     {
       "id": 30,
@@ -531,7 +599,8 @@
       "topic": "Geography — Lucent GK Chapter 9-12",
       "correct_answer": "b",
       "explanation": "The correct answer is Maize. Key Points Maize is a crop that is used both as food and fodder. It is a Kharif crop that requires a temperature between 21°C to 27°C and grows well in old alluvial soil. In some states like Bihar maize is grown in the rabi season also. The use of modern inputs such as HYV seeds, fertilisers and irrigation have contributed to the increasing production of maize. Major maize-producing states are Karnataka, Madhya Pradesh, Uttar Pradesh, Bihar, Andhra Pradesh and Telang",
-      "lucent_reference": "Geography — Lucent GK Chapter 9-12"
+      "lucent_reference": "Geography — Lucent GK Chapter 9-12",
+      "text_html": "Which of the following crops is described as – ‘It is a crop which is used both as food and fodder. It is a Kharif crop that requires temperature between 21°C to 27°C and grows well in old alluvial soil’?"
     },
     {
       "id": 31,
@@ -548,7 +617,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "d",
       "explanation": "The correct answer is Pranab Mukherjee. Key Points Pranab Mukherjee gave assent to the 100th Amendment of the Constitution of India. The 100th amendment of the Indian constitution deals with the Land Boundary Agreement. In the Agreement exchange of certain enclave territories with Bangladesh and the conferment of citizenship rights to residents of those enclaves took place between India and Bangladesh. The Land Boundary Agreement was signed in Bangladesh in the year 2015. Additional Information ",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Who among the following presidents of India gave assent to the 100th Amendment of the Constitution of India?"
     },
     {
       "id": 32,
@@ -565,7 +635,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is The Tughlaq dynasty. Key Points Tamerlane or Timur marched into India with his army and reached Delhi in the year 1398 . Attacking the Delhi Sultanate ruled by Sultan Nasir-ud-Din Mahmud Shah Tughluq. He started his journey from Samarkand. After crossing the Sindh river, he entered Punjab. He crossed Indus and captured Multan, and just walked over to Delhi without much resistance. Hence Tughlaq dynasty is the answer. Additional Information Five dynasties ruled over the Delh",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "During the rule of which of the following dynasties did Timur or Tamerlane invade India in 1398 AD?"
     },
     {
       "id": 33,
@@ -582,7 +653,8 @@
       "topic": "Economics — Lucent GK Chapter 17-18",
       "correct_answer": "b",
       "explanation": "The correct answer is Seven. Key Points The government has unveiled a scheme for setting up mega textile parks in the country. Finance Minister Nirmala Sitharaman made the announcement while presenting the Budget 2021-22 in Parliament. A scheme of mega-investment textile parks will be launched in addition to the production-linked incentive (PLI) scheme. 7 mega textile parks will be launched in 3 years as part of the scheme. Additional Information The Union Budget is presented by Union Finance Mi",
-      "lucent_reference": "Economics — Lucent GK Chapter 17-18"
+      "lucent_reference": "Economics — Lucent GK Chapter 17-18",
+      "text_html": "As per the Union Budget of 2021-22, how many textile parks are to be set up in 3 years?"
     },
     {
       "id": 34,
@@ -599,7 +671,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is 97. Important Points 97 percent (nearest to integer) of the total water on the surface of the earth is accounted for by the oceans. Earth is called the \" Blue Planet \" because it looks blue from space due to the presence of water on its surface. Around 71% of the Earth's surface is covered with water. While the other 29% consists of continents and islands. Additional Information Total water on earth is majorly divided into two parts: Freshwater (2.5%) Saline water (97.4%) F",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Approximately how much percentage (nearest to integer) of total water on the surface of earth is accounted for by the oceans?"
     },
     {
       "id": 35,
@@ -616,7 +689,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is bacteria. Key Points The foul smell from a body especially during a sultry summer is due to the action of bacteria on sweat. Sweat glands are small tubular structures of the skin that produce sweat . Sweat glands are used to regulate temperature and remove waste by secreting water, sodium salts , and nitrogenous waste (such as urea) onto the skin surface. Additional Information Human sweat contains Lactic acid . Sweat contains water, minerals, lactate , and urea. Sweating i",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The foul smell from a body specially during a sultry summer is due to the action of ________ on sweat."
     },
     {
       "id": 36,
@@ -633,7 +707,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Dhruva. Main points Rulers of the Rashtrakuta dynasty. Dhruva (c. 780−793 CE) During his reign, the kingdom expanded into an empire that included all the territory between the Kaveri River and central India. Govind III (c.793−814 CE) It was Dhruvaputra who took the Rashtrakutas to greater heights. He became the winner in the tripartite struggle. Amoghavarsha I (c.814−878 CE) The most famous of the Rashtrakutas, he built the new capital city of Manyakheta (modern Malkhed). H",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following was the ruler of the Rashtrakuta dynasty?"
     },
     {
       "id": 37,
@@ -650,7 +725,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is 1991. Key Points The Government of National Capital Territory of Delhi (Amendment) Bill, 2021 was introduced in Lok Sabha on March 15, 2021. The Bill amends the Government of National Capital Territory of Delhi Act, 1991. The Act provides a framework for the functioning of the Legislative Assembly and the government of the National Capital Territory (NCT) of Delhi. Important Points The Bill amends certain powers and responsibilities of the Legislative Assembly and the Lieut",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The Government of National Capital Territory of Delhi (Amendment) Bill, 2021, which was passed in March 2021 amended the Government of National Capital Territory of Delhi Act, ______."
     },
     {
       "id": 38,
@@ -667,7 +743,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is rice. Key Points As part of Mission Sagar-IV, Indian Naval Ship Jalashwa arrived at Port Anjouan, Comoros on 14 March 2021 to deliver 1,000 Metric Tonnes of rice. An official ceremony for handing over the food aid from the Government of India to the Government of Comoros was held on 15 March 2021. The Indian side was represented by Captain Pankaj Chauhan, Commanding Officer INS Jalashwa. This is the second visit of an Indian Navy ship to the island country within a span of ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "As a part of Mission Sagar-IV, Indian Naval Ship Jalashwa arrived at Port Anjouan, Comoros on 14 March 2021 to deliver 1,000 metric tonnes of:"
     },
     {
       "id": 39,
@@ -684,7 +761,8 @@
       "topic": "Economics — Lucent GK Chapter 17-18",
       "correct_answer": "d",
       "explanation": "The correct answer is Indian Rupee. Key Points PIB publishes the value of the GDP in the Indian Rupee. Real GDP or Gross Domestic Product (GDP) in the year 2020-21 is estimated at Rs135.13 lakh crore, as against the First Revised Estimate of GDP for 2019-20 of Rs.145.69 lakh crore. The growth in GDP during 2019-20 is estimated at -7.3 per cent. Nominal GDP or GDP at current prices in the year 2020-21 is estimated to attain a level of Rs197.46 lakh crore against the First Revised Estimates of Rs ",
-      "lucent_reference": "Economics — Lucent GK Chapter 17-18"
+      "lucent_reference": "Economics — Lucent GK Chapter 17-18",
+      "text_html": "The value of the Gross Domestic Product (GDP) of India is published by PIB in _________."
     },
     {
       "id": 40,
@@ -701,7 +779,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Beri beri. Key Points Beriberi is easily treated with thiamine supplements . Hence, do not need a vaccine. The doctor may prescribe a thiamine shot or pill . For severe cases, a healthcare professional will administer intravenous thiamine. Beri-beri refers to a deficiency of thiamine pyrophosphate , the biologically active form of the vitamin known as thiamine or vitamin B-1. Additional Information Measles Measles is an acute viral respiratory illness. It's symptoms include",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following diseases can&#x27;t be prevented by vaccination?"
     },
     {
       "id": 41,
@@ -718,7 +797,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is David Ricardo. Key Points David Ricardo first argued in the face of high deficits, people save more. The law of comparative advantage is popularly attributed to English political economist David Ricardo . His book “On the Principles of Political Economy and Taxation” was written in 1817. Comparative advantage is an economy's ability to produce a particular good or service at a lower opportunity cost than its trading partners. A comparative advantage gives a company the abil",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Who among the following first argued that in the face of high deficits, people save more?"
     },
     {
       "id": 42,
@@ -735,7 +815,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "b",
       "explanation": "The correct answer is Jay Shah. Key Points Jay Shah was elected as the President of the Asian Cricket Council (ACC) in January 2021. He will take over the reins from Mr Nazmul Hassan , President of, the Bangladesh Cricket Board. Additional Information The Asian Cricket Council was formed in New Delhi on 19th September 1983, as the Asian Cricket Conference. The aims and objectives as stated in the original constitution were \"organizing, developing and promoting the game of cricket in Asia.\" The f",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Who among the following was elected as the President of the Asian Cricket Council (ACC) in January 2021?"
     },
     {
       "id": 43,
@@ -752,7 +833,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Louise Gluck. Key Points Louise Glück was awarded the Nobel prize in Literature . She won Nobel Prize in Literature 2020 for \"her unmistakable poetic voice that with austere beauty makes individual existence universal\". Additional Information Nobel Prize Winners 2020: Field Name Medicine/ Physiology Harvey J. Alter, Charles M. Rice, and Michael Houghton Physics 1. Roger Penrose 2. Reinhard Genzel and Andrea Ghez Chemistry Emmanuelle Charpentier and Jennifer A. Doudna Litera",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The Nobel Prize in Literature 2020 was awarded to ______."
     },
     {
       "id": 44,
@@ -769,7 +851,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Second law of motion. Key Points Newton’s Second Law: The rate of change in linear momentum of a body is directly proportional to the external force applied to the body and this change takes place always in the direction of the applied force . If a body of mass m moves with velocity then its linear momentum can be given by and if force is applied to a body, then Where F = Force, m = mass and a = acceleration From the above concept, it is clear that Newton's Second law of mo",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which law of Newton provides a quantitative definition of force?"
     },
     {
       "id": 45,
@@ -786,7 +869,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Assam. Key Points Me Dum Me Phi s a festival celebrated in the state of Assam. The Ahoms celebrate this festival in a common place to worship their ancestors on 31st January every year with all traditional costumes and fanfare. It is the most important Ancestor worship communal festival in the Ahom religion celebrated by the Ahom people. Additional Information Other festivals of Assam: Kherai Puja of the Bodos, Baikhu and Pharkantis of the Rabhas, Ali-ai-ligang and Parag of",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Me-Dum-Me-Phi is an ancestor-worship festival celebrated in the state of ______."
     },
     {
       "id": 46,
@@ -803,7 +887,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Rakhigarhi. Key Points Rakhigarhi site of Indus valley civilisation situated at Rakhigarhi village in Hisar district. The site is located in the Sarasvati river plain , some 27 km from the seasonal Ghaggar river. The Global Heritage Fund declared Rakhigarhi one of the 10 most endangered heritage sites in Asia. A team of Indian and South Korean researchers carried out excavations in Rakhigarhi. The team unearthed a fire altar, parts of a city wall, drainage structures as wel",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following Harappan sites is in Haryana?"
     },
     {
       "id": 47,
@@ -820,7 +905,8 @@
       "topic": "Geography — Lucent GK Chapter 9-12",
       "correct_answer": "b",
       "explanation": "The correct answer is Odisha. Key Points The Deomali (1672m) mountain peak is situated on the Eastern Ghat in Odisha . It is the highest peak of Odisha. Deomali is a mountain peak in the Chandragiri-Pottangi subrange of the Eastern Ghats. It is located near Koraput town in the Koraput district of southern Odisha, India. Additional Information Highest Peak Height(m) State Mount k2 8611 POK (India) Kanchenjunga 8586 Sikkim Nanda Devi 7817 Uttarakhand Saltoro 7742 Jammu and Kashmir Kangto 7090 Arun",
-      "lucent_reference": "Geography — Lucent GK Chapter 9-12"
+      "lucent_reference": "Geography — Lucent GK Chapter 9-12",
+      "text_html": "The Deomali is the highest mountain peak of _______."
     },
     {
       "id": 48,
@@ -837,7 +923,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Kalbelia. Key Points UNESCO has inscribed Kalbelia folk songs and dance in the Representative List of the Intangible Cultural Heritage of Humanity in 2010. Kalbelia is a folk dance performed by women of the Kalbelia tribe of Rajasthan. The costumes and dance movements are similar to that of serpents. ‘Been’ is a popular musical instrument of this folk dance. Additional Information Bhangra and Gidhdha are the folk dances of Punjab. The Dalkhai dance of Odisha is usually perf",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following is a UNESCO recognised dance form?"
     },
     {
       "id": 49,
@@ -854,7 +941,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is oxygen. Important Points Ozone is an allotrope of oxygen. Ozone also is known as Trioxygen which is a triatomic molecule consisting of three oxygen. Oxygen is insoluble in acidic pyrogallol . Oxygen is denser than air . Ozone is created by the action of daylight on oxygen. Ozone at a ground level is considered a pollutant.",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Ozone is an allotrope of ______."
     },
     {
       "id": 50,
@@ -871,7 +959,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Earth Hour. Key Points Earth Hour is switching off the moment observed worldwide on the last Saturday of March every year. This environment event is observed by switching off all lights at homes, business establishments, landmarks and so on for an hour. It was first observed in 2007 by the World Wildlife Fund in Sydney. People switch off the lights of their premises for an hour at 8:30 pm (according to their local time) on the last Saturday of March. It is a symbolic action",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following environment events is observed by switching off all lights at homes, business establishments, landmarks and so on for an hour?"
     },
     {
       "id": 51,
@@ -888,7 +977,9 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "a",
       "explanation": "Given: Radius of each circle = 7 cm BD = transverse common tangent between two circles = 48 cm Concept used: Length of direct transverse tangents = √(Square of the distance between the circle - Square of sum radius of the circles) Length of the direct common tangents = √ (Square of the distance between the circle - Square of the difference between the radius of circles) Calculation: AC = Length of the direct common tangents BD = Length of direct transverse tangents Let, the distance between two ",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "Two common tangents AC and BD touch two equal circles each of radius 7 cm, at points A, C, B and D, respectively, as shown in the figure. If the length of BD is 48 cm, what is the length of AC?",
+      "question_image": "img/papers/2021_2022-04-12_shift-1_english/q51_question.png"
     },
     {
       "id": 52,
@@ -905,7 +996,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Given: AB = 12 cm, BC = 18 cm and AC = 15 cm Calculation: Here, the bisector of ∠B in ΔABC meets AC at D So, BC/AB = CD/AD ⇒ 18/12 = CD/AD ⇒ CD/AD = 3/2 Let CD and AD be 3x and 2x respectively Given, AC = 15 cm AD + CD = 15 ⇒ 2x + 3x = 15 ⇒ x = 3 So, AD = 2x = 6 cm ∴ T he length of AD (in cm) is 6 cm",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "The bisector of ∠B in ΔABC meets AC at D. If AB = 12 cm, BC = 18 cm and AC = 15 cm, then the length of AD (in cm) is:"
     },
     {
       "id": 53,
@@ -922,7 +1014,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Given: cotB = Formula used: Pythagoras Theorem, h = p2+b2− − − − − −√p2+b2 Where, h = Hypotenuse , p = Perpendicular, and b = Base Calculation: Here, cotB = = Using Pythagoras Theorem, h = ⇒ h = ⇒ = = 13 ⇒ h = 13 then, secB = = ∴ The value of secB is .",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "If cot B = , what is the value of sec B? ​ 5 12 ​ 12 13"
     },
     {
       "id": 54,
@@ -939,7 +1032,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "​ 5 12 ​ p + b 2 2 ​ 5 12 ​p b ​ p + b 2 2 ​ 12 + 5 2 2 ​ 144 + 25 ​ 169 ​b h ​ 12 13 ​ 12 13 Given: The total marks of the test = 30 Calculation: The two-third of the total marks = 30 × (2/3) = 20 The number of students who scored less than 20 = 2 + 8 + 7 + 8 = 25 ∴ The total number of 25 students has scored less than two-thirds of the total marks.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "The following histogram shows the marks scored by 40 students in a test of 30 marks. A student has to score a minimum of 10 marks to pass the test. How many students have scored less than two-third of the total marks?"
     },
     {
       "id": 55,
@@ -956,7 +1050,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Shortcut Trick We know that a 3+ b 3+ c 3= 3abc if a + b + c = 0 70 3 + 20 3 - 90 3 = 70 3 + 20 3 + (- 90) 3 = 3 × 70 × 20 × (- 90) [∵ 70 + 20 + (- 90) = 0] = - 378000 ∴ The value of the given expression is - 378000 Alternate Method Given: The given expression = 70 3 + 20 3 - 90 3 Calculation: 70 3 + 20 3 - 90 3 = 343000 + 8000 - 729000 = 351000 - 729000 = - 378000 ∴ The value of the given expression is - 378000",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Find the value of 70 3+ 20 3 - 90 3. ​ 12 5 ​ 5 13 ​ 13 12"
     },
     {
       "id": 56,
@@ -973,7 +1068,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "Given: The average of 9 consecutive numbers = 20 Formula used: Average = Sum of the terms/Number of the terms Calculation: Let, the 9 consecutive numbers are x, (x + 1), (x + 2), (x + 3), (x + 4), (x + 5), (x + 6), (x + 7), (x + 8) So, [x + (x + 1) + (x + 2) + (x + 3) + (x + 4) + (x + 5) + (x + 6) + (x + 7) + (x + 8)]/9 = 20 ⇒ (9x + 36)/9 = 20 ⇒ 9x + 36 = 180 ⇒ 9x = 180 - 36 = 144 ⇒ x = 144/9 = 16 ∴ The smallest of these numbers is 16",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "The average of 9 consecutive numbers is 20. The smallest of these numbers is:"
     },
     {
       "id": 57,
@@ -990,7 +1086,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given: 3sec 2 θ + tanθ - 7 = 0 Calculation: 3sec 2 θ + tanθ - 7 = 0 Put θ = 45° ⇒ 3 sec 245° + tan 45° - 7 = (3 × 2) + 1 - 7 = 6 + 1 - 7 = 0 [Satisfied] So, (2 sin θ + 3 cos θ)/(cosec θ + sec θ) = (2 sin 45° + 3 cos 45°)/(cosec 45° + sec 45°) = [2 × (1/√2) + 3 × (1/√2)]/(√2 + √2) = (2/√2 + 3/√2)/2√2 = (5/√2)/2√2 = 5/(√2 × 2√2) = 5/4 ∴ The value of (2 sin θ + 3 cos θ)/(cosec θ + sec θ) is 5/4",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If 3sec 2θ + tanθ - 7 = 0, 0° &lt; θ &lt; 90°, then what is the value of ?"
     },
     {
       "id": 58,
@@ -1007,7 +1104,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: Remainder each time = 5 Calculation: LCM of 8, 9, 12, and 15 = 360 Let, the number is (360k + 5), which is multiple of 7 Put k = 1 ⇒ (360 × 1 + 5) = 365 ⇒ 365/7 → Remainder = 1 Put k = 2 ⇒ (360 × 2 + 5) = 725 ⇒ 725/7 → Remainder = 4 Put k = 3 ⇒ (360 × 3 + 5) = 1085 ⇒ 1085/7 → Remainder = 0 ∴ The required answer is 1085",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "Which is the smallest multiple of 7, which leaves 5 as remainder in each case, when divided by 8, 9, 12 and 15? ( ​) cosecθ+secθ 2sinθ+3cosθ ​4 5 ​2 5 4 ​2"
     },
     {
       "id": 59,
@@ -1024,7 +1122,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Shortcut Trick On simple interest, a certain sum becomes Rs. 59,200 in 6 years and Rs. 72,000 in 10 years. The total interest in 4 years = 72000 - 59200 = Rs. 12800 The total interest in 6 years = (12800/4) × 6 = Rs. 19200 So, the total amount = 59200 - 19200 = Rs. 40000 The rate of interest had been 2% more 40000 × (2/100) = Rs. 800 The new total interest in 1 year = (12800/4) + 800 = Rs. 4000 The required interest = 76000 - 40000 = Rs. 36000 So, the time required = 36000/4000 = 9 years ∴ The s",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "On simple interest, a certain sum becomes Rs. 59,200 in 6 years and Rs. 72,000 in 10 years. If the rate of interest had been 2% more, then in how many years would the sum have become RS. 76,000?"
     },
     {
       "id": 60,
@@ -1041,7 +1140,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: The angle of elevation of the top of the tower from the top of the pole = 60º The angle of depression of the bottom of the tower from the top of the pole = 30º Calculation: Here, ∠BEC = ∠ABE = 30° The height of the pole (AE) = 24 m Also, BC = 24 m Let, CD = x m So, the height of the tower (BD) = (24 + x) cm In ΔABE, tan 30° = AE/AB ⇒ 1/√3 = 24/AB ⇒ AB = 24√3 m In ΔCED, tan 60° = CD/AB ⇒ √3 = CD/24√3 ⇒ CD = √3 × 24√3 = 72 m ∴ BD = 24 + 72 = 96 m ∴ The height of the tower (in m) is 96 m",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "A vertical pole and a vertical tower are on the same level ground in such a way that, from the top of the pole, the angle of elevation of the top of the tower is 60° and the angle of depression of the bottom of the tower is 30°. If the height of the pole is 24 m, then find the height of the tower (in m)."
     },
     {
       "id": 61,
@@ -1058,7 +1158,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: The following bar graph shows the total number of youth (in lakhs) and the number of employed youth (in lakhs) in states A, B, C, D and E. Calculation: T he number of youth in states A, C, and E (in lakhs) = 12 + 11.5 + 9 = 32.5 T he number of employed youth in states B, C, and D (in lakhs) = 7 + 10 + 7.5 = 24.5 The ratio = 32.5 : 24.5 = 325 : 245 = 65 : 49 ∴ The ratio of the number of youth in states A, C and E taken together to the number of employed youth in states B, C and D taken tog",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "The following bar graph shows the total number of youth (in lakhs) and the number of employed youth (in lakhs) in states A, B, C, D and E. 24 ​( ​ + 3 3 1) 24( ​ + 3 1) What is the ratio of the number of youth in states A, C and E taken together to the number of employed youth in states B, C and D taken together?"
     },
     {
       "id": 62,
@@ -1075,7 +1176,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Given: The given expression = Calculation: = ​ 12−2 5−35÷5×15+5 ​ 12−2 5−35÷5×15+5 ​ 10 5−7×15+5 = (5 - 105 + 5)/10 = - 90.5/10 = - 9.5 ∴ The value of the expression is - 9.5",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Find the value of the following expression:"
     },
     {
       "id": 63,
@@ -1092,7 +1194,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: The price of petrol before hike = Rs. 82/litre Hike of petrol price = 5% Total distance covered by the man every month = 3045 km The mileage of his car = 15 km/litre Calculation: Total petrol required every month = 3045/15 = 203 litres The petrol price hike = 82 × (5/100) = Rs. 4.1 Increase in monthly expenditure = 203 × 4.1 = Rs. 832.30 ≈ Rs. 832 (to the nearest Rs.) ∴ The increase in the monthly expenditure (to the nearest Rs.) is Rs. 832",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The price of petrol shot up by 5%. Before the hike, the price was Rs. 82 per litr e. A man travels 3045 km every month and his car gives a mileage of ​ 12−2 5−35÷5×15+5 15 km per litr e. What is the increase in the monthly expenditure (to the nearest Rs.) on the man&#x27;s travel due to the hike in the petrol prices?"
     },
     {
       "id": 64,
@@ -1109,7 +1212,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "c",
       "explanation": "Given: The difference between the two perpendicular sides of a right-angled triangle = 17 cm The area of the right-angled triangle = 84 cm 2 Concept used: Hypotenuse = √(Perpendicular 2+ Base 2) Area of a right angle triangle = 1/2 × Perpendicular × Base The perimeter of a right angle triangle = Hypotenuse + Perpendicular + Base Calculation: Let, the base = x cm The perpendicular = (x + 17) cm So, 1/2 × x × (x + 17) = 84 ⇒ x 2+ 17x = 168 ⇒ x 2 + 24x - 7x - 168 = 0 ⇒ x (x + 24) - 7 (x + 24) = 0 ⇒",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "The difference between the two perpendicular sides of a right-angled triangle is 17 cm and its area is 84 cm 2. What is the perimeter (in cm) of the triangle?"
     },
     {
       "id": 65,
@@ -1126,7 +1230,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: The ratio of the speeds of two trains = 2 : 7 T he first train runs 250 km in 5 hours Formula used: Speed = Distance/Time Calculation: Let, the speed of the first train = 2x The speed of the second train = 7x So, 2x = 250/5 = 50 ⇒ x = 50/2 = 25 ∴ T he speed of the first train = 2 × 25 = 50 km/h Also, the speed of the second train = 7 × 25 = 175 km/h The sum of both speed = 50 + 175 = 225 km/h ∴ The sum of the speeds (in km/h) of both the trains is 225 km/h",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "The ratio of the speeds of two trains is 2 : 7. If the first train runs 250 km in 5 hours, then the sum of the speeds (in km/h) of both the trains is:"
     },
     {
       "id": 66,
@@ -1143,7 +1248,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given: The initial selling price = Rs. 425 Loss = 15% Required profit = 5% Formula used: C.P. = 100/(100 - Loss%) × S.P. S.P. = (100 + Profit%)/100 × C.P. Where. C.P. = Cost price; S.P. = Selling price Calculation: The cost price of the article = 100/(100 - 15) × 425 = (100/85) × 425 = Rs. 500 The required selling price = (100 + 5)/100 × 500 = (105/100) × 500 = Rs. 525 ∴ The trader should sell the article at Rs. 525",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A trader sells an article for Rs. 425 and loses 15%. At what price (in Rs.) should he sell the article to earn 5% profit?"
     },
     {
       "id": 67,
@@ -1160,7 +1266,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "c",
       "explanation": "Given: PT = 10.5 cm PA = 7 cm Concept used: Tangent secant theorem: When a tangent and secant segment are drawn to a circle from an exterior point, the square of the tangent segment's measure equals the product of the secant segment's and its external secant segment's measurements. Calculation: Let, AB = x cm By tangent secant theroem, PT 2= PA × PB ⇒ (10.5) 2= 7 × PB ⇒ 110.25 = 7 × PB ⇒ PB = 110.25/7 = 15.75 cm Here, AB = PB - PA ⇒ x = 15.75 - 7 = 8.75 cm ∴ T he length (in cm) of the chord AB i",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "A tangent is drawn from a point P to a circle, which meets the circle at T such that PT = 10.5 cm. A secant PAB intersects the circle in points A and B. If PA = 7 cm, what is the length (in cm) of the chord AB?"
     },
     {
       "id": 68,
@@ -1177,12 +1284,14 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given: Total angle for the spent on rent = 60° Concept used: The total angle of a circle around the center = 360° Calculation: The percentage of spending on rent = (60/360) × 100 = 100/6 % = % ∴ T he percentage of family earnings spent on rent is %",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "Monthly expenditure of a family on different heads is shown in the following pie chart. What is the percentage of family earnings spent on rent?",
+      "question_image": "img/papers/2021_2022-04-12_shift-1_english/q68_question.png"
     },
     {
       "id": 69,
       "section": "quant",
-      "text": "If x + y + z = 11, xy + yz + zx = -6, and x 3 + y 3+ z 3 = 1604, then the value of xyz is:",
+      "text": "If x + y + z = 11, xy + yz + zx = -6, and x 3 + y 3+ z 3 = 1604, then the value of xyz is:",
       "options": {
         "a": "5",
         "b": "4",
@@ -1194,7 +1303,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: x + y + z = 11 xy + yz + zx = -6 x 3 + y 3 + z 3 = 1604 Formula used: (a + b + c) 2= a 2+ b 2+ c 2+ 2 (ab + bc + ca) a 3 + b 3 + c 3 - 3abc = (a + b + c) (a 2 + b 2 + c 2 - ab - bc - ca) Calculation: x + y + z = 11 ⇒ (x + y + z) 2= 11 2 [Squaring on both sides] 16 ​3 2 16 ​3 2 ⇒ x 2+ y 2+ z 2+ 2 (xy + yz + zx) = 121 ⇒ x 2 + y 2 + z 2 + 2 × (- 6) = 121 ⇒ x 2 + y 2 + z 2 = 121 + 12 ⇒ x 2 + y 2 + z 2 = 133 .....(1) Also, x 3 + y 3 + x 3 - 3xyz = (x + y + z) (x 2 + y 2 + z 2 - xy - yz - zx) ⇒",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "If x + y + z = 11, xy + yz + zx = -6, and x 3 + y 3+ z 3 = 1604, then the value of xyz is:"
     },
     {
       "id": 70,
@@ -1211,7 +1321,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Given: There are three numbers 335, 608 and 853 Concept used: We have to multiply all the remainder from the given numbers by dividing them all differently by the divisor and also if the result will be greater than the divisor, we should divide the remainder by the divisor to find the final resultant remainder. Calculation: 335 ÷ 13 ⇒ Remainder = 10 608 ÷ 13 ⇒ Remainder = 10 853 ÷ 13 ⇒ Remainder = 8 So, 10 × 10 × 8 = 800 Then, 800 ÷ 13 ⇒ Remainder = 7 (concept used) ∴ The remainder when the prod",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "What is the remainder when the product of 335, 608 and 853 is divided by 13? 15 ​4 3 16 ​3 2 16 ​3 1"
     },
     {
       "id": 71,
@@ -1228,7 +1339,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: The given bar graph shows exports of cars of type A and B (in Rs millions) from 2014 to 2018. Calculation: T he total exports of cars of type A in 2014 and 2018 (in Rs millions) = 200 + 300 = 500 T he total exports of cars of type B in 2015 and 2017 (in Rs millions) = 250 + 275 = 525 The ratio = 500 : 525 = 20 : 21 ∴ The ratio of the total exports of cars of type A in 2014 and 2018 to the total exports of cars of type B in 2015 and 2017 is 20 : 21",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "The given bar graph shows exports of cars of type A and B (in Rs millions) from 2014 to 2018. Study the graph and answer the question that follows. What is the ratio of the total exports of cars of type A in 2014 and 2018 to the total exports of cars of type B in 2015 and 2017?"
     },
     {
       "id": 72,
@@ -1245,7 +1357,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "Given: A, B, and C can do a work in 8, 10, and 12 days, respectively. Total amount received = Rs. 5550 Concept used: Efficiency or wages ratio ∝ 1/Time taken Calculation: A, B, and C can do a work in 8, 10, and 12 days, respectively. The ratio = 8 : 10 : 12 The efficiency ratio of A, B, and C = 1/8 : 1/10 : 1/12 = 15 : 12 : 10 So, their wages ratio = 15 : 12 : 10 The share of B = (12/37) × 5550 = Rs. 1800 ∴ Th e share of B (in Rs.) in the amount received is Rs. 1800",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A, B and C can do a work in 8, 10 and 12 days, respectively. After completing the work together, they received Rs. 5,550. What is the share of B (in Rs.) in the amount received?"
     },
     {
       "id": 73,
@@ -1262,7 +1375,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "d",
       "explanation": "Given: The radius of the sphere = 7 cm The radius of the cone = 7 cm The height of the cone = 10 cm Formula used: The volume of a sphere = (4/3) × π × (Radius) 3 The volume of a cone = (1/3) × π × (Radius) 2 × Height Calculation: The difference in volume = [ (4/3) × π × 7 3 ] - [ (1/3) × π × 7 2 × 10] = [ (4/3) × (22/7) × 343] - [ (1/3) × (22/7) × 49 × 10] = [(7 × 22)/3] (28 - 10) = (154/3) × 18 = 924 cm 3 ∴ T he difference in the volume (in cm 3 ) is 924 cm 3",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "What is the difference in the volume (in cm 3) of a sphere of radius 7 cm and that of a cone of radius 7 cm and height 10 cm? (Use π = )"
     },
     {
       "id": 74,
@@ -1279,7 +1393,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: The marked price = Rs. 625 Discount = 32% Profit = Rs. 25 Formula used: C.P. = S.P. - Profit S.P. = (100 - Discount%)/100 × M.P. Profit% = Profit/C.P. × 100 Where, C.P. = Cost price; S.P. = Selling price; M.P. = Marked price Calculation: The selling price of the article = (100 - 32)/100 × 625 = (68/100) × 625 = Rs. 425 The cost price = 425 - 25 = Rs. 400 The percentage of profit = (25/400) × 100 = 6.25% ≈ 6% (correct to the nearest integer) ∴ TThe profit percentage (correct to the nearest",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The marked price of an article is Rs. 625. After allowing a discount of 32% on the marked price, there was a profit of Rs. 25. The profit percentage (correct to the nearest integer) is: ​ 7 22"
     },
     {
       "id": 75,
@@ -1296,7 +1411,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: A is younger than B by 8 years 4 years ago, the ratio of the ages of A and B = 1 ∶ 2 Calculation: Let, the present age of A = x years So, the present age of B = (x + 8) years Then, (x - 4)/[(x + 8) - 4] = 1/2 ⇒ (x - 4)/(x + 4) = 1/2 ⇒ 2x - 8 = x + 4 ⇒ 2x - x = 8 + 4 ⇒ x = 12 So, B's present age = 12 + 8 = 20 years ∴ T he present age of B (in years) is 20 years",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "At present, A is younger than B by 8 years. If 4 years ago, their ages were in the ratio 1 ∶ 2, then what is the present age of B (in years)?"
     },
     {
       "id": 76,
@@ -1313,7 +1429,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The erroneous part is 'my sister'. Key Points The given sentence is grammatically incorrect. Here, 'my sister's' should be used instead of 'my sister'. We use possessive i.e. apostrophe's to say that something or someone belongs to a person, is connected to a place, or to show the relationship between people. The possessive i.e. apostrophe'salways comes after a noun. When something belongs to more than one person and we give a list of names, we put'son the last name. Example: This is Sam's bicyc",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. My house / is more / spacious than / my sister."
     },
     {
       "id": 77,
@@ -1330,7 +1447,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The erroneous part is 'and punished'. Key Points In a compound sentence , both the auxiliary verbs and main verbs should be mentioned separately if they differ in number, form or voice. For example: The criminal surrendered before the Judge and sent to prison. (incorrect) The criminal surrendered before the Judge and was sent to prison. (correct) Similarly, in this context, the auxiliary verb and the main verb should be mentioned separately. Hence, 'was' must be placed before 'punished'. Therefo",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "The following sentence has been divided into parts. One of them contains an error. Select the part that contains the error from the given options. He was / late / for school / and punished."
     },
     {
       "id": 78,
@@ -1347,7 +1465,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is ' Pair '. Key Points The most appropriate synonym of the given word ' Duo ' is ' Pair '. Duo : two people playing music or singing together. (एक साथ प्रदर्शन करने वाले गायकों या वादकों की जोड़ी; युगलगान, युगलवादन) Example: The comedy duo will perform tonight. Pair : two things of the same type that are used or worn together. (एक ही प्रकार की दो वस्‍तुएँ जिनको साथ-साथ प्रयोग किया या पहना जाता है; जोड़ा, युग्‍म) Example: a pair of shoes/gloves/earrings... Correct Answer:Pair.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the given word. Duo"
     },
     {
       "id": 79,
@@ -1364,7 +1483,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is 'Unfair or dishonest behaviour'. Key Points The most appropriate meaning of the given idiom 'Foul play' is 'Unfair or dishonest behaviour'. Foul play: a criminal act that results in serious damage or injury, especially murder. (एक आपराधिक कृत्य जिसके परिणामस्वरूप गंभीर क्षति या चोट लगती है, विशेष रूप से हत्या) Example: It is not clear what caused the explosion, but the police do not suspect foul play. Correct Answer:Unfair or dishonest behaviour.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate meaning of the given idiom. Foul play"
     },
     {
       "id": 80,
@@ -1381,7 +1501,9 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is ' BCAD '. Key Points The given question is an example of a Para Jumble. We know that the first statement of a para jumbled question is usually an independent general statement, a noun, a universal fact, starting of an incident, or it starts with 'most' or 'once'. Sentence B will be the first sentence because it is an introductory sentence and talks about the cold desert of ' Ladakh '. Sentence C will be the next sentence because the previous sentence talks about the cold de",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. didn’t grind to a halt. with the idea of artificial glaciers.",
+      "question_image": "img/papers/2021_2022-04-12_shift-1_english/q80_question.png"
     },
     {
       "id": 81,
@@ -1398,7 +1520,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is ' Abolish '. Key Points The most appropriate word for the given group of words is ' Abolish '. It means 'to end a law or system officially'. (किसी क़ानून या प्रथा को आधिकारिक रूप से समाप्‍त करना) Example: When was capital punishment abolished here? Correct Answer:Abolish. Additional Information Let's look at the meaning of other words: Stop : to finish moving or make something finish moving. [रुकना या (किसी को) रोकना (गतिमान न रहना या न रहने देना)] Destroy : to damage somet",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. Formally put an end to a system, practice, or institution"
     },
     {
       "id": 82,
@@ -1415,7 +1538,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The correct answer is 'had listened'. Key Points The underlined part in the given sentence is grammatically incorrect. Here, 'had listened' should be used instead of 'were listening'. The structure of these kinds of sentences is: wish + past perfect is used to express regret, or that we want a situation in the past to be different, Example: I wish I hadn’t eaten so much. (I ate a lot) Thus, the correct answer is Option 4. Correct Sentence:I wish I had listened to my parents.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the most appropriate option to substitute the underlined segment in the given sentence. If there is no need to substitute it, select ‘No substitution required’. I wish I were listening to my parents."
     },
     {
       "id": 83,
@@ -1432,7 +1556,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The correct answer is 'Am I trusted by you?'. Key Points The given sentence is in Active Voice. As per the given question we have to change it into Passive Voice. The process of transformation is as follows: The given sentence starts with a helping verb. Hence, in 'active to passive' transformation ' do ' is changed into ' am '. ' trust ' will be changed into ' trusted '. Lastly, the preposition ' by ' will be added. Thus, the correct answer is Option 2. Correct Sentence:Am I trusted by you?",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that expresses the given sentence in passive voice. Do you trust me?"
     },
     {
       "id": 84,
@@ -1449,7 +1574,8 @@
       "topic": "Reading Comprehension — daily RC practice",
       "correct_answer": "c",
       "explanation": "The correct answer is 'does she'. Key Points The most appropriate option for the given blank is 'does she'. A positive statement is followed by a negative question tag. Example: Mary can speak English, can't she? A negative statement is followed by a positive question tag. Example: They aren't funny, are they? In the given sentence ' hardly ' is a negative word . Hence, it should be followed by a positive question tag. Thus, the correct answer is Option 3. Correct Sentence:She hardly works on we",
-      "lucent_reference": "English Comprehension — Lucent English section"
+      "lucent_reference": "English Comprehension — Lucent English section",
+      "text_html": "Select the most appropriate option to fill in the blank. She hardly works on weekends, ______?"
     },
     {
       "id": 85,
@@ -1466,7 +1592,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is ' Distrustful '. Key Points The most appropriate synonym of the given word ' Paranoid ' is ' Distrustful '. Paranoid : wrongly believing that other people are trying to harm you or are saying bad things about you. (इस मिथ्‍या संदेह से ग्रस्‍त कि अन्‍य लोग हानि पहुँचाना चाहते हैं या दुर्व्यवहार कर रहे हैं) Example: I guess I was just being paranoid . Distrustful : feeling or showing distrust of someone or something. (किसी या किसी चीज़ के प्रति अविश्वास महसूस करना या दिखाना) ",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate synonym of the given word. Paranoid"
     },
     {
       "id": 86,
@@ -1483,7 +1610,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is ' Distrust '. Key Points The most appropriate antonym of the given word ' Rely ' is ' Distrust '. Rely : to trust somebody/something to work or behave well. [किसी पर भरोसा या विश्‍वास करना (किसी काम के लिए)] Example: Can I rely on you to keep a secret? Distrust : the feeling that you cannot believe somebody/something; a lack of trust. (किसी पर भरोसा न कर सकने का भाव; अविश्‍वास) Example: She distrusts him because he lied to her once before. Correct Answer:Distrust. Additiona",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate ANTONYM of the given word. Rely"
     },
     {
       "id": 87,
@@ -1500,7 +1628,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The erroneous part is 'It was a surprising'. Key Points The given sentence is grammatically incorrect. Here, 'It was surprising' should be used instead of 'It was a surprising'. An article is a short word like \"a\" or \"the\" that goes before a noun to make it clear what the noun refers to. We should use an article with a singular countable noun like a person, house, apple, or book. Articles are sometimes (but not always) needed before plural nouns, proper nouns, or uncountable nouns. Example: This",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. It was a surprising / to receive the gift/ from my brother."
     },
     {
       "id": 88,
@@ -1517,7 +1646,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "d",
       "explanation": "The erroneous part is 'have grown significantly'. Key Points The given sentence is grammatically incorrect. Here, 'has grown significantly' should be used instead of 'have grown significantly'. As per the subject-verb agreement rule, the auxiliary verb in a sentence should be used according to the main subject of a sentence. In the given sentence 'the sector' is the main subject. And it is singular . Hence, a singular helping verb should be used. Thus, the correct answer is Option 4. Correct Sen",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. The fisheries sector / have grown significantly / in the last one year."
     },
     {
       "id": 89,
@@ -1534,7 +1664,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The erroneously spelt word is ' Symtoms '. Key Points Among the given Options the incorrectly spelt word is ' Symtoms '. Its correct spelling is ' Symptoms '. It means 'a change in your body that is a sign of illness'. (रोग का चिह्न; लक्षण) Example: The symptoms of flu include a headache, a high temperature, and aches in the body. Correct Answer:Symtoms. Additional Information Let's look at the meaning of other words: Progress : movement forwards or toward achieving something. (आगे की ओर या लक्ष",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the INCORRECTLY spelt word."
     },
     {
       "id": 90,
@@ -1551,7 +1682,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "b",
       "explanation": "The erroneous part is 'which you'll'. Key Points The given sentence is grammatically incorrect. Here, ' whom you'll ' should be used instead of ' which you'll '. 'Whom' is 'used instead of ‘ who ’ as the object of a verb or preposition'. [जिसे, जिसको (पूर्वसर्ग या किसी के कर्म के रूप में ‘who’ के स्‍थान पर प्रयुक्त)] Example: Whom did you meet there? Thus, the correct answer is Option 2. Correct Sentence:My older brother, whom you'll meet later, is a dentist.",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. My elder brother,/ which you’ll / meet later,/ is a dentist."
     },
     {
       "id": 91,
@@ -1568,7 +1700,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "c",
       "explanation": "The correct answer is 'Mother said that Abhinav had slipped while trying to board a bus.' Key Points The given sentence is in Direct Speech. As per the given question we have to change it into Indirect Speech. The process of transformation is as follows: In the given sentence the reporting verb has no object. Hence, 'said' will not be changed. Comma and inverted commas will be removed. The conjunction 'that' will be added. V 2 will be changed into 'had + V 3'. (simple past tense changes into pas",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that expresses the given sentence in reported speech. Mother said, “Abhinav slipped while trying to board a bus.”"
     },
     {
       "id": 92,
@@ -1585,7 +1718,8 @@
       "topic": "English Grammar — Lucent English / SP Bakshi",
       "correct_answer": "a",
       "explanation": "The correct answer is 'Love can overcome hatred.' Key Points The given sentence is an example of Passive Voice. As per the given question we have to change it into Active Voice. The process of transformation is as follows: The subject of the given sentence is 'Hatred'. The object of the given sentence is 'Love'. Since modal verb has been used in the passive voice, therefore, the active voice will follow the given structure:- Active Voice - modal verb (can) + V 1 Passive Voice - modal verb (can) ",
-      "lucent_reference": "English Grammar — Lucent English / SP Bakshi"
+      "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
+      "text_html": "Select the option that expresses the given sentence in active voice. Hatred can be overcome by love."
     },
     {
       "id": 93,
@@ -1602,7 +1736,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is ' Assure '. Key Points The most appropriate antonym of the given word ' Appal ' is ' Assure '. Appal : to make someone have strong feelings of shock or of disapproval. (किसी को सदमा या अस्वीकृति की तीव्र भावनाएँ देना) Example: The thought of war appalls me. Assure : to say something that removes doubt or worry. (कुछ ऐसा कहना जिससे संदेह या चिंता दूर हो) Example: He assured us that everything would turn out all right. Correct Answer:Assure. Additional Information Let's look ",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate ANTONYM of the given word. Appal"
     },
     {
       "id": 94,
@@ -1619,12 +1754,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "a",
       "explanation": "The correct answer is 'To be similar in appearance'. Key Points The most appropriate meaning of the given idiom 'To take after' is 'To be similar in appearance'. To take after: to be similar to an older member of your family in appearance or character. (दिखने या चरित्र में अपने परिवार के किसी बड़े सदस्य के समान होना) Example: He takes after his mother/his mother's side of the family. Correct Answer:To be similar in appearance.",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the most appropriate meaning of the given idiom. To take after"
     },
     {
       "id": 95,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. An old man lived in the village. He was one of the (1) ____ unfortunate people in the world. The whole village was tired (2) ____ him; he was always gloomy, he (3) ____ complained and was always in a bad mood. The (4) _____ he lived, the more vile he was becoming and the more (5) ____ were his words. Select the most appropriate option to fill in blank number 1.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. An old man lived in the village. He was one of the (1) ____ unfortunate people in the world. The whole village was tired (2) ____ him; he was always gloomy, he (3) ____ complained and was always in a bad mood. The (4) _____ he lived, the more vile he was becoming and the more (5) ____ were his words.\n\nSelect the most appropriate option to fill in blank number 1.",
       "options": {
         "a": "main",
         "b": "most",
@@ -1636,12 +1772,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is ' most '. Key Points The given passage is about an old man. Here, ' most ' should be used. In the given context it means 'more than anyone/anything else'. (सबसे अधिक) Example: Camels are one of the most unique mammals on earth. Thus, the correct answer is Option 2. Correct Passage:An old man lived in the village. He was one of the most unfortunate people in the world. The whole village was tired (2) ____ him; he was always gloomy, he (3) ____ complained and was always in a ",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. An old man lived in the village. He was one of the (1) ____ unfortunate people in the world. The whole village was tired (2) ____ him; he was always gloomy, he (3) ____ complained and was always in a bad mood. The (4) _____ he lived, the more vile he was becoming and the more (5) ____ were his words.<br><br><br>Select the most appropriate option to fill in blank number 1."
     },
     {
       "id": 96,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. An old man lived in the village. He was one of the (1) ____ unfortunate people in the world. The whole village was tired (2) ____ him; he was always gloomy, he (3) ____ complained and was always in a bad mood. The (4) _____ he lived, the more vile he was becoming and the more (5) ____ were his words. Select the most appropriate option to fill in blank number 2.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. An old man lived in the village. He was one of the (1) ____ unfortunate people in the world. The whole village was tired (2) ____ him; he was always gloomy, he (3) ____ complained and was always in a bad mood. The (4) _____ he lived, the more vile he was becoming and the more (5) ____ were his words.\n\nSelect the most appropriate option to fill in blank number 2.",
       "options": {
         "a": "at",
         "b": "of",
@@ -1653,12 +1790,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is ' of '. Key Points The given passage is about an old man. The most appropriate preposition in the given context is ' of '. In the given context ' tired of ' is a phrasal verb . It means 'no longer wanting something or wanting to do something because you are bored with it or annoyed by it Example: We were tired of waiting for him to call. Thus, the correct answer is Option 2. Correct Passage:An old man lived in the village. He was one of the most unfortunate people in the wo",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. An old man lived in the village. He was one of the (1) ____ unfortunate people in the world. The whole village was tired (2) ____ him; he was always gloomy, he (3) ____ complained and was always in a bad mood. The (4) _____ he lived, the more vile he was becoming and the more (5) ____ were his words.<br><br><br>Select the most appropriate option to fill in blank number 2."
     },
     {
       "id": 97,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. An old man lived in the village. He was one of the (1) ____ unfortunate people in the world. The whole village was tired (2) ____ him; he was always gloomy, he (3) ____ complained and was always in a bad mood. The (4) _____ he lived, the more vile he was becoming and the more (5) ____ were his words. Select the most appropriate option to fill in blank number 3.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. An old man lived in the village. He was one of the (1) ____ unfortunate people in the world. The whole village was tired (2) ____ him; he was always gloomy, he (3) ____ complained and was always in a bad mood. The (4) _____ he lived, the more vile he was becoming and the more (5) ____ were his words.\n\nSelect the most appropriate option to fill in blank number 3.",
       "options": {
         "a": "commonly",
         "b": "mostly",
@@ -1670,12 +1808,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is ' constantly '. Key Points The given passage is about an old man. The most appropriate word for the given blank is ' constantly '. It means 'always; again and again'. (सदा; बराबर, बार-बार, लगातार) Example: The situation is constantly changing Thus, the correct answer is Option 4. Correct Passage:An old man lived in the village. He was one of the most unfortunate people in the world. The whole village was tired of him; he was always gloomy, he constantly complained and was a",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. An old man lived in the village. He was one of the (1) ____ unfortunate people in the world. The whole village was tired (2) ____ him; he was always gloomy, he (3) ____ complained and was always in a bad mood. The (4) _____ he lived, the more vile he was becoming and the more (5) ____ were his words.<br><br><br>Select the most appropriate option to fill in blank number 3."
     },
     {
       "id": 98,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. An old man lived in the village. He was one of the (1) ____ unfortunate people in the world. The whole village was tired (2) ____ him; he was always gloomy, he (3) ____ complained and was always in a bad mood. The (4) _____ he lived, the more vile he was becoming and the more (5) ____ were his words. Select the most appropriate option to fill in blank number 4.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. An old man lived in the village. He was one of the (1) ____ unfortunate people in the world. The whole village was tired (2) ____ him; he was always gloomy, he (3) ____ complained and was always in a bad mood. The (4) _____ he lived, the more vile he was becoming and the more (5) ____ were his words.\n\nSelect the most appropriate option to fill in blank number 4.",
       "options": {
         "a": "long",
         "b": "longer",
@@ -1687,12 +1826,13 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "b",
       "explanation": "The correct answer is ' longer '. Key Points The given passage is about an old man. The most appropriate word for the given blank is ' longer '. The second clause of the given sentence is in the comparative degree. Hence, ' longer ' should be used. Thus, the correct answer is Option 2. Correct Passage:An old man lived in the village. He was one of the most unfortunate people in the world. The whole village was tired of him; he was always gloomy, he constantly complained and was always in a bad m",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. An old man lived in the village. He was one of the (1) ____ unfortunate people in the world. The whole village was tired (2) ____ him; he was always gloomy, he (3) ____ complained and was always in a bad mood. The (4) _____ he lived, the more vile he was becoming and the more (5) ____ were his words.<br><br><br>Select the most appropriate option to fill in blank number 4."
     },
     {
       "id": 99,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. An old man lived in the village. He was one of the (1) ____ unfortunate people in the world. The whole village was tired (2) ____ him; he was always gloomy, he (3) ____ complained and was always in a bad mood. The (4) _____ he lived, the more vile he was becoming and the more (5) ____ were his words. Select the most appropriate option to fill in blank number 5.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. An old man lived in the village. He was one of the (1) ____ unfortunate people in the world. The whole village was tired (2) ____ him; he was always gloomy, he (3) ____ complained and was always in a bad mood. The (4) _____ he lived, the more vile he was becoming and the more (5) ____ were his words.\n\nSelect the most appropriate option to fill in blank number 5.",
       "options": {
         "a": "mortal",
         "b": "pleasant",
@@ -1704,7 +1844,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "c",
       "explanation": "The correct answer is ' poisonous '. Key Points The given passage is about an old man. The most appropriate word for the given blank is ' poisonous '. In the given context it means 'very unpleasant and unkind बहुत ही अप्रिय और निर्दयी'. Example: He said some poisonous things to me. Thus, the correct answer is Option 3. Correct Passage:An old man lived in the village. He was one of the most unfortunate people in the world. The whole village was tired of him; he was always gloomy, he constantly co",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. An old man lived in the village. He was one of the (1) ____ unfortunate people in the world. The whole village was tired (2) ____ him; he was always gloomy, he (3) ____ complained and was always in a bad mood. The (4) _____ he lived, the more vile he was becoming and the more (5) ____ were his words.<br><br><br>Select the most appropriate option to fill in blank number 5."
     },
     {
       "id": 100,
@@ -1721,7 +1862,8 @@
       "topic": "Vocabulary & Synonyms — Lucent English",
       "correct_answer": "d",
       "explanation": "The correct answer is ' Stoic '. Key Points The most appropriate word for the given group of words is ' Stoic '. It means 'suffering pain or difficulty without complaining'. (दुख के प्रति उदासीन; विरक्त) Example: His personality is stoic to the point of being cold, even towards his younger brothers. Correct Answer:Stoic. Additional Information Let's look at the meaning of other words: Lusty : healthy and strong; full of vigour. (स्वस्थ और मजबूत; जोश से भरा हुआ) Prudent : sensible and careful whe",
-      "lucent_reference": "Vocabulary & Synonyms — Lucent English"
+      "lucent_reference": "Vocabulary & Synonyms — Lucent English",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. Indifferent to pleasure and pain Answers"
     }
   ],
   "pdf_path": "question_papers/2021/2022-04-12_shift-1_english.pdf"

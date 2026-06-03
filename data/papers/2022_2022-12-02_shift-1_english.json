@@ -55,7 +55,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The logic followed here is :- 1. Consecutive number are added to each position value at each step according to English alphabetic series. 2. First and second letter - Written in small English alphabetic series. 3. Third and fourth letter - Written in small English alphabetic series. So, So, Hence, the correct answer is \" lmNO\" .",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which letter cluster will replace the question mark (?) to complete the given series? abCD, fgHI, ?, stUV, abCD"
     },
     {
       "id": 2,
@@ -72,7 +73,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The logic followed here is : Hence, \"82\" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Which of the following numbers will replace the question mark (?) in the given series? 2, 4, 10, 28, ?, 244"
     },
     {
       "id": 3,
@@ -89,7 +91,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "The logic followed here is : (1st number × 2) = (2nd number - 3rd number) Given : (4, 13, 5) 4 × 2 = 13 - 5 8 = 8 (LHS = RHS) (3, 12, 6) 3 × 2 = 12 - 6 6 = 6 (LHS = RHS) So, Option - (1) : (4, 10, 3) 4 × 2 = 10 - 3 8 ≠ 7 (LHS ≠ RHS) Option - (2) : (7, 16, 3) 7 × 2 = 16 - 3 14 ≠ 13 (LHS ≠ RHS) Option - (3) : (5, 17, 6) 5 × 2 = 17 - 6 10 ≠ 11 (LHS ≠ RHS) Option - (4) : (5, 17, 7) 5 × 2 = 17 - 7 10 = 10 (LHS = RHS) Hence, \"Option - (4)\" is the correct answer.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (4, 13, 5) (3, 12, 6)"
     },
     {
       "id": 4,
@@ -106,12 +109,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "Given : A is Symbol # @ & % Meaning Sister Son Father Mother to B Statement given :W @ Q % T & Y @ M % K Explanation : W @ Q → W is the son of Q. Q % T → Q is the mother of T. T & Y → T is the father of Y. Y @ M → Y is the son of M. M % K → M is mother of K. Thus, from the final family tree Q is the paternal grandmother or father's mother of K. Hence, \" Father’s mother\" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "A # B means ‘A is the sister of B’. A @ B means ‘A is the son of B’. A &amp; B means ‘A is the father of B’. A % B means ‘A is the mother of B’. If W @ Q % T &amp; Y @ M % K, then how is Q related to K?"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: Some fingers are toes. Some toes are rings. Some rings are hands. Conclusions: I. Some hands are toes. II. Some rings are fingers. III. Some hands are fingers. V. Some fingers are rings.",
+      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\n\nStatements:\nSome fingers are toes.\nSome toes are rings.\nSome rings are hands.\n\nConclusions:\nI. Some hands are toes.\nII. Some rings are fingers.\nIII. Some hands are fingers. V. Some fingers are rings.",
       "options": {
         "a": "None of the conclusions follow",
         "b": "Only conclusions III and IV follow",
@@ -123,41 +127,57 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The least possible Venn diagram for the given statements is as shown below : Conclusions: I. Some hands are toes → Does not f ollow (As s ome fingers are toes, some toes are rings and some rings are hands . So, it is possible but not definitely true) II. Some rings are fingers → Does not f ollow (As s ome fingers are toes and some toes are rings . So, it is possible but not definitely true) III. Some hands are fingers → Does not f ollow (As s ome fingers are toes, some toes are rings and some ri",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>Some fingers are toes.<br>Some toes are rings.<br>Some rings are hands.<br><br><br><strong>Conclusions:</strong><br>I. Some hands are toes.<br>II. Some rings are fingers.<br>III. Some hands are fingers. V. Some fingers are rings."
     },
     {
       "id": 6,
       "section": "reasoning",
       "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2022_2022-12-02_shift-1_english/q6_opt_a.png",
+        "b": "img/papers/2022_2022-12-02_shift-1_english/q6_opt_b.png",
+        "c": "img/papers/2022_2022-12-02_shift-1_english/q6_opt_c.png",
+        "d": "img/papers/2022_2022-12-02_shift-1_english/q6_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "According to given figure: The figure will appear when it is opened as follows: Hence, \"Option - (4)\" is the correct answer.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "question_image": "img/papers/2022_2022-12-02_shift-1_english/q6_question.png",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-02_shift-1_english/q6_opt_a.png",
+        "b": "img/papers/2022_2022-12-02_shift-1_english/q6_opt_b.png",
+        "c": "img/papers/2022_2022-12-02_shift-1_english/q6_opt_c.png",
+        "d": "img/papers/2022_2022-12-02_shift-1_english/q6_opt_d.png"
+      }
     },
     {
       "id": 7,
       "section": "reasoning",
       "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2022_2022-12-02_shift-1_english/q7_opt_a.png",
         "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "c": "img/papers/2022_2022-12-02_shift-1_english/q7_opt_c.png",
+        "d": "img/papers/2022_2022-12-02_shift-1_english/q7_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For circle element : Shifting in the clockwise direction. 2) For arrow element : Rotating at the same position in the anti-clockwise direction. 3) For letter element :Shifting in the clockwise direction along with replacement with immediate previous letter according to English alphabetic series. Final series is : Hence, ‘option - (4)’ is the correct answer.",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "question_image": "img/papers/2022_2022-12-02_shift-1_english/q7_question.png",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-02_shift-1_english/q7_opt_a.png",
+        "c": "img/papers/2022_2022-12-02_shift-1_english/q7_opt_c.png",
+        "d": "img/papers/2022_2022-12-02_shift-1_english/q7_opt_d.png"
+      }
     },
     {
       "id": 8,
@@ -174,7 +194,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "According to the question, after interchanging the given two signs + and – : So, Option - (1) : 8 ÷ 4 × 6 + 5 – 9 = 16 8 ÷ 4 × 6 - 5 + 9 = 16 2 × 6- 5 + 9 = 16 12 + 9- 5 = 16 21 - 5= 16 16 = 16 (LHS = RHS) Option - (2) : 15 + 3 × 4 – 6 ÷ 2 = 6 15 - 3 × 4 + 6 ÷ 2= 6 15 - 3 × 4+ 3 = 6 15 + 3- 12 = 6 18 - 12= 6 6 = 6 (LHS = RHS) Option - (3) : 3 × 2 – 72 ÷ 6 + 8 = 18 3 × 2 + 72 ÷ 6- 8 = 18 3 × 2+ 12 - 8 = 18 6 + 12- 8 = 18 20 - 8= 18 12 ≠ 18 (LHS ≠ RHS) Option - (4) : 3 + 4 – 2 × 5 ÷ 1 = 9 3 - 4 + ",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "By interchanging the given two signs which of the following equation will be not correct? + and –"
     },
     {
       "id": 9,
@@ -191,7 +212,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Logic : 1. First and second letter → (2) is added to the position value according to the English alphabetic series. 2. Third and fourth letter → (2) is subtracted from the position value according to the English alphabetic series. So, HERO : JGPM And, FLOW : HNMU Similarly, DIAL : Hence, \" FKYJ\" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter cluster and the fourth letter-cluster is related to the third letter-cluster. HERO : JGPM :: FLOW : HNMU :: DIAL : ?"
     },
     {
       "id": 10,
@@ -208,12 +230,13 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Logic : 1. First letter → (7) is added to the position value according to the English alphabetic series. 2. Second letter → (5) is added to the position value according to the English alphabetic series. 3. Third letter → (9) is added to the position value according to the English alphabetic series. 4. Fourth letter → (11 ) is added to the position value according to the English alphabetic series. So, Hence, \"CVMV\" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. ABCD, HGLO, OLUZ, VQDK, ?"
     },
     {
       "id": 11,
       "section": "reasoning",
-      "text": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements: I. All A are D. II. No D is E. Conclusions: I. No E is A. II. All D are A. III. All E are D.",
+      "text": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements.\n\nStatements:\nI.\nAll A are D. II.\nNo D is E.\n\nConclusions:\nI. No E is A.\nII. All D are A.\nIII. All E are D.",
       "options": {
         "a": "Only conclusion I follows",
         "b": "Only conclusion III follows",
@@ -225,7 +248,8 @@
       "topic": "Syllogism — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "The least possible Venn diagram for the given statements is as shown below : Conclusions: I. No E is A → Follow (As n o D is E and all A are D . So, as whole A comes in D therefore, it is definitely true) II. All D are A → Does not f ollow (As all A are D . So, it is possible but not definitely true) III. All E are D → Does not f ollow (As n o D is E . So, it is definitely false) ∴ Here, Only conclusion I follows . Hence, the correct answer is \"Only conclusion I follows\".",
-      "lucent_reference": "Syllogism — Lucent: Reasoning"
+      "lucent_reference": "Syllogism — Lucent: Reasoning",
+      "text_html": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements.<br><br><br><strong>Statements:</strong><br>I.<br>All A are D. II.<br>No D is E.<br><br><br><strong>Conclusions:</strong><br>I. No E is A.<br>II. All D are A.<br>III. All E are D."
     },
     {
       "id": 12,
@@ -242,7 +266,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "The logic followed here is : (1st number × 3rd number) = (2nd number - 1) Given : (4, 25, 6) 4 × 6 = 25 - 1 24 = 24 (LHS = RHS) (8, 25, 3) 8 × 3 = 25 - 1 24 = 24 (LHS = RHS) So, Option - (1) : (3, 81, 6) 3 × 6 = 81 - 1 18 ≠ 80 (LHS ≠ RHS) Option - (2) : (7, 22, 3) 7 × 3 = 22 - 1 21 = 21 (LHS = RHS) Option - (3) : (12, 96, 8) 12 × 8 = 96 - 1 96 ≠ 95 (LHS ≠ RHS) Option - (4) :(14, 55, 4) 14 × 4 = 55 - 1 56 ≠ 54 (LHS ≠ RHS) Hence, \"Option - (2)\" is the correct answer.",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.) (4, 25, 6) (8, 25, 3)"
     },
     {
       "id": 13,
@@ -259,7 +284,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "According to the question, after interchanging the given two signs and numbers : 1. × and ÷ 2. 7 and 9 So, Option - (1) : 9 – 7 × 2 + 6 ÷ 3 = 11 7 –9 ÷ 2+ 6 × 3 = 11 7 - 4.5 +6 × 3= 11 7 + 18- 4.5 = 11 25 - 4.5= 11 20.5 ≠ 11 (LHS ≠ RHS) Option - (2) : 9 + 4 × 3 – 7 ÷ 1 = 40 7 +4 ÷ 3– 9 × 1 = 40 7 + 1.33 –9 × 1= 40 7 + 1.33- 9 = 40 8.33 - 9= 40 0.67 ≠ 40 (LHS ≠ RHS) Option - (3) : 8 × 3 ÷ 6 + 9 – 7 = 14 8 ÷ 3× 6 + 7 – 9 = 14 2.67 × 6+ 7 - 9 = 14 16 + 7- 9 = 14 23 - 9= 14 14 = 14 (LHS = RHS) Optio",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "By interchanging the given two signs and numbers which of the following equation will be correct? × and ÷, 7 and 9"
     },
     {
       "id": 14,
@@ -276,7 +302,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "b",
       "explanation": "The logic followed here is : 1. 3rd number × 2 = 2nd number 2. 2nd number × 2 = 1st number So, Option - (1) : (600 – 300 –150) 150 × 2 = 300 300 = 300 (LHS = RHS) And, 300 × 2 = 600 600 = 600 (LHS = RHS) Option - (2) : (400 –200 –50) 50 × 2 = 200 100 ≠ 200 (LHS ≠ RHS) And, 200 × 2 = 400 400 = 400 (LHS = RHS) Option - (3) : (1000 –500 –250) 250 × 2 = 500 500 = 500 (LHS = RHS) And, 500 × 2 = 1000 1000 = 1000 (LHS = RHS) Option - (4) : (200–100 –50) 50 × 2 = 100 100 = 100 (LHS = RHS) And, 100 × 2 =",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the odd group of numbers. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g.13– Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)"
     },
     {
       "id": 15,
@@ -293,7 +320,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "Given : A is Symbol - + ÷ Meaning Mother Father Sister to B So, Option - (1) : P + R ÷ Q → P is the father of R who is the sister of Q. Here, P is the father of Q. Option - (2) : P - R + Q → P is the sister of R who is the father of Q. Here, P is the grandmother of Q. Option - (3) : P ÷ R – Q → P is the sister of R who is the mother of Q. Here, P is the maternal aunt of Q. Option - (4) : R ÷ P – Q → R is the sister of P who is the mother of Q. Here, P is the mother of Q. Hence, \"Option - (3) \" i",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "If A – B means that A is the mother of B, A + B means that A is the father of B, A ÷ B means that A is the sister of B, then which of the following expression shows that P is the aunt of Q?"
     },
     {
       "id": 16,
@@ -310,16 +338,17 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The logic followed here is : Panda eats bamboo. Similarly, Koala eats eucalyptus . Hence, \" Eucalyptus\" is the correct answer. Additional Information 1. Bark → It is the outermost layer of stems and roots of woody plants. Animals like black bear, mice, vole, rabbit etc eats bark. 2. Grass → Animals like cows, goats and buffaloes eats grass. 3. Fish → Different species of snake, crocodilians and big cats eats firsh.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words should be treated as meaningful English/Hindi words and should not be linked to each other on the basis of number of letters/number of consonants/number of vowels in the word.) Panda : Bamboo :: Koala : ?"
     },
     {
       "id": 17,
       "section": "reasoning",
       "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2022_2022-12-02_shift-1_english/q17_opt_a.png",
+        "b": "img/papers/2022_2022-12-02_shift-1_english/q17_opt_b.png",
+        "c": "img/papers/2022_2022-12-02_shift-1_english/q17_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -327,41 +356,64 @@
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For 'Z' element : Shifting in the clockwise direction. No element is repeated more than twice subsequently, thus new elements ' ' and ' ' are introduced likewise. Replacement by the new element is made at same position as the last element. 2) For ' ' element : Shifting in the clockwise direction alternately. No element is repeated subsequently, thus new elements ' and '' are introduced likewise. ",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "question_image": "img/papers/2022_2022-12-02_shift-1_english/q17_question.png",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-02_shift-1_english/q17_opt_a.png",
+        "b": "img/papers/2022_2022-12-02_shift-1_english/q17_opt_b.png",
+        "c": "img/papers/2022_2022-12-02_shift-1_english/q17_opt_c.png"
+      }
     },
     {
       "id": 18,
       "section": "reasoning",
       "text": "Select the option figure in which the given figure (X) is embedded as its part (rotation is NOT allowed).",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2022_2022-12-02_shift-1_english/q18_opt_a.png",
+        "b": "img/papers/2022_2022-12-02_shift-1_english/q18_opt_b.png",
+        "c": "img/papers/2022_2022-12-02_shift-1_english/q18_opt_c.png",
+        "d": "img/papers/2022_2022-12-02_shift-1_english/q18_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "a",
       "explanation": "Given: The image must not to be rotated Hence, the correct answer is \"Option - (1)\" .",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the option figure in which the given figure (X) is embedded as its part (rotation is NOT allowed).",
+      "question_image": "img/papers/2022_2022-12-02_shift-1_english/q18_question.png",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-02_shift-1_english/q18_opt_a.png",
+        "b": "img/papers/2022_2022-12-02_shift-1_english/q18_opt_b.png",
+        "c": "img/papers/2022_2022-12-02_shift-1_english/q18_opt_c.png",
+        "d": "img/papers/2022_2022-12-02_shift-1_english/q18_opt_d.png"
+      }
     },
     {
       "id": 19,
       "section": "reasoning",
       "text": "Select the correct mirror image of the given combination when the mirror is placed at MN as shown below.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2022_2022-12-02_shift-1_english/q19_opt_a.png",
+        "b": "img/papers/2022_2022-12-02_shift-1_english/q19_opt_b.png",
+        "c": "img/papers/2022_2022-12-02_shift-1_english/q19_opt_c.png",
+        "d": "img/papers/2022_2022-12-02_shift-1_english/q19_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
       "topic": "Mirror/D water Image — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The correct mirror image of the given combination when mirror is placed at MN is as shown below: Detailed Explanation: The line MN is the mirror The word \"hk439map\" the first letter is \"h\". So, the mirror image should be \" \" ⇒ Option 1 is eliminated. The word \"hk439map\" the second letter is \"k\". So, the mirror image should be \" \" ⇒ Option 3 is eliminated.. The word \"hk439map\" the second letter is \"k\". So, the mirror image should be \" \" ⇒ Option 4 is eliminated. Hence, the correct answer is \"Opti",
-      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning"
+      "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
+      "text_html": "Select the correct mirror image of the given combination when the mirror is placed at MN as shown below.",
+      "question_image": "img/papers/2022_2022-12-02_shift-1_english/q19_question.png",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-02_shift-1_english/q19_opt_a.png",
+        "b": "img/papers/2022_2022-12-02_shift-1_english/q19_opt_b.png",
+        "c": "img/papers/2022_2022-12-02_shift-1_english/q19_opt_c.png",
+        "d": "img/papers/2022_2022-12-02_shift-1_english/q19_opt_d.png"
+      }
     },
     {
       "id": 20,
@@ -378,7 +430,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "The logic followed here is : (1st number - 1) 5 = 45 So, 10 : 45 (10 - 1)5 = 45 9 × 5= 45 45 = 45 (LHS = RHS) And, 6 : 25 (6 - 1) 5 = 25 5 × 5 = 25 25 = 25 (LHS = RHS) Similarly, 9 : ? (9 - 1) 5 = ? 8 × 5 = ? 40 = ? Hence, \"40\" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 10 : 45 :: 6 : 25 :: 9 : ?"
     },
     {
       "id": 21,
@@ -395,7 +448,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "b",
       "explanation": "The logic followed here is :- So, ‘NUMERICAL’ is written as ‘ICALRNUME’ And, ‘SCATTERED’ is written as ‘EREDTSCAT’ Similarly, ‘EXPLOSION’ is written as : Hence, the correct answer is \"SIONOEXPL\".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, ‘NUMERICAL’ is written as ‘ICALRNUME’ and ‘SCATTERED’is written as ‘EREDTSCAT’. How will ‘EXPLOSION’ be written in that language?"
     },
     {
       "id": 22,
@@ -412,7 +466,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "d",
       "explanation": "Logic : Difference of the position values of the last two letters according to English alphabetic series is (6). So, WDLF YBXR PKSM IRMT Here, Only ' IRMT ' the difference of the position values of the last two letters is (7). Hence, \" IRMT \" is the correct answer.",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "Three of the following letter-clusters are alike in some manner and hence form a group. Which letter-cluster does not belong to that group?"
     },
     {
       "id": 23,
@@ -429,7 +484,8 @@
       "topic": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "correct_answer": "c",
       "explanation": "The logic followed here is :- (5) is multiplied by the sum of the position values of the opposite letter according to English alphabetic series. So, 'BYE’ is coded as '245' And, 'OLA' is coded as '265' Similarly, 'CAR' is written as : Hence, the correct answer is \"295 \".",
-      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning"
+      "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
+      "text_html": "In a certain code language, &#x27;BYE’ is coded as &#x27;245&#x27; and &#x27;OLA&#x27; is coded as &#x27;265&#x27;. How will &#x27;CAR&#x27; be coded in that language?"
     },
     {
       "id": 24,
@@ -446,7 +502,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "Given : 65 * 45 * 25 * 5 * 35 * 60 According to the question, by replacing the *signs : So, Option - (1) : -, +, -, +, = 65 - 45 + 25 - 5 + 35 = 60 65 + 25 + 35- 45 - 5 = 60 125 - 45 - 5= 60 75 ≠ 60 (LHS ≠ RHS) Option - (2) : +, ×, +, -, = 65 + 45 × 25+ 5 - 35 = 60 65 + 1125 + 5- 35 = 60 1195 - 35= 60 1160 ≠ 60 (LHS ≠ RHS) Option - (3) : +, -, +, -, = 65 + 45- 25 - 5 - 35 = 60 110 - 25 - 5 - 35= 60 45 ≠ 60 (LHS ≠ RHS) Option - (4) : -, +, ÷, +, = 65 - 45 + 25 ÷ 5+ 35 = 60 65 + 5 + 35- 45 = 60 10",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the correct combination of mathematical signs to sequentially replace the *signs and balance the given equation. 65 * 45 * 25 * 5 * 35 * 60"
     },
     {
       "id": 25,
@@ -463,7 +520,8 @@
       "topic": "General Intelligence — Lucent Reasoning section",
       "correct_answer": "d",
       "explanation": "According to the sequence in the dictionary: 4-Latterly 2-Lattice 5-Laudable 1-Laudanum 3-Laudation Hence, the correct option is \"4, 2, 5, 1, 3\" .",
-      "lucent_reference": "General Intelligence — Lucent Reasoning section"
+      "lucent_reference": "General Intelligence — Lucent Reasoning section",
+      "text_html": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1- Laudanum 2- Lattice 3- Laudation 4- Latterly 5- Laudable"
     },
     {
       "id": 26,
@@ -480,7 +538,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is single-member body. Key Points According to Article 148 of the Indian Constitution, the Comptroller and Auditor General of India is the country's top auditing body. They have the authority to examine every dollar that the Indian government and the state governments receive and spend. The CAG is also the statutory auditor of Government-owned corporations. It performs extra audits of government-owned businesses or the subsidiaries of existing government-owned businesses in wh",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The Comptroller and Auditor General of India is a ____________."
     },
     {
       "id": 27,
@@ -497,7 +556,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Robert Clive. Key Points The East India Company forces led by Robert Clive engaged Siraj-Ud- Daulah in the Battle of Plassey. Siraj-Ud-Daulah was the Nawab of Bengal. Siraj was enraged by the widespread abuse of trade privileges by EIC authorities. The battle of Plassey in 1757 was brought on by EIC's continued wrongdoing against Siraj-Ud-Daulah. About 160 kilometres north of Calcutta , close to the little settlement of Plassey (Palashi) , the forces came together on the ba",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following led English company in Battle of Plassey (1757)?"
     },
     {
       "id": 28,
@@ -514,7 +574,8 @@
       "topic": "Geography — Lucent GK Chapter 9-12",
       "correct_answer": "d",
       "explanation": "The correct answer is meanders. Key Points Meandering River: The formation of successive bends of reverse order may lead to the formation of a complete S curve called Meanders . When consecutive curves of reverse order connected with short straight reaches called crossing s are developed in a river reach, the river is stated to be a Meandering river . The meandering of a river is due to the erodibility of the bed and banks of streams. Causes Extra turbulence is generated by excess river sediment",
-      "lucent_reference": "Geography — Lucent GK Chapter 9-12"
+      "lucent_reference": "Geography — Lucent GK Chapter 9-12",
+      "text_html": "As the river enters the plain it twists and turns forming large bends known as ______."
     },
     {
       "id": 29,
@@ -531,7 +592,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is Monopolies. Key Points Monopoliesand Restrictive Trade Practices is how MRTP is officially referred to. The MRTP act in India went into effect on June 1st, 1970, after the MRTP bill was enacted in 1969. Over the years, this law has undergone numerous revisions as in the years 1974, 1980, 1982, and 1991. With the exception of Jammu and Kashmir , this law is applicable to all of India's states. In India, the MRTP act is no longer in effect. The Competition Act, which was put ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "What does the letter ‘M’ stand for in the MRTP Act 1969?"
     },
     {
       "id": 30,
@@ -548,7 +610,8 @@
       "topic": "Geography — Lucent GK Chapter 9-12",
       "correct_answer": "b",
       "explanation": "The correct answer is Tungabhadra. Key Points Two brothers named Harihara and Bukka founded the Vijayanagar state in 1336. They were soldiers in Muhammad-bin-Tughlaq's army In 1336, they seceded from the Delhi Sultanate and founded an independent state in Karnataka. They established Vijayanagar as its capital city on the banks of the Tungabhadra River. The majority of the Tungabhadra River's journey in India begins and ends in the state of Karnataka. Additional Information Betwa: A tributary of ",
-      "lucent_reference": "Geography — Lucent GK Chapter 9-12"
+      "lucent_reference": "Geography — Lucent GK Chapter 9-12",
+      "text_html": "Harihara and Bukka established an independent state in Karnataka and established the capital city Vijayanagar on the banks of river _____________ in 1336."
     },
     {
       "id": 31,
@@ -565,7 +628,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is 1 - C, 2 - A, 3 - D, 4 - B. Key Points BALCO: The Ministry of Mines, Government of India, owned the aluminium production Bharat Aluminium Company Ltd, o ne of its sites is located atKorba in Chattisgarh. Founded: 1965 CEO: Abhijit Pati Headquarters: New Delhi, India IISCO: An integrated steel facility known as the IISCO Steel Plant of Steel Authority of India Limited is situated inBurnpur , India's Paschim Bardhaman district. Founded: 1918 Headquarters: Burnpur, Asansol CEO",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Match the industrial plant with its location. Name of Industrial Plant Related Location 1. BALCO A) Burnpur 2. IISCO B) Chennai 3. NFL C) Korba 4. ICF D) Bhatinda"
     },
     {
       "id": 32,
@@ -582,7 +646,8 @@
       "topic": "General Science — Lucent GK Chapter 1-3",
       "correct_answer": "a",
       "explanation": "The correct answer is CHCl 3 Key Points Chloroform : Chloroform is a colourless, volatile, liquid derivative of trichloromethane with an ether-like odour. The primary use of chloroform is in industry, where it is used as a solvent and in the production of the refrigerant freon The molecular formula is CHCl 3. Important Points Methane : Methane (CH4), is a gas produced by a group of colonic anaerobes, absorbed from the colon and excreted in expired air. Methane is a colourless odourless gas. It i",
-      "lucent_reference": "General Science — Lucent GK Chapter 1-3"
+      "lucent_reference": "General Science — Lucent GK Chapter 1-3",
+      "text_html": "Identify the correct chemical formula of chloroform."
     },
     {
       "id": 33,
@@ -599,7 +664,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is 21% Key Points Air is a mixture of gases that surrounds the earth. It consists of different gases. About 21% of atmospheric air contains Oxygen. It is the second most abundant gas in the atmosphere. Nitrogen is the most abundant gas. Carbon dioxide, argon, and methane are found in minute quantities. Additional Information Permanent Gases of the Atmosphere Constituent Percent by Volume Nitrogen (N 2) 78.084 Oxygen (O 2) 20.946 Argon (Ar) 0.934 Carbon dioxide (CO 2) 0.036 Neo",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "How much percentage of oxygen is present in the atmosphere?"
     },
     {
       "id": 34,
@@ -616,7 +682,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Spring. Key Points In the Indian state of Jharkhand, there is a spring festival called Sarhul. The festival is observed for three days , from Chaitra Purnima until the third day of the Chaitra month in Sukla Paksh. Pahan, the village priest, sacrifices flowers, fruit, vermilion, a rooster, and tapan to the Sun, the local deity and ancestor, during the celebration in order to bring the village good fortune. Then the villagers dance while clutching sal tree blooms. It serves ",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In which season is Sarhul celebrated in Jharkhand?"
     },
     {
       "id": 35,
@@ -633,7 +700,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is 30 km. Key Points Earth’s crust: The interior of the earth is made up of several concentric layers which are the crust, the mantle, the outer core and the inner core. The crust is the outermost layer of the earth making up 0.5-1.0% of the earth’s volume and less than 1% of Earth’s mass. Materials that initially stayed in their liquid phase during this process, called “incompatible elements,” ultimately became Earth's brittle crust. The lower layer of the crust consists of b",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "What is the average thickness of the continental crust of earth?"
     },
     {
       "id": 36,
@@ -650,7 +718,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Yoga Mahotsav. Key Points Yoga Mahotsavwas conducted by the Ministry of Ayush, GoI to mark the 100- day countdown to the International Day of Yoga 2022. Yoga Mahotsav 2022 is a campaign that will be held for 100 days, at 100 places and will include 100 organizations . This campaign will be organized till 21st June 2022. The 8th edition of International Day of Yoga 2022 will be celebrated with the theme “Yoga for Humanity”. Additional Information The international yoga day i",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following events was conducted by the Ministry of Ayush, GoI to mark the 100-day countdown to the International Day of Yoga 2022?"
     },
     {
       "id": 37,
@@ -667,7 +736,8 @@
       "topic": "Indian Polity — Lucent GK Chapter 13-16",
       "correct_answer": "c",
       "explanation": "The correct answer is Jawaharlal Nehru. Key Points On 13 th December 1946 , Jawaharlal Nehru moved the historic 'Objectives Resolution' in the Assembly. It laid down the fundamentals and philosophy of the constitutional structure. This Resolution was unanimously adopted by the Assembly on 22 nd January 1947. It influenced the eventual shaping of the constitution through all its subsequent stages. Its modified version forms the Preamble of the present Constitution. Additional Information Bhimrao ",
-      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16"
+      "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
+      "text_html": "Who moved the Objective Resolution that was later adapted as the Preamble of the Constitution of India?"
     },
     {
       "id": 38,
@@ -684,7 +754,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is K Vaidyanathan – Sitar. Key Points Kunnakudi Vaidyanathan was an Indian classical music violinist and music composer. Pandit Ram Narayan is a Hindustani classical musician who plays the bowed instrument, the sarangi . Ustad Vilayat Khan was an Indian classical sitar player. Ustad Bismillah Khan used to play Shehnai . Hence K Vaidyanathan – Sitar pairs of musicians and their instruments is INCORRECT. Additional Information Ustad Bismillah Khan (1916 – 2006) (Real name is Qam",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following pairs of musicians and their instruments is INCORRECT?"
     },
     {
       "id": 39,
@@ -701,7 +772,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Samba, Jammu and Kashmir. Key Points Samba, Jammu and Kashmir becomes the first district in India to cover 100% households under ABPMJAY- SEHAT scheme. PM launched the Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB- PMJAY) SEHAT scheme for the residents of Jammu and Kashmir. About the Ayushman Bharat PM-JAY SEHAT scheme: The people would get free treatment up to 5 lakh rupees which would improve the ease of living. About 6 lakh families of the state are getting the be",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following becomes the first district in India to cover 100% households under ABPMJAY- SEHAT scheme?"
     },
     {
       "id": 40,
@@ -718,7 +790,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is10 th. Key Points Census is conducted under the provisions of the Census Act, 1948, as per the Constitution of India, and this data is collected every 10 years. All the censuses since 1951 were conducted under the 1948 Census of India Act. The Census is conducted once every ten years. The 2011 Census is the 7th Census in Independent India. The decennial Census of India has been conducted 15 times, as of 2011. The first complete census was taken in 1881 . British Viceroy Lord",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "In India census is held regularly every ______ year."
     },
     {
       "id": 41,
@@ -735,7 +808,8 @@
       "topic": "Current Affairs — Lucent + monthly CA",
       "correct_answer": "a",
       "explanation": "The correct answer is Virendra Kumar. Key Points Virendra Kumar launched the Scheme “SHRESHTA” for residential education for students in High school in Targeted Areas. The Scheme for Residential Education for Students in Targeted Areas (SHRESHTA) has been formulated with the objective to provide quality education and opportunities for even the poorest. Scheme for Residential Education for Students in High Schools in Targeted Areas (SHRESHTA) provides for high quality education for meritorious bu",
-      "lucent_reference": "Current Affairs — Lucent + monthly CA"
+      "lucent_reference": "Current Affairs — Lucent + monthly CA",
+      "text_html": "Who among the following launched the Scheme “SHRESHTA” for residential education for students in High school in Targeted Areas?"
     },
     {
       "id": 42,
@@ -752,7 +826,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "c",
       "explanation": "The correct answer is Buiya. Key Points Buiya dance forms is associated with the state of Arunachal Pradesh. The Bhuiyans name comes from the Sanskrit bhumi, meaning land. Most of the Bhuiya are agriculturalists and many believe that they are descended from Bhūmi, the Hindu goddess who represents Mother Earth. Additional Information TheIndian States and Folk Dances Andhra Pradesh- Kuchipudi, Bhamakalpam, Lambadi, Dhimsa, Kolattam, Butta Bommalu. Assam- Bihu, Bichhua, Natpuja, Maharas, Kaligopal,",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following dance forms is associated with the state of Arunachal Pradesh?"
     },
     {
       "id": 43,
@@ -769,7 +844,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer isGold Coast. Key Points The 2018 Commonwealth Games , officially known as the XXI Commonwealth Games, was an international multi-sport event for the members of the commonwealth that were held at Gold Coast, Queensland, Australia between 4 & 15 April 2018. There were 18 sports categories. Country Medal Position Australia 198 1st England 132 2nd India 66 3rd In the 2018 Commonwealth Games, India won a total of 66 medals. Gold - 26 Silver - 20 Bronze - 20 Important Points Birmin",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The Commonwealth Games 2018 were held at which of the following places?"
     },
     {
       "id": 44,
@@ -786,7 +862,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is Scorpions. Key Points The coelom is the fluid-filled cavity between the body wall and the gut wall. The coelom is lined by mesoderm . The coelom is one of the characteristic features of metazoans. Based on the presence or absence of coelom, organisms are classified into three groups: Coelomates Pseudocoelmates Acoelomates In Pseudocoelmates, the body cavity is not lined by mesoderm. Aschelmnthes are psedocoelomate organisms. Additional Information The coelom is the principa",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Identify the organism that is NOT a pseudocoelomate."
     },
     {
       "id": 45,
@@ -803,7 +880,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Only 1. Key Points Since 1st April 1951 , India has adopted the path of planning (Five Year Plans) to achieve its rapid economic development. In the light of these plans, government expenditure is classified into plan expenditure and non-plan expenditure based on whether or not it arises due to plan proposals. Plan Expenditure : Any expenditure that is incurred on programmes which are detailed under the current (Five Year) Plan of the centre or centre’s advances to state fo",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Plan revenue expenditure relates to _______. I. Five-year plans II. Salaries and pensions"
     },
     {
       "id": 46,
@@ -820,7 +898,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Latin. Key Points The word manuscript is derived from the medieval Latin usage ‘ manu ’ meaning ‘ by hand ’ and ‘ scribere ’ means ‘ to write ’. Thus, any book or document written by hand is called a manuscript. Manuscripts were written by hand . Manuscripts are sources of human history available in various kinds of media like stones, clay tablets, palm leaves, metal leaves, bark, animal skin, cloth, paper, etc Most of the manuscripts were written in Sanskrit ,Prakrit and T",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The word Manuscripts derived from which of the following language?"
     },
     {
       "id": 47,
@@ -837,7 +916,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "d",
       "explanation": "The correct answer is May 10, 2022 . Key Points The Appropriation Bill gives power to the government to withdraw funds from the Consolidated Fund of India for fulfilling the expenditure during the financial year. The government cannot withdraw money from the Consolidated Fund of India till the implementation of the appropriation bill. To meet the direct expenses the Constitution has authorized the Lok Sabha to make any grant in advance for a part of the financial year. This provision is known as",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "The Appropriation bill, 2022 was passed in Lok Sabha on ________."
     },
     {
       "id": 48,
@@ -854,7 +934,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is London dispersion forces. Key Points Atoms and nonpolar molecules are electrically symmetrical and have no dipole moment because their electronic charge cloud is symmetrically distributed. But a dipole may develop momentarily even in such atoms and molecules. This force of attraction was first proposed by the German physicist Fritz London , and for this reason force of attraction between two temporary dipoles is known as the London force . These forces are always attractive",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "What kind of forces arise from transient dipoles in atoms that induce transient dipoles in nearby atoms, produce an attractive force and are significant only over short distances (~500 pm)?"
     },
     {
       "id": 49,
@@ -871,7 +952,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "a",
       "explanation": "The correct answer is Alaudddin Khalji – Jalaluddin Khalji. Key Points Khilji Dynasty (1290-1320) Jalaluddin Khilji (1290-96) He was the founder of the Khilji Dynasty Alauddin Khilji (1296-1316) He was a nephew and son-in-law of Jalaluddin Khilji. Alauddin Khilji killed him and succeeded the throne in 1296. Tughlak Dynasty (1320-1414) Ghiyasuddin Tughlak (1320-25) He was the founder of the Tughlak Dynasty. He was succeeded by Mohammad bin Tughlak. Mohammad bin Tughlak (1325-51) His name was Ulug",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "Which of the following combinations of ‘Ruler – Predecessor’ is correct with respect to the Delhi Sultanate?"
     },
     {
       "id": 50,
@@ -888,7 +970,8 @@
       "topic": "General Awareness — Lucent GK (full revision)",
       "correct_answer": "b",
       "explanation": "The correct answer is 10. Key Points Hornbill Festival: The Hornbill Festival is a celebration held every year from 1 to 10 December, in Nagaland . It is also called the 'Festival of Festivals' . It showcases the rich and diverse Naga ethnicit y through folk dances, traditional music, local cuisine, handicraft, art workshops, etc. Additional Information Nagaland is a mountainous state in northeast India, bordering Myanmar . It's home to diverse indigenous tribes , with festivals and markets cele",
-      "lucent_reference": "General Awareness — Lucent GK (full revision)"
+      "lucent_reference": "General Awareness — Lucent GK (full revision)",
+      "text_html": "For how many days is the Hornbill festival held?"
     },
     {
       "id": 51,
@@ -905,7 +988,9 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "d",
       "explanation": "Given: In Δ PQR, PQ = 15 cm, QR = 11 cm and RP = 13 cm. A circle is inscribed in Δ PQR, such that it touches the sides PQ, QR and RP at points D, E, F, respectively. Concept Used: Tangents drawn from a point to the circle are equal in length. Calculation: A circle is inscribed in Δ PQR, such that it touches the sides PQ, QR and RP at points D, E, F, respectively. ⇒ PD = PF = x ⇒ QD = QE = y ⇒ RE = RF = z All are tangents. ⇒ PD + PF + QD + QE + RE + RF = PQ + QR + RP ⇒ x + x + y + y + z + z = 39 ",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "In the given figure, a circle is inscribed in Δ PQR, such that it touches the sides PQ, QR and RP at points D, E, F, respectively. If the lengths of the sides PQ = 15 cm, QR = 11 cm and RP = 13 cm, then find the length of PD.",
+      "question_image": "img/papers/2022_2022-12-02_shift-1_english/q51_question.png"
     },
     {
       "id": 52,
@@ -922,7 +1007,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given: cot x – tan x = 3/2 Concept Used: If x - 1/x = p, then x + 1/x = √(p + 4) tan x = 1/cot x Calculation: cot x – tan x = 3/2 ⇒ cot x – 1/cot x = 3/2 Using If x - 1/x = p, then x - 1/x = p + 2 ⇒ cot x + 1/cot x = √[(3/2) 2 + 4] ⇒ cot x + 1/cot x = √(25/4) ⇒ cot x + 1/cot x = 5/2 ⇒ cot x + tan x = 5/2 ∴ Option 3 is the correct answer.",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "If cot x – tan x = 3/2, then what will be the value of cot x + tan x?"
     },
     {
       "id": 53,
@@ -939,7 +1025,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "Calculation: Production of beauty product by T = 70 Production of beauty product by S = 50 ⇒ 70/50 × 100 ⇒ 140 % ∴ Option 2 is the correct answer.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The table given below shows the production of beauty products by five different companies. Companies Production P 80 Q 120 R 84 S 50 T 70 The production of beauty product by T is what percent of the production of beauty product by S?"
     },
     {
       "id": 54,
@@ -956,7 +1043,8 @@
       "topic": "Data Interpretation — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Calculation: Marks Obtained No. of Students 125 10 130 13 135 12 140 18 145 15 150 14 160 11 Number of students obtained more than 135 marks = 18 + 15 + 14 + 11 ⇒ 58 ∴ Option 4 is the correct answer.",
-      "lucent_reference": "Data Interpretation — Lucent Maths"
+      "lucent_reference": "Data Interpretation — Lucent Maths",
+      "text_html": "Observe the given graph and answer the following question. How many students obtained more than 135 marked?"
     },
     {
       "id": 55,
@@ -973,7 +1061,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "Calculation: Let each installment be x Rate = 2% pa Principal amount for 1 st installment P1 = x / (102 / 100) = x / (51 / 50) Principal amount for 2 nd installment P2 = x / (102 / 100) 2 = x / (51 / 50) 2 Now, P1 + P2 = 6000 ⇒ (x / (51 / 50)) + (x / (51 / 50) 2) = 6000 ∴ x = 3090.30 Each installment equals to Rs. 3090.30. ∴ Option 2 is the correct answer.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A sum of Rs. 6,000 is to be paid back in two equal annual installments; each installment is to be paid at the end of every year. How much is each installment if the interest is compounded annually at 2% p.a.? (Rounded off up to two decimal places)"
     },
     {
       "id": 56,
@@ -990,12 +1079,13 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: Selling price = 166.44 Profit = 14% Formula used: C.P = 100/(100 + Profit%) × S.P Profit = S.P – C.P Profit% = Profit/C.P × 100 Calculation: C.P = 100/(100 + Profit%) × S.P ⇒ C.P = 100/(100 + 14%) × 166.44 ⇒ C.P = (100/114) × 166.44 = Rs. 146 According to the question: If S.P = Rs. 154.76 Profit = 154.76 – 146 = Rs. 8.76 Profit% = Profit/C.P × 100 ⇒ Profit% = 8.76/146 × 100 = 6% ∴ The percentage of profit is 6%. ∴ Option 2 is the correct answer.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A pen was sold for Rs. 166.44 with a profit of 14%. If it were sold for Rs. 154.76, then what would have been the percentage of profit or loss?"
     },
     {
       "id": 57,
       "section": "quant",
-      "text": "If , then the value of x 2 + x -2  is:",
+      "text": "If , then the value of x 2 + x -2 is:",
       "options": {
         "a": "350",
         "b": "345",
@@ -1007,7 +1097,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: Concept Used: If x + 1/x = a, then x 2 + 1/x 2 = a 2 - 2 Calculation: ⇒ ⇒ ⇒ x + 1/x = ⇒ x + 1/x = ⇒ x + 1/x = 18 ⇒ x2 + 1/x 2 = a 2 - 2 ⇒ x 2 + 1/x 2 = 18 2 - 2 ⇒ 322 ∴ Option 4 is the correct answer. x = ​ ​+2 5 ​−2 5 x = ​ ​+2 5 ​−2 5 ​ = ​ x 1 ​−2 5 ​+2 5 ​ + ​+2 5 ​−2 5 ​ ​−2 5 ​+2 5 ​ ( ​−2)( ​−2) 5 5 ( ​−2) +( ​+2) 5 2 5 2",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "If , then the value of x 2 + x -2 is:"
     },
     {
       "id": 58,
@@ -1024,12 +1115,13 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Calculation: Pencils sold by S3 = 70 Pencils sold by S6 = 130 Ratio of number of pencils sold by S3 to be number of pencils sold by S6 = 70 : 130 ⇒ 7 : 13 ∴ Option 4 is the correct answer.",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "The table given below shows the number of pencils sold by 7 shops. x = ​ ​+2 5 ​−2 5 Shops Pencils S1 54 S2 68 S3 70 S4 120 S5 84 S6 130 S7 36 What is the ratio of number of pencils sold by S3 to be number of pencils sold by S6?"
     },
     {
       "id": 59,
       "section": "quant",
-      "text": "If x > 0, and x 4 + = 2207, what is the value of x 7 + ?",
+      "text": "If x > 0, and x 4 + = 2207, what is the value of x 7 + ?",
       "options": {
         "a": "710649",
         "b": "710647",
@@ -1041,7 +1133,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "b",
       "explanation": "GIVEN: FORMULA USED: (a + b) 2 = a 2 + b 2 + 2ab where a and b = 1st and 2nd term respectively. (a + b) 3 = a 3 + b 3 + 3ab(a + b) CALCULATION: Now, can be written as, x + 4 ​ = x4 1 2207 x + 4 ​ x4 1 (x + 2 ​) = x2 1 2 x + 4 ​ + x4 1 2.x . ​ 2 x2 1 Here, a = x and b = 1/x respectively. ⇒ × ⇒ 2207 = - 2 ⇒ = 2209. ⇒ = 47 ... (1) Now, again can be written as, ⇒ ⇒ - 2 ⇒ 47 = -2 ⇒ = 49 ⇒ (x +1/x) = 7 ... (2) Now, take the cube of equation (2) on both sides, we get Here a = x and b = 1/x. ⇒ 343 = + 3",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "If x &gt; 0, and x 4 + = 2207, what is the value of x 7 + ?"
     },
     {
       "id": 60,
@@ -1058,7 +1151,8 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "",
       "explanation": "",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "Which of the following two will provide more volume? I) A cuboid of edges 6 cm, 7 cm and 8 cm II) A cube of edge 7 cm"
     },
     {
       "id": 61,
@@ -1075,7 +1169,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "b",
       "explanation": "Given: The successive discounts are 15% and 5%. Formula used: Successive discount = X + Y - (XY)/100 Where, X = First discount Y = Second discount Calculation: Successive discount = X + Y - (XY)/100 X = 15%, Y = 15% ⇒ 15 + 5 - 75/100 ⇒ 19.25% ∴ The single equivalent discount is 19.25%",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "What is the single percentage discount equivalent to two successive discounts of 15% and 5%? ​ x4 1 ​ x7 1"
     },
     {
       "id": 62,
@@ -1092,7 +1187,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Calculation: x + 3(y + x - 2) - (x + y) ⇒ x + 3y + 3x - 6 - x - y ⇒ 3x + 2y - 6 ∴ Option 4 is the correct answer.",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "Simplify x + 3(y + x - 2) - (x + y)."
     },
     {
       "id": 63,
@@ -1109,12 +1205,13 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given The distance between the thief and the police is 97m The speed of a thief is 21 m/sec The speed of the police is 23 m/sec Formula used Time is taken to meet = Initial Distance / Relative Speed Distance = speed × time Calculation Initial distance = 97m Relative Speed = 23 - 21 = 2m/sec Time is taken to catch the thief = 97/2 = 48.5 sec ∴ The policeman catches the thief in 48.5 sec.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "A thief is noticed by a policeman from a distance of 97 m. The thief starts running and the policeman chases him. The thief and the policeman run at a speed of 21 m/sec and 23 m/sec respectively. What is the time taken by the policeman to catch the thief?"
     },
     {
       "id": 64,
       "section": "quant",
-      "text": "If sec 2 A + tan 2 A = , then sec 4 A - tan 4 A is equal to : ​ 17 4 ​ 17 13 ​ 13 4 ​ 17 4 ​ 17 5",
+      "text": "If sec 2 A + tan 2 A = , then sec 4 A - tan 4 A is equal to : ​ 17 4 ​ 17 13 ​ 13 4 ​ 17 4 ​ 17 5",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
         "b": "[Image/Figure option — refer to original paper PDF]",
@@ -1126,7 +1223,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given: sec 2 A + tan 2 A = Concept Used: sec 2 A - tan 2 A = 1 a 2 - b 2 = (a + b)(a - b) Calculation: ⇒ sec 4 A - tan 4 A = (sec 2 A + tan 2 A ) (sec 2 A - tan 2 A ) ​ 17 4 ⇒ sec 4 A - tan 4 A = 4/17 × 1 ⇒ sec 4 A - tan 4 A = 4/17 ∴ Option 3 is the correct answer.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If sec 2 A + tan 2 A = , then sec 4 A - tan 4 A is equal to : ​ 17 4 ​ 17 13 ​ 13 4 ​ 17 4 ​ 17 5"
     },
     {
       "id": 65,
@@ -1143,7 +1241,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given: sin (A + B) = cos (A + B) Formula used: sin (A + B) = sin A cos B + cos A sin B cos (A + B) = cos A cos B - sin A sin B Calculation: sin (A + B) = cos (A + B) sin A cos B + cos A sin B = cos A cos B - sin A sin B sin A cos B + sin A sin B = cos A cos B - cos A sin B sin A(cos B + sin B) = cos A (cos B - sin B) sin A/cos A = (cos B - sin B)/(cos B + sin B) tan A = (1 - tan B)/(1 + tan B) ∴ Option 1 is the correct answer.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "If sin (A + B) = cos (A + B), what is the value of tan A?"
     },
     {
       "id": 66,
@@ -1160,12 +1259,13 @@
       "topic": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "correct_answer": "c",
       "explanation": "Given: Diameter of sphere = 63 cm Formula used: Surface area of a sphere = 4πr 2 Calculation: Radius = 63/2 ⇒ Surface area = 4 × π × Radius 2 ⇒ 4 × 22/7 × 63/2 × 63/2 ⇒ 22 × 9 × 63 ∴ Area is 12474 cm 2",
-      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18"
+      "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
+      "text_html": "If the diameter of a sphere is 63 cm, then what is the total surface area of the sphere?"
     },
     {
       "id": 67,
       "section": "quant",
-      "text": "A circular clock has the hour hand of length 6 inch. Find the length of the distance it covers by it's tip from 9 p.m. to 3 a.m. ch ​ 1+tan B 1−tan B ​ 1−tan B 1+tan B ​ 1−sec B 1+sec B ​ 1+cosec B 1−Cosec B",
+      "text": "A circular clock has the hour hand of length 6 inch. Find the length of the distance it covers by it's tip from 9 p.m. to 3 a.m. ch ​ 1+tan B 1−tan B ​ 1−tan B 1+tan B ​ 1−sec B 1+sec B ​ 1+cosec B 1−Cosec B",
       "options": {
         "a": "4π in",
         "b": "2 π inch",
@@ -1177,7 +1277,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given: Length of hour hand = 6 inch. Concept Used: Circumference of semicircle = πr Calculation: Hours taken from 9 p.m. to 3 a.m. = 6 hours. In 6 hours, hour hand complete half round means makes a semicircle. Radius of the circle = 6 inch Length of the distance it covers by it's tip from 9 p.m. to 3 a.m = Circumference of semicircle. ⇒ πr = 6π inch ∴ Option 3 is the correct answer.",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "A circular clock has the hour hand of length 6 inch. Find the length of the distance it covers by it&#x27;s tip from 9 p.m. to 3 a.m. ch ​ 1+tan B 1−tan B ​ 1−tan B 1+tan B ​ 1−sec B 1+sec B ​ 1+cosec B 1−Cosec B"
     },
     {
       "id": 68,
@@ -1194,7 +1295,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given: Percentage of voters who did not vote = 10% The number of votes secured by the winning candidate = 48% of valid votes. The majority by which the winning candidate won = 1100 votes Concept used: Total number of votes in an election = 100% Total number of votes = Valid votes + Invalid votes Total number of voters = Total number of votes + Number of voters who did not vote Calculation: Let the total number of voters enrolled on the voter's list = 100 8 % did not vote ⇒ Total number of voters",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "In the election, 8% of the voters did not cast their votes. Two candidates contested the election in which the winning candidate got 48% of the total votes and won the election by 1100 votes. Find the total number of voters in the election, given that all the votes cast were valid."
     },
     {
       "id": 69,
@@ -1211,7 +1313,8 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "d",
       "explanation": "Given: Quantity of mixture = 60 L Calculation: Milk in mixture = 60 × 90% = 54 L Water in mixture = 60 × 10% = 6 L Let's assume that water is added in the mixture is x L. Now mixture is = (60 + x) L After addition water = (6 + x) L According to the question: ⇒ (60 + x) × 75% = 54 ⇒ 60 + x = (54 × 100)/75 ⇒ 60 + x = 18 × 4 ⇒ x = 72 - 60 ⇒ x = 12 L Hence, 12 L to be added to the mixture. ∴ Option 4 is the correct answer.",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "A mixture of milk and water measures 60 litres. It contains 10% water. How much water should be added to it, so that the water may be 25%?"
     },
     {
       "id": 70,
@@ -1228,7 +1331,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "Given: 6 women can complete a work in 3 days. 9 girls can complete the same work in 2 days. Calculation: ⇒ 6W × 3 = 9G × 2 ⇒ W : G = 1 : 1 Total work = 6W × 3 = 6 × 3 = 18 Time taken to complete the same work by 8 women and 6 girls, ⇒ 18/(8W + 6G) ⇒ 18/(8 + 6) ⇒ 18/14 ⇒ 9/7 ∴ Option 4 is the correct answer.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "If 6 women can complete a work in 3 days, and 9 girls can complete the same work in 2 days, then find the time taken to complete the same work by 8 women and 6 girls?"
     },
     {
       "id": 71,
@@ -1245,12 +1349,13 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "a",
       "explanation": "Given: Inner Diameter = 84 cm Cost of tin plating it on the inside = Rs. 21 per cm 2. Concept Used: Curved Surface area of Hemisphere = 2π r 2 Calculation: Inner Diameter = 84 cm Inner Radius = 84/2 cm = 42 cm Curved Surface area of Hemisphere = 2π r 2 ⇒ 2 × 22/7 × 42 2 ⇒ 2 × 22 × 6 × 42 ⇒ 11088 cm 2 The cost of tin-plating 100 cm 2 of the bowl = Rs. 21 The cost of tin-plating 1 cm 2 of the bowl = Rs. 21/100 The cost of tin-plating 11088 cm 2 area of the bowl = ( 21 /100 ) × 11088 = Rs. 2,328.48",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "A hemispherical bowl made of iron has inner diameter 84 cm. Find the cost of tin plating it on the inside at the rate of Rs. 21 per 100 cm 2 (take ) correct to two places of decimal."
     },
     {
       "id": 72,
       "section": "quant",
-      "text": "By mistake, instead of dividing Rs. 702 among Ram, Ramesh, and Naresh in the ratio   ∶   ∶ , it was divided in the ratio of 3  ∶ 4  ∶ 6. Who gained the most and by how much?",
+      "text": "By mistake, instead of dividing Rs. 702 among Ram, Ramesh, and Naresh in the ratio ∶ ∶ , it was divided in the ratio of 3 ∶ 4 ∶ 6. Who gained the most and by how much?",
       "options": {
         "a": "Ram Rs. 158",
         "b": "Ramesh Rs. 158",
@@ -1262,7 +1367,8 @@
       "topic": "Ratio & Proportion — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given: Total Amount = Rs. 702 Calculation: Let, = 4 : 3 : 2 Actual amount they have to got - But mistakenly they got the amount in the ratio = 3 : 4 : 6 Hence, Naresh gained Rs. 168 in the transaction. ∴ Option 3 is the correct answer.",
-      "lucent_reference": "Ratio & Proportion — Lucent Maths"
+      "lucent_reference": "Ratio & Proportion — Lucent Maths",
+      "text_html": "By mistake, instead of dividing Rs. 702 among Ram, Ramesh, and Naresh in the ratio ∶ ∶ , it was divided in the ratio of 3 ∶ 4 ∶ 6. Who gained the most and by how much?"
     },
     {
       "id": 73,
@@ -1279,7 +1385,9 @@
       "topic": "Percentage — RS Aggarwal / Lucent Maths",
       "correct_answer": "c",
       "explanation": "Calculation: ​ : 3 1 ​ : 4 1 ​6 1 ⟹Ram = 702 × ​ = ( 9 4) Rs.312 ⟹Ramesh = 702 × ​ = ( 9 3) Rs.234 ⟹Naresh = 702 × ​ = ( 9 2) Rs.156 ⟹Ram = 702 × ​ = ( 13 3 ) Rs.162 ⟹Ramesh = 702 × ​ = ( 14 4 ) Rs.216 ⟹Naresh = 702 × ​ = ( 13 6 ) Rs.324 Percentage of population of city C3 = 8% Perc entage of population of city C5 = 5% Perc entage of population of city C7 = 3% Average of percentage of population of cities C3, C5 and C7 = (8 + 5 + 3)/3 ⇒ 16/3 % Average population = ⇒ 1600 ∴ Option 3 is the correc",
-      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths"
+      "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
+      "text_html": "The pie chart given below shows the population of 8 cities in a year. Total population of all the 8 cities is 30,000. Population in a particular city is shown as a percent of total population in all these 8 cities. π = ​ 7 22 ​3 1 ​4 1 ​6 1 What is the average population (approximately) of cities C3, C5 and C7?",
+      "question_image": "img/papers/2022_2022-12-02_shift-1_english/q73_question.png"
     },
     {
       "id": 74,
@@ -1296,7 +1404,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "Concept used: The largest common divisor means HCF. Calculation: H.C.F. of 1026, 2268, and 2430 is Factors of 1026 = 2 × 3 × 3 × 3 × 19 Factors of 2268 = 2 × 2 × 3 × 3 × 3 × 3 × 7 Factors of 2430 = 3 × 3 × 3 × 3 × 3 × 2 × 5 The common factors are: 3 × 3 × 3 × 2 H.C.F. = 3 × 3 × 3 × 2 = 54 ∴ Option 2 is the correct answer. ​ × 3×100 16 30000",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "What is the largest common divisor of the numbers 1026, 2268 and 2430?"
     },
     {
       "id": 75,
@@ -1313,7 +1422,8 @@
       "topic": "Algebra — Lucent Maths",
       "correct_answer": "c",
       "explanation": "Given: The 4 digit number x67y is exactly divisible by 9, Concept Used: If the number is divisible by 9 so sum of the number is also divisible by 9 Calculation: x27y is exactly divisible by 9 The sum of its digits must be divisible by 9 x + 6 + 7 + y = x + y + 13 is divisible by 9 Minimum value x + y must be equal to 9 because then the sum will be 18 and it is divisible by 5. ∴ The least value of (x + y) is 9 Additional Information The possible value of x and y can be x = 9, y = 0 x = 1, y = 8 x",
-      "lucent_reference": "Algebra — Lucent Maths"
+      "lucent_reference": "Algebra — Lucent Maths",
+      "text_html": "If the 4-digit number x67y is exactly divisible by 9, then the least value of (x + y) is_____."
     },
     {
       "id": 76,
@@ -1330,7 +1440,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "The correct answer is: Flora Key Points Flora: The plants of a particular region, habitat, or geological period. (किसी विशेष क्षेत्र, निवास स्थान या भूवैज्ञानिक काल के पौधे) So, it is clear that 'Flora' can be used as a one-word substitute for 'Plants of a particular region' Therefore, the correct answer is option 1 . Additional Information Flinch: To make a sudden small movement because of pain or fear. (बच निकलना) Fauna: The animals of a particular region, habitat, or geological period. (किसी ",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. Plants of a particular region"
     },
     {
       "id": 77,
@@ -1347,7 +1458,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "The correct answer is: he had seen the picture Key Points The given sentence is divided into two clauses. The conjunction ( that ) joins the parts of the sentence. Whenever two clauses are joined by a conjunction and one is written in the simple past tense , the other one must be written in the past perfect tense . The past perfect refers to a time earlier than before now. It is used to make it clear that one event happened before another in the past. The structure follows: Subject + had + v3+ o",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate option to substitute the underlined segment in the given sentence. Abu said that he saw the picture ."
     },
     {
       "id": 78,
@@ -1364,7 +1476,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "The correct answer is: Slege Key Points The correct spelling should be \"Sledge\" Sledge: A vehicle mounted on runners, drawn by horses or dogs, for transporting people or goods, especially over snow; travel or slide downhill over snow on a sledge. (लोगों या सामानों के परिवहन के लिए, विशेष रूप से बर्फ पर, घोड़ों या कुत्तों द्वारा खींचे जाने वाले धावकों पर चढ़ा हुआ वाहन) Therefore, the correct answer is option 2 , which is incorrectly spelt. Additional Information Texture: The feel, appearance, or ",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the INCORRECTLY spelt word."
     },
     {
       "id": 79,
@@ -1381,7 +1494,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "The correct answer is: obviously Key Points Obvious (adjective): easily perceived or understood; clear, self-evident, or apparent. We use adjectives to describe nouns. Most adjectives can be used in front of a noun. For example -Her doctor immediately noticed the obvious signs of the disease. The adverb of ' obvious ' is \" obviously \" which means in a way that is easily perceived or understood; clearly. An adverb is a word that describes or modifies verbs, adjectives, clauses, and other adverbs.",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the appropriate adverb for the underlined word in the sentence. He led me to the room that had obvious been built later than the rest of the house."
     },
     {
       "id": 80,
@@ -1398,7 +1512,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "The correct answer is: Abridgement Key Points Abridgement: A shortened or condensed form of a book, speech, etc, that still retains the basic contents. (किसी पुस्तक, भाषण आदि का संक्षिप्त या संक्षिप्त रूप, जो अभी भी मूल सामग्री को बरकरार रखता है) So, it is clear that 'Abridgement' can be used as a one-word substitute for 'A shortened version of a larger work' Therefore, the correct answer is option 4 . Additional Information Summary: A brief statement or account of the main points of something. ",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. A shortened version of a larger work"
     },
     {
       "id": 81,
@@ -1415,7 +1530,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "The correct answer is: quick Key Points Collocation isthe combination of words formed when two or more words are often used together in a way that sounds correct. Let us look at the meaning of the given words. Quick : Moving fast or doing something in a short time. (Used to indicate ' time ') Hasty : Done something in a hurry, sometimes without the necessary care or thought. ( U sed to indicate ' urgency ') Fast : Moving or capable of moving at high speed. (Used to indicate ' speed ') Short : Me",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Complete the following collocation. I was running late so I only had time for a _______ shower."
     },
     {
       "id": 82,
@@ -1432,7 +1548,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "The correct answer is: My father can’t switch off her phone. Key Points The given sentence is in the passive form and we need to change it into the active form . Both the sentence use a modal verb 'can'. The structures for active/passive voices for modal verbs are: Passive: Object + Modal verb + be + Verb (IIIrd form) + by + Subject Active: Subject + Modal verb + Verb (Ist form) + Object Example - Passive voice -We can buy diamonds, but we cannot buy sympathy. Active voice -Diamonds can be bough",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the correct active form of the given sentence. Her phone can’t be switched off by my father."
     },
     {
       "id": 83,
@@ -1449,7 +1566,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "The correct answer is: \"How did you persuade my sister?” Shyam asked me. Key Points The given sentence is an indirect speech and we need to convert it to a direct speech. When we change an indirect speech to a direct speech, we must follow these rules: The reporting verb remains unchanged in the case of a question. The inverted commas (\"...\") are placed to show the indirect speech part. The comma (,) is added after the sentence covered in inverted commas in direct speech. The first word of the d",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the correct direct form of the given sentence. Shyam asked me how I had persuaded his sister."
     },
     {
       "id": 84,
@@ -1466,7 +1584,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "The correct answer is: cool their heels Key Points In the given sentence an idiomatic expression is used. These expressions, known as idioms , often contain meanings that may not be obvious by simply looking at the individual words. Let us look at the meaning of the given idioms. Draw the long bow : To lie; to exaggerate. Cool their heels : S omeone is deliberately keeping you waiting so that you get bored or impatient. Hold water : T o seem to be true or reasonable. Flog a dead horse : W aste e",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate option to fill in the blank. The interviewees were slowly becoming impatient as they were left to ________ in the waiting room for hours."
     },
     {
       "id": 85,
@@ -1483,7 +1602,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "The erroneous part of the sentence is: unless one doesn’t go Key Points The error here lies in the third part of the sentence. Replace \" doesn't go \" with \" goes \" to correct the sentence. The preposition ' Unless ' meansexcept on the condition that or under any other circumstance than. So, we cannot use a negative word after ' unless ' as it conveys a negative meaning itself. Also, 'goes' will be used as the subject is singular. Therefore, the correct answer is option 2 which contains an error ",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. One can never imagine / how hot it gets in Delhi / unless one doesn’t go / there in person."
     },
     {
       "id": 86,
@@ -1500,7 +1620,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "a",
       "explanation": "The correct answer is: Standing Key Points Mobile : Able to move or be moved freely or easily. (स्थानांतरित करने या स्वतंत्र रूप से या आसानी से स्थानांतरित करने में सक्षम) Let us look at the meaning of the given options. Standing : The act of a person or thing that stands; not moveable and therefore fixed. (किसी व्यक्ति या वस्तु का खड़ा होना; चलने योग्य नहीं है और इसलिए स्थिर है) Interesting : Arousing curiosity or interest; holding or catching the attention. (दिलचस्प) Inside : The inner side or",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "Select the most appropriate ANTONYM of the word ‘MOBILE’ from the given sentence. The strange TV reporter standing over there covers all the funny and interesting things happening inside the town."
     },
     {
       "id": 87,
@@ -1517,7 +1638,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "The correct answer is: Ecstasy Key Points Exaltation means an excessively intensified sense of well-being, power, or importance. (उमंग; उत्कर्ष) Marked option Ecstasy means an overwhelming feeling of great happiness or joyful excitement. (परम आनंद; उत्साह) It is clear that 'Exaltation' and 'Ecstasy' are similar in meaning. Therefore the correct answer is option 2. Additional Information Dejection: A sad and depressed state; low spirits. (उदासी ) Satisfaction: The act of fulfilling a need, desire",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate synonym of the given word. Exaltation"
     },
     {
       "id": 88,
@@ -1534,7 +1656,8 @@
       "topic": "Data Interpretation — Lucent Maths",
       "correct_answer": "d",
       "explanation": "The correct answer is \"PRSQ\" Key Points Let's look at the correct sequence of the passage. Statement P is the opening sentence of the passage which says that the River Jhelum is the main source of water for Wular Lake. Statement R is the second sentence of the passage which explains that the 'Zaina Lank' is a little island in the centre of the lake. Statement S is the third sentence of the passage which explains that the island was built by King Zainul-Abi-Din. Statement Q is the last sentence o",
-      "lucent_reference": "Data Interpretation — Lucent Maths"
+      "lucent_reference": "Data Interpretation — Lucent Maths",
+      "text_html": "The question below consists of a set of labelled sentences. Out of the four options given, select the most logical order of the sentences to form a coherent paragraph. P. Main source of water for Wular Lake is River Jhelum. Q. Wular Lake is also said to be a remnant of Satisar Lake that existed in ancient times. R. This lake also has a small island in its centre called the ‘Zaina Lank’. S. This island was constructed by King Zainul-Abi-Din."
     },
     {
       "id": 89,
@@ -1551,12 +1674,13 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "The correct answer is: Encourage Key Points Oppose: Disagree with and attempt to prevent, especially by argument. (विरोध करना) Let us look at the meaning of the words given in the options section. Embody: To represent a quality or an idea exactly. (मूर्त रूप देना; साकार करना) Resist: To fight against or oppose something or someone. (किसी चीज या किसी का विरोध करना; रोक लगाना) Encourage: Give support, confidence, or hope to someone. (हिम्मत बढाना; किसी को समर्थन, विश्वास या आशा देना) Elective: Ope",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate ANTONYM of the given word. Oppose"
     },
     {
       "id": 90,
       "section": "quant",
-      "text": "Select the most appropriate ANTONYM of the underlined word. Technology plays an indispensable role in the lives of human beings in the 21 st  century.",
+      "text": "Select the most appropriate ANTONYM of the underlined word. Technology plays an indispensable role in the lives of human beings in the 21 st century.",
       "options": {
         "a": "Superfluous",
         "b": "Relentless",
@@ -1568,7 +1692,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "a",
       "explanation": "The correct answer is: Superfluous Key Points Indispensable : Incapable of being disregarded or neglected. (अपरिहार्य; उपेक्षित या उपेक्षित होने में असमर्थ) Let us look at the meaning of the words given in the options section. Superfluous : Unnecessary, especially through being more than enough. (ज़रूरत से ज़्यादा; अनावश्यक, विशेष रूप से पर्याप्त से अधिक होने के कारण) Relentless : Something that is harsh, unforgiving, and persistent. (कुछ ऐसा जो कठोर, अक्षम्य और लगातार बना रहे; दयाहीन) Vigilant ",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate ANTONYM of the underlined word. Technology plays an indispensable role in the lives of human beings in the 21 st century."
     },
     {
       "id": 91,
@@ -1585,7 +1710,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "c",
       "explanation": "The correct answer is: clouding Key Points Let us look at the meaning of the given words. Plotting : S ecretly make plans to carry out an illegal or harmful action. Shouting : To utter a loud cry, typically as an expression of strong emotion. Clouding : T o make someone confused, or make something more difficult to understand Persuading : I nduce someone to do something through reasoning or argument. As per the meaning of the given words \"clouding \" should be used here. The implied meaning of th",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "A sentence has been given with a blank to be filled with an appropriate word. Choose the correct alternative. When there are negative and toxic thoughts _______ your mind, you can never think positively."
     },
     {
       "id": 92,
@@ -1602,7 +1728,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "The correct answer is: Make people meeting the first time feel more comfortable Key Points The idiom \"Break the ice\" means to do or say something that makes people who do not know each other feel more comfortable. (ऐसा कुछ करना या कहना जो उन लोगों को अधिक सहज महसूस कराता है जो एक-दूसरे को नहीं जानते हैं) Example - That joke really broke the ice at the conference; we all relaxed afterwards. So, it is clear that the most appropriate meaning of the given idiom \"Break the ice\" is \"Make people meetin",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the most appropriate meaning of the given idiom. Break the ice"
     },
     {
       "id": 93,
@@ -1619,7 +1746,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "The correct answer is: A few men were helping the wounded man. Key Points The given sentence is in the passive form and we need to change it into the active form . The given sentence is written in the passive form of the Past Continuous Tense . The Past Continuous Tense in the passive voice has the following structure: Object+ was/were +being+V3+ by + subject The Past Continuous Tense in the active voice has the following structure: Subject + was/were + v1+ing+ object Example - Passive voice -Th",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Select the option that expresses the given sentence in active voice. The wounded man was being helped by a few men."
     },
     {
       "id": 94,
@@ -1636,7 +1764,8 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "b",
       "explanation": "The correct answer is: Mortifeid Key Points The correct spelling should be \"Mortified\" Mortified : Cause someone to feel very embarrassed or ashamed. (अपमानित) Therefore, the correct answer is option 2 , which is incorrectly spelt. Additional Information Benign: Gentle and kindly. (कोमल और दयालु) Insecurities: Uncertainty or anxiety about oneself; lack of confidence. (अपने बारे में अनिश्चितता या चिंता; आत्मविश्वास की कमी) Dismay: Concern and distress caused by something unexpected. (किसी अप्रत्य",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Choose the incorrectly spelt word."
     },
     {
       "id": 95,
@@ -1653,12 +1782,13 @@
       "topic": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "correct_answer": "d",
       "explanation": "The correct answer is: QSPR Key Points In the given question ' Thecontinued ' should be followed by a Noun and in the given statements there is only one statement which is started with a noun i.e. statement Q (Dominance). So the first sentence is statement Q. The results of the first statement are in Statement S (the word impact shows it). So, the second correct sentence is Statement S. Statement S is followed by statement P because of the impacton what is described in statement P . Statement P ",
-      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)"
+      "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
+      "text_html": "Rearrange the parts of the sentence in the correct order. The continued P. the growing sales of sneakers Q. dominance of the athleisure trend R. along with the pursuit of comfort S. has had a significant impact on"
     },
     {
       "id": 96,
       "section": "quant",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. All drivers are affected by road rage, whether they are directly or indirectly (1)___________.Individual coping qualities (2)____________ the behaviour of stressful drivers. Instead of being enraged over circumstances beyond their control, drivers (3)__________ learn to be patient. On the road, we must be (4) __________ to control our own emotions. Road raged drivers are also more likely to (5) __________ more traffic offences. Select the most appropriate option to fill in blank number 1",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. All drivers are affected by road rage, whether they are directly or indirectly (1)___________.Individual coping qualities (2)____________ the behaviour of stressful drivers. Instead of being enraged over circumstances beyond their control, drivers (3)__________ learn to be patient. On the road, we must be (4) __________ to control our own emotions. Road raged drivers are also more likely to (5) __________ more traffic offences.\n\nSelect the most appropriate option to fill in blank number 1",
       "options": {
         "a": "involves",
         "b": "involving",
@@ -1670,12 +1800,13 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "c",
       "explanation": "The correct answer is: involved Key Points The first sentence of the given passage is written in the passive form of the simple present tense . The structure follows: Object+ is/am/are+ V3+ by + subject So, the third form of the verb should be used here. Hence, ' involved ' is the most appropriate option to fill in the blank. Involved means being a part of something or being associated with it. Therefore, the correct answer is option 3 . Complete passage: All drivers are affected by road rage, w",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. All drivers are affected by road rage, whether they are directly or indirectly (1)___________.Individual coping qualities (2)____________ the behaviour of stressful drivers. Instead of being enraged over circumstances beyond their control, drivers (3)__________ learn to be patient. On the road, we must be (4) __________ to control our own emotions. Road raged drivers are also more likely to (5) __________ more traffic offences.<br><br><br>Select the most appropriate option to fill in blank number 1"
     },
     {
       "id": 97,
       "section": "quant",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. All drivers are affected by road rage, whether they are directly or indirectly (1)___________.Individual coping qualities (2)____________ the behaviour of stressful drivers. Instead of being enraged over circumstances beyond their control, drivers (3)__________ learn to be patient. On the road, we must be (4) __________ to control our own emotions. Road raged drivers are also more likely to (5) __________ more traffic offences. Select the most appropriate option to fill in blank number 2.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. All drivers are affected by road rage, whether they are directly or indirectly (1)___________.Individual coping qualities (2)____________ the behaviour of stressful drivers. Instead of being enraged over circumstances beyond their control, drivers (3)__________ learn to be patient. On the road, we must be (4) __________ to control our own emotions. Road raged drivers are also more likely to (5) __________ more traffic offences.\n\nSelect the most appropriate option to fill in blank number 2.",
       "options": {
         "a": "influence",
         "b": "apply",
@@ -1687,12 +1818,13 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "a",
       "explanation": "The correct answer is: influence Key Points Let's look at the meaning of the given words. Influence : To cause someone to change a behaviour, belief, or opinion, or to cause something to be changed. Apply : To make a formal application or request. Increases : Becomes or makes greater in size, amount, or degree. Multiply : Increase or cause to increase greatly in number or quantity. So, as per the meaning of the given words \" influence \" is the most appropriate option. The implied meaning of the ",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. All drivers are affected by road rage, whether they are directly or indirectly (1)___________.Individual coping qualities (2)____________ the behaviour of stressful drivers. Instead of being enraged over circumstances beyond their control, drivers (3)__________ learn to be patient. On the road, we must be (4) __________ to control our own emotions. Road raged drivers are also more likely to (5) __________ more traffic offences.<br><br><br>Select the most appropriate option to fill in blank number 2."
     },
     {
       "id": 98,
       "section": "quant",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. All drivers are affected by road rage, whether they are directly or indirectly (1)___________.Individual coping qualities (2)____________ the behaviour of stressful drivers. Instead of being enraged over circumstances beyond their control, drivers (3)__________ learn to be patient. On the road, we must be (4) __________ to control our own emotions. Road raged drivers are also more likely to (5) __________ more traffic offences. Select the most appropriate option to fill in blank number 3.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. All drivers are affected by road rage, whether they are directly or indirectly (1)___________.Individual coping qualities (2)____________ the behaviour of stressful drivers. Instead of being enraged over circumstances beyond their control, drivers (3)__________ learn to be patient. On the road, we must be (4) __________ to control our own emotions. Road raged drivers are also more likely to (5) __________ more traffic offences.\n\nSelect the most appropriate option to fill in blank number 3.",
       "options": {
         "a": "must",
         "b": "can",
@@ -1704,12 +1836,13 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "a",
       "explanation": "The correct answer is: must. Key Points Let's look at the usage of the given words. Must : Used to express obligation, give orders and give advice. Can : Used to suggest something might happen in the future. Ought : Indicate correctness or duty, often when criticizing the actions of another. To : Indicate a goal or a direction of movement, as well as a place of arrival. The given sentence is conveying a piece of advice. So, as per the usage of the given words \" must \" is the most appropriate opt",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. All drivers are affected by road rage, whether they are directly or indirectly (1)___________.Individual coping qualities (2)____________ the behaviour of stressful drivers. Instead of being enraged over circumstances beyond their control, drivers (3)__________ learn to be patient. On the road, we must be (4) __________ to control our own emotions. Road raged drivers are also more likely to (5) __________ more traffic offences.<br><br><br>Select the most appropriate option to fill in blank number 3."
     },
     {
       "id": 99,
       "section": "quant",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. All drivers are affected by road rage, whether they are directly or indirectly (1)___________.Individual coping qualities (2)____________ the behaviour of stressful drivers. Instead of being enraged over circumstances beyond their control, drivers (3)__________ learn to be patient. On the road, we must be (4) __________ to control our own emotions. Road raged drivers are also more likely to (5) __________ more traffic offences. Select the most appropriate option to fill in blank number 4.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. All drivers are affected by road rage, whether they are directly or indirectly (1)___________.Individual coping qualities (2)____________ the behaviour of stressful drivers. Instead of being enraged over circumstances beyond their control, drivers (3)__________ learn to be patient. On the road, we must be (4) __________ to control our own emotions. Road raged drivers are also more likely to (5) __________ more traffic offences.\n\nSelect the most appropriate option to fill in blank number 4.",
       "options": {
         "a": "brave",
         "b": "consistent",
@@ -1721,12 +1854,13 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "c",
       "explanation": "The correct answer is: able Key Points Let's look at the meaning of the given words. Brave : Ready to face and endure danger or pain; showing courage. Consistent : Acting or done in the same way over time, especially so as to be fair or accurate. Able : Having the power, skill, means, or opportunity to do something. Oblige : Make someone legally or morally bound to do something. So, as per the usage of the given words \" able \" is the most appropriate option. The implied meaning of the sentence i",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. All drivers are affected by road rage, whether they are directly or indirectly (1)___________.Individual coping qualities (2)____________ the behaviour of stressful drivers. Instead of being enraged over circumstances beyond their control, drivers (3)__________ learn to be patient. On the road, we must be (4) __________ to control our own emotions. Road raged drivers are also more likely to (5) __________ more traffic offences.<br><br><br>Select the most appropriate option to fill in blank number 4."
     },
     {
       "id": 100,
       "section": "quant",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. All drivers are affected by road rage, whether they are directly or indirectly (1)___________.Individual coping qualities (2)____________ the behaviour of stressful drivers. Instead of being enraged over circumstances beyond their control, drivers (3)__________ learn to be patient. On the road, we must be (4) __________ to control our own emotions. Road raged drivers are also more likely to (5) __________ more traffic offences. Select the most appropriate option to fill in blank number 5. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. All drivers are affected by road rage, whether they are directly or indirectly (1)___________.Individual coping qualities (2)____________ the behaviour of stressful drivers. Instead of being enraged over circumstances beyond their control, drivers (3)__________ learn to be patient. On the road, we must be (4) __________ to control our own emotions. Road raged drivers are also more likely to (5) __________ more traffic offences.\n\nSelect the most appropriate option to fill in blank number 5. Answers",
       "options": {
         "a": "drag",
         "b": "reflect",
@@ -1738,7 +1872,8 @@
       "topic": "Trigonometry — Lucent Maths",
       "correct_answer": "c",
       "explanation": "The correct answer is: incur Key Points Let's look at the meaning of the given words. Drag : Pull someone or something along forcefully, roughly, or with difficulty. Reflect : To show, express, or be a sign of something. Incur : Become subject to something unwelcome or unpleasant as a result of one's own behaviour or actions. Proceed : To begin a course of action. So, as per the usage of the given words \" incur \" is the most appropriate option. The implied meaning of the sentence is: Road raged ",
-      "lucent_reference": "Trigonometry — Lucent Maths"
+      "lucent_reference": "Trigonometry — Lucent Maths",
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. All drivers are affected by road rage, whether they are directly or indirectly (1)___________.Individual coping qualities (2)____________ the behaviour of stressful drivers. Instead of being enraged over circumstances beyond their control, drivers (3)__________ learn to be patient. On the road, we must be (4) __________ to control our own emotions. Road raged drivers are also more likely to (5) __________ more traffic offences.<br><br><br>Select the most appropriate option to fill in blank number 5. Answers"
     }
   ],
   "pdf_path": "question_papers/2022/2022-12-02_shift-1_english.pdf"
