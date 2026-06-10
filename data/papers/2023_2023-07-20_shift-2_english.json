@@ -61,7 +61,7 @@
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Each vowel in the word \"FRETSAW\" is changed to the following letter in the letter in the English alphabetical series. In the newly formed word, how many alphabets are there in the English alphabetical series between the alphabet which is 3rd from the right and 1st from the right?",
+      "text": "Each vowel in the word \"FRETSAW\" is changed to the following letter in the English alphabetical series and each consonant is changed to the previous letter in the English alphabetical series. In the newly formed word, how many alphabets are there in the English alphabetical series between the alphabet which is 3rd from the right and 1st from the right?",
       "options": {
         "a": "Three",
         "b": "Four",
@@ -74,7 +74,7 @@
       "correct_answer": "a",
       "explanation": "Given: \"FRETSAW\" After changing each vowel in the word \"FRETSAW\" into the following letter in the English alphabetical series and each consonant is into the previous letter in the English alphabetical series. \"FRETSAW\" → EQFSRBV The third letter and the first letter from the right are R and V. Here, three letters S, T and U come between R and V. Hence, the correct answer is \"Option (1)\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Each vowel in the word &quot;FRETSAW&quot; is changed to the following letter in the letter in the English alphabetical series. In the newly formed word, how many alphabets are there in the English alphabetical series between the alphabet which is 3rd from the right and 1st from the right?"
+      "text_html": "Each vowel in the word &quot;FRETSAW&quot; is changed to the following letter in the English alphabetical series and each consonant is changed to the previous letter in the English alphabetical series. In the newly formed word, how many alphabets are there in the English alphabetical series between the alphabet which is 3rd from the right and 1st from the right?"
     },
     {
       "id": 3,
@@ -97,7 +97,7 @@
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-20_shift-2_english/q4_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-2_english/q4_opt_b.png",
@@ -110,14 +110,8 @@
       "correct_answer": "c",
       "explanation": "The mirror image of the given figure is : Hence, the correct answer is \"Option (3)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
-      "question_image": "img/papers/2023_2023-07-20_shift-2_english/q4_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-20_shift-2_english/q4_opt_a.png",
-        "b": "img/papers/2023_2023-07-20_shift-2_english/q4_opt_b.png",
-        "c": "img/papers/2023_2023-07-20_shift-2_english/q4_opt_c.png",
-        "d": "img/papers/2023_2023-07-20_shift-2_english/q4_opt_d.png"
-      }
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-20_shift-2_english/q4_question.png"
     },
     {
       "id": 5,
@@ -158,11 +152,11 @@
     {
       "id": 7,
       "section": "reasoning",
-      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-20_shift-2_english/q7_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-2_english/q7_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2023_2023-07-20_shift-2_english/q7_opt_c.png",
         "d": "img/papers/2023_2023-07-20_shift-2_english/q7_opt_d.png"
       },
       "marks": 2,
@@ -171,12 +165,13 @@
       "correct_answer": "b",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The next box is filled. From Figure (2) to (3): The next box is filled. From Figure (3) to (4): The next box is filled. From Figure (4) to Answer Figure (5): The next box is filled. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-20_shift-2_english/q7_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-20_shift-2_english/q7_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-2_english/q7_opt_b.png",
-        "d": "img/papers/2023_2023-07-20_shift-2_english/q7_opt_d.png"
+        "d": "img/papers/2023_2023-07-20_shift-2_english/q7_opt_d.png",
+        "c": "img/papers/2023_2023-07-20_shift-2_english/q7_opt_c.png"
       }
     },
     {
@@ -218,12 +213,12 @@
     {
       "id": 10,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given figure when the mirror is placed at 'AB' as shown.",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at 'AB' as shown. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-20_shift-2_english/q10_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-2_english/q10_opt_b.png",
         "c": "img/papers/2023_2023-07-20_shift-2_english/q10_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-20_shift-2_english/q10_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -231,12 +226,13 @@
       "correct_answer": "a",
       "explanation": "The mirror image of the given figure is : Hence, the correct answer is \"Option (1)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at &#x27;AB&#x27; as shown.",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at &#x27;AB&#x27; as shown. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-20_shift-2_english/q10_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-20_shift-2_english/q10_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-2_english/q10_opt_b.png",
-        "c": "img/papers/2023_2023-07-20_shift-2_english/q10_opt_c.png"
+        "c": "img/papers/2023_2023-07-20_shift-2_english/q10_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-2_english/q10_opt_d.png"
       }
     },
     {
@@ -314,7 +310,7 @@
     {
       "id": 15,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given combination when the mirror is placed at line MN as shown.",
+      "text": "Select the correct mirror image of the given combination when the mirror is placed at line MN as shown. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-20_shift-2_english/q15_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-2_english/q15_opt_b.png",
@@ -327,14 +323,8 @@
       "correct_answer": "b",
       "explanation": "The mirror image of the given figure is: Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given combination when the mirror is placed at line MN as shown.",
-      "question_image": "img/papers/2023_2023-07-20_shift-2_english/q15_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-20_shift-2_english/q15_opt_a.png",
-        "b": "img/papers/2023_2023-07-20_shift-2_english/q15_opt_b.png",
-        "c": "img/papers/2023_2023-07-20_shift-2_english/q15_opt_c.png",
-        "d": "img/papers/2023_2023-07-20_shift-2_english/q15_opt_d.png"
-      }
+      "text_html": "Select the correct mirror image of the given combination when the mirror is placed at line MN as shown. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-20_shift-2_english/q15_question.png"
     },
     {
       "id": 16,
@@ -371,19 +361,16 @@
       "explanation": "Here, we use the figure (2) and (3) to find opposite faces. In figures (2) and (3) faces showing 5 and 6 are common, which means the face showing 2 is opposite to the face showing 1. Here, the face showing 2 is opposite to the face showing 1 . Hence, the correct answer is \"Option (4)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing &#x27;1&#x27;.",
-      "question_image": "img/papers/2023_2023-07-20_shift-2_english/q17_question.png",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-20_shift-2_english/q17_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-20_shift-2_english/q17_question.png"
     },
     {
       "id": 18,
       "section": "reasoning",
-      "text": "Which figure should replace the question mark (?) if the series were to be continued?",
+      "text": "Which figure should replace the question mark (?) if the series were to be continued? a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-20_shift-2_english/q18_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-2_english/q18_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2023_2023-07-20_shift-2_english/q18_opt_c.png",
         "d": "img/papers/2023_2023-07-20_shift-2_english/q18_opt_d.png"
       },
       "marks": 2,
@@ -392,18 +379,19 @@
       "correct_answer": "a",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols move as shown below. From Figure (2) to (3): The symbols move as shown below. From Figure (3) to (4): The symbols move as shown below. From Figure (4) to Answer Figure (5): The symbols move as shown below. Hence, the correct answer is \"Option (1)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Which figure should replace the question mark (?) if the series were to be continued?",
+      "text_html": "Which figure should replace the question mark (?) if the series were to be continued? a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-20_shift-2_english/q18_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-20_shift-2_english/q18_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-2_english/q18_opt_b.png",
-        "d": "img/papers/2023_2023-07-20_shift-2_english/q18_opt_d.png"
+        "d": "img/papers/2023_2023-07-20_shift-2_english/q18_opt_d.png",
+        "c": "img/papers/2023_2023-07-20_shift-2_english/q18_opt_c.png"
       }
     },
     {
       "id": 19,
       "section": "reasoning",
-      "text": "Which two signs should be interchanged to make the given equation correct? 12 ÷ 5 - 8 × 2 + 14 = 70",
+      "text": "Which two signs should be interchanged to make the given equation correct? 12 ÷ 5 - 8 × 2 + 14 = 70 Answer: c ⇒ 12 + 5 - 1.142 ⇒ 17 - 1.142 = 15.85 Here, the equation is not satisfied. Hence, the correct answer is \"Option (3)\".",
       "options": {
         "a": "and +",
         "b": "+ and ×",
@@ -416,7 +404,7 @@
       "correct_answer": "c",
       "explanation": "Here, we use the BODMAS table given below: Given: ⇒ 12 ÷ 5 - 8 × 2 + 14 = 70 (1) - and + ⇒ 12 ÷ 5 - 8 × 2 + 14 = 70 After interchanging the signs: ⇒ 12 ÷ 5 + 8 × 2 - 14 = 70 Apply BODMAS rule: ⇒ 2.4 + 8 × 2 - 14 ⇒ 2.4 + 16 - 14 ⇒ 18.4 - 14 = 4.4 Here, the equation is not satisfied. (2) + and × ⇒ 12 ÷ 5 - 8 × 2 + 14 = 70 After interchanging the signs: ⇒ 12 ÷ 5 - 8 + 2 × 14 = 70 Apply BODMAS rule: ⇒ 2.4 - 8 + 2 × 14 ⇒ 2.4 - 8 + 28 ⇒ 30.4 - 8 = 22.4 Here, the equation is not satisfied. (3) ÷ and × ",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which two signs should be interchanged to make the given equation correct? 12 ÷ 5 - 8 × 2 + 14 = 70"
+      "text_html": "Which two signs should be interchanged to make the given equation correct? 12 ÷ 5 - 8 × 2 + 14 = 70 Answer: c ⇒ 12 + 5 - 1.142 ⇒ 17 - 1.142 = 15.85 Here, the equation is not satisfied. Hence, the correct answer is &quot;Option (3)&quot;."
     },
     {
       "id": 20,
@@ -511,7 +499,7 @@
     {
       "id": 25,
       "section": "reasoning",
-      "text": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair.",
+      "text": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair. General Awareness",
       "options": {
         "a": "(6, 1260)",
         "b": "(5, 600)",
@@ -524,7 +512,7 @@
       "correct_answer": "c",
       "explanation": "Logic: Second no. = [(First no)4 - (First no.)2] Checking all the given options: 1. (6, 1260) ⇒ [(6)4 - (6)2] ⇒ (1296 - 36) = 1260 2. (5, 600) ⇒ [(5)4 - (5)2] ⇒ (625 - 25) = 600 3. (7, 2050) ⇒ [(7)4 - (7)2] ⇒ (2401 - 49) = 2352 4. (4, 240) ⇒ [(4)4 - (4)2] ⇒ (256 - 16) = 240 Here, in (7, 2050) different logic is followed. Hence, the correct answer is \"Option (3)\". Logic: 2nd number is divisible with 1st number. Alternate Method 1. (6, 1260) ⇒ 1260 ÷ 6 = 215 2. (5, 600) ⇒ 600 ÷ 5 = 120 3.(7, 2050)",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair."
+      "text_html": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair. General Awareness"
     },
     {
       "id": 26,
@@ -565,7 +553,7 @@
     {
       "id": 28,
       "section": "gk",
-      "text": "Under whose reign was the maximum number of books in Persian on classical Indian Music written?",
+      "text": "Under whose reign was the maximum number of books in Persian on classical Indian Music written? Answer: d",
       "options": {
         "a": "Shah Jahan",
         "b": "Jahangir",
@@ -578,7 +566,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is Aurangzeb. Key Points Aurangzeb:- His reign saw the maximum number of books in Persian on classical Indian Music written. Aurangzeb was a patron of music and supported the development of classical Indian Music. Classical Indian Music:- It has a rich history and is deeply rooted in the Indian subcontinent's culture. Persian:- It was a significant language during the Mughal period and was widely used in administration and literature. Additional Information Jahangir:- Hewas al",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Under whose reign was the maximum number of books in Persian on classical Indian Music written?"
+      "text_html": "Under whose reign was the maximum number of books in Persian on classical Indian Music written? Answer: d"
     },
     {
       "id": 29,
@@ -961,7 +949,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "Which player among the following won double gold at the 4th Para Badminton National Championship in December 2021?",
+      "text": "Which player among the following won double gold at the 4th Para Badminton National Championship in December 2021? Quantitative Aptitude",
       "options": {
         "a": "Manoj Sarkar",
         "b": "Tarun Dhillon",
@@ -974,7 +962,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is Nitesh Kumar. Key Points Nitesh Kumar:- He won double gold at the 4th Para Badminton National Championship in December 2021. Para-Badminton:- It is a sport for athletes with physical impairments. The 4th Para Badminton National Championship was held in December 2021 in India. Additional Information Manoj Sarkar:- He is a para-badminton player from India who has won several medals in international tournaments. Pramod Bhagat:- He is an Indian para-badminton player who won gol",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Which player among the following won double gold at the 4th Para Badminton National Championship in December 2021?"
+      "text_html": "Which player among the following won double gold at the 4th Para Badminton National Championship in December 2021? Quantitative Aptitude"
     },
     {
       "id": 51,
@@ -1046,15 +1034,16 @@
       "correct_answer": "a",
       "explanation": "Given:- Funds from Donations = 35% of Rs. 10,00,000 (10 lacks) Funds from Government Agencies = 12% of Rs. 10,00,000 (10 lakh) Calculations:- Funds from Donations = (35/100) × 10,00,000 = Rs. 3,50,000 Funds from Government Agencies = (12/100) × 10,00,000 = Rs. 1,20,000 Difference = Funds from Donations - Funds from Government Agencies Difference ⇒ Rs. 3,50,000 - Rs. 1,20,000 = Rs. 2,30,000 ∴ The difference is Rs. 2,30,000.",
       "lucent_reference": "Data Interpretation — Lucent Maths",
-      "text_html": "Study the given pie - chart carefully and answer the following question. What is the difference between the funds (in Rs.) acquired by the school from donation and those from government agencies? The entire fund that school gets from different sources is equal to Rs. 10 lakh"
+      "text_html": "Study the given pie - chart carefully and answer the following question. What is the difference between the funds (in Rs.) acquired by the school from donation and those from government agencies? The entire fund that school gets from different sources is equal to Rs. 10 lakh",
+      "question_image": "img/papers/2023_2023-07-20_shift-2_english/q54_question.png"
     },
     {
       "id": 55,
       "section": "quant",
-      "text": "A and B can complete a piece of work in 12 days and 18 days, respectively. If they work at it alternatively, A beginning, in how many days will the work be finished? 15 ​3 2 15 ​3 1",
+      "text": "A and B can complete a piece of work in 12 days and 18 days, respectively. If they work at it alternatively, A beginning, in how many days will the work be finished? a. b. 15 ​3 2 15 ​3 1 c. d. 14 ​3 2 14 ​3 1",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-20_shift-2_english/q55_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-2_english/q55_opt_b.png",
         "c": "[Image/Figure option — refer to original paper PDF]",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
@@ -1064,7 +1053,11 @@
       "correct_answer": "d",
       "explanation": "Given:- A alone can do a piece of work in 12 days. B alone can complete it in 18 days Formula used:- Total work = efficiency × time taken Calculation:- Time Efficiency Total work A 12 3 36 B 18 2 So, Total work in 2 days = 3 + 2 = 5 unit Total work in 14 days = 5 × 7 = 35 unit Remaining work = 36 -35 = 1 unit As per the question, Now remaining the work from by the \"A\" = 1/3 Total days = 14 + 1/3 = ∴ The required answer is .",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "A and B can complete a piece of work in 12 days and 18 days, respectively. If they work at it alternatively, A beginning, in how many days will the work be finished? 15 ​3 2 15 ​3 1"
+      "text_html": "A and B can complete a piece of work in 12 days and 18 days, respectively. If they work at it alternatively, A beginning, in how many days will the work be finished? a. b. 15 ​3 2 15 ​3 1 c. d. 14 ​3 2 14 ​3 1",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-20_shift-2_english/q55_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-2_english/q55_opt_b.png"
+      }
     },
     {
       "id": 56,
@@ -1105,7 +1098,7 @@
     {
       "id": 58,
       "section": "quant",
-      "text": "A seller professes to sell his fruits at cost price but still gains %. How much does he give for 1 kg? 14 ​3 2 14 ​3 1 5 ​ 19 5",
+      "text": "A seller professes to sell his fruits at cost price but still gains %. How much does he give for 1 kg? 5 ​ 19 5",
       "options": {
         "a": "905 gm",
         "b": "5 gm",
@@ -1118,7 +1111,7 @@
       "correct_answer": "d",
       "explanation": "Detailed solution:- Let us assume the dealer purchases 1000 gm at Rs. 1000 Let the dealer purchase N gm at Rs. 1000 Gain percentage = (100/19)% Then, ⇒ 100/19 = [(1000 - N)/N] × 100 ⇒ N = 19000 - 19N ⇒ 20N = 19000 ⇒ N = 950 ∴ He uses a weight of 950 gm.",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "A seller professes to sell his fruits at cost price but still gains %. How much does he give for 1 kg? 14 ​3 2 14 ​3 1 5 ​ 19 5"
+      "text_html": "A seller professes to sell his fruits at cost price but still gains %. How much does he give for 1 kg? 5 ​ 19 5"
     },
     {
       "id": 59,
@@ -1195,7 +1188,7 @@
     {
       "id": 63,
       "section": "quant",
-      "text": "7.5 × 17.2 ÷ 8.6 + (59.5) of of 5 = ?",
+      "text": "7.5 × 17.2 ÷ 8.6 + (59.5) of of 5 = ? ​ − 17 1 ​2 7",
       "options": {
         "a": "1",
         "b": "2",
@@ -1208,12 +1201,12 @@
       "correct_answer": "a",
       "explanation": "Concept: Calculation: 7.5 × 17.2 ÷ 8.6 + (59.5) of of 5 ​ − 17 1 ​2 7 = 7.5 × 17.2 ÷ 8.6 + 3.5 - 17.5 ⇒ 7.5 × 2 + 3.5 - 17.5 ⇒ 15 + 3.5 - 17.5 ⇒ 15 - 14 ⇒ 1 The answer is 1.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "7.5 × 17.2 ÷ 8.6 + (59.5) of of 5 = ?"
+      "text_html": "7.5 × 17.2 ÷ 8.6 + (59.5) of of 5 = ? ​ − 17 1 ​2 7"
     },
     {
       "id": 64,
       "section": "quant",
-      "text": "A thief is chased by a policeman and distance between them is 3 km. The speed of policeman is 75 km/h and the speed of the thief is 60 km/h. The policeman will be able to catch the thief when the thief would have covered the distance of ____________ km. ​ − 17 1 ​2 7",
+      "text": "A thief is chased by a policeman and distance between them is 3 km. The speed of policeman is 75 km/h and the speed of the thief is 60 km/h. The policeman will be able to catch the thief when the thief would have covered the distance of ____________ km.",
       "options": {
         "a": "18",
         "b": "12",
@@ -1226,7 +1219,7 @@
       "correct_answer": "b",
       "explanation": "Given: Speed of the thief = 60 km/hr Speed of the policeman = 75 km/hr Formula used: Time = Distance/Speed Concept used: If two bodies are moving in the same direction at u m/s and v m/s, (u > v) Then the relative speed of the first body with respect to the second body = (u - v) m/s. Calculation: The relative speed between police and thief = (75 - 60) = 15 km/hr ⇒ Distance between police and thief = 3 km ⇒ Time taken = Distance/Relative Speed ⇒ Time taken = 3/15 = 1/5 ⇒ Time taken = 1/5 × 60 min",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "A thief is chased by a policeman and distance between them is 3 km. The speed of policeman is 75 km/h and the speed of the thief is 60 km/h. The policeman will be able to catch the thief when the thief would have covered the distance of ____________ km. ​ − 17 1 ​2 7"
+      "text_html": "A thief is chased by a policeman and distance between them is 3 km. The speed of policeman is 75 km/h and the speed of the thief is 60 km/h. The policeman will be able to catch the thief when the thief would have covered the distance of ____________ km."
     },
     {
       "id": 65,
@@ -1285,7 +1278,7 @@
     {
       "id": 68,
       "section": "quant",
-      "text": "If , find the value of . 69.",
+      "text": "If , find the value of .",
       "options": {
         "a": "cos 2A",
         "b": "sin A",
@@ -1298,17 +1291,17 @@
       "correct_answer": "a",
       "explanation": "Formula used (x + y)2 = x2 + y2 + 2xy Calculation According to the question: Divide the expression by 5. = y + 1/y = 11/5 Squaring both sides = y2 + 1/y2 + 2 = 121/25 = y2 + 1/y2 = 121/25 - 2 = y2 + 1/y2 = 71/25 = y2 + 1/y2 = 2(21/25) The answer is 2 (21/25).",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "If , find the value of . 69."
+      "text_html": "If , find the value of ."
     },
     {
       "id": 70,
       "section": "quant",
       "text": "Find the value of sin (50 + θ) - cos (40 - θ). (5y + ​) = y 5 11 (y + 2 ​) y21 2 ​ 25 21 1 ​ 25 21 3 ​ 25 21 4 ​ 25 21 ​ =? 1+tan A 2 2 tan A ​2 1",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "1",
-        "c": "0",
-        "d": "1"
+        "a": "img/papers/2023_2023-07-20_shift-2_english/q70_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-2_english/q70_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-2_english/q70_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-2_english/q70_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1316,7 +1309,13 @@
       "correct_answer": "c",
       "explanation": "Formula used: sin(90-θ) = cos θ cos(90-θ) = sin θ Calculation: sin (50° +θ) - cos (40° - θ) = sin( 90 - (40 -θ)) - cos(40 - θ) = cos(40 -θ) - cos(40- θ) = 0 ​ =? 1+tan A 2 2 tan A ∴ The correct answer is 0.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "Find the value of sin (50 + θ) - cos (40 - θ). (5y + ​) = y 5 11 (y + 2 ​) y21 2 ​ 25 21 1 ​ 25 21 3 ​ 25 21 4 ​ 25 21 ​ =? 1+tan A 2 2 tan A ​2 1"
+      "text_html": "Find the value of sin (50 + θ) - cos (40 - θ). (5y + ​) = y 5 11 (y + 2 ​) y21 2 ​ 25 21 1 ​ 25 21 3 ​ 25 21 4 ​ 25 21 ​ =? 1+tan A 2 2 tan A ​2 1",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-20_shift-2_english/q70_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-2_english/q70_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-2_english/q70_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-2_english/q70_opt_d.png"
+      }
     },
     {
       "id": 71,
@@ -1370,17 +1369,18 @@
       "correct_answer": "d",
       "explanation": "Calculation = 3276/4550 × 100 = 18/25 × 100 = 72% The answer is 72%",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "Study the given bar graph carefully and answer the following question. The demand of Company P is what percentage of the demand of Company Q?"
+      "text_html": "Study the given bar graph carefully and answer the following question. The demand of Company P is what percentage of the demand of Company Q?",
+      "question_image": "img/papers/2023_2023-07-20_shift-2_english/q73_question.png"
     },
     {
       "id": 74,
       "section": "quant",
-      "text": "A man can finish a work in 10 days and a woman can finish it in 12 days. In how many days will the work be finished by a man and a woman, working together every day? ​ 10 61 ​ 10 31 ​ 11 30 ​ 11 60",
+      "text": "A man can finish a work in 10 days and a woman can finish it in 12 days. In how many days will the work be finished by a man and a woman, working together every day?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-20_shift-2_english/q74_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-2_english/q74_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-2_english/q74_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-2_english/q74_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1388,13 +1388,19 @@
       "correct_answer": "d",
       "explanation": "Given A man can finish a work in 10 days and a woman can finish it in 12 days. Concept used Total work = Number of days × Efficiency Calculation Work done by man in one day = 1/10 Work done by a woman in one day = 1/12 Together they will do in: 1/10 + 1/12 = 11/60 They will together complete the work in = 60/11 days The answer is 60/11 days. Alternate Method Time Total work Efficiency 10 60 6 12 5 They will together complete the work in = 60/(6 + 5) = 60/11 days.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "A man can finish a work in 10 days and a woman can finish it in 12 days. In how many days will the work be finished by a man and a woman, working together every day? ​ 10 61 ​ 10 31 ​ 11 30 ​ 11 60",
-      "question_image": "img/papers/2023_2023-07-20_shift-2_english/q74_question.png"
+      "text_html": "A man can finish a work in 10 days and a woman can finish it in 12 days. In how many days will the work be finished by a man and a woman, working together every day?",
+      "question_image": "img/papers/2023_2023-07-20_shift-2_english/q74_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-20_shift-2_english/q74_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-2_english/q74_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-2_english/q74_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-2_english/q74_opt_d.png"
+      }
     },
     {
       "id": 75,
       "section": "quant",
-      "text": "A shopkeeper offers three schemes as given below to sell a particular type of product. Which of the following schemes offer(s) the maximum discount percentage?",
+      "text": "A shopkeeper offers three schemes as given below to sell a particular type of product. Which of the following schemes offer(s) the maximum discount percentage? A. Buy 6, get 4 free B. Buy 5, get 5 free C. Two successive discounts of 18% and 24%",
       "options": {
         "a": "Only B",
         "b": "Only A",
@@ -1407,7 +1413,7 @@
       "correct_answer": "a",
       "explanation": "Formula used: Effective discount = x + y - (x × y)/100 effective discount = (Article get free)/(Total articles) × 100 Calculation: Scheme A. Buy 6 get 4 free So, effective discount for scheme A is = (Article get free)/(Total articles) × 100 = 4/(6 + 4) × 100 = 40% Scheme B. Buy 5 get 5 free So, effective discount for scheme B is = (Article get free)/(Total articles) × 100 = 5/(5 + 5 ) × 100 = 50% Scheme C. Two successive discounts of 18% and 24% = 18 + 24 - (18 × 24)/100 = 42 - 4.32 = 37.68% B h",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "A shopkeeper offers three schemes as given below to sell a particular type of product. Which of the following schemes offer(s) the maximum discount percentage?"
+      "text_html": "A shopkeeper offers three schemes as given below to sell a particular type of product. Which of the following schemes offer(s) the maximum discount percentage? A. Buy 6, get 4 free B. Buy 5, get 5 free C. Two successive discounts of 18% and 24%"
     },
     {
       "id": 76,
@@ -1443,7 +1449,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"Discouraged.\" Key Points The word 'encouraged' means to give support, confidence or hope to someone. ((किसी को) प्रोत्‍साहित करना; (किसी की) हिम्‍मत बढ़ाना) Example:The teacher encouraged her students to ask questions. The word \"discouraged\" means to dissuade or persuade someone not to do something. ((किसी व्‍यक्ति को) निरुत्‍साहित करना (यह समझाते हुए कि सफलता नहीं मिलेगी)) Example:She discouraged me. In the given sentence, the mother always supported the idea of early mar",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Direction: Select the most appropriate ANTONYM of the underlined word. Her mother always encouragedthe idea of early marriage."
+      "text_html": "Direction: Select the most appropriate ANTONYM of the underlined word. Her mother always <strong><u>encouraged</u></strong>the idea of early marriage."
     },
     {
       "id": 78,
@@ -1461,7 +1467,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is \"Indifference.\" Key Points \"Apathy\" means lack of interest, enthusiasm, or concern. (उदासीनता, अनिच्‍छा) Example:To this list, one might well add apathy, disrespect, recklessness, insensitivity, and dishonesty. \"Indifference\" means lack of interest, concern, or sympathy. (व्‍यक्ति या वस्‍तु के प्रति रुचि या भावना में कमी; उदासीनता) Example:He has always shown indifference to the needs of others. Both words convey a sense of disinterest, but apathy is a more extreme form of ",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Direction: Select the most appropriate synonym of the given word. Apathy"
+      "text_html": "Direction: Select the most appropriate synonym of the given word. <strong><u>Apathy</u></strong>"
     },
     {
       "id": 79,
@@ -1520,7 +1526,7 @@
     {
       "id": 82,
       "section": "english",
-      "text": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. lasted for the year. studied the design of the house carefully for a fortnight. movie. He broke into the house one afternoon.",
+      "text": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. He used to commit one theft a year on average. The stolen money lasted for the year.\nB. He chose the house at Shotover Grange to commit his next burglary. He studied the design of the house carefully for a fortnight.\nC. He found that the family had gone to London and the servants to the movie. He broke into the house one afternoon.\nD. He hoped to get fifteen thousand pounds worth of jewels from the safe.",
       "options": {
         "a": "ABCD",
         "b": "DCBA",
@@ -1533,13 +1539,13 @@
       "correct_answer": "a",
       "explanation": "The correct answer is Option (1) i.e. \"ABCD.\" Key Points Sentence A introduces the character's annual theft habit. Sentence B details the planning for the next theft. Sentence C describes the act of burglary. Sentence D reveals the objective of the theft. The correct answer is \"A-B-C-D.\" Complete passage: He used to commit one theft a year on average. The stolen money lasted for the year. He chose the house at Shotover Grange to commit his next burglary. He studied the design of the house carefu",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. lasted for the year. studied the design of the house carefully for a fortnight. movie. He broke into the house one afternoon.",
+      "text_html": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. He used to commit one theft a year on average. The stolen money lasted for the year.<br>B. He chose the house at Shotover Grange to commit his next burglary. He studied the design of the house carefully for a fortnight.<br>C. He found that the family had gone to London and the servants to the movie. He broke into the house one afternoon.<br>D. He hoped to get fifteen thousand pounds worth of jewels from the safe.",
       "question_image": "img/papers/2023_2023-07-20_shift-2_english/q82_question.png"
     },
     {
       "id": 83,
       "section": "english",
-      "text": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. are no longer feared. has been the drop in the death rate. people.",
+      "text": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. Chronic infections such as typhoid, chickenpox and others, for example, are no longer feared.\nB. A factor contributing to the rapid rise of the population in recent years has been the drop in the death rate.\nC. Because of medical breakthroughs, the death rate has decreased.\nD. In 2001, the death rate in India was approximately 8.5 per thousand people.",
       "options": {
         "a": "BDCA",
         "b": "DBCA",
@@ -1552,10 +1558,8 @@
       "correct_answer": "a",
       "explanation": "The correct answer is 1) BDCA. Key Points B is the introductory sentence that introduces the topic of the paragraph, which is the drop in the death rate. D provides additional information about the drop in the death rate, stating that it was approximately 8.5 per thousand people in India in 2001. C explains the reason for the drop in the death rate, which is medical breakthroughs. A is the concluding sentence that summarizes the main point of the paragraph, which is that chronic infections are n",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. are no longer feared. has been the drop in the death rate. people.",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-20_shift-2_english/q83_opt_d.png"
-      }
+      "text_html": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. Chronic infections such as typhoid, chickenpox and others, for example, are no longer feared.<br>B. A factor contributing to the rapid rise of the population in recent years has been the drop in the death rate.<br>C. Because of medical breakthroughs, the death rate has decreased.<br>D. In 2001, the death rate in India was approximately 8.5 per thousand people.",
+      "question_image": "img/papers/2023_2023-07-20_shift-2_english/q83_question.png"
     },
     {
       "id": 84,
@@ -1596,7 +1600,7 @@
     {
       "id": 86,
       "section": "english",
-      "text": "Direction: Parts of the following sentence have been given as options. One of them may contain an error. Select the part that contains the error from the given options. If you don't find any error, mark 'No error' as your answer. You can fool some of the people all the time, and all the people some of the time; but you cannot fool all the people all the time. 87. Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. population as of February 2019. Dhan Yojana (PMJDY) makes services like banking, remittance, and insurance accessible to every Indian at a reasonable price. Aadhaar Biometric Identification, and Mobile Telecommunications- India is on the verge of a social revolution.",
+      "text": "Direction: Parts of the following sentence have been given as options. One of them may contain an error. Select the part that contains the error from the given options. If you don't find any error, mark 'No error' as your answer. You can fool some of the people all the time, and all the people some of the time; but you cannot fool all the people all the time. 87. Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. There are 1.52 billion Aadhaar cards given to the whole population as of February 2019.\nB. A financial inclusion programme called the Prime Minister's Jan Dhan Yojana (PMJDY) makes services like banking, remittance, and insurance accessible to every Indian at a reasonable price.\nC. Under the acronym JAM-Jan Dhan Yojana for Financial Inclusion, Aadhaar Biometric Identification, and Mobile Telecommunications- India is on the verge of a social revolution.\nD. Beneficiaries may open an account with no balance.",
       "options": {
         "a": "ABCD",
         "b": "BCDA",
@@ -1609,10 +1613,8 @@
       "correct_answer": "a",
       "explanation": "The correct answer is \"No error.\" Key Points The sentence is grammatically correct and makes logical sense. The use of the semicolon ( ; ) is appropriate to separate the two independent clauses. The phrase \"some of the time\" is used correctly to indicate that not all people can be fooled all the time. There are no errors in subject-verb agreement or word choice. The correct answer is Option 1.",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Direction: Parts of the following sentence have been given as options. One of them may contain an error. Select the part that contains the error from the given options. If you don&#x27;t find any error, mark &#x27;No error&#x27; as your answer. You can fool some of the people all the time, and all the people some of the time; but you cannot fool all the people all the time. 87. Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. population as of February 2019. Dhan Yojana (PMJDY) makes services like banking, remittance, and insurance accessible to every Indian at a reasonable price. Aadhaar Biometric Identification, and Mobile Telecommunications- India is on the verge of a social revolution.",
-      "option_images": {
-        "c": "img/papers/2023_2023-07-20_shift-2_english/q86_opt_c.png"
-      }
+      "text_html": "Direction: Parts of the following sentence have been given as options. One of them may contain an error. Select the part that contains the error from the given options. If you don&#x27;t find any error, mark &#x27;No error&#x27; as your answer. You can fool some of the people all the time, and all the people some of the time; but you cannot fool all the people all the time. 87. Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. There are 1.52 billion Aadhaar cards given to the whole population as of February 2019.<br>B. A financial inclusion programme called the Prime Minister&#x27;s Jan Dhan Yojana (PMJDY) makes services like banking, remittance, and insurance accessible to every Indian at a reasonable price.<br>C. Under the acronym JAM-Jan Dhan Yojana for Financial Inclusion, Aadhaar Biometric Identification, and Mobile Telecommunications- India is on the verge of a social revolution.<br>D. Beneficiaries may open an account with no balance.",
+      "question_image": "img/papers/2023_2023-07-20_shift-2_english/q86_question.png"
     },
     {
       "id": 88,
@@ -1630,7 +1632,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"Careful.\" Key Points \"Diligent\" means showing care and effort in one's work or duties. (परिश्रमी, सावधान और कर्मठ) Example: She was a diligent student who always completed her assignments on time. \"Careful\" means thinking about what you are doing so that you do not have an accident or make mistakes, etc. (सावधान, ख़बरदार, सतर्क) Example:Norman is a careful driver. Therefore, the most appropriate synonym for the given word is \"Careful.\" The correct answer is option 4. Addit",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. Diligent"
+      "text_html": "Select the most appropriate synonym of the given word. <strong><u>Diligent</u></strong>"
     },
     {
       "id": 89,
@@ -1648,7 +1650,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"Below.\" Key Points The word \"above\" means higher in position or rank, so the antonym would be a word that means lower in position or rank. (उच्‍चतर स्‍थान में; ऊपर) Example:The people in the flat above make a lot of noise. \"Below\" means at a lower level or position than something else. (किसी वस्‍तु या व्‍यक्ति से नीचे या निचले स्‍तर पर) Example: The temperature fell below freezing during the night. \"Below\" is the correct antonym of \"above.\" The correct answer is Option 4. ",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Direction: Select the most appropriate ANTONYM of the underlined word. They live in the apartment aboveours."
+      "text_html": "Direction: Select the most appropriate ANTONYM of the underlined word. They live in the apartment <strong><u>above</u></strong>ours."
     },
     {
       "id": 90,
@@ -1666,7 +1668,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"notable.\" Key Points The word \"noticeable\" means able to be noticed or seen. (जो सहज ही दिखाई पड़े या जिस पर सहज ही ध्यान जाए, स्‍पष्‍ट या ध्यानाकर्षक) Example:The scar from the accident was hardly noticeable. \"Notable\" means worthy of attention or remarkable. ((पर्याप्त रोचक या महत्वपूर्ण होने के कारण) ध्यान देने योग्‍य) Example: The area is notable for its wildlife. The correct word choice depends on the intended meaning of the sentence. In this case, \"notable\" is a bett",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Direction: Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select &#x27;No substitution&#x27;. Many noticeable people were present at the function."
+      "text_html": "Direction: Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select 'No substitution'. Many <strong><u>noticeable</u></strong> people were present at the function."
     },
     {
       "id": 91,
@@ -1720,12 +1722,12 @@
       "correct_answer": "c",
       "explanation": "The correct answer is \"careless.\" Key Points The word 'meticulous' means showing great attention to detail; very careful and precise. (ब्‍योरों पर बहुत ध्‍यान देने वाला या ब्‍योरों को बहुत ध्यान से दिखाने वाला; बहुत सतर्क, अति सावधान) Example:Many hours of meticulous preparation have gone into writing the book. \"Careless\" means not giving sufficient attention or thought to avoid harm or errors. (असावधान, लापरवाह) Example:He is a careless boy. The sentence suggests that Aditi is very careful and ",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Direction: Select the most appropriate ANTONYM of the underlined word in the given sentence. Aditi is meticulousby nature."
+      "text_html": "Direction: Select the most appropriate ANTONYM of the underlined word in the given sentence. Aditi is <strong><u>meticulous</u></strong>by nature."
     },
     {
       "id": 94,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. migrations. ground or the air, although biological control approaches are also making great strides. where swarms tend to form have lately allowed control measures to be implemented at an earlier stage. 95. Direction: Select the INCORRECTLY spelt word.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. Swarms have wreaked havoc on crops and caused famines and mass migrations.\nB. Since prehistoric times, locusts have caused plagues.\nC. Traditional methods of control rely on the use of pesticides from the ground or the air, although biological control approaches are also making great strides.\nD. Changes in agricultural practices and improved observation of areas where swarms tend to form have lately allowed control measures to be implemented at an earlier stage. 95. Direction: Select the INCORRECTLY spelt word.",
       "options": {
         "a": "Erase",
         "b": "Dredge",
@@ -1738,7 +1740,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is option 2) BADC. Rearranging the sentences gives us: Key Points B. Since prehistoric times, locusts have caused plagues. A. Swarms have wreaked havoc on crops and caused famines and mass migrations. D. Changes in agricultural practices and improved observation of areas where swarms tend to form have lately allowed control measures to be implemented at an earlier stage. C. Traditional methods of control rely on the use of pesticides from the ground or the air, although biolog",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. migrations. ground or the air, although biological control approaches are also making great strides. where swarms tend to form have lately allowed control measures to be implemented at an earlier stage. 95. Direction: Select the INCORRECTLY spelt word.",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. Swarms have wreaked havoc on crops and caused famines and mass migrations.<br>B. Since prehistoric times, locusts have caused plagues.<br>C. Traditional methods of control rely on the use of pesticides from the ground or the air, although biological control approaches are also making great strides.<br>D. Changes in agricultural practices and improved observation of areas where swarms tend to form have lately allowed control measures to be implemented at an earlier stage. 95. Direction: Select the INCORRECTLY spelt word.",
       "question_image": "img/papers/2023_2023-07-20_shift-2_english/q94_question.png"
     },
     {

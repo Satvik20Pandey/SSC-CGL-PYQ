@@ -46,7 +46,7 @@
       "text": "Select the figure from the options that can replace the question mark (?) and complete the given pattern.",
       "options": {
         "a": "img/papers/2023_2023-07-26_shift-1_english/q1_opt_a.png",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "b": "img/papers/2023_2023-07-26_shift-1_english/q1_opt_b.png",
         "c": "img/papers/2023_2023-07-26_shift-1_english/q1_opt_c.png",
         "d": "img/papers/2023_2023-07-26_shift-1_english/q1_opt_d.png"
       },
@@ -61,13 +61,14 @@
       "option_images": {
         "a": "img/papers/2023_2023-07-26_shift-1_english/q1_opt_a.png",
         "c": "img/papers/2023_2023-07-26_shift-1_english/q1_opt_c.png",
-        "d": "img/papers/2023_2023-07-26_shift-1_english/q1_opt_d.png"
+        "d": "img/papers/2023_2023-07-26_shift-1_english/q1_opt_d.png",
+        "b": "img/papers/2023_2023-07-26_shift-1_english/q1_opt_b.png"
       }
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Which of the following numbers will replace the question mark (?) in the given series? 8, 14, ?, 44, 68, 98, 134",
+      "text": "Which of the following numbers will replace the question mark (?) in the given series? 8, 14, ?, 44, 68, 98, 134 Circuit",
       "options": {
         "a": "20",
         "b": "28",
@@ -80,12 +81,12 @@
       "correct_answer": "d",
       "explanation": "Logic : Consecutive multiple of (6) are added subsequently. So, the series here is : 8 + 6 = 14 14 +12 = 26 26 + 18 = 44 44 + 24 = 68 68 + 30 = 98 98 + 36 = 134 Hence, \"26\" is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which of the following numbers will replace the question mark (?) in the given series? 8, 14, ?, 44, 68, 98, 134"
+      "text_html": "Which of the following numbers will replace the question mark (?) in the given series? 8, 14, ?, 44, 68, 98, 134 Circuit"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Which two signs should be interchanged to make the given equation correct? 13 × 6 + 24 ÷ 6 - 17 = 91",
+      "text": "Which two signs should be interchanged to make the given equation correct? 13 × 6 + 24 ÷ 6 - 17 = 91 Citrus",
       "options": {
         "a": "÷ and +",
         "b": "+ and ×",
@@ -98,12 +99,12 @@
       "correct_answer": "d",
       "explanation": "Given equation : 13 × 6 + 24 ÷ 6 - 17 = 91 Now, by interchanging the signs Option - (1) : ÷ and + 13 × 6 + 24 ÷ 6 - 17 = 91 ⇒ 13 × 6 ÷ 24 + 6 - 17 = 91 13 × 0.25 + 6 - 17 = 91 3.25 + 6 - 17 = 91 9.25 - 17 = 91 7.75 ≠ 91 (LHS ≠ RHS) Option - (2) : + and × 13 × 6 + 24 ÷ 6 - 17 = 91 ⇒ 13 + 6 × 24 ÷ 6 - 17 = 91 13 + 6 ×3 - 17 = 91 13 + 18 - 17 = 91 31 - 17 = 91 14 ≠ 91 (LHS ≠ RHS) Option - (3) : ÷ and × 13 × 6 + 24 ÷ 6 - 17 = 91 ⇒ 13 ÷ 6 + 24 × 6 - 17 = 91 2.16 + 24 × 6 - 17 = 91 2.16 + 144 - 17 = 9",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which two signs should be interchanged to make the given equation correct? 13 × 6 + 24 ÷ 6 - 17 = 91"
+      "text_html": "Which two signs should be interchanged to make the given equation correct? 13 × 6 + 24 ÷ 6 - 17 = 91 Citrus"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 5 : 127 :: 9 : ? :: 7 : 247",
+      "text": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 5 : 127 :: 9 : ? :: 7 : 247 Cinnamon",
       "options": {
         "a": "417",
         "b": "470",
@@ -116,7 +117,7 @@
       "correct_answer": "c",
       "explanation": "Logic : (Square of 1st number × 5) = (2nd number - 2) So, 5 : 127 × 5 = 127 - 2 (5)2 25 × 5 = 125 125 = 125 (LHS = RHS) And, 7 : 247 × 5 = 247 - 2 49 × 5 = 245 245 = 245 (LHS = RHS) Similarly. 9 : ? × 5 = ? - 2 81 × 5 = ? - 2 405 + 2 = ? 407 = ? Hence, \"407\" is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 5 : 127 :: 9 : ? :: 7 : 247"
+      "text_html": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 5 : 127 :: 9 : ? :: 7 : 247 Cinnamon"
     },
     {
       "id": 5,
@@ -135,23 +136,17 @@
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For 'V' element → Shifting forward and backward alternately. Rotation of 90º anti-clockwise alternately. 2) For ' (7)2 (9)2 ' element → Shifting backward and forward alternately. Rotation of 90º anti-clockwise alternately. 3) For ' ' element → Shifting in clockwise direction alternately. Rotation of 90º clockwise alternately. 4) For ' ' element → Shifting clockwise direction alternately. Flipping",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
-      "question_image": "img/papers/2023_2023-07-26_shift-1_english/q5_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-26_shift-1_english/q5_opt_a.png",
-        "b": "img/papers/2023_2023-07-26_shift-1_english/q5_opt_b.png",
-        "c": "img/papers/2023_2023-07-26_shift-1_english/q5_opt_c.png",
-        "d": "img/papers/2023_2023-07-26_shift-1_english/q5_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-26_shift-1_english/q5_question.png"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "Which two numbers and two signs should be interchanged in the following equation to make it correct? 4 + 2 ÷ 7 + 8 × 9 = 25",
+      "text": "Which two numbers and two signs should be interchanged in the following equation to make it correct? 4 + 2 ÷ 7 + 8 × 9 = 25 Citizen",
       "options": {
-        "a": "4 and 9, + and ×",
-        "b": "4 and 7, ÷ and ×",
-        "c": "4 and 9, ÷ and ×",
-        "d": "4 and 7, + and ×"
+        "a": "2, 1, 5, 4, 3, 6",
+        "b": "4, 2, 1, 5, 6, 3",
+        "c": "4, 5, 2, 1, 6, 3",
+        "d": "4, 2, 5, 1, 6, 3"
       },
       "marks": 2,
       "negative": 0.5,
@@ -159,7 +154,7 @@
       "correct_answer": "c",
       "explanation": "Given equation : 4 + 2 ÷ 7 + 8 × 9 = 25 Now, by interchanging the signs and numbers: Option - (1) : 4 and 9, + and × 4 + 2 ÷ 7 + 8 × 9 = 25 ⇒ 9 ×2 ÷ 7× 8 + 4 = 25 9 ×0.28 × 8 + 4 = 25 20.16 + 4 = 25 24.16 ≠ 25 (LHS ≠ RHS) Option - (2) : 4 and 7, ÷ and × 4 + 2 ÷ 7 + 8 × 9 = 25 ⇒ 7 + 2 × 4 + 8 ÷ 9 = 25 7 + 2 × 4 + 0.88 = 25 7 + 8 + 0.88 = 25 15.88 ≠ 25 (LHS ≠ RHS) Option - (3) : 4 and 9, ÷ and × 4 + 2 ÷ 7 + 8 × 9 = 25 ⇒ 9 + 2 × 7 + 8 ÷ 4 = 25 9 + 2 × 7 + 2 = 25 9 + 14 + 2 = 25 25 = 25 (LHS = RHS) ",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which two numbers and two signs should be interchanged in the following equation to make it correct? 4 + 2 ÷ 7 + 8 × 9 = 25"
+      "text_html": "Which two numbers and two signs should be interchanged in the following equation to make it correct? 4 + 2 ÷ 7 + 8 × 9 = 25 Citizen"
     },
     {
       "id": 7,
@@ -254,7 +249,7 @@
     {
       "id": 12,
       "section": "reasoning",
-      "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "text": "A paper is folded and cut as shown below. How will it appear when unfolded? d.",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
         "b": "[Image/Figure option — refer to original paper PDF]",
@@ -267,7 +262,7 @@
       "correct_answer": "a",
       "explanation": "According to given figure: The figure will appear when it is opened as follows: Hence, \"Option - (1)\" is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded? d.",
       "question_image": "img/papers/2023_2023-07-26_shift-1_english/q12_question.png",
       "option_images": {
         "d": "img/papers/2023_2023-07-26_shift-1_english/q12_opt_d.png"
@@ -435,14 +430,12 @@
       "explanation": "The set of words that best represented by the given Venn diagram is shown below: 1) Shoes, Watches, Goggles - All the items are of different category ⇒ Option - 1 eliminated 2) Spectacles, Pens, Diaries - All the items are of different category ⇒ Option - 2 eliminated 3) Reptiles, Snakes, Lizards - Snakes and lizards comes under the category of reptiles therefore whole snakes and lizards will come in reptiles. Both snakes and lizards are different subsets of reptiles therefore is no common part ",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
       "text_html": "Select the set of classes the relationship among which is best illustrated by the Venn diagram given below.",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-26_shift-1_english/q22_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-26_shift-1_english/q22_question.png"
     },
     {
       "id": 23,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-26_shift-1_english/q23_opt_a.png",
         "b": "img/papers/2023_2023-07-26_shift-1_english/q23_opt_b.png",
@@ -455,14 +448,8 @@
       "correct_answer": "a",
       "explanation": "The correct mirror image of the given combination when mirror is placed at MN is as shown below: Detailed Explanation: The line MN is the mirror The word \"ESRN4qmk7\" the third letter is \"R\". So, the mirror image should be \" \" ⇒ Option 2 is eliminated. The word \"ESRN4qmk7\" the fifth digit is \"4\". So, the mirror image should be \" \" ⇒ Option 3 is eliminated.. The word \"ESRN4qmk7\" the eighth letter is \"k\". So, the mirror image should be \" \" ⇒ Option 4 is eliminated. Hence, the correct answer is \"Opt",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
-      "question_image": "img/papers/2023_2023-07-26_shift-1_english/q23_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-26_shift-1_english/q23_opt_a.png",
-        "b": "img/papers/2023_2023-07-26_shift-1_english/q23_opt_b.png",
-        "c": "img/papers/2023_2023-07-26_shift-1_english/q23_opt_c.png",
-        "d": "img/papers/2023_2023-07-26_shift-1_english/q23_opt_d.png"
-      }
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-26_shift-1_english/q23_question.png"
     },
     {
       "id": 24,
@@ -485,7 +472,7 @@
     {
       "id": 25,
       "section": "reasoning",
-      "text": "Select the option figure which is embedded in the given figure (Rotation is NOT allowed).",
+      "text": "Select the option figure which is embedded in the given figure (Rotation is NOT allowed). General Awareness",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
         "b": "[Image/Figure option — refer to original paper PDF]",
@@ -498,7 +485,8 @@
       "correct_answer": "b",
       "explanation": "Given: The image must not to be rotated Hence, the correct answer is \"Option - (2)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option figure which is embedded in the given figure (Rotation is NOT allowed)."
+      "text_html": "Select the option figure which is embedded in the given figure (Rotation is NOT allowed). General Awareness",
+      "question_image": "img/papers/2023_2023-07-26_shift-1_english/q25_question.png"
     },
     {
       "id": 26,
@@ -521,7 +509,7 @@
     {
       "id": 27,
       "section": "gk",
-      "text": "What was the prime target of the first five-year plan of India?",
+      "text": "What was the prime target of the first five-year plan of India? Answer: a Funds earmarked for industrial development had to be used for the war effort. The result was that this plan period was also no better than the third five-year plan.",
       "options": {
         "a": "Development of agriculture",
         "b": "Development of industries",
@@ -534,7 +522,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is Development of agriculture. Key Points First Five year Plan 1st five-year plan was for the period of 1951 to 1956. The prime target of the first five-year plan of India was the Development of agriculture. The target Growth was 2.1 % and the Actual Growth was 3.6 %. It was based on Harrod-Domar. The influx of refugees, severe food shortage & mounting inflation confronted the country at the onset of the first five-year plan. Additional Information Second Five Year Plan (1956-",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "What was the prime target of the first five-year plan of India?"
+      "text_html": "What was the prime target of the first five-year plan of India? Answer: a Funds earmarked for industrial development had to be used for the war effort. The result was that this plan period was also no better than the third five-year plan."
     },
     {
       "id": 28,
@@ -935,7 +923,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "Match the columns (As per Census 2011). States Demographic Characteristics 1. Kerala Highest sex ratio 2. Haryana Lowest sex ratio 3. Goa Highest percentage share of urban population",
+      "text": "Match the columns (As per Census 2011). States Demographic Characteristics 1. Kerala a. Highest sex ratio 2. Haryana b. Lowest sex ratio 3. Goa c. Highest percentage share of urban population Quantitative Aptitude",
       "options": {
         "a": "(1) - (a), (2) - (b), (3) - (c)",
         "b": "(1) - (b), (2) - (a), (3) - (c)",
@@ -948,17 +936,17 @@
       "correct_answer": "a",
       "explanation": "The correct option is (1) - (a), (2) - (b), (3) - (c). Key Points As per the 2011 census, the State of Kerala had the highest sex ratio in India. Kerala with 1084 has the highest sex ratio. Haryana state has the lowest sex ratio(879) in India. Goa has the highest percentage share of the urban population (62%). Additional Information The Indian Census is the largest single source of a variety of statistical information on different characteristics of the people of India. The first census of India",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Match the columns (As per Census 2011). States Demographic Characteristics 1. Kerala Highest sex ratio 2. Haryana Lowest sex ratio 3. Goa Highest percentage share of urban population"
+      "text_html": "Match the columns (As per Census 2011). States Demographic Characteristics 1. Kerala a. Highest sex ratio 2. Haryana b. Lowest sex ratio 3. Goa c. Highest percentage share of urban population Quantitative Aptitude"
     },
     {
       "id": 51,
       "section": "quant",
       "text": "A vessel is filled with liquid, 5 parts of which are water and 11 parts syrup. What part of the mixture must be drawn off and replaced with water so that the mixture may be syrup and water in the ratio 3 ∶ 2?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-26_shift-1_english/q51_opt_a.png",
+        "b": "img/papers/2023_2023-07-26_shift-1_english/q51_opt_b.png",
+        "c": "img/papers/2023_2023-07-26_shift-1_english/q51_opt_c.png",
+        "d": "img/papers/2023_2023-07-26_shift-1_english/q51_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -966,17 +954,23 @@
       "correct_answer": "b",
       "explanation": "Given: A vessel is filled with liquid, 5 parts of which are water and 11 parts syrup. Explanation: Let initially the mixture be 80 litres. Water = 80 × 5/16 = 25 litres Syrup = 80 × 11/16 = 55 litres Let the mixture be drawn be 16x According to the question, After replacement, the quantity of water and syrup same, (25 - 5x + 16x)/(55 - 11 x) = 2/3 ⇒ 75 + 33x = 110 - 22x ⇒ 55x = 35 ⇒ x = 7/11 ⇒ 16x → 7/11 × 16 = 112/11 ⇒ (112/11)/80 = 7/55 The answer is 7/55.",
       "lucent_reference": "Ratio & Proportion — Lucent Maths",
-      "text_html": "A vessel is filled with liquid, 5 parts of which are water and 11 parts syrup. What part of the mixture must be drawn off and replaced with water so that the mixture may be syrup and water in the ratio 3 ∶ 2?"
+      "text_html": "A vessel is filled with liquid, 5 parts of which are water and 11 parts syrup. What part of the mixture must be drawn off and replaced with water so that the mixture may be syrup and water in the ratio 3 ∶ 2?",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-26_shift-1_english/q51_opt_a.png",
+        "b": "img/papers/2023_2023-07-26_shift-1_english/q51_opt_b.png",
+        "c": "img/papers/2023_2023-07-26_shift-1_english/q51_opt_c.png",
+        "d": "img/papers/2023_2023-07-26_shift-1_english/q51_opt_d.png"
+      }
     },
     {
       "id": 52,
       "section": "quant",
-      "text": "There are two circles that touch each other externally. Radius of the first circle with centre O is 12 cm. Radius of the second circle with centre A is 8 cm. Find the length of their common tangent BC. cm cm cm cm",
+      "text": "There are two circles that touch each other externally. Radius of the first circle with centre O is 12 cm. Radius of the second circle with centre A is 8 cm. Find the length of their common tangent BC. a. cm b. cm c. cm d. cm 6 ​6 8 ​3 8 ​2 8 ​6",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-26_shift-1_english/q52_opt_a.png",
+        "b": "img/papers/2023_2023-07-26_shift-1_english/q52_opt_b.png",
+        "c": "img/papers/2023_2023-07-26_shift-1_english/q52_opt_c.png",
+        "d": "img/papers/2023_2023-07-26_shift-1_english/q52_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -984,12 +978,18 @@
       "correct_answer": "d",
       "explanation": "Concept used: If two circles touch each other externally, then the length of their common tangent = 2√r1r2 , where r1 and r2 are radius Calculation: Radius of the first circle = 12 and radius of the second circle = 8 Then, according to the question, the length of their common tangent BC = 2√(12 × 8) = 2√96 = 8√6 cm ∴ The correct answer is 8√6 cm",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "There are two circles that touch each other externally. Radius of the first circle with centre O is 12 cm. Radius of the second circle with centre A is 8 cm. Find the length of their common tangent BC. cm cm cm cm"
+      "text_html": "There are two circles that touch each other externally. Radius of the first circle with centre O is 12 cm. Radius of the second circle with centre A is 8 cm. Find the length of their common tangent BC. a. cm b. cm c. cm d. cm 6 ​6 8 ​3 8 ​2 8 ​6",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-26_shift-1_english/q52_opt_a.png",
+        "b": "img/papers/2023_2023-07-26_shift-1_english/q52_opt_b.png",
+        "c": "img/papers/2023_2023-07-26_shift-1_english/q52_opt_c.png",
+        "d": "img/papers/2023_2023-07-26_shift-1_english/q52_opt_d.png"
+      }
     },
     {
       "id": 53,
       "section": "quant",
-      "text": "In ΔABC, DE || BC and , If DE = 12 cm, find the length of BC.",
+      "text": "In ΔABC, DE || BC and , If DE = 12 cm, find the length of BC. ​ = DB AD ​5 4",
       "options": {
         "a": "30 cm",
         "b": "12 cm",
@@ -1002,7 +1002,7 @@
       "correct_answer": "d",
       "explanation": "Concept used: According to the given picture, in the ΔABC, if DE ∥ BC then AD/AB = DE/BC Calculation: According to the given concept, AD/AB = DE/BC ⇒ 4/(4 + 5) = 12/BC ⇒ BC = (9 × 12)/4 ⇒ BC = 27 ∴ The correct answer is 27",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "In ΔABC, DE || BC and , If DE = 12 cm, find the length of BC."
+      "text_html": "In ΔABC, DE || BC and , If DE = 12 cm, find the length of BC. ​ = DB AD ​5 4"
     },
     {
       "id": 54,
@@ -1039,10 +1039,7 @@
       "explanation": "Concept used: According to the given picture, ∠AOB = 2∠ACB Again, ∠ACB + ∠APB = 180° Calculation: According to the given concept, ∠AOB = 2∠ACB ⇒ ∠ACB = 130/2 = 65° x + 2 ​ x2 1 x + 2 ​ x2 1 Again, ∠ACB + ∠APB = 180° ⇒ ∠APB = 180° - 65° = 115° ∴ The correct answer is 115°",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "text_html": "In the given figure, O is the centre of the circle and ∠AOB = 130°. Find ∠APB.",
-      "question_image": "img/papers/2023_2023-07-26_shift-1_english/q55_question.png",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-26_shift-1_english/q55_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-26_shift-1_english/q55_question.png"
     },
     {
       "id": 56,
@@ -1065,12 +1062,12 @@
     {
       "id": 57,
       "section": "quant",
-      "text": "If , and 0 < x < 1, what is the value of ? .",
+      "text": "If , and 0 < x < 1, what is the value of ? a. b. . x + ​ = ( 2 x21 ) 6 x − 4 ​ x41 24 ​2 −24 ​2 −12 ​ 10 12 ​ 10",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": ".",
-        "d": "."
+        "a": "img/papers/2023_2023-07-26_shift-1_english/q57_opt_a.png",
+        "b": "img/papers/2023_2023-07-26_shift-1_english/q57_opt_b.png",
+        "c": "img/papers/2023_2023-07-26_shift-1_english/q57_opt_c.png",
+        "d": "img/papers/2023_2023-07-26_shift-1_english/q57_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1078,13 +1075,19 @@
       "correct_answer": "b",
       "explanation": "Concept used: If , then = - √(a2 - 4) (if 0 < x < 1) Calculation: , then = - √(62 - 4) = - √32 Now, ⇒ ⇒ ⇒ 6 × (-√32) ⇒ - 24√2 ∴ The correct answer is - 24√2 Please note that x + ​ = ( 2 x2 1 ) a x − ​ ( 2 x2 1 ) x + ​ = ( 2 x21 ) 6 x − ​ ( 2 x21 ) x − 4 ​ x41 (x ) − 2 2 ( ​) x21 2 x + ( 2 x21 ) x − ​ ( 2 x21 ) Mistake Points if 0 < x < 1 then 1/x > 1 so, 1/x4 > 1 and 0 < x4 < 1 so, x4 - 1/x4 < 0 so the answer will be negative.",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "If , and 0 &lt; x &lt; 1, what is the value of ? .",
-      "question_image": "img/papers/2023_2023-07-26_shift-1_english/q57_question.png"
+      "text_html": "If , and 0 &lt; x &lt; 1, what is the value of ? a. b. . x + ​ = ( 2 x21 ) 6 x − 4 ​ x41 24 ​2 −24 ​2 −12 ​ 10 12 ​ 10",
+      "question_image": "img/papers/2023_2023-07-26_shift-1_english/q57_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-26_shift-1_english/q57_opt_a.png",
+        "b": "img/papers/2023_2023-07-26_shift-1_english/q57_opt_b.png",
+        "c": "img/papers/2023_2023-07-26_shift-1_english/q57_opt_c.png",
+        "d": "img/papers/2023_2023-07-26_shift-1_english/q57_opt_d.png"
+      }
     },
     {
       "id": 58,
       "section": "quant",
-      "text": "A boat goes 20 km upstream and 44 km downstream in 8 hours. In 5 hours, it goes 15 km upstream and 22 km downstream. Determine the speed of the boat in still water. x + ​ = ( 2 x21 ) 6 x − 4 ​ x41 24 ​2 −24 ​2 −12 ​ 10 12 ​ 10",
+      "text": "A boat goes 20 km upstream and 44 km downstream in 8 hours. In 5 hours, it goes 15 km upstream and 22 km downstream. Determine the speed of the boat in still water.",
       "options": {
         "a": "6 km/h",
         "b": "10 km/h",
@@ -1097,7 +1100,7 @@
       "correct_answer": "c",
       "explanation": "Concept used: If upstream speed = U and downstream speed = D, then speed of boat = (U + D)/2 Calculation: According to the question, 20/U + 44/D = 8 … (i) 15/U + 22/D = 5 … (ii) Multiply by 2 the equation (ii) then subtract from 1 we get 20/U + 44/D = 8 30/U + 44/D = 10 10/U = - 2 ⇒ U = 5 km/hr Putting the value in equation (i), we get D = 11 So, the speed of boat = (U + D)/2 = (5 + 11)/2 = 8 km/hr ∴ The correct answer is 8 km/hr",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "A boat goes 20 km upstream and 44 km downstream in 8 hours. In 5 hours, it goes 15 km upstream and 22 km downstream. Determine the speed of the boat in still water. x + ​ = ( 2 x21 ) 6 x − 4 ​ x41 24 ​2 −24 ​2 −12 ​ 10 12 ​ 10"
+      "text_html": "A boat goes 20 km upstream and 44 km downstream in 8 hours. In 5 hours, it goes 15 km upstream and 22 km downstream. Determine the speed of the boat in still water."
     },
     {
       "id": 59,
@@ -1192,7 +1195,7 @@
     {
       "id": 64,
       "section": "quant",
-      "text": "If the slant height of a cone is 60 cm and the radius of its base is 21 cm, then find its curved surface area. (use π = )",
+      "text": "If the slant height of a cone is 60 cm and the radius of its base is 21 cm, then find its curved surface area. (use π = ) ​ 7 22",
       "options": {
         "a": "3880 cm2",
         "b": "3820 cm2",
@@ -1205,7 +1208,7 @@
       "correct_answer": "c",
       "explanation": "Concept used: The curved surface area of cone = π × r × l, where r = radius and l = slant height Calculation: The curved surface area of cone ⇒ π × r × l ⇒ π × 21 × 60 ⇒ 22/7 × 21 × 60 ⇒ 3960 cm2 ∴ The correct answer is 3960 cm2",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "If the slant height of a cone is 60 cm and the radius of its base is 21 cm, then find its curved surface area. (use π = )"
+      "text_html": "If the slant height of a cone is 60 cm and the radius of its base is 21 cm, then find its curved surface area. (use π = ) ​ 7 22"
     },
     {
       "id": 65,
@@ -1228,7 +1231,7 @@
     {
       "id": 66,
       "section": "quant",
-      "text": "The following bar chart shows the trends of foreign direct investment (FDI) into India from all over the world. ​ 7 22 What was the average of India's FDI over the years 1992 - 1995 (rounded off to the nearest integer)?",
+      "text": "The following bar chart shows the trends of foreign direct investment (FDI) into India from all over the world. What was the average of India's FDI over the years 1992 - 1995 (rounded off to the nearest integer)?",
       "options": {
         "a": "10",
         "b": "7",
@@ -1241,17 +1244,18 @@
       "correct_answer": "a",
       "explanation": "Calculation: India's FDI in the year 1992 is 5.7 India's FDI in the year 1993 is 10.15 India's FDI in the year 1994 is 12.16 India's FDI in the year 1995 is 10.22 India's total FDI over the years 1992 - 1995 is (5.7 + 10.15 + 12.16 + 10.22) = 38.23 So, the required average = 38.23/4 = 9.55 ~ 10 ∴ The correct answer is 10",
       "lucent_reference": "Data Interpretation — Lucent Maths",
-      "text_html": "The following bar chart shows the trends of foreign direct investment (FDI) into India from all over the world. ​ 7 22 What was the average of India&#x27;s FDI over the years 1992 - 1995 (rounded off to the nearest integer)?"
+      "text_html": "The following bar chart shows the trends of foreign direct investment (FDI) into India from all over the world. What was the average of India&#x27;s FDI over the years 1992 - 1995 (rounded off to the nearest integer)?",
+      "question_image": "img/papers/2023_2023-07-26_shift-1_english/q66_question.png"
     },
     {
       "id": 67,
       "section": "quant",
-      "text": "The value of cosec 30° − cos 60° is:",
+      "text": "The value of cosec 30° − cos 60° is: a. b. d. ​2 3 ​2 1 ​ ​2 2 ​−1 2",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "1",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-26_shift-1_english/q67_opt_a.png",
+        "b": "img/papers/2023_2023-07-26_shift-1_english/q67_opt_b.png",
+        "c": "img/papers/2023_2023-07-26_shift-1_english/q67_opt_c.png",
+        "d": "img/papers/2023_2023-07-26_shift-1_english/q67_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1259,12 +1263,18 @@
       "correct_answer": "a",
       "explanation": "Calculation: cosec 30° − cos 60° ⇒ 2 - 1/2 ⇒ 3/2 ∴ The correct answer is 3/2",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "The value of cosec 30° − cos 60° is:"
+      "text_html": "The value of cosec 30° − cos 60° is: a. b. d. ​2 3 ​2 1 ​ ​2 2 ​−1 2",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-26_shift-1_english/q67_opt_a.png",
+        "b": "img/papers/2023_2023-07-26_shift-1_english/q67_opt_b.png",
+        "c": "img/papers/2023_2023-07-26_shift-1_english/q67_opt_c.png",
+        "d": "img/papers/2023_2023-07-26_shift-1_english/q67_opt_d.png"
+      }
     },
     {
       "id": 68,
       "section": "quant",
-      "text": "A thief steals an item and escapes, running at 20 km/h. A policeman arrives at the spot of the crime after 6 minutes and immediately starts chasing the thief. 24 minutes after the policeman started to chase the thief, there is still a gap of 400 m between the two. At what distance from the spot of crime would the policeman catch up with the thief, and what is the speed at which the policeman ran? ​2 3 ​2 1 ​ ​2 2 ​−1 2",
+      "text": "A thief steals an item and escapes, running at 20 km/h. A policeman arrives at the spot of the crime after 6 minutes and immediately starts chasing the thief. 24 minutes after the policeman started to chase the thief, there is still a gap of 400 m between the two. At what distance from the spot of crime would the policeman catch up with the thief, and what is the speed at which the policeman ran?",
       "options": {
         "a": "15 km; 25 km/h",
         "b": "14.4 km; 24 km/h",
@@ -1277,7 +1287,7 @@
       "correct_answer": "d",
       "explanation": "Given The speed of a thief = 20 km/h Formula used Speed = Distance/Time Calculation The distance covered by thief in 6 minutes = 20 × 6/60 = 2 km The distance covered by thief in 24 minutes = 20 × 24/60 = 8 km The distance travelled by police in 24 minutes = (2 + 8) - 400/1000 = 9.6 km Let the speed of police be x km/hr. ⇒ 9.6/x = 24/60 = 24 km/hr The time taken by policeman to cover the 400 m = 400/(24 - 20) × 5/18 = 6 minutes Total time taken to chase the thief = 24 + 6 = 30 minutes Distance a",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "A thief steals an item and escapes, running at 20 km/h. A policeman arrives at the spot of the crime after 6 minutes and immediately starts chasing the thief. 24 minutes after the policeman started to chase the thief, there is still a gap of 400 m between the two. At what distance from the spot of crime would the policeman catch up with the thief, and what is the speed at which the policeman ran? ​2 3 ​2 1 ​ ​2 2 ​−1 2"
+      "text_html": "A thief steals an item and escapes, running at 20 km/h. A policeman arrives at the spot of the crime after 6 minutes and immediately starts chasing the thief. 24 minutes after the policeman started to chase the thief, there is still a gap of 400 m between the two. At what distance from the spot of crime would the policeman catch up with the thief, and what is the speed at which the policeman ran?"
     },
     {
       "id": 69,
@@ -1372,9 +1382,9 @@
     {
       "id": 74,
       "section": "quant",
-      "text": "If , (x > 0), then the value of is: x = ​ x−3 1 x + ​x 1 ​ 17",
+      "text": "If , (x > 0), then the value of is: a. x = ​ x−3 1 x + ​x 1 ​ 17 b. c. d. ​ 13 ​ 11 ​ 15",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-26_shift-1_english/q74_opt_a.png",
         "b": "[Image/Figure option — refer to original paper PDF]",
         "c": "[Image/Figure option — refer to original paper PDF]",
         "d": "[Image/Figure option — refer to original paper PDF]"
@@ -1385,12 +1395,15 @@
       "correct_answer": "b",
       "explanation": "Concept used: If x - 1/x = a, then x + 1/x = √(a2 + 4) Calculation: ⇒ x2 - 3x = 1 ⇒ x2 - 3x - 1 = 0 ⇒ x - 3 - 1/x = 0 ⇒ x - 1/x = 3 Now, if x - 1/x = 3, then = √(32 + 4) = ∴ The correct answer is",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "If , (x &gt; 0), then the value of is: x = ​ x−3 1 x + ​x 1 ​ 17"
+      "text_html": "If , (x &gt; 0), then the value of is: a. x = ​ x−3 1 x + ​x 1 ​ 17 b. c. d. ​ 13 ​ 11 ​ 15",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-26_shift-1_english/q74_opt_a.png"
+      }
     },
     {
       "id": 75,
       "section": "quant",
-      "text": "At what rate percent per annum simple interest, a sum of money triples itself in 16 years? ​ 13 ​ 11 ​ 15",
+      "text": "At what rate percent per annum simple interest, a sum of money triples itself in 16 years?",
       "options": {
         "a": "11.5%",
         "b": "11%",
@@ -1403,7 +1416,7 @@
       "correct_answer": "d",
       "explanation": "Concept used: Simple interest = (P × t × r)/100, where P = principle, r = rate and t = time Calculation: x = ​ x−3 1 x + ​x 1 √13 √13 If a sum of money P, triples itself and becomes 3P, then interest = (3P - P) = 2P (P × 16 × r)/100 = 2P ⇒ 16 × r = 200 ⇒ r = 200/16 ⇒ r = 12.5 ∴ The correct answer is 12.5%",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "At what rate percent per annum simple interest, a sum of money triples itself in 16 years? ​ 13 ​ 11 ​ 15"
+      "text_html": "At what rate percent per annum simple interest, a sum of money triples itself in 16 years?"
     },
     {
       "id": 76,
@@ -1606,7 +1619,7 @@
     {
       "id": 87,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. faithful departed in heaven are considered saints, although some are deemed deserving of more praise or emulation. holiness, similarity, or proximity to God. veneration through the process of canonisation in the Catholic Church or glorification in the Eastern Orthodox Church.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. In Catholic, Eastern Orthodox, Anglican, Oriental Orthodox and Lutheran teaching, all of their faithful departed in heaven are considered saints, although some are deemed deserving of more praise or emulation.\nB. In religious belief, a saint is a person who is viewed as possessing an uncommon degree of holiness, similarity, or proximity to God.\nC. The term saint, however, is used differently depending on the setting and denomination.\nD. Some saints receive official ecclesiastical recognition and, as a result, a public cult of veneration through the process of canonisation in the Catholic Church or glorification in the Eastern Orthodox Church.",
       "options": {
         "a": "BCAD",
         "b": "BCDA",
@@ -1619,11 +1632,8 @@
       "correct_answer": "a",
       "explanation": "The correct answer is: BCAD. Key Points Sentence B introduces the concept of a saint, providing a definition which is a natural starting point for the paragraph. Sentence C follows suit by expanding on the definition, noting that the term \"saint\" is used differently across various settings and denominations, which adds to the explanation introduced in Sentence B. Sentence A then delves into specific teachings across different Christian denominations, offering a broader context for the understand",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. faithful departed in heaven are considered saints, although some are deemed deserving of more praise or emulation. holiness, similarity, or proximity to God. veneration through the process of canonisation in the Catholic Church or glorification in the Eastern Orthodox Church.",
-      "question_image": "img/papers/2023_2023-07-26_shift-1_english/q87_question.png",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-26_shift-1_english/q87_opt_d.png"
-      }
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. In Catholic, Eastern Orthodox, Anglican, Oriental Orthodox and Lutheran teaching, all of their faithful departed in heaven are considered saints, although some are deemed deserving of more praise or emulation.<br>B. In religious belief, a saint is a person who is viewed as possessing an uncommon degree of holiness, similarity, or proximity to God.<br>C. The term saint, however, is used differently depending on the setting and denomination.<br>D. Some saints receive official ecclesiastical recognition and, as a result, a public cult of veneration through the process of canonisation in the Catholic Church or glorification in the Eastern Orthodox Church.",
+      "question_image": "img/papers/2023_2023-07-26_shift-1_english/q87_question.png"
     },
     {
       "id": 88,
@@ -1659,7 +1669,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is: Miss. Key Points Accomplish: means to achieve or complete successfully. We need to select a word that suggests failure to achieve or complete. Miss: This can mean to fail to hit, reach, or come into contact with something. It can also mean to fail to achieve or accomplish. (चूकना) For example: I missed the bus this morning and was late to work. For example, the opposite of \"accomplish\" in a different context could be \"fail\" or \"neglect\", depending on the sentence. However,",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the most appropriate ANTONYM of the underlined word in the given sentence. One may accomplish many things by a little effort."
+      "text_html": "Select the most appropriate ANTONYM of the underlined word in the given sentence. One may <strong><u>accomplish</u></strong> many things by a little effort."
     },
     {
       "id": 90,
@@ -1736,7 +1746,7 @@
     {
       "id": 94,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. develop an operating system for digital cameras. transformed the OS into what it is today.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. Android began in 2003 as a project of the American technology company Android Inc., to develop an operating system for digital cameras.\nB. In 2004, the project changed to become an operating system for smartphones.\nC. Android is an operating system for cellular telephones and tablet computers.\nD. In 2005, Android Inc. was bought by the American search engine company Google Inc. that transformed the OS into what it is today.",
       "options": {
         "a": "CABD",
         "b": "ABDC",
@@ -1749,15 +1759,13 @@
       "correct_answer": "a",
       "explanation": "The correct answer is: CABD. Key Points Sentence C provides a general introduction to Android, describing what it is in the present context, which is a suitable way to begin the paragraph. Sentence A gives historical context following the introduction, explaining when Android began and its initial purpose. Sentence B continues the timeline, detailing the change in direction for the Android project to focus on an operating system for smartphones. Sentence D then concludes the paragraph with infor",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. develop an operating system for digital cameras. transformed the OS into what it is today.",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-26_shift-1_english/q94_opt_d.png"
-      }
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br>A. Android began in<table class=\"question-table\"><thead><tr><th>Year</th><th>Col 2</th></tr></thead><tbody><tr><td>2003</td><td>,</td></tr><tr><td>2004</td><td>,</td></tr><tr><td>2005</td><td>,</td></tr></tbody></table><br>Android Inc. was bought by the American search engine company Google Inc. that transformed the OS into what it is today.",
+      "question_image": "img/papers/2023_2023-07-26_shift-1_english/q94_question.png"
     },
     {
       "id": 95,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. threatening global leadership. works like the Odyssey and Iliad and between 1 and 1000 AD, India was lauded as the ‘Golden Bird’ for its GDP, which was higher than China at the time. music, dance, the software industry, Ayurveda, etc., generate a staggering array of soft power assets that highlight India's appeal to the world's population. core values of respect, harmony, and fraternity.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. India has an upbeat vision of a liberal, nonviolent, relatively pluralistic democracy with non- threatening global leadership.\nB. Epics from mythologies like the Mahabharata and Ramayana are likened to classic Greek works like the Odyssey and Iliad and between 1 and 1000 AD, India was lauded as the ‘Golden Bird’ for its GDP, which was higher than China at the time.\nC. Luminaries like Mahatma Gandhi and Rabindranath Tagore, as well as the arts of literature, music, dance, the software industry, Ayurveda, etc., generate a staggering array of soft power assets that highlight India's appeal to the world's population.\nD. With Ashoka, Buddha, and Gandhi serving as the primary leaders, Indians are known for their core values of respect, harmony, and fraternity.",
       "options": {
         "a": "ACDB",
         "b": "CBAD",
@@ -1770,10 +1778,8 @@
       "correct_answer": "a",
       "explanation": "The correct answer is: ACDB. Key Points In creating a coherent paragraph, the first sentence should ideally introduce the subject or main idea, which in this case is A, presenting India's vision. The next sentence should provide supporting details or build upon the introduction. Here, C offers additional information about India's influence through its luminaries and cultural power. B follows up with a historical aspect, comparing Indian epics to Greek works and mentioning India's economic status",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. threatening global leadership. works like the Odyssey and Iliad and between 1 and 1000 AD, India was lauded as the ‘Golden Bird’ for its GDP, which was higher than China at the time. music, dance, the software industry, Ayurveda, etc., generate a staggering array of soft power assets that highlight India&#x27;s appeal to the world&#x27;s population. core values of respect, harmony, and fraternity.",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-26_shift-1_english/q95_opt_d.png"
-      }
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. India has an upbeat vision of a liberal, nonviolent, relatively pluralistic democracy with non- threatening global leadership.<br>B. Epics from mythologies like the Mahabharata and Ramayana are likened to classic Greek works like the Odyssey and Iliad and between 1 and 1000 AD, India was lauded as the ‘Golden Bird’ for its GDP, which was higher than China at the time.<br>C. Luminaries like Mahatma Gandhi and Rabindranath Tagore, as well as the arts of literature, music, dance, the software industry, Ayurveda, etc., generate a staggering array of soft power assets that highlight India&#x27;s appeal to the world&#x27;s population.<br>D. With Ashoka, Buddha, and Gandhi serving as the primary leaders, Indians are known for their core values of respect, harmony, and fraternity.",
+      "question_image": "img/papers/2023_2023-07-26_shift-1_english/q95_question.png"
     },
     {
       "id": 96,

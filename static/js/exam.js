@@ -144,13 +144,22 @@
             const label = document.createElement('label');
             label.className = 'option-row' + (s.answer === letter ? ' selected' : '');
             const optVal = q.options[letter];
-            const isImg = optVal.startsWith('img/papers/') || optVal.startsWith('/static/');
+            const optImgMap = q.option_images || {};
+            const isImgPath = optVal.startsWith('img/papers/') || optVal.startsWith('/static/');
+            const isPlaceholder = /\[Image\/Figure option/i.test(optVal);
+            const optImgPath = optImgMap[letter] || (isImgPath ? optVal : '');
 
             let content = '<input type="radio" name="opt" value="' + letter + '"' +
                 (s.answer === letter ? ' checked' : '') + '> ';
-            if (isImg) {
-                const src = optVal.startsWith('/') ? optVal : '/static/' + optVal;
-                content += '<img class="option-figure" src="' + src + '" alt="Option ' + letter.toUpperCase() + '">';
+            if (optImgPath || isPlaceholder) {
+                const src = optImgPath
+                    ? (optImgPath.startsWith('/') ? optImgPath : '/static/' + optImgPath)
+                    : '';
+                if (src) {
+                    content += '<img class="option-figure" src="' + src + '" alt="Option ' + letter.toUpperCase() + '">';
+                } else {
+                    content += '<span class="opt-missing">[Figure loading — check paper]</span>';
+                }
             } else {
                 content += '<span>' + escapeHtml(optVal) + '</span>';
             }

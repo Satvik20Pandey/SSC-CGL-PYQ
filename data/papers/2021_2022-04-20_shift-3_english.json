@@ -48,7 +48,7 @@
         "a": "img/papers/2021_2022-04-20_shift-3_english/q1_opt_a.png",
         "b": "img/papers/2021_2022-04-20_shift-3_english/q1_opt_b.png",
         "c": "img/papers/2021_2022-04-20_shift-3_english/q1_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2021_2022-04-20_shift-3_english/q1_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -61,13 +61,14 @@
       "option_images": {
         "a": "img/papers/2021_2022-04-20_shift-3_english/q1_opt_a.png",
         "b": "img/papers/2021_2022-04-20_shift-3_english/q1_opt_b.png",
-        "c": "img/papers/2021_2022-04-20_shift-3_english/q1_opt_c.png"
+        "c": "img/papers/2021_2022-04-20_shift-3_english/q1_opt_c.png",
+        "d": "img/papers/2021_2022-04-20_shift-3_english/q1_opt_d.png"
       }
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "In a certain code, 34225 means ‘Red fort is in Delhi’ and 5248 means ‘Delhi is very polluted’. Which of the following is the code for ‘Pollution level is changing’?",
+      "text": "In a certain code, 34225 means ‘Red fort is in Delhi’ and 5248 means ‘Delhi is very polluted’. Which of the following is the code for ‘Pollution level is changing’? Transit",
       "options": {
         "a": "7859",
         "b": "9528",
@@ -80,12 +81,12 @@
       "correct_answer": "b",
       "explanation": "The logic followed here is: Logic: Number of alphabet in the word is used as code. 34225 means ‘Red fort is in Delhi’ Word Number of alphabet Red 3 fort 4 is 2 in 2 Delhi 5 And, 5248 means ‘Delhi is very polluted’ Word Number of alphabet Delhi 5 is 2 very 4 polluted 8 Similarly, ‘Pollution level is changing’ means '?' Word Number of alphabet Pollution 9 level 5 is 2 changing 8 Hence, the correct answer is \"9528\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "In a certain code, 34225 means ‘Red fort is in Delhi’ and 5248 means ‘Delhi is very polluted’. Which of the following is the code for ‘Pollution level is changing’?"
+      "text_html": "In a certain code, 34225 means ‘Red fort is in Delhi’ and 5248 means ‘Delhi is very polluted’. Which of the following is the code for ‘Pollution level is changing’? Transit"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Vaidehi got 92% marks in an examination and Kavyanjali got 78% marks in the same examination. If the difference between the marks obtained by Vaidehi and Kavyanjali is 105, find the marks obtained by Vaidehi in the examination.",
+      "text": "Vaidehi got 92% marks in an examination and Kavyanjali got 78% marks in the same examination. If the difference between the marks obtained by Vaidehi and Kavyanjali is 105, find the marks obtained by Vaidehi in the examination. Transfer",
       "options": {
         "a": "598",
         "b": "736",
@@ -98,12 +99,12 @@
       "correct_answer": "c",
       "explanation": "Let total marks be 'x'. Vaidehi got 92% marks in an examination and Kavyanjali got 78% marks in the same examination. Vaidehi got 92% of x = 92/100 × x and Kavyanjali got 78% of x = 78/100 × x If the difference between the marks obtained by Vaidehi and Kavyanjali is 105. 92/100 × x - 78/100 × x = 105 ⇒ (92 - 78)x / 100 = 105 ⇒ 14x = 105 × 100 ⇒ x = 10500/14 ⇒ x = 750 The marks obtained by Vaidehi in the examination = 92/100 × x = 92/100 × 750 = 690 Hence, ' 690 ' is the correct answer.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Vaidehi got 92% marks in an examination and Kavyanjali got 78% marks in the same examination. If the difference between the marks obtained by Vaidehi and Kavyanjali is 105, find the marks obtained by Vaidehi in the examination."
+      "text_html": "Vaidehi got 92% marks in an examination and Kavyanjali got 78% marks in the same examination. If the difference between the marks obtained by Vaidehi and Kavyanjali is 105, find the marks obtained by Vaidehi in the examination. Transfer"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "If the signs ‘–’ and ‘×’ are interchanged, then which of the following equations can be correctly balanced?",
+      "text": "If the signs ‘–’ and ‘×’ are interchanged, then which of the following equations can be correctly balanced? Transient",
       "options": {
         "a": "42 ÷ 6 – 18 + 30 × 7 = 146",
         "b": "64 ÷ 8 – 22 × 3 + 30 = 103",
@@ -116,17 +117,17 @@
       "correct_answer": "c",
       "explanation": "BODMAS Rule: If the signs ‘–’ and ‘×’ are interchanged, then the following equation that can be correctly balanced is: 1. 42 ÷ 6 – 18 + 30 × 7 = 146 L.H.S = 42 ÷ 6× 18 + 30 - 7 =7 × 18+ 30 - 7 =126 + 30- 7 = 156 - 7 = 149 ≠ R.H.S 2. 64 ÷ 8 – 22 × 3 + 30 = 103 L.H.S = 64 ÷ 8× 22 - 3 + 30 = 8 × 22- 3 + 30 =176- 3+ 30 = 206 - 3 = 203 ≠ R.H.S 3. 119 ÷ 17 – 6 + 24 × 34 = 32 L.H.S = 119 ÷ 17× 6 + 24 - 34 =7 × 6+ 24 - 34 =42 + 24- 34 = 66 - 34 = 32 = R.H.S 4. 36 + 14 × 18 ÷ 3 – 12 = 72 L.H.S = 36 + 14 ",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "If the signs ‘–’ and ‘×’ are interchanged, then which of the following equations can be correctly balanced?"
+      "text_html": "If the signs ‘–’ and ‘×’ are interchanged, then which of the following equations can be correctly balanced? Transient"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Select the number from among the given options that can replace the question mark (?) in the following series. 55, 63, ?, 343, 855, 1855",
+      "text": "Select the number from among the given options that can replace the question mark (?) in the following series. 55, 63, ?, 343, 855, 1855 Training",
       "options": {
-        "a": "117",
-        "b": "127",
-        "c": "223",
-        "d": "135"
+        "a": "5, 1, 3, 4, 2",
+        "b": "5, 1, 4, 3, 2",
+        "c": "5, 1, 3, 2, 4",
+        "d": "2, 5, 3, 4, 1"
       },
       "marks": 2,
       "negative": 0.5,
@@ -134,10 +135,8 @@
       "correct_answer": "b",
       "explanation": "The pattern followed here is: Hence, the correct answer is \"127\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the number from among the given options that can replace the question mark (?) in the following series. 55, 63, ?, 343, 855, 1855",
-      "option_images": {
-        "d": "img/papers/2021_2022-04-20_shift-3_english/q5_opt_d.png"
-      }
+      "text_html": "Select the number from among the given options that can replace the question mark (?) in the following series. 55, 63, ?, 343, 855, 1855 Training",
+      "question_image": "img/papers/2021_2022-04-20_shift-3_english/q5_question.png"
     },
     {
       "id": 6,
@@ -178,12 +177,12 @@
     {
       "id": 8,
       "section": "reasoning",
-      "text": "Select the option in which the given figure is embedded (rotation is NOT allowed).",
+      "text": "Select the option in which the given figure is embedded (rotation is NOT allowed). a. b. c. d.",
       "options": {
         "a": "img/papers/2021_2022-04-20_shift-3_english/q8_opt_a.png",
         "b": "img/papers/2021_2022-04-20_shift-3_english/q8_opt_b.png",
         "c": "img/papers/2021_2022-04-20_shift-3_english/q8_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2021_2022-04-20_shift-3_english/q8_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -191,12 +190,13 @@
       "correct_answer": "c",
       "explanation": "The image embedded in given figure is as shown below: Hence, ' option 3 ' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option in which the given figure is embedded (rotation is NOT allowed).",
+      "text_html": "Select the option in which the given figure is embedded (rotation is NOT allowed). a. b. c. d.",
       "question_image": "img/papers/2021_2022-04-20_shift-3_english/q8_question.png",
       "option_images": {
         "a": "img/papers/2021_2022-04-20_shift-3_english/q8_opt_a.png",
         "b": "img/papers/2021_2022-04-20_shift-3_english/q8_opt_b.png",
-        "c": "img/papers/2021_2022-04-20_shift-3_english/q8_opt_c.png"
+        "c": "img/papers/2021_2022-04-20_shift-3_english/q8_opt_c.png",
+        "d": "img/papers/2021_2022-04-20_shift-3_english/q8_opt_d.png"
       }
     },
     {
@@ -220,11 +220,11 @@
     {
       "id": 10,
       "section": "reasoning",
-      "text": "Select the dice that can be formed by folding the given sheet along the lines.",
+      "text": "Select the dice that can be formed by folding the given sheet along the lines. a. b. c. d.",
       "options": {
         "a": "img/papers/2021_2022-04-20_shift-3_english/q10_opt_a.png",
         "b": "img/papers/2021_2022-04-20_shift-3_english/q10_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2021_2022-04-20_shift-3_english/q10_opt_c.png",
         "d": "img/papers/2021_2022-04-20_shift-3_english/q10_opt_d.png"
       },
       "marks": 2,
@@ -233,18 +233,19 @@
       "correct_answer": "c",
       "explanation": "The faces that will be opposite to each other when the paper is folded to form a cube is shown below: 1. → The dice cannot be formed as 2 and 1 the faces opposite to each other. 2. → The dice cannot be formed as 5 and 3 the faces opposite to each o ther. 3. → The dice can be formed. 4. → The dice cannot be formed as 2 and 1 the faces opposite to each o ther. Hence, 'option 3' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the dice that can be formed by folding the given sheet along the lines.",
+      "text_html": "Select the dice that can be formed by folding the given sheet along the lines. a. b. c. d.",
       "question_image": "img/papers/2021_2022-04-20_shift-3_english/q10_question.png",
       "option_images": {
         "a": "img/papers/2021_2022-04-20_shift-3_english/q10_opt_a.png",
         "b": "img/papers/2021_2022-04-20_shift-3_english/q10_opt_b.png",
-        "d": "img/papers/2021_2022-04-20_shift-3_english/q10_opt_d.png"
+        "d": "img/papers/2021_2022-04-20_shift-3_english/q10_opt_d.png",
+        "c": "img/papers/2021_2022-04-20_shift-3_english/q10_opt_c.png"
       }
     },
     {
       "id": 11,
       "section": "reasoning",
-      "text": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster. DFC : WHX :: KFQ : ?",
+      "text": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster. DFC : WHX :: KFQ : ? Answer: a",
       "options": {
         "a": "PHJ",
         "b": "QHJ",
@@ -257,15 +258,15 @@
       "correct_answer": "a",
       "explanation": "The logic followed here is: Logic: 1st and 3rd letters are coded according to the equivalent opposite letter of a particular letter of the word and 2nd letter is moved two step forward to get the code. Similarly, Hence, ' PHJ ' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster. DFC : WHX :: KFQ : ?"
+      "text_html": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster. DFC : WHX :: KFQ : ? Answer: a"
     },
     {
       "id": 12,
       "section": "reasoning",
-      "text": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded?",
+      "text": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded? a. b. c. d.",
       "options": {
         "a": "img/papers/2021_2022-04-20_shift-3_english/q12_opt_a.png",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "b": "img/papers/2021_2022-04-20_shift-3_english/q12_opt_b.png",
         "c": "img/papers/2021_2022-04-20_shift-3_english/q12_opt_c.png",
         "d": "img/papers/2021_2022-04-20_shift-3_english/q12_opt_d.png"
       },
@@ -275,12 +276,13 @@
       "correct_answer": "c",
       "explanation": "The paper when unfolded will appear as shown below: Hence, ' option 3 ' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded?",
+      "text_html": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded? a. b. c. d.",
       "question_image": "img/papers/2021_2022-04-20_shift-3_english/q12_question.png",
       "option_images": {
         "a": "img/papers/2021_2022-04-20_shift-3_english/q12_opt_a.png",
         "c": "img/papers/2021_2022-04-20_shift-3_english/q12_opt_c.png",
-        "d": "img/papers/2021_2022-04-20_shift-3_english/q12_opt_d.png"
+        "d": "img/papers/2021_2022-04-20_shift-3_english/q12_opt_d.png",
+        "b": "img/papers/2021_2022-04-20_shift-3_english/q12_opt_b.png"
       }
     },
     {
@@ -300,10 +302,7 @@
       "explanation": "The logic followed here is: Hence, '221' is the correct answer. Alternate Method The logic followed here is: 2 3 + 1 = 9 3 3 + 2 = 29 4 3+ 3 = 67 5 3+ 4 = 129 6 3+ 5 = 221 7 3+ 6 = 349 Hence, ' 221 ' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "text_html": "Select the number from among the given options that can replace the question mark (?) in the following series. 9, 29, 67, 129, ?, 349",
-      "option_images": {
-        "c": "img/papers/2021_2022-04-20_shift-3_english/q13_opt_c.png",
-        "d": "img/papers/2021_2022-04-20_shift-3_english/q13_opt_d.png"
-      }
+      "question_image": "img/papers/2021_2022-04-20_shift-3_english/q13_question.png"
     },
     {
       "id": 15,
@@ -358,10 +357,7 @@
       "explanation": "The logic followed here is: Hence, 'jreq, LUIV' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "text_html": "Select the letter-clusters from among the given options that can sequentially replace both the question marks (?) in the following series. ZCKR, bfow, DISB, flwg, HOAL, ?, ?",
-      "question_image": "img/papers/2021_2022-04-20_shift-3_english/q17_question.png",
-      "option_images": {
-        "d": "img/papers/2021_2022-04-20_shift-3_english/q17_opt_d.png"
-      }
+      "question_image": "img/papers/2021_2022-04-20_shift-3_english/q17_question.png"
     },
     {
       "id": 18,
@@ -474,9 +470,9 @@
     {
       "id": 24,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given figure when the mirror is placed at 'AB' as shown.",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at 'AB' as shown. a. b. c. d.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2021_2022-04-20_shift-3_english/q24_opt_a.png",
         "b": "img/papers/2021_2022-04-20_shift-3_english/q24_opt_b.png",
         "c": "img/papers/2021_2022-04-20_shift-3_english/q24_opt_c.png",
         "d": "img/papers/2021_2022-04-20_shift-3_english/q24_opt_d.png"
@@ -487,22 +483,23 @@
       "correct_answer": "d",
       "explanation": "The correct mirror image of the given figure when the mirror is placed at 'AB' is shown below: Hence, ' option 4 ' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at &#x27;AB&#x27; as shown.",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at &#x27;AB&#x27; as shown. a. b. c. d.",
       "question_image": "img/papers/2021_2022-04-20_shift-3_english/q24_question.png",
       "option_images": {
         "b": "img/papers/2021_2022-04-20_shift-3_english/q24_opt_b.png",
         "c": "img/papers/2021_2022-04-20_shift-3_english/q24_opt_c.png",
-        "d": "img/papers/2021_2022-04-20_shift-3_english/q24_opt_d.png"
+        "d": "img/papers/2021_2022-04-20_shift-3_english/q24_opt_d.png",
+        "a": "img/papers/2021_2022-04-20_shift-3_english/q24_opt_a.png"
       }
     },
     {
       "id": 25,
       "section": "reasoning",
-      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. General Awareness",
       "options": {
         "a": "img/papers/2021_2022-04-20_shift-3_english/q25_opt_a.png",
         "b": "img/papers/2021_2022-04-20_shift-3_english/q25_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2021_2022-04-20_shift-3_english/q25_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -511,11 +508,12 @@
       "correct_answer": "b",
       "explanation": "The figure from among the given options that can replace the question mark (?) in the following series is: If you look at the series closely, the shaded area is shifting inside in each step, and looking at the options figure we can say that the shaded portion will be in the second last position ie. before the circle in the centre. Hence, ' option 2 ' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. General Awareness",
       "question_image": "img/papers/2021_2022-04-20_shift-3_english/q25_question.png",
       "option_images": {
         "a": "img/papers/2021_2022-04-20_shift-3_english/q25_opt_a.png",
-        "b": "img/papers/2021_2022-04-20_shift-3_english/q25_opt_b.png"
+        "b": "img/papers/2021_2022-04-20_shift-3_english/q25_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-3_english/q25_opt_c.png"
       }
     },
     {
@@ -953,7 +951,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "Who among the following was the Chief Justice of India – designate in April 2021?",
+      "text": "Who among the following was the Chief Justice of India – designate in April 2021? Quantitative Aptitude",
       "options": {
         "a": "Justice Arun Mishra",
         "b": "Justice NV Ramana",
@@ -966,7 +964,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is Justice NV Ramana. Key Points Justice NV Ramana took the oath as the 48th Chief Justice of India on 24 April 2021 at Rashtrapati Bhawan. In March 2021, then Chief Justice SA Bobde of the Supreme Court recommended him as his successor. Nuthalapati Venkata Ramana was born on 27 August 1957 at Ponnavaram, Andhra Pradesh, India. Previously, he was a judge on the Supreme Court of India, chief justice of Delhi High Court and the acting chief justice of Andhra Pradesh High Court. ",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Who among the following was the Chief Justice of India – designate in April 2021?"
+      "text_html": "Who among the following was the Chief Justice of India – designate in April 2021? Quantitative Aptitude"
     },
     {
       "id": 51,
@@ -984,16 +982,17 @@
       "correct_answer": "b",
       "explanation": "Calculation: T he expenditure for the years 2017 and 2018 taken together = 300 + 325 = 625 Cr. T he income for the years 2015 and 2016 taken together = 280 + 325 = 605 Cr. Now, the difference = 625 - 605 = 20 Cr. ∴ T he difference between the expenditure for the years 2017 and 2018 taken together and the income for the years 2015 and 2016 taken together is 20 Cr.",
       "lucent_reference": "Data Interpretation — Lucent Maths",
-      "text_html": "The given bar graph shows the income and expenditure (in crores ₹) of a company over 5 years, from 2014 to 2018. Study the bar graph and answer the question that follows. What is the difference (in crores ₹) between the expenditure for the years 2017 and 2018 taken together and the income for the years 2015 and 2016 taken together?"
+      "text_html": "The given bar graph shows the income and expenditure (in crores ₹) of a company over 5 years, from 2014 to 2018. Study the bar graph and answer the question that follows. What is the difference (in crores ₹) between the expenditure for the years 2017 and 2018 taken together and the income for the years 2015 and 2016 taken together?",
+      "question_image": "img/papers/2021_2022-04-20_shift-3_english/q51_question.png"
     },
     {
       "id": 52,
       "section": "quant",
       "text": "Find the value of the following expression:",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2021_2022-04-20_shift-3_english/q52_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-3_english/q52_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-3_english/q52_opt_c.png",
         "d": "img/papers/2021_2022-04-20_shift-3_english/q52_opt_d.png"
       },
       "marks": 2,
@@ -1004,8 +1003,12 @@
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "text_html": "Find the value of the following expression:",
       "option_images": {
-        "d": "img/papers/2021_2022-04-20_shift-3_english/q52_opt_d.png"
-      }
+        "d": "img/papers/2021_2022-04-20_shift-3_english/q52_opt_d.png",
+        "a": "img/papers/2021_2022-04-20_shift-3_english/q52_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-3_english/q52_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-3_english/q52_opt_c.png"
+      },
+      "question_image": "img/papers/2021_2022-04-20_shift-3_english/q52_question.png"
     },
     {
       "id": 53,
@@ -1064,7 +1067,7 @@
     {
       "id": 56,
       "section": "quant",
-      "text": "The value of + 1, if 0° < θ < 90°, is equal to:",
+      "text": "The value of + 1, if 0° < θ < 90°, is equal to: ​ ( 1−tan θ 1−cot θ ) 2",
       "options": {
         "a": "cosec2θ",
         "b": "sin2θ",
@@ -1077,12 +1080,12 @@
       "correct_answer": "a",
       "explanation": "Given: 0° < θ < 90° Concept used: cotθ = cosθ/sinθ tanθ = sinθ/cosθ cosec 2θ - cot 2θ = 1 (A - B) 2 = (B - A) 2 Calculation: + 1 ⇒ + 1 ⇒ + 1 ⇒ + 1 ⇒ + 1 ⇒ cot 2θ + 1 = cosec 2θ ∴ The value of + 1 is cosec 2 θ.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "The value of + 1, if 0° &lt; θ &lt; 90°, is equal to:"
+      "text_html": "The value of + 1, if 0° &lt; θ &lt; 90°, is equal to: ​ ( 1−tan θ 1−cot θ ) 2"
     },
     {
       "id": 57,
       "section": "quant",
-      "text": "The following bar graph shows the number of youth (in lakhs) and the number of employed youth (in lakhs) in five states A, B, C, D and E. What is the average number of youth in the five states? ​ ( 1−tan θ 1−cot θ ) 2",
+      "text": "The following bar graph shows the number of youth (in lakhs) and the number of employed youth (in lakhs) in five states A, B, C, D and E. What is the average number of youth in the five states?",
       "options": {
         "a": "1025000",
         "b": "1010000",
@@ -1095,7 +1098,8 @@
       "correct_answer": "b",
       "explanation": "Calculation: The average number of youth in the five states = (12 + 8 + 11.5 + 10 + 9) × 100000/5 = 1010000 ∴ The average number of youth in the five states is 1010000.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "The following bar graph shows the number of youth (in lakhs) and the number of employed youth (in lakhs) in five states A, B, C, D and E. What is the average number of youth in the five states? ​ ( 1−tan θ 1−cot θ ) 2"
+      "text_html": "The following bar graph shows the number of youth (in lakhs) and the number of employed youth (in lakhs) in five states A, B, C, D and E. What is the average number of youth in the five states?",
+      "question_image": "img/papers/2021_2022-04-20_shift-3_english/q57_question.png"
     },
     {
       "id": 58,
@@ -1113,12 +1117,13 @@
       "correct_answer": "b",
       "explanation": "Calculation: ​ ( 1−tan θ 1−cot θ ) 2 ( ​) 1− ​ cosθ sinθ 1− ​ sinθ cosθ 2 ( ​) ​ cosθ cosθ−sinθ ​ sinθ sinθ−cosθ 2 ( ​) ​ cosθ cosθ−sinθ ​ sinθ cosθ−sinθ 2 ( ​) sinθ cosθ 2 ​ ( 1−tan θ 1−cot θ ) 2 The number of students obtained grade B = 1800 × 27% = 486 The number of students obtained grade C = 1800 × 24% = 432 Now, the number of more students = 486 - 432 = 54 ∴ 54 more students have obtained grade B than those who have obtained grade C.",
       "lucent_reference": "Data Interpretation — Lucent Maths",
-      "text_html": "Performance of 1800 students in grades has been shown in the following pie chart. How many more students have obtained grade B than those who have obtained grade C?"
+      "text_html": "Performance of 1800 students in grades has been shown in the following pie chart. How many more students have obtained grade B than those who have obtained grade C?",
+      "question_image": "img/papers/2021_2022-04-20_shift-3_english/q58_question.png"
     },
     {
       "id": 59,
       "section": "quant",
-      "text": "The value of is:",
+      "text": "The value of is: ​ 7 sin 35 +7 sin 55 +1 2 ∘ 2 ∘ 5 cos 62 +5 cos 28 −21 2 ∘ 2 ∘",
       "options": {
         "a": "-2",
         "b": "3",
@@ -1131,17 +1136,17 @@
       "correct_answer": "a",
       "explanation": "Given: Concept used: sin 2θ + cos 2θ = 1 sin(90 - α) = cosα (α < 90°) cos(90 - α) = sinα (α < 90° ) Calculation: ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ ​ 7 sin 35 +7 sin 55 +1 2 ∘ 2 ∘ 5 cos 62 +5 cos 28 −21 2 ∘ 2 ∘ ​ 7 sin 35 +7 sin 55 +1 2 ∘ 2 ∘ 5 cos 62 +5 cos 28 −21 2 ∘ 2 ∘ ​ 7 sin 35 +7 sin (90−35) +1 2 ∘ 2 ∘ 5 cos 62 +5 cos (90−62) −21 2 ∘ 2 ∘ ​ 7 sin 35 +7 cos 35 +1 2 ∘ 2 ∘ 5 cos 62 +5 sin 62 −21 2 ∘ 2 ∘ ​ 7(sin 35 +cos 35 )+1 2 ∘ 2 ∘ 5(cos 62 +sin 62 )−21 2 ∘ 2 ∘ ​ 7×1+1 5×1−21 ​ 7+1 5−21 ​ 8 −16 ⇒ -2 ∴ The simplif",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "The value of is:"
+      "text_html": "The value of is: ​ 7 sin 35 +7 sin 55 +1 2 ∘ 2 ∘ 5 cos 62 +5 cos 28 −21 2 ∘ 2 ∘"
     },
     {
       "id": 60,
       "section": "quant",
-      "text": "A ladder of length 3.5 m just reaches the top of a wall. If the ladder makes an angle of 60° with the wall, then what is the height of the wall (in m)? ​ 7 sin 35 +7 sin 55 +1 2 ∘ 2 ∘ 5 cos 62 +5 cos 28 −21 2 ∘ 2 ∘",
+      "text": "A ladder of length 3.5 m just reaches the top of a wall. If the ladder makes an angle of 60° with the wall, then what is the height of the wall (in m)? b. c. ​3 ​ 4 7 ​3 ​ ​3 3.5",
       "options": {
-        "a": "3.5",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "1.75"
+        "a": "img/papers/2021_2022-04-20_shift-3_english/q60_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-3_english/q60_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-3_english/q60_opt_c.png",
+        "d": "img/papers/2021_2022-04-20_shift-3_english/q60_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1149,10 +1154,14 @@
       "correct_answer": "d",
       "explanation": "Given: A ladder of length 3.5 m just reaches the top of a wall. The ladder makes an angle of 60° with the wall Concept used: Cosθ = Base/Hypotenuse Calculation: Let AC, BC, and AB be the length of the ladder, the height of the wall, and the distance between the foot of ladder and the wall. ΔABC is a right-angled triangle at B. In the case of ΔABC, cos 60° = BC/AC ⇒ 1/2 = BC/3.5 ⇒ BC = 1.75 ∴ The height of the wall is 1.75 m.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "A ladder of length 3.5 m just reaches the top of a wall. If the ladder makes an angle of 60° with the wall, then what is the height of the wall (in m)? ​ 7 sin 35 +7 sin 55 +1 2 ∘ 2 ∘ 5 cos 62 +5 cos 28 −21 2 ∘ 2 ∘",
+      "text_html": "A ladder of length 3.5 m just reaches the top of a wall. If the ladder makes an angle of 60° with the wall, then what is the height of the wall (in m)? b. c. ​3 ​ 4 7 ​3 ​ ​3 3.5",
       "option_images": {
-        "d": "img/papers/2021_2022-04-20_shift-3_english/q60_opt_d.png"
-      }
+        "d": "img/papers/2021_2022-04-20_shift-3_english/q60_opt_d.png",
+        "a": "img/papers/2021_2022-04-20_shift-3_english/q60_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-3_english/q60_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-3_english/q60_opt_c.png"
+      },
+      "question_image": "img/papers/2021_2022-04-20_shift-3_english/q60_question.png"
     },
     {
       "id": 61,
@@ -1193,7 +1202,7 @@
     {
       "id": 63,
       "section": "quant",
-      "text": "The length of the body diagonal of a cube is 8 cm. What is the volume (in cm 3) of the cube? ​3 ​ 4 7 ​3 ​ ​3 3.5 ​3",
+      "text": "The length of the body diagonal of a cube is 8 cm. What is the volume (in cm 3) of the cube? ​3",
       "options": {
         "a": "216",
         "b": "343",
@@ -1206,7 +1215,7 @@
       "correct_answer": "c",
       "explanation": "Given: The length of the body diagonal of a cube is 8 cm. Concept used: Body diagonal of a cube = A The volume of a cube = A 3 (where A is the length of each side ) Calculation: Let the length of each side of the cube be A. According to the concept, × A = 8 ⇒ A = 8 Now, the volume of the cube = 8 3 = 512 cm 3 ∴ The volume of the cube is 512 cm 3.",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "The length of the body diagonal of a cube is 8 cm. What is the volume (in cm 3) of the cube? ​3 ​ 4 7 ​3 ​ ​3 3.5 ​3"
+      "text_html": "The length of the body diagonal of a cube is 8 cm. What is the volume (in cm 3) of the cube? ​3"
     },
     {
       "id": 64,
@@ -1265,7 +1274,7 @@
     {
       "id": 67,
       "section": "quant",
-      "text": "If 5 + = 17.32, then the value of 14 + is:",
+      "text": "If 5 + = 17.32, then the value of 14 + is: ​3 ​ 75 ​3 ​ 108",
       "options": {
         "a": "32.46",
         "b": "33.86",
@@ -1278,12 +1287,12 @@
       "correct_answer": "c",
       "explanation": "Given: 5 + = 17.32 Calculation: 5 + = 17.32 ⇒ 5 + = 17.32 ⇒ = 17.32 ⇒ = 17.32/10 ⇒ = 1.732 ....(1) Now, 14 + ⇒ 14 + ⇒ 14 + ⇒ ⇒ 20 × 1.732 (From 1) ⇒ 34.64 ∴ T he value of 14 + is 34.64.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "If 5 + = 17.32, then the value of 14 + is:"
+      "text_html": "If 5 + = 17.32, then the value of 14 + is: ​3 ​ 75 ​3 ​ 108"
     },
     {
       "id": 68,
       "section": "quant",
-      "text": "Three partners shared the profit in a business in the proportion of 9 ∶ 8 ∶ 11. They invested their capitals for 4 months, 6 months and 18 months, respectively. What was the ratio of their capitals? ​3 ​ 75 ​3 ​ 108",
+      "text": "Three partners shared the profit in a business in the proportion of 9 ∶ 8 ∶ 11. They invested their capitals for 4 months, 6 months and 18 months, respectively. What was the ratio of their capitals? Answer: c",
       "options": {
         "a": "27 ∶ 16 ∶ 66",
         "b": "81 ∶ 16 ∶ 66",
@@ -1296,17 +1305,17 @@
       "correct_answer": "",
       "explanation": "",
       "lucent_reference": "Ratio & Proportion — Lucent Maths",
-      "text_html": "Three partners shared the profit in a business in the proportion of 9 ∶ 8 ∶ 11. They invested their capitals for 4 months, 6 months and 18 months, respectively. What was the ratio of their capitals? ​3 ​ 75 ​3 ​ 108"
+      "text_html": "Three partners shared the profit in a business in the proportion of 9 ∶ 8 ∶ 11. They invested their capitals for 4 months, 6 months and 18 months, respectively. What was the ratio of their capitals? Answer: c"
     },
     {
       "id": 69,
       "section": "quant",
-      "text": "An article is sold at a certain price. If it is sold at 70% of this price, then there is a loss of 10%. What is the percentage profit, when it is sold at the original selling price? % % % %",
+      "text": "An article is sold at a certain price. If it is sold at 70% of this price, then there is a loss of 10%. What is the percentage profit, when it is sold at the original selling price?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2021_2022-04-20_shift-3_english/q69_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-3_english/q69_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-3_english/q69_opt_c.png",
+        "d": "img/papers/2021_2022-04-20_shift-3_english/q69_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1314,8 +1323,14 @@
       "correct_answer": "b",
       "explanation": "Given: If the article is sold at 70% of this price, then there is a loss of 10%. Concept used: Selling Price = Cost Price × (1 - Loss%) Selling Price = Cost Price - Cost Price × Loss% Profit% = Calculation: Let the article be originally sold for 100p. If it is sold at 70% of this price, the selling price would be ⇒ 100p × 70% = 70p Let the cost price of the article be Q. According to the concept, Q - Q × 10% = 70p ⇒ Q - 0.1Q = 70p ⇒ 0.9Q = 70p ⇒ Q = 70p/0.9 ⇒ Q = 700p/9 Now, the profit% when it'",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "An article is sold at a certain price. If it is sold at 70% of this price, then there is a loss of 10%. What is the percentage profit, when it is sold at the original selling price? % % % %",
-      "question_image": "img/papers/2021_2022-04-20_shift-3_english/q69_question.png"
+      "text_html": "An article is sold at a certain price. If it is sold at 70% of this price, then there is a loss of 10%. What is the percentage profit, when it is sold at the original selling price?",
+      "question_image": "img/papers/2021_2022-04-20_shift-3_english/q69_question.png",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-20_shift-3_english/q69_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-3_english/q69_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-3_english/q69_opt_c.png",
+        "d": "img/papers/2021_2022-04-20_shift-3_english/q69_opt_d.png"
+      }
     },
     {
       "id": 70,
@@ -1338,7 +1353,7 @@
     {
       "id": 71,
       "section": "quant",
-      "text": "If (4a - 3b) = 1, ab = , where a > 0 and b > 0, what is the value of (64a 3+ 27b 3)? ​ 7 300 ​ 7 200 ​ 7 100 ​ 7 50 ​2 1",
+      "text": "If (4a - 3b) = 1, ab = , where a > 0 and b > 0, what is the value of (64a 3+ 27b 3)? ​2 1",
       "options": {
         "a": "25",
         "b": "15",
@@ -1351,7 +1366,8 @@
       "correct_answer": "c",
       "explanation": "Given: (4a - 3b) = 1, ab = , where a > 0 and b > 0 Concept used: (A + B) 2 - (A - B) 2 = 4AB (A - B) 2 + 4AB = (A + B) 2 (A - B) 2 = A 2 - 2AB + B 2 A 3 + B 3 = (A + B) (A 2 - AB + B 2) Calculation: (4a - 3b) = 1 ⇒ (4a - 3b) 2= 1 2 ⇒ (4a - 3b) 2 + 4 × 4a × 3b = 1 + 4 × 4a × 3b ⇒ (4a + 3b) 2 = 1 + 48ab ⇒ (4a + 3b) 2 = 1 + 48 × 1/2 ⇒ (4a + 3b) 2 = 1 + 24 ⇒ (4a + 3b) 2 = 25 ⇒ (4a + 3b) = 5 ....(1) ​2 1 (4a - 3b) = 1 ⇒ (4a - 3b) 2 = 1 2 ⇒ (4a) 2 - 2 × 4a × 3b + (3b) 2 = 1 ⇒ (4a) 2 - 24ab + (3b) 2 = ",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "If (4a - 3b) = 1, ab = , where a &gt; 0 and b &gt; 0, what is the value of (64a 3+ 27b 3)? ​ 7 300 ​ 7 200 ​ 7 100 ​ 7 50 ​2 1"
+      "text_html": "If (4a - 3b) = 1, ab = , where a &gt; 0 and b &gt; 0, what is the value of (64a 3+ 27b 3)? ​2 1",
+      "question_image": "img/papers/2021_2022-04-20_shift-3_english/q71_question.png"
     },
     {
       "id": 72,
@@ -1477,7 +1493,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is ' Starved '. Key Points The most appropriate synonym of the given word ' Ravenous ' is ' Starved '. Ravenous : very hungry. (बहुत भूखा; मरभुक्‍खा) Example: She realized that she had eaten nothing since leaving home, and she was ravenous . Starved : to suffer or die because you do not have enough food to eat; to make somebody/something suffer or die in this way. (भूखा रहने के कारण कष्‍ट पाना या मर जाना, भूखा मरना; किसी को भूखा रखकर कष्‍ट देना या मार देना, भूखा मारना) Example",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. Ravenous"
+      "text_html": "Select the most appropriate synonym of the given word. <strong><u>Ravenous</u></strong>"
     },
     {
       "id": 79,
@@ -1513,7 +1529,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is ' Calm '. Key Points The most appropriate synonym of the given word ' Lull ' is ' Calm '. Lull : to make somebody relaxed and calm. (किसी को शांत करना) Example: She sang a song to lull the children to sleep. Calm : not excited, worried or angry; quiet. (शांत, चुपचाप) Example: Try to keep calm —there’s no need to panic. Correct Answer:Calm. Additional Information Let's look at the meaning of other words: Activity : a situation in which there is a lot of action or movement. (",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. Lull"
+      "text_html": "Select the most appropriate synonym of the given word. <strong><u>Lull</u></strong>"
     },
     {
       "id": 81,
@@ -1603,7 +1619,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is ' Amenable '. Key Points The most appropriate antonym of the given word ' Obdurate ' is ' Amenable '. Obdurate : refusing to change your mind to do what people want you to do. (लोगों की इच्छानुसार अपना विचार बदलने से मना करना; हठधर्मी, ज़िद्दी) Example: He has failed to move with the times because of his obdurate attitude. Amenable : happy to accept something; willing to be influenced by somebody/something. (ख़ुशी से स्‍वीकार करने वाला; स्‍वेच्‍छा से प्रभावित होने वाला) Exa",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate ANTONYM of the given word. Obdurate"
+      "text_html": "Select the most appropriate ANTONYM of the given word. <strong><u>Obdurate</u></strong>"
     },
     {
       "id": 86,
@@ -1657,7 +1673,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is ' single '. Key Points The most appropriate antonym of the given word ' Multiple ' is ' Single '. Multiple : involving many people or things or having many parts. [बहुल, बहुविध या बहुखंड, (जिसमें अनेक लोग या वस्‍तुएँ शामिल हों या जिसके अनेक अंग खंड हों)] Example: multiple choice question... Single : only one. (केवल एक) Example: I managed to finish the whole job in a single afternoon. Correct Answer:Single. Additional Information Let's look at the meaning of other words: Tri",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate antonym of the given word. multiple"
+      "text_html": "Select the most appropriate antonym of the given word. <strong><u>multiple</u></strong>"
     },
     {
       "id": 89,
@@ -1734,7 +1750,7 @@
     {
       "id": 93,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. healthy relationships.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. Thus, shared laughter is one of the most effective tools in maintaining healthy relationships.\nB. Emotional sharing builds strong and lasting bonds.\nC. It also helps in healing resentments and hurt.\nD. But sharing laughter brings joy and freshness to relationships.",
       "options": {
         "a": "BDCA",
         "b": "DCAB",
@@ -1747,7 +1763,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is ' BDCA '. Key Points The given question is an example of a Para Jumble. We know that the first statement of a para jumbled question is usually an independent general statement, a noun, a universal fact, starting of an incident, or it starts with 'most' or 'once'. Sentence B will be the starting line as it contains the main idea of the parajumble i.e. Emotional sharing. However, Sentence D states that sharing laughter brings joy and freshness to relationships. So, Dwill foll",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. healthy relationships.",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. Thus, shared laughter is one of the most effective tools in maintaining healthy relationships.<br>B. Emotional sharing builds strong and lasting bonds.<br>C. It also helps in healing resentments and hurt.<br>D. But sharing laughter brings joy and freshness to relationships.",
       "question_image": "img/papers/2021_2022-04-20_shift-3_english/q93_question.png"
     },
     {
@@ -1861,7 +1877,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. For an average Indian, driving in any of the major Indian cities is equivalent to (1) ______ a daily war. The everyday struggle of (2) ______ traffic, pollution and rash drivers is (3) ______ biggest cause of chronic stress and other (4) ______ problems. On an average a person spends (5) ______ between thirty minutes to two hours of their day driving. Select the most appropriate option to fill in blank no.5. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. For an average Indian, driving in any of the major Indian cities is equivalent to (1) ______ a daily war. The everyday struggle of (2) ______ traffic, pollution and rash drivers is (3) ______ biggest cause of chronic stress and other (4) ______ problems. On an average a Answers",
       "options": {
         "a": "everywhere",
         "b": "nowhere",
@@ -1874,7 +1890,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is ' anywhere '. Key Points The title of the given passage is 'Traffic Congestion'. The most appropriate word for the given blank is ' anywhere '. ‘ Anywhere ’ means to any extent or to some degree. The given passage states that a person spends anywhere between thirty minutes to two hours of their day driving. Thus, the correct answer is Option 4. Correct Passage:For an average Indian, driving in any of the major Indian cities is equivalent to waging a daily war. The everyday ",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. For an average Indian, driving in any of the major Indian cities is equivalent to (1) ______ a daily war. The everyday struggle of (2) ______ traffic, pollution and rash drivers is (3) ______ biggest cause of chronic stress and other (4) ______ problems. On an average a person spends (5) ______ between thirty minutes to two hours of their day driving. Select the most appropriate option to fill in blank no.5. Answers"
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. For an average Indian, driving in any of the major Indian cities is equivalent to (1) ______ a daily war. The everyday struggle of (2) ______ traffic, pollution and rash drivers is (3) ______ biggest cause of chronic stress and other (4) ______ problems. On an average a Answers"
     }
   ],
   "pdf_path": "question_papers/2021/2022-04-20_shift-3_english.pdf"

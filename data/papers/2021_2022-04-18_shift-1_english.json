@@ -43,7 +43,7 @@
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\n\nStatements:\nAll bats are birds.\nSome rats are bats.\n\nConclusions:\nI. Some rats are birds.\nII. Some birds are bats.\nIII. All rats are bats.",
+      "text": "Atmosphere Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\n\nStatements:\nAll bats are birds.\nSome rats are bats.\n\nConclusions:\nI. Some rats are birds.\nII. Some birds are bats.\nIII. All rats are bats. Atmosphere",
       "options": {
         "a": "Only conclusion I follows.",
         "b": "Only conclusions I and II follow.",
@@ -56,12 +56,12 @@
       "correct_answer": "b",
       "explanation": "The least possible Venn diagram for the given statements is as shown below : Conclusions: I. Some rats are birds → True (As Some rats are bats and All bats are birds. so, Some rats are bats is true ) II. Some birds are bats → True (As All bats are birds so, Some birds are bats is true) III. All rats are bats → False (As Some rats are bats so, All rats are bats is possible but not definite true.) ∴ Here, Conclusions I and II are true. Hence, the correct answer is \"Only conclusions I and II follow",
       "lucent_reference": "Syllogism — Lucent: Reasoning",
-      "text_html": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>All bats are birds.<br>Some rats are bats.<br><br><br><strong>Conclusions:</strong><br>I. Some rats are birds.<br>II. Some birds are bats.<br>III. All rats are bats."
+      "text_html": "Atmosphere Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>All bats are birds.<br>Some rats are bats.<br><br><br><strong>Conclusions:</strong><br>I. Some rats are birds.<br>II. Some birds are bats.<br>III. All rats are bats. Atmosphere"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Select the option in which the given figure is embedded (rotation is NOT allowed).",
+      "text": "Universe Select the option in which the given figure is embedded (rotation is NOT allowed).",
       "options": {
         "a": "img/papers/2021_2022-04-18_shift-1_english/q3_opt_a.png",
         "b": "img/papers/2021_2022-04-18_shift-1_english/q3_opt_b.png",
@@ -74,7 +74,7 @@
       "correct_answer": "a",
       "explanation": "The figure embedded in the given options is as shown below : Hence, the correct answer is \"Option 1\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option in which the given figure is embedded (rotation is NOT allowed).",
+      "text_html": "Universe Select the option in which the given figure is embedded (rotation is NOT allowed).",
       "question_image": "img/papers/2021_2022-04-18_shift-1_english/q3_question.png",
       "option_images": {
         "a": "img/papers/2021_2022-04-18_shift-1_english/q3_opt_a.png",
@@ -85,7 +85,7 @@
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Select the option that is related to the third term in the same way as the second term is related to the first term. HARMONY : BMLGUDK :: RESOLVE : ?",
+      "text": "Surface Select the option that is related to the third term in the same way as the second term is related to the first term. HARMONY : BMLGUDK :: RESOLVE : ? Surface",
       "options": {
         "a": "OVEJUHV",
         "b": "VEOIVHU",
@@ -98,12 +98,12 @@
       "correct_answer": "b",
       "explanation": "The logic followed here is :- HARMONY : BMLGUDK Similarly, RESOLVE : ? Hence, the correct answer is \"VEOIVHU\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the third term in the same way as the second term is related to the first term. HARMONY : BMLGUDK :: RESOLVE : ?"
+      "text_html": "Surface Select the option that is related to the third term in the same way as the second term is related to the first term. HARMONY : BMLGUDK :: RESOLVE : ? Surface"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Galaxy",
+      "text": "Galaxy The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded?",
       "options": {
         "a": "1, 4, 2, 3, 5",
         "b": "1, 4, 2, 5, 3",
@@ -116,7 +116,8 @@
       "correct_answer": "d",
       "explanation": "After unfolding the given paper the figure formed is as shown below : Hence, the correct answer is \"Option 4\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Galaxy"
+      "text_html": "Galaxy The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded?",
+      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q5_question.png"
     },
     {
       "id": 6,
@@ -193,7 +194,7 @@
     {
       "id": 10,
       "section": "reasoning",
-      "text": "‘A + B’ means ‘A is the daughter of B’. ‘A $ B’ means ‘A is the husband of B’. ‘A @ B’ means ‘A is the brother of B’. ‘A & B’ means ‘A is the mother of B’. ‘A % B’ means ‘A is the son of B’. If ‘W @ S % K $ G & U & T @ R + C’, then which of the following statements is correct?",
+      "text": "‘A + B’ means ‘A is the daughter of B’. ‘A $ B’ means ‘A is the husband of B’. ‘A @ B’ means ‘A is the brother of B’. ‘A & B’ means ‘A is the mother of B’. ‘A % B’ means ‘A is the son of B’. If ‘W @ S % K $ G & U & T @ R + C’, then which of the following statements is correct? Answer: a 'W @ S % K $ G & U & T @ R + C’, → W is the brother of S, S is the son of K, K is husband of G, G is mother of U, U is Mother of T, T is the brother of R, R is the daughter of C. 1) G is the maternal grandmother of R → True (As G is mother of U and U is Mother of T and T is the brother of R so, G is the maternal grandmother of R is true) 2) G is the father of W → False (As W is the brother of S and S is the son of K and K is husband of G and G is mother of U so, G is the father of W is false) 3) C is the wife of U → False (As U is Mother of T and T is the brother of R and R is the daughter of C so, C is the wife of U is false) 4) C is the father-in-law of K → False (As W is the brother of S, S is the son of K, K is husband of G, G is mother of U, U is Mother of T, T is the brother of R, R is the daughter of C. so, C is the father-in-law of K is false) Hence, the correct answer is \"G is the maternal grandmother of R\".",
       "options": {
         "a": "G is the maternal grandmother of R.",
         "b": "G is the father of W.",
@@ -206,7 +207,7 @@
       "correct_answer": "a",
       "explanation": "Preparing the family tree using the following symbols: According to the given information, A is Symbol + $ @ & % Meaning Daughter Husband Brother Mother Son Of B The given expression is : 'W @ S % K $ G & U & T @ R + C’, → W is the brother of S, S is the son of K, K is husband of G, G is mother of U, U is Mother of T, T is the brother of R, R is the daughter of C. 1) G is the maternal grandmother of R → True (As G is mother of U and U is Mother of T and T is the brother of R so, G is the materna",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "‘A + B’ means ‘A is the daughter of B’. ‘A $ B’ means ‘A is the husband of B’. ‘A @ B’ means ‘A is the brother of B’. ‘A &amp; B’ means ‘A is the mother of B’. ‘A % B’ means ‘A is the son of B’. If ‘W @ S % K $ G &amp; U &amp; T @ R + C’, then which of the following statements is correct?"
+      "text_html": "‘A + B’ means ‘A is the daughter of B’. ‘A $ B’ means ‘A is the husband of B’. ‘A @ B’ means ‘A is the brother of B’. ‘A &amp; B’ means ‘A is the mother of B’. ‘A % B’ means ‘A is the son of B’. If ‘W @ S % K $ G &amp; U &amp; T @ R + C’, then which of the following statements is correct? Answer: a &#x27;W @ S % K $ G &amp; U &amp; T @ R + C’, → W is the brother of S, S is the son of K, K is husband of G, G is mother of U, U is Mother of T, T is the brother of R, R is the daughter of C. 1) G is the maternal grandmother of R → True (As G is mother of U and U is Mother of T and T is the brother of R so, G is the maternal grandmother of R is true) 2) G is the father of W → False (As W is the brother of S and S is the son of K and K is husband of G and G is mother of U so, G is the father of W is false) 3) C is the wife of U → False (As U is Mother of T and T is the brother of R and R is the daughter of C so, C is the wife of U is false) 4) C is the father-in-law of K → False (As W is the brother of S, S is the son of K, K is husband of G, G is mother of U, U is Mother of T, T is the brother of R, R is the daughter of C. so, C is the father-in-law of K is false) Hence, the correct answer is &quot;G is the maternal grandmother of R&quot;."
     },
     {
       "id": 11,
@@ -261,10 +262,7 @@
       "explanation": "The logic followed here is :- Hence, the correct answer is \"BKT\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "text_html": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. RSX, NQW, JOV, FMU, ?",
-      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q13_question.png",
-      "option_images": {
-        "b": "img/papers/2021_2022-04-18_shift-1_english/q13_opt_b.png"
-      }
+      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q13_question.png"
     },
     {
       "id": 14,
@@ -301,10 +299,7 @@
       "explanation": "Given: Logic: If two dice have same face value in given image than their clockwise or anticlockwise wise number/letter are know as opposite number/letter in dice. While moving in clockwise direction from common face (A) of dice (1) and dice (2): From the both dices: Dice 1 A F C Dice 2 A D E ∴ Here, the opposite side of letter 'C' is side 'E'. Hence, the correct answer is \"E\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Six letters A, B, C, D, E and F are written on different faces of a dice. Two positions of the same dice are shown. Select the letter that will be on the face opposite to the face having the letter &#x27;C&#x27;.",
-      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q15_question.png",
-      "option_images": {
-        "d": "img/papers/2021_2022-04-18_shift-1_english/q15_opt_d.png"
-      }
+      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q15_question.png"
     },
     {
       "id": 16,
@@ -327,7 +322,7 @@
     {
       "id": 17,
       "section": "reasoning",
-      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
       "options": {
         "a": "img/papers/2021_2022-04-18_shift-1_english/q17_opt_a.png",
         "b": "img/papers/2021_2022-04-18_shift-1_english/q17_opt_b.png",
@@ -340,14 +335,8 @@
       "correct_answer": "a",
       "explanation": "The figure that can replace the question mark (?) in the following series is as shown below : Darken polygon present on left top corner is moved to middle from figure to figure. Darken polygon on top right corner moves three steps anti-clockwise from figure to figure. Darken polygon present on below middle moves three steps anti-clockwise from figure to figure. Darken polygon in middle moves to top right corner from figure to figure. Hence, the correct answer is \"Option 1\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
-      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q17_question.png",
-      "option_images": {
-        "a": "img/papers/2021_2022-04-18_shift-1_english/q17_opt_a.png",
-        "b": "img/papers/2021_2022-04-18_shift-1_english/q17_opt_b.png",
-        "c": "img/papers/2021_2022-04-18_shift-1_english/q17_opt_c.png",
-        "d": "img/papers/2021_2022-04-18_shift-1_english/q17_opt_d.png"
-      }
+      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
+      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q17_question.png"
     },
     {
       "id": 18,
@@ -384,9 +373,7 @@
       "explanation": "The logic followed here is :- Hence, the correct answer is \"223\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "text_html": "Select the number from among the given options that can replace the question mark (?) in the following series. 3, 11, 31, 69, 131, ?",
-      "option_images": {
-        "d": "img/papers/2021_2022-04-18_shift-1_english/q19_opt_d.png"
-      }
+      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q19_question.png"
     },
     {
       "id": 20,
@@ -478,19 +465,16 @@
       "explanation": "Given: Logic: If two dice have same face value in given image than their clockwise or anticlockwise wise number/letter are know as opposite number/letter in dice. While moving in clockwise direction from common face (e) of dice (1) and dice (2): From the both dices: Dice 1 e D F Dice 2 e f d ∴ Here, the opposite side of 'D' is side 'f'. Hence, the correct answer is \"f\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Six letters, D, d, E, e, F and f, are written on the different faces of a dice. Two positions of this dice are shown. Select the letter that will be on the face opposite to the face having the letter &#x27;D&#x27;.",
-      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q24_question.png",
-      "option_images": {
-        "d": "img/papers/2021_2022-04-18_shift-1_english/q24_opt_d.png"
-      }
+      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q24_question.png"
     },
     {
       "id": 25,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given figure when the mirror is placed at 'PQ' as shown.",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at 'PQ' as shown. a. b. c. General Awareness",
       "options": {
         "a": "img/papers/2021_2022-04-18_shift-1_english/q25_opt_a.png",
         "b": "img/papers/2021_2022-04-18_shift-1_english/q25_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2021_2022-04-18_shift-1_english/q25_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -499,11 +483,12 @@
       "correct_answer": "d",
       "explanation": "The mirror image of the given figure is as shown below : Hence, the correct answer is \"Option 4\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at &#x27;PQ&#x27; as shown.",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at &#x27;PQ&#x27; as shown. a. b. c. General Awareness",
       "question_image": "img/papers/2021_2022-04-18_shift-1_english/q25_question.png",
       "option_images": {
         "a": "img/papers/2021_2022-04-18_shift-1_english/q25_opt_a.png",
-        "b": "img/papers/2021_2022-04-18_shift-1_english/q25_opt_b.png"
+        "b": "img/papers/2021_2022-04-18_shift-1_english/q25_opt_b.png",
+        "c": "img/papers/2021_2022-04-18_shift-1_english/q25_opt_c.png"
       }
     },
     {
@@ -941,7 +926,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "Which of the following is the physical quantity for the expression arc/radius?",
+      "text": "Which of the following is the physical quantity for the expression arc/radius? Quantitative Aptitude",
       "options": {
         "a": "Linear momentum",
         "b": "Velocity",
@@ -954,7 +939,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is the Plane angle. Key Points The physical quantity for the expression of arc/radius is the Plane angle. A plane angle is well known: one full revolution is 360° or 2π radians. Plane angle- usually refers to an angle in a 2-dimensional figure like a square, triangle, circle, etc. Solid angle usually refers to an angle in a 3-dimensional figure like a cube, cuboid, sphere, etc. Additional Information Linear momentum Linear momentum is the vector quantity and is defined as the ",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Which of the following is the physical quantity for the expression arc/radius?"
+      "text_html": "Which of the following is the physical quantity for the expression arc/radius? Quantitative Aptitude"
     },
     {
       "id": 51,
@@ -972,7 +957,8 @@
       "correct_answer": "a",
       "explanation": "Calculation: The number of TV sets sold by company A = 64 × 75% ⇒ 48 The number of TV sets sold by company B = 90 × 64% ⇒ 57.6 Ratio = 48 : 57.6 ⇒ 5 : 6 ∴ Required answer is 5 : 6.",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "The given bar chat represents the Televisions Sets (TV) manufactured (in thousands) and the respective percentage of those TV Sets sold by five different companies A, B, C, D and E in 2015. Study the chart carefully and answer the question that follows. What is the ratio of the number of TV sets sold by company A to that of company B in 2015?"
+      "text_html": "The given bar chat represents the Televisions Sets (TV) manufactured (in thousands) and the respective percentage of those TV Sets sold by five different companies A, B, C, D and E in 2015. Study the chart carefully and answer the question that follows. What is the ratio of the number of TV sets sold by company A to that of company B in 2015?",
+      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q51_question.png"
     },
     {
       "id": 52,
@@ -995,12 +981,12 @@
     {
       "id": 53,
       "section": "quant",
-      "text": "Exactly midway between the foot of two towers P and Q, the angles of elevation of their tops are 45° and 60°, respectively. The ratio of the heights of P and Q is: e. Question Not Attempted",
+      "text": "Exactly midway between the foot of two towers P and Q, the angles of elevation of their tops are 45° and 60°, respectively. The ratio of the heights of P and Q is: a. b. e. Question Not Attempted 1 : ​3 ​ : 3 1",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "1 : 3",
-        "d": "3 : 1"
+        "a": "img/papers/2021_2022-04-18_shift-1_english/q53_opt_a.png",
+        "b": "img/papers/2021_2022-04-18_shift-1_english/q53_opt_b.png",
+        "c": "img/papers/2021_2022-04-18_shift-1_english/q53_opt_c.png",
+        "d": "img/papers/2021_2022-04-18_shift-1_english/q53_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1008,12 +994,18 @@
       "correct_answer": "a",
       "explanation": "Given: The angles of elevation of the tops of P and Q are 45° and 60° Concept used: Calculation: Let the height of tower P and tower Q be AB and CE and D is the midpoint of BE. BD = DE In ΔABD tan 45° = AB/BD ⇒ 1 = AB/BD ⇒ BD = AB In ΔCDE tan 60° = CE/DE ⇒ √3 = CE/DE ⇒ CE = √3BD Ratio of height of tower P and Q = AB : CE = BD : √3BD ⇒ 1 : √3 ∴ The ratio of the heights of P and Q is 1 : √3",
       "lucent_reference": "Ratio & Proportion — Lucent Maths",
-      "text_html": "Exactly midway between the foot of two towers P and Q, the angles of elevation of their tops are 45° and 60°, respectively. The ratio of the heights of P and Q is: e. Question Not Attempted"
+      "text_html": "Exactly midway between the foot of two towers P and Q, the angles of elevation of their tops are 45° and 60°, respectively. The ratio of the heights of P and Q is: a. b. e. Question Not Attempted 1 : ​3 ​ : 3 1",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-18_shift-1_english/q53_opt_a.png",
+        "b": "img/papers/2021_2022-04-18_shift-1_english/q53_opt_b.png",
+        "c": "img/papers/2021_2022-04-18_shift-1_english/q53_opt_c.png",
+        "d": "img/papers/2021_2022-04-18_shift-1_english/q53_opt_d.png"
+      }
     },
     {
       "id": 54,
       "section": "quant",
-      "text": "If x > 0 What is the value of = ?",
+      "text": "If x > 0 What is the value of = ? x + ​ = ( 2 x21 ) 23, x + ​ ( 3 x31 )",
       "options": {
         "a": "110",
         "b": "-140",
@@ -1026,7 +1018,7 @@
       "correct_answer": "a",
       "explanation": "Given: Concept used: = Calculation: ⇒ ⇒ ⇒ ⇒ Now, = ⇒ = 5 3- 3 × 5 ⇒ = 125 - 15 x + ​ = ( 2 x21 ) 23 (x + ​) = x 1 2 x + 2 ​ + x21 2 x + ​ ( 3 x31 ) (x + ​) − x 1 3 3(x + ​) x 1 x + ​ = ( 2 x21 ) 23 x + 2 ​ + x21 2 = 23 + 2 x + 2 ​ + x21 2 = 25 (x + ​) = x 1 2 25 (x + ​) = x 1 5 x + ​ ( 3 x31 ) (x + ​) − x 1 3 3(x + ​) x 1 x + ​ ( 3 x3 1 ) x + ​ ( 3 x3 1 ) ⇒ = 110 ∴ Required answer is 110.",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "If x &gt; 0 What is the value of = ?"
+      "text_html": "If x &gt; 0 What is the value of = ? x + ​ = ( 2 x21 ) 23, x + ​ ( 3 x31 )"
     },
     {
       "id": 55,
@@ -1069,10 +1061,10 @@
       "section": "quant",
       "text": "A circle is inscribed in ΔABC, touching AB, BC and AC at the points P, Q and R, respectively. If AB - BC = 4 cm, AB - AC = 2 cm, and the perimeter of ΔABC = 32 cm, then AC (in cm) = ?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2021_2022-04-18_shift-1_english/q57_opt_a.png",
+        "b": "img/papers/2021_2022-04-18_shift-1_english/q57_opt_b.png",
+        "c": "img/papers/2021_2022-04-18_shift-1_english/q57_opt_c.png",
+        "d": "img/papers/2021_2022-04-18_shift-1_english/q57_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1081,12 +1073,18 @@
       "explanation": "Given: AB - BC = 4 cm AB - AC = 2 cm ΔABC = 32 cm Concept used: Perimeter of a triangle = Sum of three sides of the triangle Calculation: AB - BC = 4 cm ⇒ BC = AB - 4 AB - AC = 2 cm ⇒ AC = AB - 2 Perimeter of ΔABC = 32 cm So, AB + BC + AC = 32 ⇒ AB + AB - 4 + AB - 2 = 32 ⇒ 3AB = 38 ⇒ AB = 38/3 Now, AC = AB - 2 ⇒ AC = [(38/3) - 2] ⇒ AC = 32/3 cm ∴ AC (in cm) is .",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "text_html": "A circle is inscribed in ΔABC, touching AB, BC and AC at the points P, Q and R, respectively. If AB - BC = 4 cm, AB - AC = 2 cm, and the perimeter of ΔABC = 32 cm, then AC (in cm) = ?",
-      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q57_question.png"
+      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q57_question.png",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-18_shift-1_english/q57_opt_a.png",
+        "b": "img/papers/2021_2022-04-18_shift-1_english/q57_opt_b.png",
+        "c": "img/papers/2021_2022-04-18_shift-1_english/q57_opt_c.png",
+        "d": "img/papers/2021_2022-04-18_shift-1_english/q57_opt_d.png"
+      }
     },
     {
       "id": 58,
       "section": "quant",
-      "text": "The sum of three numbers is 98. If the ratio of the first to the second is 2 : 3 and that of the second to the third is 5 : 8, then the third number is: ​ 3 35 ​ 3 38 ​ 3 32 ​ 3 26",
+      "text": "The sum of three numbers is 98. If the ratio of the first to the second is 2 : 3 and that of the second to the third is 5 : 8, then the third number is:",
       "options": {
         "a": "20",
         "b": "48",
@@ -1099,7 +1097,7 @@
       "correct_answer": "b",
       "explanation": "Given: Sum of three numbers = 98. Ratio of First number to Second number is 2 : 3. Ratio of Second number to Third number is 5 : 8. Calculation: Let the three numbers be A, B and C. Then, A : B = 2 : 3 ----(i) B : C = 5 : 8 ----(ii) Multiplying eq (i) by 5 and eq (ii) by 3 we get A : B : C = 10 : 15 : 24 ​ 3 32 Now C = 98 × 24/49 ⇒ C = 48 ∴ The third number is 48.",
       "lucent_reference": "Ratio & Proportion — Lucent Maths",
-      "text_html": "The sum of three numbers is 98. If the ratio of the first to the second is 2 : 3 and that of the second to the third is 5 : 8, then the third number is: ​ 3 35 ​ 3 38 ​ 3 32 ​ 3 26"
+      "text_html": "The sum of three numbers is 98. If the ratio of the first to the second is 2 : 3 and that of the second to the third is 5 : 8, then the third number is:"
     },
     {
       "id": 59,
@@ -1208,7 +1206,8 @@
       "correct_answer": "d",
       "explanation": "Calculation: Total students in Camp A in 2014, 2016, and 2017 = 160 + 140 + 220 ⇒ 520 Total students in Camp B in 2015, 2018, and 2019 = 240 + 200 + 280 ⇒ 720 Ratio = 520 : 720 ⇒ 13 : 18 ∴ Required ratio is 13 : 18.",
       "lucent_reference": "Ratio & Proportion — Lucent Maths",
-      "text_html": "The following bar chart shows the number of students enrolled in two Summer Camps A and B from 2014 to 2019. Study the chart carefully and answer the question that follows. What is the ratio of the students enrolled in Camp A in 2014, 2016 and 2017 to the students enrolled in Camp B in 2015, 2018 and 2019?"
+      "text_html": "The following bar chart shows the number of students enrolled in two Summer Camps A and B from 2014 to 2019. Study the chart carefully and answer the question that follows. What is the ratio of the students enrolled in Camp A in 2014, 2016 and 2017 to the students enrolled in Camp B in 2015, 2018 and 2019?",
+      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q64_question.png"
     },
     {
       "id": 65,
@@ -1251,10 +1250,10 @@
       "section": "quant",
       "text": "If sec 2θ + tan 2θ = , 0° < θ < 90° then (cosθ + sinθ) is equal to",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2021_2022-04-18_shift-1_english/q67_opt_a.png",
+        "b": "img/papers/2021_2022-04-18_shift-1_english/q67_opt_b.png",
+        "c": "img/papers/2021_2022-04-18_shift-1_english/q67_opt_c.png",
+        "d": "img/papers/2021_2022-04-18_shift-1_english/q67_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1262,12 +1261,19 @@
       "correct_answer": "a",
       "explanation": "Given: sec 2 θ + tan 2 θ = Concept used: sec 2 θ - tan 2 θ = 1 Hypotenuse 2 = Perpendicular 2 + Base 2 sec θ = H/B cosθ = (B/H) sinθ = (P/H) Calculation: sec 2 θ + tan 2 θ = ----(i) sec 2 θ - tan 2 θ = 1 ----(ii) By adding eq (i) and eq (ii) we get, 2 sec 2 θ = 9/2 3 ​2 1 3 ​2 1 ⇒ sec 2 θ = 9/4 ⇒ sec θ = 3/2 = H/B So, H 2= P 2+ B 2 ⇒ 9 = P 2 + 4 ⇒ 9 - 4 = P 2 ⇒ 5 = P 2 ⇒ √5 = P Now, cosθ + sinθ = (B/H) + (P/H) ⇒ cosθ + sinθ = (2/3) + (√5/3) ⇒ cosθ + sinθ = ∴ (cosθ + sinθ) is equal to",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If sec 2θ + tan 2θ = , 0° &lt; θ &lt; 90° then (cosθ + sinθ) is equal to"
+      "text_html": "If sec 2θ + tan 2θ = , 0° &lt; θ &lt; 90° then (cosθ + sinθ) is equal to",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-18_shift-1_english/q67_opt_a.png",
+        "b": "img/papers/2021_2022-04-18_shift-1_english/q67_opt_b.png",
+        "c": "img/papers/2021_2022-04-18_shift-1_english/q67_opt_c.png",
+        "d": "img/papers/2021_2022-04-18_shift-1_english/q67_opt_d.png"
+      },
+      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q67_question.png"
     },
     {
       "id": 68,
       "section": "quant",
-      "text": "A shopkeeper allows a 28% discount on the marked price of an article and still makes a profit of 30%. If he gains ₹39.90 on the sale of one article, then what is the marked price (to the nearest ₹) of the article? 3 ​2 1 ​ 3 2+ ​5 ​ 6 1+ ​5 ​ 3 1+ ​5 ​ 6 9+2 ​5",
+      "text": "A shopkeeper allows a 28% discount on the marked price of an article and still makes a profit of 30%. If he gains ₹39.90 on the sale of one article, then what is the marked price (to the nearest ₹) of the article?",
       "options": {
         "a": "173",
         "b": "133",
@@ -1280,7 +1286,7 @@
       "correct_answer": "d",
       "explanation": "Given: Discount % = 28 Profit% = 30 Gain = Rs. 39.90 Concept used: ​ 3 2+ ​5 ​ 3 2+ ​5 Selling price = Cost price + cost price × profit% Selling price = Marked price - marked price × gain% Calculation: Gain amount = 39.90 According to the question, 30% of the CP of the article = 39.90 ⇒ 1 0% of the CP of the article = 13.30 ⇒ 10 0% of the CP of the article = 133 i.e cost price ⇒ 130 % of the CP of the article = 172.9 i.e selling price Now, 172.9 = Marked price - Marked price × 28% ⇒ 172.9 = Mark",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "A shopkeeper allows a 28% discount on the marked price of an article and still makes a profit of 30%. If he gains ₹39.90 on the sale of one article, then what is the marked price (to the nearest ₹) of the article? 3 ​2 1 ​ 3 2+ ​5 ​ 6 1+ ​5 ​ 3 1+ ​5 ​ 6 9+2 ​5"
+      "text_html": "A shopkeeper allows a 28% discount on the marked price of an article and still makes a profit of 30%. If he gains ₹39.90 on the sale of one article, then what is the marked price (to the nearest ₹) of the article?"
     },
     {
       "id": 69,
@@ -1298,17 +1304,18 @@
       "correct_answer": "b",
       "explanation": "Calculation: Let the total number of students be 100 So, students in school C = 100 × 24% = 24 Students in school E = 100 × 15% = 15 Now, Ratio of boys of school C and girls of school E = 24 × 3/8 : 15 × 4/5 ⇒ 9 : 12 = 3 : 4 ∴ Required ratio is 3 : 4",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "The given pie chart shows the percentage of students in five schools and the table shows the ratio of boys and girls in each school. Study the pie chart and table and answer the question that follows. The below table shows the ratio of girls and boys in the given five schools. School Girls : Boys A 3 ∶ 4 B 2 ∶ 3 C 5 ∶ 3 D 1 ∶ 2 E 4 ∶ 1 What is the ratio of the number of boys in school C to the number of girls in school E?"
+      "text_html": "The given pie chart shows the percentage of students in five schools and the table shows the ratio of boys and girls in each school. Study the pie chart and table and answer the question that follows. The below table shows the ratio of girls and boys in the given five schools. School Girls : Boys A 3 ∶ 4 B 2 ∶ 3 C 5 ∶ 3 D 1 ∶ 2 E 4 ∶ 1 What is the ratio of the number of boys in school C to the number of girls in school E?",
+      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q69_question.png"
     },
     {
       "id": 70,
       "section": "quant",
-      "text": "A hemispherical depression of diameter 4 cm is cut out from each face of a cubical block of sides 10 cm. Find the surface area of the remaining solid (in cm 2). (Use ) π = ​ 7 22 900 ​7 4 675 ​7 3 112 ​7 4 713 ​7 1",
+      "text": "A hemispherical depression of diameter 4 cm is cut out from each face of a cubical block of sides 10 cm. Find the surface area of the remaining solid (in cm 2). (Use )",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2021_2022-04-18_shift-1_english/q70_opt_a.png",
+        "b": "img/papers/2021_2022-04-18_shift-1_english/q70_opt_b.png",
+        "c": "img/papers/2021_2022-04-18_shift-1_english/q70_opt_c.png",
+        "d": "img/papers/2021_2022-04-18_shift-1_english/q70_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1316,8 +1323,14 @@
       "correct_answer": "b",
       "explanation": "Given: Diameter of the hemispherical depression = 4 cm Each face of the cube = 10 cm Concept used: TSA of the cube = 6 a2 CSA of the hemisphere = 2πr 2 Area of a circle = πr 2 a = side or edge of a cube r = radius of circle or hemisphere Calculation: The figure below of the solid is created as per the given information along with the top view of the solid This hemispherical shape will be formed on each face of the cube Radius of the hemisphere = 4/2 = 2 cm According to the question, Required sur",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "A hemispherical depression of diameter 4 cm is cut out from each face of a cubical block of sides 10 cm. Find the surface area of the remaining solid (in cm 2). (Use ) π = ​ 7 22 900 ​7 4 675 ​7 3 112 ​7 4 713 ​7 1",
-      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q70_question.png"
+      "text_html": "A hemispherical depression of diameter 4 cm is cut out from each face of a cubical block of sides 10 cm. Find the surface area of the remaining solid (in cm 2). (Use )",
+      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q70_question.png",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-18_shift-1_english/q70_opt_a.png",
+        "b": "img/papers/2021_2022-04-18_shift-1_english/q70_opt_b.png",
+        "c": "img/papers/2021_2022-04-18_shift-1_english/q70_opt_c.png",
+        "d": "img/papers/2021_2022-04-18_shift-1_english/q70_opt_d.png"
+      }
     },
     {
       "id": 71,
@@ -1358,12 +1371,12 @@
     {
       "id": 73,
       "section": "quant",
-      "text": "A shopkeeper bought a table for ₹4,600 and a chair for ₹1,800. He sells the table with 10% gain and the chair with 6% gain. Find the overall gain percentage. 7 ​4 3 8 ​8 7",
+      "text": "A shopkeeper bought a table for ₹4,600 and a chair for ₹1,800. He sells the table with 10% gain and the chair with 6% gain. Find the overall gain percentage. a. c. 7 ​4 3 8 ​8 7",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "8",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "16"
+        "a": "img/papers/2021_2022-04-18_shift-1_english/q73_opt_a.png",
+        "b": "img/papers/2021_2022-04-18_shift-1_english/q73_opt_b.png",
+        "c": "img/papers/2021_2022-04-18_shift-1_english/q73_opt_c.png",
+        "d": "img/papers/2021_2022-04-18_shift-1_english/q73_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1371,15 +1384,21 @@
       "correct_answer": "c",
       "explanation": "Given: The cost price of the table = Rs. 4600 The cost price of the chair = Rs. 1800 Gain on table = 10% Gain on chair = 6% Concept used: Selling price = Cost price + cost price × gain% Calculation: Selling price of table = 4600 + 4600 × 10/100 ⇒ 5060 Selling price of chair = 1800 + 1800 × 6/100 ⇒ 1908 Total selling price = 5060 + 1908 ⇒ 6968 Total cost price of table and chair = 4600 + 1800 ⇒ 6400 So, gain = 6968 - 6400 ⇒ 568 gain % = (568/6400) × 100 ⇒ 71/8 = ∴ The overall gain percentage is .",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "A shopkeeper bought a table for ₹4,600 and a chair for ₹1,800. He sells the table with 10% gain and the chair with 6% gain. Find the overall gain percentage. 7 ​4 3 8 ​8 7"
+      "text_html": "A shopkeeper bought a table for ₹4,600 and a chair for ₹1,800. He sells the table with 10% gain and the chair with 6% gain. Find the overall gain percentage. a. c. 7 ​4 3 8 ​8 7",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-18_shift-1_english/q73_opt_a.png",
+        "b": "img/papers/2021_2022-04-18_shift-1_english/q73_opt_b.png",
+        "c": "img/papers/2021_2022-04-18_shift-1_english/q73_opt_c.png",
+        "d": "img/papers/2021_2022-04-18_shift-1_english/q73_opt_d.png"
+      }
     },
     {
       "id": 74,
       "section": "quant",
       "text": "The value of is:",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2021_2022-04-18_shift-1_english/q74_opt_a.png",
+        "b": "img/papers/2021_2022-04-18_shift-1_english/q74_opt_b.png",
         "c": "img/papers/2021_2022-04-18_shift-1_english/q74_opt_c.png",
         "d": "img/papers/2021_2022-04-18_shift-1_english/q74_opt_d.png"
       },
@@ -1393,13 +1412,15 @@
       "question_image": "img/papers/2021_2022-04-18_shift-1_english/q74_question.png",
       "option_images": {
         "c": "img/papers/2021_2022-04-18_shift-1_english/q74_opt_c.png",
-        "d": "img/papers/2021_2022-04-18_shift-1_english/q74_opt_d.png"
+        "d": "img/papers/2021_2022-04-18_shift-1_english/q74_opt_d.png",
+        "a": "img/papers/2021_2022-04-18_shift-1_english/q74_opt_a.png",
+        "b": "img/papers/2021_2022-04-18_shift-1_english/q74_opt_b.png"
       }
     },
     {
       "id": 75,
       "section": "quant",
-      "text": "Study the given histogram and answer the question that follows. What is the difference between the total number of workers whose daily wages are less than ₹450 and the total number of workers whose daily wages are ₹650 and above? ​ 37− ​ of (34+6) 4 3 46+ ​ of 32−6 4 3 ​ 7 54 ​ 7 64 ​ 7 34 ​ 7 44",
+      "text": "Study the given histogram and answer the question that follows. What is the difference between the total number of workers whose daily wages are less than ₹450 and the total number of workers whose daily wages are ₹650 and above?",
       "options": {
         "a": "4",
         "b": "10",
@@ -1412,7 +1433,7 @@
       "correct_answer": "c",
       "explanation": "​ 37− ​ of (34+6) 4 3 46+ ​ of 32−6 4 3 ​ 37− ​ of (34+6) 4 3 46+ ​ of 32−6 4 3 ​ 37− ​ of 40 4 3 46+ ​ of 32−6 4 3 ​ 37− ​ × 40 4 3 46+ ​ × 32−6 4 3 ​ 37−30 46+24−6 ​ 7 64 ​ 7 64 Calculation: Total number of workers whose daily wages less than Rs. 450 = 30 Total number of workers whose daily wages are less than Rs. 650 and above = 35 Difference = 35 - 30 = 5 ∴ Required difference is 5.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Study the given histogram and answer the question that follows. What is the difference between the total number of workers whose daily wages are less than ₹450 and the total number of workers whose daily wages are ₹650 and above? ​ 37− ​ of (34+6) 4 3 46+ ​ of 32−6 4 3 ​ 7 54 ​ 7 64 ​ 7 34 ​ 7 44"
+      "text_html": "Study the given histogram and answer the question that follows. What is the difference between the total number of workers whose daily wages are less than ₹450 and the total number of workers whose daily wages are ₹650 and above?"
     },
     {
       "id": 76,
@@ -1453,7 +1474,7 @@
     {
       "id": 78,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. conditions the air by filtering, warming and moistening it. entrance to the respiratory tract. of cartilage called the septum. extracted from inhalations.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. Firstly, it provides air for respiration, serves the sense of smell and conditions the air by filtering, warming and moistening it.\nB. The nose is the prominent structure between the eyes that serves as the entrance to the respiratory tract.\nC. For inhalation it has two cavities, separated from one another by a wall of cartilage called the septum.\nD. Apart from filtering the air, it also cleans itself of foreign debris extracted from inhalations.",
       "options": {
         "a": "BADC",
         "b": "ACDB",
@@ -1466,10 +1487,8 @@
       "correct_answer": "a",
       "explanation": "The correct answer is ' BADC '. Key Points The given question is an example of a Para Jumble. We know that the first statement of a para jumbled question is usually an independent general statement, a noun, a universal fact, starting of an incident, or it begins with 'most' or 'once'. Sentence B will be the starting line as it contains the main idea of the para jumble i.e. nose is the prominent structure of the respiratory tract. However, Sentence A states that it provides air for respiration, s",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. conditions the air by filtering, warming and moistening it. entrance to the respiratory tract. of cartilage called the septum. extracted from inhalations.",
-      "option_images": {
-        "d": "img/papers/2021_2022-04-18_shift-1_english/q78_opt_d.png"
-      }
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. Firstly, it provides air for respiration, serves the sense of smell and conditions the air by filtering, warming and moistening it.<br>B. The nose is the prominent structure between the eyes that serves as the entrance to the respiratory tract.<br>C. For inhalation it has two cavities, separated from one another by a wall of cartilage called the septum.<br>D. Apart from filtering the air, it also cleans itself of foreign debris extracted from inhalations.",
+      "question_image": "img/papers/2021_2022-04-18_shift-1_english/q78_question.png"
     },
     {
       "id": 79,
@@ -1613,7 +1632,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is ' Engage '. Key Points The most appropriate antonym of the given word ' Exonerate ' is ' Engage '. Exonerate : to say officially that somebody was not responsible for something bad that happened. (आधिकारिक रूप से दोषमुक्त घोषित करना) Example: Lyndon was exonerated from the accusation of cheating. Engage : to interest or attract somebody. [(किसी को) आकृष्‍ट करना या (काम में) लगाना] Example: You need to engage the students’ attention right from the start. Correct Answer:Engag",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate ANTONYM of the given word. Exonerate"
+      "text_html": "Select the most appropriate ANTONYM of the given word. <strong><u>Exonerate</u></strong>"
     },
     {
       "id": 87,
@@ -1667,7 +1686,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is ' Concluding '. Key Points The most appropriate synonym of the given word ' Final ' is ' Concluding '. Final : last (in a series). [अंतिम (क्रम की दृष्टि से)] Example: This will be the final lesson of our course. Concluding : to end or to bring something to an end. (समाप्‍त करना या होना) Example: The President concluded his tour with a visit to a charity concert. Correct Answer:Concluding. Additional Information Let's look at the meaning of other words: Forbidden : to not a",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. FINAL"
+      "text_html": "Select the most appropriate synonym of the given word. <strong><u>FINAL</u></strong>"
     },
     {
       "id": 90,
@@ -1703,7 +1722,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is ' Apparent '. Key Points The most appropriate antonym of the given word ' Obscure ' is ' Apparent '. Obscure : not easy to see or understand. (जो आसानी से दिखाई न पड़े या समझ में न आए, धुँधला या दुर्बोध) Example: For some obscure reason, he decided to give up his well-paid job, to become a writer. Apparent : that seems to be real or true but may not be. (वास्‍तविक जैसा, आभासी) Example: It quickly became apparent to us that our teacher could not speak French. Correct Answer:",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate ANTONYM of the given word. Obscure"
+      "text_html": "Select the most appropriate ANTONYM of the given word. <strong><u>Obscure</u></strong>"
     },
     {
       "id": 92,
@@ -1757,7 +1776,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is ' Scream '. Key Points The most appropriate synonym of the given word ' Squawk ' is ' Scream '. Squawk : to make a loud unpleasant noise. (जोर से अप्रिय शोर करने के लिए) Example: She gave a very loud squawk at this point which we considered a good sign. Scream : to cry out loudly in a high voice because you are afraid, excited, angry, in pain, etc. [ज़ोर से चीख़ना (डर, उत्तेजना, ग़ुस्‍सा, दर्द आदि के कारण)] Example: She saw a rat and screamed out. Correct Answer:Scream. Add",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. Squawk"
+      "text_html": "Select the most appropriate synonym of the given word. <strong><u>Squawk</u></strong>"
     },
     {
       "id": 95,
@@ -1852,7 +1871,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The camel and the fox were very good friends and very good thieves. One day, the two friends (1) ______ to cross the river so that they could travel to a (2) ______ farm to steal food. The small fox (3) ______ swim, so the camel said to his friend, ‘Climb (4) ______ onto my back and I will swim across the (5)______.’\n\nSelect the most appropriate option to fill in blank number 5. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The camel and the fox were very good friends and very good thieves. One day, the two friends (1) ______ to cross the river so that they could travel to a (2) ______ farm to steal food. The small fox (3) ______ swim, so the camel said to his friend, ‘Climb (4) ______ onto my back and I will swim across the (5)______.’ Answers",
       "options": {
         "a": "sea",
         "b": "lake",
@@ -1865,7 +1884,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is ' river '. Key Points The title of the given passage is ' A tit for tat '. The most appropriate word for the given blank is ' river '. The whole passage ' river '. The word ' river ' is already mentioned in the given passage. Hence, the use of all the other words is incorrect. Thus, the correct answer is Option 4. Correct Passage: The camel and the fox were very good friends and very good thieves. One day, the two friends decided to cross the river so that they could travel",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The camel and the fox were very good friends and very good thieves. One day, the two friends (1) ______ to cross the river so that they could travel to a (2) ______ farm to steal food. The small fox (3) ______ swim, so the camel said to his friend, ‘Climb (4) ______ onto my back and I will swim across the (5)______.’<br><br><br>Select the most appropriate option to fill in blank number 5. Answers"
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The camel and the fox were very good friends and very good thieves. One day, the two friends (1) ______ to cross the river so that they could travel to a (2) ______ farm to steal food. The small fox (3) ______ swim, so the camel said to his friend, ‘Climb (4) ______ onto my back and I will swim across the (5)______.’ Answers"
     }
   ],
   "pdf_path": "question_papers/2021/2022-04-18_shift-1_english.pdf"

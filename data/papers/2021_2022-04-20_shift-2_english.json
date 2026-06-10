@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. 8 6 76 12 10 ? 7 13 113",
+      "text": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. 8 6 76 12 10 ? 7 13 113 Disaster",
       "options": {
         "a": "117",
         "b": "128",
@@ -56,12 +56,12 @@
       "correct_answer": "c",
       "explanation": "The logic followed here is: Logic: In a Row = (First number + Second number) × 5 + second number = Third number. 1) In first row ⇒ 8 + 6 = 14 × 5 = 70 ⇒ 70 + 6 = 76 And, 2) In third row ⇒ 7 + 13 = 20 × 5 = 100 ⇒ 100 + 13 = 113 Similarly, 3) In second row ⇒ 12 + 10 = 22 × 5 = 110 ⇒ 110 + 10 = 120 Hence, the correct answer is \"120\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. 8 6 76 12 10 ? 7 13 113"
+      "text_html": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. 8 6 76 12 10 ? 7 13 113 Disaster"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Pointing towards a boy, Shalini said, “He is my daughter’s father’s wife’s father’s wife’s only son”. How is Shalini related to the boy?",
+      "text": "Pointing towards a boy, Shalini said, “He is my daughter’s father’s wife’s father’s wife’s only son”. How is Shalini related to the boy? Disappointment",
       "options": {
         "a": "Sister-in-law",
         "b": "Daughter",
@@ -74,12 +74,12 @@
       "correct_answer": "d",
       "explanation": "Family chart: Pointing towards a boy, Shalini said, “He is my daughter’s father’s wife’s father’s wife’s only son” Clearly, shalini is the sister of that boy. Hence, the correct answer is \"Sister\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Pointing towards a boy, Shalini said, “He is my daughter’s father’s wife’s father’s wife’s only son”. How is Shalini related to the boy?"
+      "text_html": "Pointing towards a boy, Shalini said, “He is my daughter’s father’s wife’s father’s wife’s only son”. How is Shalini related to the boy? Disappointment"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\n\nStatements:\nSome girls are engineers.\nAll engineers are soldiers.\nNo doctor is a girl.\n\nConclusions:\nI. No soldier is a girl.\nII. No girl is an engineer.\nIII. Some soldiers are engineers.",
+      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\n\nStatements:\nSome girls are engineers.\nAll engineers are soldiers.\nNo doctor is a girl.\n\nConclusions:\nI. No soldier is a girl.\nII. No girl is an engineer.\nIII. Some soldiers are engineers. Discharge",
       "options": {
         "a": "All the conclusions follow.",
         "b": "Only conclusion III follows.",
@@ -92,12 +92,12 @@
       "correct_answer": "b",
       "explanation": "The least possible Venn diagram is given below: Conclusions: I. No soldier is a girl → False → (As some girl are engineers and all engineers are soldiers. So, no soldier is a girl is definite not true) II. No girl is an engineer → False → (As some girls are engineers. So no girl is an engineer is definite false) III. Some soldiers are engineers → True → (As all engineers are soldiers. So some soldiers are engineers is definite true) Hence, the correct answer is \"Only conclusion III follows\".",
       "lucent_reference": "Syllogism — Lucent: Reasoning",
-      "text_html": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>Some girls are engineers.<br>All engineers are soldiers.<br>No doctor is a girl.<br><br><br><strong>Conclusions:</strong><br>I. No soldier is a girl.<br>II. No girl is an engineer.<br>III. Some soldiers are engineers."
+      "text_html": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>Some girls are engineers.<br>All engineers are soldiers.<br>No doctor is a girl.<br><br><br><strong>Conclusions:</strong><br>I. No soldier is a girl.<br>II. No girl is an engineer.<br>III. Some soldiers are engineers. Discharge"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. TMDS, PHXL, LCRE, HXLX, ?, ZNZJ",
+      "text": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. TMDS, PHXL, LCRE, HXLX, ?, ZNZJ Disappear",
       "options": {
         "a": "DSFQ",
         "b": "DSFR",
@@ -110,13 +110,13 @@
       "correct_answer": "a",
       "explanation": "The position of letters according to the English alphabet series: Hence, the correct answer is \"DSFQ\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. TMDS, PHXL, LCRE, HXLX, ?, ZNZJ",
+      "text_html": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. TMDS, PHXL, LCRE, HXLX, ?, ZNZJ Disappear",
       "question_image": "img/papers/2021_2022-04-20_shift-2_english/q4_question.png"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "In a coaching institute, the number of students in class 10 is 1/3 more than the number of students in class 12. If the total number of students of class 10 and class 12 in the institute is 112, find the number of students in class 10 in that institute.",
+      "text": "In a coaching institute, the number of students in class 10 is 1/3 more than the number of students in class 12. If the total number of students of class 10 and class 12 in the institute is 112, find the number of students in class 10 in that institute. Disadvantage",
       "options": {
         "a": "48",
         "b": "70",
@@ -129,17 +129,17 @@
       "correct_answer": "c",
       "explanation": "Given: 1. T he number of students in class 10 is 1/3 more than the number of students in class 12. 2. Total number of students of class 10 and class 12 in the institute is 112. Calculation: Let, Number of students in class 12 is 3x So, number of student in class 10 is 4x [As number of students in class 10 is 1/3 more than the number of students in class 12] According to problem, 3x + 4x = 112 ⇒ 7x = 112 ⇒ x = 16 Therefore, Number of students in class 10 is 4x i.e.16 × 4 = 64 Hence, the correct a",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "In a coaching institute, the number of students in class 10 is 1/3 more than the number of students in class 12. If the total number of students of class 10 and class 12 in the institute is 112, find the number of students in class 10 in that institute."
+      "text_html": "In a coaching institute, the number of students in class 10 is 1/3 more than the number of students in class 12. If the total number of students of class 10 and class 12 in the institute is 112, find the number of students in class 10 in that institute. Disadvantage"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "390625 is at which position in the series 5, 25, 125, 625, ______?",
+      "text": "390625 is at which position in the series 5, 25, 125, 625, ______? Disarticulate",
       "options": {
-        "a": "8th",
-        "b": "7th",
-        "c": "9th",
-        "d": "10th"
+        "a": "5, 4, 2, 1, 6, 3",
+        "b": "5, 2, 4, 6, 1, 3",
+        "c": "5, 2, 4, 1, 6, 3",
+        "d": "5, 4, 2, 6, 1, 3"
       },
       "marks": 2,
       "negative": 0.5,
@@ -147,7 +147,7 @@
       "correct_answer": "a",
       "explanation": "The pattern followed here is. Hence, the correct answer is \"8th\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "390625 is at which position in the series 5, 25, 125, 625, ______?"
+      "text_html": "390625 is at which position in the series 5, 25, 125, 625, ______? Disarticulate"
     },
     {
       "id": 7,
@@ -170,12 +170,12 @@
     {
       "id": 8,
       "section": "reasoning",
-      "text": "Select the Venn diagram that best represents the relationship between the following. Planet, Sun, Moon",
+      "text": "Select the Venn diagram that best represents the relationship between the following. Planet, Sun, Moon a. b. c. d.",
       "options": {
         "a": "img/papers/2021_2022-04-20_shift-2_english/q8_opt_a.png",
         "b": "img/papers/2021_2022-04-20_shift-2_english/q8_opt_b.png",
         "c": "img/papers/2021_2022-04-20_shift-2_english/q8_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2021_2022-04-20_shift-2_english/q8_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -183,12 +183,13 @@
       "correct_answer": "b",
       "explanation": "The Venn diagrams best represent the relationship between - Planet, Sun and Moon figure are shown below: Sun is star. Moon is a satellite. Earth, Jupiter, Venus all are Planet and different from each other. Hence, the correct answer is \"Option 2\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the Venn diagram that best represents the relationship between the following. Planet, Sun, Moon",
+      "text_html": "Select the Venn diagram that best represents the relationship between the following. Planet, Sun, Moon a. b. c. d.",
       "question_image": "img/papers/2021_2022-04-20_shift-2_english/q8_question.png",
       "option_images": {
         "a": "img/papers/2021_2022-04-20_shift-2_english/q8_opt_a.png",
         "b": "img/papers/2021_2022-04-20_shift-2_english/q8_opt_b.png",
-        "c": "img/papers/2021_2022-04-20_shift-2_english/q8_opt_c.png"
+        "c": "img/papers/2021_2022-04-20_shift-2_english/q8_opt_c.png",
+        "d": "img/papers/2021_2022-04-20_shift-2_english/q8_opt_d.png"
       }
     },
     {
@@ -230,10 +231,10 @@
     {
       "id": 11,
       "section": "reasoning",
-      "text": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded?",
+      "text": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded? a. b. c. d.",
       "options": {
         "a": "img/papers/2021_2022-04-20_shift-2_english/q11_opt_a.png",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "b": "img/papers/2021_2022-04-20_shift-2_english/q11_opt_b.png",
         "c": "img/papers/2021_2022-04-20_shift-2_english/q11_opt_c.png",
         "d": "img/papers/2021_2022-04-20_shift-2_english/q11_opt_d.png"
       },
@@ -243,12 +244,13 @@
       "correct_answer": "b",
       "explanation": "The image obtained when the paper is unfolded is, Hence, the correct answer is \"Option 2\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded?",
+      "text_html": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded? a. b. c. d.",
       "question_image": "img/papers/2021_2022-04-20_shift-2_english/q11_question.png",
       "option_images": {
         "a": "img/papers/2021_2022-04-20_shift-2_english/q11_opt_a.png",
         "c": "img/papers/2021_2022-04-20_shift-2_english/q11_opt_c.png",
-        "d": "img/papers/2021_2022-04-20_shift-2_english/q11_opt_d.png"
+        "d": "img/papers/2021_2022-04-20_shift-2_english/q11_opt_d.png",
+        "b": "img/papers/2021_2022-04-20_shift-2_english/q11_opt_b.png"
       }
     },
     {
@@ -268,10 +270,7 @@
       "explanation": "The pattern followed here is: Hence, the correct answer is \"262\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "text_html": "Select the number from among the given options that can replace the question mark (?) in the following series. 32, 34, 43, 71, 136, ?",
-      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q12_question.png",
-      "option_images": {
-        "d": "img/papers/2021_2022-04-20_shift-2_english/q12_opt_d.png"
-      }
+      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q12_question.png"
     },
     {
       "id": 13,
@@ -330,9 +329,9 @@
     {
       "id": 16,
       "section": "reasoning",
-      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2021_2022-04-20_shift-2_english/q16_opt_a.png",
         "b": "img/papers/2021_2022-04-20_shift-2_english/q16_opt_b.png",
         "c": "img/papers/2021_2022-04-20_shift-2_english/q16_opt_c.png",
         "d": "img/papers/2021_2022-04-20_shift-2_english/q16_opt_d.png"
@@ -343,12 +342,13 @@
       "correct_answer": "d",
       "explanation": "The pattern followed here is: 1) shifted right bottom corner in second figure then rotate 180º clockwise. Then shifted right bottom corner in third figure then rotate 180º clockwise. At last shifted left bottom corner and rotate 180º clockwise. 2) shifted right left corner in second figure and reverse their position. Then shifted left bottom corner in third figure and reverse their position. At last shifted left upper corner and reverse their position. 3) shifted left bottom corner in second fig",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
       "question_image": "img/papers/2021_2022-04-20_shift-2_english/q16_question.png",
       "option_images": {
         "b": "img/papers/2021_2022-04-20_shift-2_english/q16_opt_b.png",
         "c": "img/papers/2021_2022-04-20_shift-2_english/q16_opt_c.png",
-        "d": "img/papers/2021_2022-04-20_shift-2_english/q16_opt_d.png"
+        "d": "img/papers/2021_2022-04-20_shift-2_english/q16_opt_d.png",
+        "a": "img/papers/2021_2022-04-20_shift-2_english/q16_opt_a.png"
       }
     },
     {
@@ -404,9 +404,7 @@
       "explanation": "Given: Logic: If two dice have 2 faces in common then the third face of dice 1 is opposite to the third face of dice 4. In first and third dice. Number 4 and 1 are common here. So 5 opposite to 6 Hence, the correct answer is \"6\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Four different positions of the same dice are shown, the six faces of which are numbered from 1 to 6. Select the number that will be on the face opposite to the face having the number ‘5’.",
-      "option_images": {
-        "d": "img/papers/2021_2022-04-20_shift-2_english/q20_opt_d.png"
-      }
+      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q20_question.png"
     },
     {
       "id": 21,
@@ -429,7 +427,7 @@
     {
       "id": 22,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given combination when the mirror is placed at 'PQ' as shown.",
+      "text": "Select the correct mirror image of the given combination when the mirror is placed at 'PQ' as shown. a. b. c. d.",
       "options": {
         "a": "img/papers/2021_2022-04-20_shift-2_english/q22_opt_a.png",
         "b": "img/papers/2021_2022-04-20_shift-2_english/q22_opt_b.png",
@@ -442,14 +440,8 @@
       "correct_answer": "d",
       "explanation": "The correct mirror image of the given combination when the mirror is placed PQ is as shown below:- Detailed Explanation: The PQ is the mirror. The word \"346512\" the fourth number is \"5\". So the mirror image should be \" \" ⇒ Option 1 is eliminated. The word \"346512\" the third number is \"6\". So the mirror image should be \" \" ⇒ Option 2 is eliminated. The word \"346512\" the second number is \"4\". So the mirror image should be \" \" ⇒ Option 3 is eliminated. Hence, the correct answer is \"Option 4\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given combination when the mirror is placed at &#x27;PQ&#x27; as shown.",
-      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q22_question.png",
-      "option_images": {
-        "a": "img/papers/2021_2022-04-20_shift-2_english/q22_opt_a.png",
-        "b": "img/papers/2021_2022-04-20_shift-2_english/q22_opt_b.png",
-        "c": "img/papers/2021_2022-04-20_shift-2_english/q22_opt_c.png",
-        "d": "img/papers/2021_2022-04-20_shift-2_english/q22_opt_d.png"
-      }
+      "text_html": "Select the correct mirror image of the given combination when the mirror is placed at &#x27;PQ&#x27; as shown. a. b. c. d.",
+      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q22_question.png"
     },
     {
       "id": 23,
@@ -490,9 +482,9 @@
     {
       "id": 25,
       "section": "reasoning",
-      "text": "Select the option in which the given figure is embedded (rotation is NOT allowed).",
+      "text": "Select the option in which the given figure is embedded (rotation is NOT allowed). a. General Awareness",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2021_2022-04-20_shift-2_english/q25_opt_a.png",
         "b": "[Image/Figure option — refer to original paper PDF]",
         "c": "[Image/Figure option — refer to original paper PDF]",
         "d": "[Image/Figure option — refer to original paper PDF]"
@@ -503,8 +495,11 @@
       "correct_answer": "a",
       "explanation": "Given: Hence, the correct answer is \"Option 1\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option in which the given figure is embedded (rotation is NOT allowed).",
-      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q25_question.png"
+      "text_html": "Select the option in which the given figure is embedded (rotation is NOT allowed). a. General Awareness",
+      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q25_question.png",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-20_shift-2_english/q25_opt_a.png"
+      }
     },
     {
       "id": 26,
@@ -941,7 +936,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "The rate of doing work is called:",
+      "text": "The rate of doing work is called: Quantitative Aptitude",
       "options": {
         "a": "impulse",
         "b": "energy",
@@ -954,17 +949,17 @@
       "correct_answer": "d",
       "explanation": "The correct answer is Power. Key Points In physics, power is the rate of doing work . It is the amount of energy consumed per unit of time . The unit of power is the joule per second (J/s), known as the watt (in honor of James Watt, the eighteenth-century developer of the steam engine). Important Points Power is the rate at which work is done or the rate at which energy is transferred from one place to another or transformed from one type to another. A joule per second is called a watt [W] in ho",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "The rate of doing work is called:"
+      "text_html": "The rate of doing work is called: Quantitative Aptitude"
     },
     {
       "id": 51,
       "section": "quant",
-      "text": "What is the average of the first six prime numbers?",
+      "text": "What is the average of the first six prime numbers? a. d. 9 ​3 1 6 ​6 5",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "7",
-        "c": "6",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2021_2022-04-20_shift-2_english/q51_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-2_english/q51_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-2_english/q51_opt_c.png",
+        "d": "img/papers/2021_2022-04-20_shift-2_english/q51_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -972,17 +967,23 @@
       "correct_answer": "d",
       "explanation": "Given: First six prime numbers i.e. 2, 3, 5, 7, 11, 13 Formula used: Average = Sum elements/Number of elements Calculation: Average = (2 + 3 + 5 + 7 + 11 + 13)/6 ⇒ 41/6 ⇒ ∴ Required average is .",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "What is the average of the first six prime numbers?"
+      "text_html": "What is the average of the first six prime numbers? a. d. 9 ​3 1 6 ​6 5",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-20_shift-2_english/q51_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-2_english/q51_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-2_english/q51_opt_c.png",
+        "d": "img/papers/2021_2022-04-20_shift-2_english/q51_opt_d.png"
+      }
     },
     {
       "id": 52,
       "section": "quant",
       "text": "If tan B = , what is the value of ?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2021_2022-04-20_shift-2_english/q52_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-2_english/q52_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-2_english/q52_opt_c.png",
+        "d": "img/papers/2021_2022-04-20_shift-2_english/q52_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -990,7 +991,14 @@
       "correct_answer": "a",
       "explanation": "Given: tan B = Concept used: tanθ = P/B Sinθ = P/H Cosθ = B/H Cosecθ = 1/Sinθ Secθ = 1/Cosθ Here, P = Perpendicular B = Base H = Hypotenuse 6 ​6 5 6 ​6 5 ​3 5 Pythagoras theorem = H 2 = P 2 + B 2 Calculation: tanB = ⇒ = Now, H 2= 5 2+ 3 2 ⇒ H 2 = 25 + 9 ⇒ H 2 = 34 ⇒ H = √34 Now, = ⇒ ⇒ ⇒ ⇒ ⇒ ​3 5 ​ B P ​3 5 ​ cosB−secB cosecB+sinB ​ ​− ​ ​ 34 3 3 ​ 34 ​+ ​ 5 ​ 34 ​ 34 5 ​ ​ 3 ​ 34 9− ​ 342 ​ 5 ​ 34 ​ +25 342 ​ ​ 3 ​ 34 9−34 ​ 5 ​ 34 34+25 ​ ​ 3 ​ 34 −25 ​ 5 ​ 34 59 ​ × 5 ​ 34 59 ​ −25 3 ​ 34 − ​ ",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If tan B = , what is the value of ?"
+      "text_html": "If tan B = , what is the value of ?",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-20_shift-2_english/q52_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-2_english/q52_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-2_english/q52_opt_c.png",
+        "d": "img/papers/2021_2022-04-20_shift-2_english/q52_opt_d.png"
+      },
+      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q52_question.png"
     },
     {
       "id": 53,
@@ -1026,7 +1034,8 @@
       "correct_answer": "a",
       "explanation": "Calculation: Total exports of cars of type A over the five years = 200 + 150 + 275 + 175 + 300 ⇒ ₹1100 million Average = 1100/5 ​ 4x 80 ​ 5x 80 ​ 4×5×x 80(5−4) ​ 20×x 80(5−4) ​x 4 ​3 2 ​3 2 ​3 2 ⇒ ₹220 million Now in 2016 export of B is ₹200 million which is ₹20 million less than the average ∴ Required answer is 2016.",
       "lucent_reference": "Data Interpretation — Lucent Maths",
-      "text_html": "Study the given bar graph and answer the question that follows. The bar graph shows the exports of cars of type A and B (in ₹ millions) from 2014 to 2018. In which year were the exports of cars of type B ₹20 million less than the average exports (per year) of cars of type A over the five years?"
+      "text_html": "Study the given bar graph and answer the question that follows. The bar graph shows the exports of cars of type A and B (in ₹ millions) from 2014 to 2018. In which year were the exports of cars of type B ₹20 million less than the average exports (per year) of cars of type A over the five years?",
+      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q54_question.png"
     },
     {
       "id": 55,
@@ -1103,12 +1112,12 @@
     {
       "id": 59,
       "section": "quant",
-      "text": "A and B are two points on the same side of a ground, 50 meters apart. The angles of elevation of these points to the top of a tree are 60° and 30 ° , respectively. What is 40% of the height of the tree (in m)?",
+      "text": "A and B are two points on the same side of a ground, 50 meters apart. The angles of elevation of these points to the top of a tree are 60° and 30 ° , respectively. What is 40% of the height of the tree (in m)? a. 25 ​3 ​3 ​3 ​3",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "15",
-        "c": "10",
-        "d": "5"
+        "a": "img/papers/2021_2022-04-20_shift-2_english/q59_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-2_english/q59_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-2_english/q59_opt_c.png",
+        "d": "img/papers/2021_2022-04-20_shift-2_english/q59_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1116,15 +1125,19 @@
       "correct_answer": "c",
       "explanation": "Given: A and B are two points on the same side of the ground, 50 meters apart. The angles of elevation of these points to the top of a tree are 60° and 30 ° , respectively. Concept used: Calculation: Let the height of the tree be T and the distance between the foot of the tree to the point A be x Now, T/x = tan60° ⇒ T/x = √3 ⇒ T = √3x Again, T/(x + 50) = tan30° ⇒ T/(x + 50) = 1/√3 ⇒ T = (x + 50)/√3 Now, √3x = (x + 50)/√3 ⇒ 3x = x + 50 ⇒ 2x = 50 ⇒ x = 25 Now, T/25 = √3 ⇒ T = 25√3 So, height of th",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "A and B are two points on the same side of a ground, 50 meters apart. The angles of elevation of these points to the top of a tree are 60° and 30 ° , respectively. What is 40% of the height of the tree (in m)?",
+      "text_html": "A and B are two points on the same side of a ground, 50 meters apart. The angles of elevation of these points to the top of a tree are 60° and 30 ° , respectively. What is 40% of the height of the tree (in m)? a. 25 ​3 ​3 ​3 ​3",
       "option_images": {
-        "d": "img/papers/2021_2022-04-20_shift-2_english/q59_opt_d.png"
-      }
+        "d": "img/papers/2021_2022-04-20_shift-2_english/q59_opt_d.png",
+        "a": "img/papers/2021_2022-04-20_shift-2_english/q59_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-2_english/q59_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-2_english/q59_opt_c.png"
+      },
+      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q59_question.png"
     },
     {
       "id": 60,
       "section": "quant",
-      "text": "The given histogram shows the heights of 232 students of an athletic club and their numbers. Study the histogram carefully and answer the questions that follows. 25 ​3 ​3 ​3 ​3 If the histogram is to be presented by a line diagram, what would be the starting point and the end point of the line diagram?",
+      "text": "The given histogram shows the heights of 232 students of an athletic club and their numbers. Study the histogram carefully and answer the questions that follows. If the histogram is to be presented by a line diagram, what would be the starting point and the end point of the line diagram?",
       "options": {
         "a": "(117.5,20) and (172.5,20)",
         "b": "(117.5,0) and (172.5,0)",
@@ -1137,7 +1150,7 @@
       "correct_answer": "b",
       "explanation": "Given:- Athletic club of 232 members and their height's frequency. Concept used:- Frequency Polygon:- A frequency polygon is a graph constructed by using line s to join the midpoints of each interval or bin. The heights of the points represent the frequencies. A frequency polygon can be created from the histogram or by calculating the midpoints of the bins from the frequency distribution table. Calculation:- From histogram - Class size = Upper limit - Lower limit Class size = 125 - 120 = 5 ∴ Mid",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "The given histogram shows the heights of 232 students of an athletic club and their numbers. Study the histogram carefully and answer the questions that follows. 25 ​3 ​3 ​3 ​3 If the histogram is to be presented by a line diagram, what would be the starting point and the end point of the line diagram?"
+      "text_html": "The given histogram shows the heights of 232 students of an athletic club and their numbers. Study the histogram carefully and answer the questions that follows. If the histogram is to be presented by a line diagram, what would be the starting point and the end point of the line diagram?"
     },
     {
       "id": 61,
@@ -1160,7 +1173,7 @@
     {
       "id": 62,
       "section": "quant",
-      "text": "If tan 2 A - 6 tan A + 9 = 0, 0 < A < 90°, what is the value of 6 cot A + 8 cos A?",
+      "text": "If tan 2 A - 6 tan A + 9 = 0, 0 < A < 90°, what is the value of 6 cot A + 8 cos A? ​ 10 ​ 10 ​ 10",
       "options": {
         "a": "8",
         "b": "10",
@@ -1173,7 +1186,7 @@
       "correct_answer": "d",
       "explanation": "Given: tan 2 A - 6tanA + 9 = 0 Concept used: tanθ = P/B cotθ = 1/tanθ cosθ = B/H Here, P = Perpendicular B = Base H = Hypotenuse Pythagoras theorem = H 2 = P 2 + B 2 Calculation: tan 2 A - 6tanA + 9 = 0 ⇒ tan 2 A - 2 × 3 × tanA + 9 = 0 ⇒ (tan A - 3 ) 2= 0 ⇒ (tan A - 3 ) = 0 ⇒ tan A = 3 So, P/B = 3/1 Now, H 2= 3 2+ 1 2 ⇒ H 2 = 9 + 1 ⇒ H 2 = 10 ⇒ H= √10 So, cosA = 1/√10 Now, 6 cot A + 8 cos A = 6 × (1/3) + 8 × (1/√10) ⇒ 2 + 8 ⇒ 10 ∴ Required answer is 10. Shortcut Trick tan 2A - 6tanA + 9 = 0 ⇒ (t",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If tan 2 A - 6 tan A + 9 = 0, 0 &lt; A &lt; 90°, what is the value of 6 cot A + 8 cos A?"
+      "text_html": "If tan 2 A - 6 tan A + 9 = 0, 0 &lt; A &lt; 90°, what is the value of 6 cot A + 8 cos A? ​ 10 ​ 10 ​ 10"
     },
     {
       "id": 63,
@@ -1196,7 +1209,7 @@
     {
       "id": 64,
       "section": "quant",
-      "text": "Study the given pie chart and answer the question that follows. The pie chart shows the breakup of the total number of employees of a company working in different offices (A to E), in degrees. The total number of employees = 3600. ​ 10 ​ 10 ​ 10 If the percentage of male employees in office C is 20% and that of female employees in office D is 40%, then what is the ratio of the number of female employees in office D to that of female employees in office C?",
+      "text": "Study the given pie chart and answer the question that follows. The pie chart shows the breakup of the total number of employees of a company working in different offices (A to E), in degrees. The total number of employees = 3600. If the percentage of male employees in office C is 20% and that of female employees in office D is 40%, then what is the ratio of the number of female employees in office D to that of female employees in office C? 4 1",
       "options": {
         "a": "2 : 3",
         "b": "3 : 8",
@@ -1209,7 +1222,8 @@
       "correct_answer": "d",
       "explanation": "Calculation: Number of employees in office C = 3600 × (54/360) ⇒ 540 Number of female employees in office C = 540 × (100 - 20)% ⇒ 540 × 80% ⇒ 432 Number of employees in office D = 3600 × (90/360) ⇒ 900 Number of female employees in office C = 900 × 40% ⇒ 900 × 0% ⇒ 360 Required ratio = 360 : 432 ⇒ 5 : 6 ∴ Required answer is 5 : 6.",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "Study the given pie chart and answer the question that follows. The pie chart shows the breakup of the total number of employees of a company working in different offices (A to E), in degrees. The total number of employees = 3600. ​ 10 ​ 10 ​ 10 If the percentage of male employees in office C is 20% and that of female employees in office D is 40%, then what is the ratio of the number of female employees in office D to that of female employees in office C?"
+      "text_html": "Study the given pie chart and answer the question that follows. The pie chart shows the breakup of the total number of employees of a company working in different offices (A to E), in degrees. The total number of employees = 3600. If the percentage of male employees in office C is 20% and that of female employees in office D is 40%, then what is the ratio of the number of female employees in office D to that of female employees in office C? 4 1",
+      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q64_question.png"
     },
     {
       "id": 65,
@@ -1252,10 +1266,10 @@
       "section": "quant",
       "text": "P and Q completed a work together and were paid ₹1,080 and ₹1,440, respectively. If P can do the entire work in 20 days, how many days did they take to complete the work together?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2021_2022-04-20_shift-2_english/q67_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-2_english/q67_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-2_english/q67_opt_c.png",
+        "d": "img/papers/2021_2022-04-20_shift-2_english/q67_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1263,12 +1277,18 @@
       "correct_answer": "b",
       "explanation": "Given: P and Q completed a work together and were paid ₹ 1,080 and ₹ 1,440 P can complete the work in 20 days Concept used: Total work = Efficiency of the worker × time taken by them Efficiency is directly proportional to the amount gets Calculation: Ratio of amount paid to P and Q = 1080 : 1440 ⇒ 3 : 4 Now, Total work = 20 × 3 ⇒ 60 units So, time taken by both of them to complete the work = 60/7 ⇒ days ∴ T hey take days to complete the work together.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "P and Q completed a work together and were paid ₹1,080 and ₹1,440, respectively. If P can do the entire work in 20 days, how many days did they take to complete the work together?"
+      "text_html": "P and Q completed a work together and were paid ₹1,080 and ₹1,440, respectively. If P can do the entire work in 20 days, how many days did they take to complete the work together?",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-20_shift-2_english/q67_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-2_english/q67_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-2_english/q67_opt_c.png",
+        "d": "img/papers/2021_2022-04-20_shift-2_english/q67_opt_d.png"
+      }
     },
     {
       "id": 68,
       "section": "quant",
-      "text": "If p 3 + q 3 = ( p + q)(Sp 2 + Mq 2 - Npq), then the positive value of is: 6 ​7 3 8 ​7 4 8 ​7 3 6 ​7 4 6 ​6 2 ​2 ​6 ​2 ​ S + M + 2N 2 2 2",
+      "text": "If p 3 + q 3 = ( p + q)(Sp 2 + Mq 2 - Npq), then the positive value of is: 6 ​6 2 ​2 ​6 ​2 ​ S + M + 2N 2 2 2 Answer: a",
       "options": {
         "a": "8",
         "b": "10",
@@ -1281,17 +1301,17 @@
       "correct_answer": "",
       "explanation": "",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "If p 3 + q 3 = ( p + q)(Sp 2 + Mq 2 - Npq), then the positive value of is: 6 ​7 3 8 ​7 4 8 ​7 3 6 ​7 4 6 ​6 2 ​2 ​6 ​2 ​ S + M + 2N 2 2 2"
+      "text_html": "If p 3 + q 3 = ( p + q)(Sp 2 + Mq 2 - Npq), then the positive value of is: 6 ​6 2 ​2 ​6 ​2 ​ S + M + 2N 2 2 2 Answer: a"
     },
     {
       "id": 69,
       "section": "quant",
       "text": "The following bar graph shows receipts and expenditure of business firm over 5 years. Gain = Receipts - Expenditure. What is the percentage of increase in expenditure from 2018 to 2019 as compared to 2018?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2021_2022-04-20_shift-2_english/q69_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-2_english/q69_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-2_english/q69_opt_c.png",
+        "d": "img/papers/2021_2022-04-20_shift-2_english/q69_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1300,16 +1320,22 @@
       "explanation": "Calculation: Expenditure in 2018 = 75 lakhs Expenditure in 2019 = 80 lakhs Increase in expenditure = 80 - 75 = 5 lakhs Required % = (5/75) × 100 ⇒ % ∴ Required answer is %.",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
       "text_html": "The following bar graph shows receipts and expenditure of business firm over 5 years. Gain = Receipts - Expenditure. What is the percentage of increase in expenditure from 2018 to 2019 as compared to 2018?",
-      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q69_question.png"
+      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q69_question.png",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-20_shift-2_english/q69_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-2_english/q69_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-2_english/q69_opt_c.png",
+        "d": "img/papers/2021_2022-04-20_shift-2_english/q69_opt_d.png"
+      }
     },
     {
       "id": 70,
       "section": "quant",
-      "text": "In triangle ABC, X and Y are the points on sides AB and AC, respectively, such that XY is parallel to BC. If XY : BC = 2.5 : 7, what is the ratio of the area of the trapezium BCYX to that of the ΔAXY? 6 ​4 1 2 ​2 1 6 ​3 2 8 ​4 3 ​ 171 25 ​ 196 25 ​ 25 171",
+      "text": "In triangle ABC, X and Y are the points on sides AB and AC, respectively, such that XY is parallel to BC. If XY : BC = 2.5 : 7, what is the ratio of the area of the trapezium BCYX to that of the ΔAXY? a. b. c. ​ 171 25 ​ 196 25 ​ 25 171 d. ​ 25 196",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2021_2022-04-20_shift-2_english/q70_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-2_english/q70_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-2_english/q70_opt_c.png",
         "d": "img/papers/2021_2022-04-20_shift-2_english/q70_opt_d.png"
       },
       "marks": 2,
@@ -1318,10 +1344,14 @@
       "correct_answer": "c",
       "explanation": "Given: In a ΔABC, X and Y on AB and AC respectively XY ∥ BC XY : BC = 2.5 : 7 Formula used: In two similar triangles, the ratio of the area is equal to the ratio of the square of their corresponding sides. Calculation: 6 ​3 2 6 ​3 2 Here, XY : BC = 2.5 : 7 As, It is given that XY || BC So, ΔAXY ~ ΔABC (Area of ΔAXY)/(Area of ΔABC) = (XY/BC) 2 ⇒ (Area of ΔAXY)/(Area of ΔABC) = (2.5/7 ) 2 ⇒ (Area of ΔAXY)/(Area of ΔABC) = 6.25/49 Now, Area of ΔAXY = 6.25 So, area of trapezium BCYX = 49 - 6.25 ⇒ 42",
       "lucent_reference": "Ratio & Proportion — Lucent Maths",
-      "text_html": "In triangle ABC, X and Y are the points on sides AB and AC, respectively, such that XY is parallel to BC. If XY : BC = 2.5 : 7, what is the ratio of the area of the trapezium BCYX to that of the ΔAXY? 6 ​4 1 2 ​2 1 6 ​3 2 8 ​4 3 ​ 171 25 ​ 196 25 ​ 25 171",
+      "text_html": "In triangle ABC, X and Y are the points on sides AB and AC, respectively, such that XY is parallel to BC. If XY : BC = 2.5 : 7, what is the ratio of the area of the trapezium BCYX to that of the ΔAXY? a. b. c. ​ 171 25 ​ 196 25 ​ 25 171 d. ​ 25 196",
       "option_images": {
-        "d": "img/papers/2021_2022-04-20_shift-2_english/q70_opt_d.png"
-      }
+        "d": "img/papers/2021_2022-04-20_shift-2_english/q70_opt_d.png",
+        "a": "img/papers/2021_2022-04-20_shift-2_english/q70_opt_a.png",
+        "b": "img/papers/2021_2022-04-20_shift-2_english/q70_opt_b.png",
+        "c": "img/papers/2021_2022-04-20_shift-2_english/q70_opt_c.png"
+      },
+      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q70_question.png"
     },
     {
       "id": 71,
@@ -1362,7 +1392,7 @@
     {
       "id": 73,
       "section": "quant",
-      "text": "AC is the diameter of a circle dividing the circle into two semicircles. ED is a chord in one semicircle, such that ED is parallel to AC. B is a point on the circumference of the circle in the other semicircle. ∠CBE = 75°. What is the measure (in degrees) of ∠CED? ​ 25 196",
+      "text": "AC is the diameter of a circle dividing the circle into two semicircles. ED is a chord in one semicircle, such that ED is parallel to AC. B is a point on the circumference of the circle in the other semicircle. ∠CBE = 75°. What is the measure (in degrees) of ∠CED?",
       "options": {
         "a": "15°",
         "b": "37°",
@@ -1375,12 +1405,12 @@
       "correct_answer": "a",
       "explanation": "Given: ∠CBE = 75° Concept used: The diameter of a circle subtends an angle of 90° at any point on the circle. Angles formed by the endpoints of the chord in either major or minor segments are always equal. Calculation: ∠CBE = ∠CAE = 75° [Angles formed by the endpoints of the chord in either major or minor segments are always equal.] ∠AEC = 90° [The angle subtended from a diameter is 90] So, ∠ECA = 180° - 90° - 75° ⇒ 15° Now, ED ∥ AC So, ∠ECA = ∠CED = 15° ∴ The measure (in degrees) of ∠CED is 15°",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "AC is the diameter of a circle dividing the circle into two semicircles. ED is a chord in one semicircle, such that ED is parallel to AC. B is a point on the circumference of the circle in the other semicircle. ∠CBE = 75°. What is the measure (in degrees) of ∠CED? ​ 25 196"
+      "text_html": "AC is the diameter of a circle dividing the circle into two semicircles. ED is a chord in one semicircle, such that ED is parallel to AC. B is a point on the circumference of the circle in the other semicircle. ∠CBE = 75°. What is the measure (in degrees) of ∠CED?"
     },
     {
       "id": 74,
       "section": "quant",
-      "text": "The value of is:",
+      "text": "The value of is: 25 ÷ 10 −( ​ × ​) of ​ + ​ × ​ + ( ​ ÷ ​) 4 7 3 1 5 6 3 14 10 9 5 1 25 1 Answer: d",
       "options": {
         "a": "7",
         "b": "15",
@@ -1393,12 +1423,12 @@
       "correct_answer": "d",
       "explanation": "Given: Concept used: Calculation: ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ 11 ∴ Required value is 11. 25 ÷ 10 −( ​ × ​) of ​ + ​ × ​ + ( ​ ÷ ​) 4 7 3 1 5 6 3 14 10 9 5 1 25 1 25 ÷ 10 −( ​ × ​) of ​ + ​ × ​ + ( ​ ÷ ​) 4 7 3 1 5 6 3 14 10 9 5 1 25 1 25 ÷ 10 −( ​) of ​ + ​ × ​ + ( ​ × ​) 12 7 5 6 3 14 10 9 5 1 1 25 25 ÷ 10 − ​ of ​ + ​ × ​ + 5 12 7 5 6 3 14 10 9 25 ÷ 10 − ​ + ​ × ​ + 5 10 7 3 14 10 9 ​ − ​ + ​ × ​ + 5 2 5 10 7 3 14 10 9 ​ − ​ + ​ + 5 2 5 10 7 5 21 ​ 10 25−7+42+50 ​ 10 110",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "The value of is:"
+      "text_html": "The value of is: 25 ÷ 10 −( ​ × ​) of ​ + ​ × ​ + ( ​ ÷ ​) 4 7 3 1 5 6 3 14 10 9 5 1 25 1 Answer: d"
     },
     {
       "id": 75,
       "section": "quant",
-      "text": "AB is a chord in the minor segment of a circle with center O. C is a point between A and B on the minor arc AB. The tangents to the circle at A and B meet at the point D. If ∠ACB = 116°, then the measure of ∠ADB is 25 ÷ 10 −( ​ × ​) of ​ + ​ × ​ + ( ​ ÷ ​) 4 7 3 1 5 6 3 14 10 9 5 1 25 1",
+      "text": "AB is a chord in the minor segment of a circle with center O. C is a point between A and B on the minor arc AB. The tangents to the circle at A and B meet at the point D. If ∠ACB = 116°, then the measure of ∠ADB is",
       "options": {
         "a": "64°",
         "b": "52°",
@@ -1411,7 +1441,7 @@
       "correct_answer": "b",
       "explanation": "Given: ∠ACB = 116° Concept Used: When a quadrilateral is inscribed in a circle, the opposite angles of it are supplementary angles. The angle subtended at the center is always double the angle subtended at the remaining arc. The radius from the center of the circle to the point of tangency is perpendicular to the tangent line. Calculation: Point P is taken on the major arc of the circle. Then, A & P, B & P, C & B, and A & C are joined. From cyclic quadrilateral APBC ∠ACB = 116° Now, ∠APB = (180 ",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "AB is a chord in the minor segment of a circle with center O. C is a point between A and B on the minor arc AB. The tangents to the circle at A and B meet at the point D. If ∠ACB = 116°, then the measure of ∠ADB is 25 ÷ 10 −( ​ × ​) of ​ + ​ × ​ + ( ​ ÷ ​) 4 7 3 1 5 6 3 14 10 9 5 1 25 1"
+      "text_html": "AB is a chord in the minor segment of a circle with center O. C is a point between A and B on the minor arc AB. The tangents to the circle at A and B meet at the point D. If ∠ACB = 116°, then the measure of ∠ADB is"
     },
     {
       "id": 76,
@@ -1573,7 +1603,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is 'eating excessively.'. Key Points The most appropriate meaning of the given idiom 'eat like a horse' is 'eating excessively'. Eat like a horse: to always eat a lot of food. (हमेशा ढेर सारा खाना खाने के लिए) Example: She's so thin, yet she eats like a horse. Correct Answer:eating excessively.",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the most appropriate meaning of the underlined idiom in the given sentence. It was a lavish birthday party and I could see my friend eat like a horse ."
+      "text_html": "Select <strong><u>the</u></strong> most appropriate meaning of the underlined idiom in the given sentence. It was a lavish birthday party and I could see my friend eat like a horse ."
     },
     {
       "id": 85,
@@ -1591,7 +1621,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is ' Victorious '. Key Points The most appropriate synonym of the given word ' Triumphant ' is ' Victorious '. Triumphant : feeling or showing great happiness because you have won or succeeded at something. (विजय या सफलता की प्राप्ति पर अत्‍यंत प्रसन्‍न; विजयोल्‍लसित) Example: Toni gave Jessi a triumphant look. Victorious : having won a victory; triumphant. (विजयी, फ़तहमंद) Example: the victorious team... Correct Answer:Victorious. Additional Information Let's look at the mean",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. Triumphant"
+      "text_html": "Select the most appropriate synonym of the given word. <strong><u>Triumphant</u></strong>"
     },
     {
       "id": 86,
@@ -1735,12 +1765,12 @@
       "correct_answer": "b",
       "explanation": "The correct answer is ' Basic '. Key Points The most appropriate synonym of the given word ' Bare ' is ' Basic '. Bare : just enough; the most basic or simple. (केवल, मात्र, निरा, सादा) Example: I don’t take much luggage when I travel, just the bare essentials. Basic : forming the part of something that is most necessary and from which other things develop. (प्रारम्भिक, आधारभूत, बुनियादी) Example: The basic question is, can we afford it? Correct Answer:Basic. Additional Information Let's look at",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. Bare"
+      "text_html": "Select the most appropriate synonym of the given word. <strong><u>Bare</u></strong>"
     },
     {
       "id": 94,
       "section": "english",
-      "text": "Arrange the statements in the correct order to make a meaningful paragraph. mission to understand chimpanzees. paleoanthropologist, Louis Leakey.",
+      "text": "Arrange the statements in the correct order to make a meaningful paragraph. A. Impressed with Jane’s patience with animals, he chose her for the mission to understand chimpanzees. B. In 1957, she went to Kenya where she met the British paleoanthropologist, Louis Leakey. C. As a child she would wait for hours to observe a chicken laying an egg. D. Jane Goodall grew up in the English town of Bournemouth.",
       "options": {
         "a": "DBAC",
         "b": "DCBA",
@@ -1753,7 +1783,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is ' DCBA '. Key Points The given question is an example of a Para Jumble. We know that the first statement of a para jumbled question is usually an independent general statement, a noun, a universal fact, starting of an incident, or it starts with 'most' or 'once'. Sentence D will be the first sentence because it is an introductory sentence that tells us about 'Jane Goodall' who grew up in Bournemouth. Sentence C will be the next sentence because it further tells us about Jan",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Arrange the statements in the correct order to make a meaningful paragraph. mission to understand chimpanzees. paleoanthropologist, Louis Leakey."
+      "text_html": "Arrange the statements in the correct order to make a meaningful paragraph. A. Impressed with Jane’s patience with animals, he chose her for the mission to understand chimpanzees. B. In 1957, she went to Kenya where she met the British paleoanthropologist, Louis Leakey. C. As a child she would wait for hours to observe a chicken laying an egg. D. Jane Goodall grew up in the English town of Bournemouth."
     },
     {
       "id": 95,
@@ -1771,7 +1801,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is ' Secondary '. Key Points The most appropriate antonym of the given word ' Primary ' is ' Secondary '. Primary : most important; main. (सबसे बड़ा; मुख्‍य, प्रधान) Example: Smoking is one of the primary causes of lung cancer. Secondary : less important than something else. [(दूसरे की अपेक्षा) गौण] Example: Other people’s opinions are secondary —it’s my opinion that counts. Correct Answer:Secondary. Additional Information Let's look at the meaning of other words: Effective : ",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate ANTONYM of the given word. PRIMARY"
+      "text_html": "Select the most appropriate ANTONYM of the given word. <strong><u>PRIMARY</u></strong>"
     },
     {
       "id": 96,

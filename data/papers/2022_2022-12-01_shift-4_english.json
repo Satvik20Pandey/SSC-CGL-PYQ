@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "‘A @ B’ means ‘A is the husband of B’. ‘A & B’ means ‘A is the mother of B’. ‘A # B’ means ‘B is the daughter of A’. If G # H & I @ J & K, then how is H related to J?",
+      "text": "‘A @ B’ means ‘A is the husband of B’. ‘A & B’ means ‘A is the mother of B’. ‘A # B’ means ‘B is the daughter of A’. If G # H & I @ J & K, then how is H related to J? Inundate",
       "options": {
         "a": "Mother",
         "b": "Brother",
@@ -56,7 +56,7 @@
       "correct_answer": "d",
       "explanation": "By using the symbols in the table given below, we can draw the following family tree: Given: ‘A @ B’ means ‘A is the husband of B’. ‘A & B’ means ‘A is the mother of B’. ‘A # B’ means ‘B is the daughter of A’. Symbol Symbol denoted Relation @ Husband & Mother # Daughter Given: G # H & I @ J & K Clearly, Here H is the mother-in-law of J. Hence, the correct answer is \"Mother-in-law\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "‘A @ B’ means ‘A is the husband of B’. ‘A &amp; B’ means ‘A is the mother of B’. ‘A # B’ means ‘B is the daughter of A’. If G # H &amp; I @ J &amp; K, then how is H related to J?"
+      "text_html": "‘A @ B’ means ‘A is the husband of B’. ‘A &amp; B’ means ‘A is the mother of B’. ‘A # B’ means ‘B is the daughter of A’. If G # H &amp; I @ J &amp; K, then how is H related to J? Inundate"
     },
     {
       "id": 2,
@@ -75,18 +75,12 @@
       "explanation": "The correct mirror image of the given figure when the mirror is held on the right side. Detailed Explanation: The correct mirror image of the given figure is \" \" the fifth number of the given image is ' ' and the correct mirror image of this number is ' ' but it is not wrongly given in Option 1 and Option 3 so it is eliminated. The correct mirror image of the given figure is \" \" the first letter of the given image is ' ' and the correct mirror image of this alphabet is ' ' but it is wrongly give",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the correct mirror image of the given combination when the mirror is placed at line &#x27;MN&#x27; as shown.",
-      "question_image": "img/papers/2022_2022-12-01_shift-4_english/q2_question.png",
-      "option_images": {
-        "a": "img/papers/2022_2022-12-01_shift-4_english/q2_opt_a.png",
-        "b": "img/papers/2022_2022-12-01_shift-4_english/q2_opt_b.png",
-        "c": "img/papers/2022_2022-12-01_shift-4_english/q2_opt_c.png",
-        "d": "img/papers/2022_2022-12-01_shift-4_english/q2_opt_d.png"
-      }
+      "question_image": "img/papers/2022_2022-12-01_shift-4_english/q2_question.png"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (40, 120, 400) (18, 20, 78)",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (40, 120, 400) (18, 20, 78) Individual",
       "options": {
         "a": "(29, 23, 98)",
         "b": "(56, 14, 108)",
@@ -99,7 +93,7 @@
       "correct_answer": "a",
       "explanation": "The pattern followed here is: Logic: (First number × 1) + (Second number × 3) = Third number. 1) (40, 120, 400) ⇒ (40 × 1) + (120 × 3) ⇒ 40 + 360 = 400 And, 2) (18, 20, 78) ⇒ (18 × 1) + (20 × 3) ⇒ 18 + 60 = 78 Similarly, 3) (29, 23, 98) ⇒ (29 × 1) + (23 × 3) ⇒ 29 + 69 = 98 Hence, the correct answer is \"(29, 23, 98)\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (40, 120, 400) (18, 20, 78)"
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (40, 120, 400) (18, 20, 78) Individual"
     },
     {
       "id": 4,
@@ -107,7 +101,7 @@
       "text": "Select the figure that will come next in the following figure series.",
       "options": {
         "a": "img/papers/2022_2022-12-01_shift-4_english/q4_opt_a.png",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "b": "img/papers/2022_2022-12-01_shift-4_english/q4_opt_b.png",
         "c": "img/papers/2022_2022-12-01_shift-4_english/q4_opt_c.png",
         "d": "img/papers/2022_2022-12-01_shift-4_english/q4_opt_d.png"
       },
@@ -122,13 +116,14 @@
       "option_images": {
         "a": "img/papers/2022_2022-12-01_shift-4_english/q4_opt_a.png",
         "c": "img/papers/2022_2022-12-01_shift-4_english/q4_opt_c.png",
-        "d": "img/papers/2022_2022-12-01_shift-4_english/q4_opt_d.png"
+        "d": "img/papers/2022_2022-12-01_shift-4_english/q4_opt_d.png",
+        "b": "img/papers/2022_2022-12-01_shift-4_english/q4_opt_b.png"
       }
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Select the number from among the given options that can replace the question mark (?) in the following series. 5, 10, 17, 26, 37, 50, ?",
+      "text": "Select the number from among the given options that can replace the question mark (?) in the following series. 5, 10, 17, 26, 37, 50, ? Invective",
       "options": {
         "a": "58",
         "b": "65",
@@ -141,16 +136,13 @@
       "correct_answer": "b",
       "explanation": "The correct pattern followed here is: Logic: Addition of odd number that starts with 5, 7, 9, and so on. Hence, the correct answer is \"65\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the number from among the given options that can replace the question mark (?) in the following series. 5, 10, 17, 26, 37, 50, ?",
-      "option_images": {
-        "b": "img/papers/2022_2022-12-01_shift-4_english/q5_opt_b.png",
-        "c": "img/papers/2022_2022-12-01_shift-4_english/q5_opt_c.png"
-      }
+      "text_html": "Select the number from among the given options that can replace the question mark (?) in the following series. 5, 10, 17, 26, 37, 50, ? Invective",
+      "question_image": "img/papers/2022_2022-12-01_shift-4_english/q5_question.png"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements.\n\nStatements:\nI.\nSome white are car. II.\nNo truck is car. Conclusion: I.\nAll truck are white. II.\nSome car are white.",
+      "text": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements.\n\nStatements:\nI.\nSome white are car. II.\nNo truck is car. Conclusion: I.\nAll truck are white. II.\nSome car are white. Invincible",
       "options": {
         "a": "Only conclusion II follows",
         "b": "Neither conclusion follows",
@@ -163,17 +155,17 @@
       "correct_answer": "a",
       "explanation": "The pattern followed here is: The least possible Venn diagram is shown below according to the given information. Statements: I. Some white are car. II. No truck is car. Conclusion: I. All truck are white → Does not follow → As some white are car and no truck is car. So all trucks are white is not possible because some part of white is car. So it is incorrect. II. Some car are white → Follow → As some white are car. So some car are white is followed. So, Only conclusion II follows. Hence, the cor",
       "lucent_reference": "Syllogism — Lucent: Reasoning",
-      "text_html": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements.<br><br><br><strong>Statements:</strong><br>I.<br>Some white are car. II.<br>No truck is car. Conclusion: I.<br>All truck are white. II.<br>Some car are white."
+      "text_html": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements.<br><br><br><strong>Statements:</strong><br>I.<br>Some white are car. II.<br>No truck is car. Conclusion: I.<br>All truck are white. II.<br>Some car are white. Invincible"
     },
     {
       "id": 7,
       "section": "reasoning",
-      "text": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 24 : 840 :: 27 : ? :: 33 : 1452",
+      "text": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 24 : 840 :: 27 : ? :: 33 : 1452 Inviolable",
       "options": {
-        "a": "756",
-        "b": "297",
-        "c": "1026",
-        "d": "729"
+        "a": "1, 5, 4, 2, 3, 6, 7",
+        "b": "1, 5, 3, 4, 2, 6, 7",
+        "c": "3, 1, 5, 4, 2, 6, 7",
+        "d": "3, 1, 5, 4, 6, 2, 7"
       },
       "marks": 2,
       "negative": 0.5,
@@ -181,7 +173,7 @@
       "correct_answer": "c",
       "explanation": "The pattern followed here is: Logic: First number × (First number + 11) = Second number 1) 24 : 840 ⇒ 24 × (24 + 11) ⇒ 24 × 35 = 840 And, 2) 33 : 1452 ⇒ 33 × (33 + 11) ⇒ 33 × 44 = 1452 Similarly, 3) 27 : ? ⇒ 27 × (27 + 11) ⇒ 27 × 38 = 1026 Hence, the correct answer is \"1026\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 24 : 840 :: 27 : ? :: 33 : 1452"
+      "text_html": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 24 : 840 :: 27 : ? :: 33 : 1452 Inviolable"
     },
     {
       "id": 8,
@@ -222,7 +214,7 @@
     {
       "id": 10,
       "section": "reasoning",
-      "text": "Select the option figure that is embedded in the given figure. (Rotation is not allowed.)",
+      "text": "Select the option figure that is embedded in the given figure. (Rotation is not allowed.) a. b. c. d.",
       "options": {
         "a": "img/papers/2022_2022-12-01_shift-4_english/q10_opt_a.png",
         "b": "img/papers/2022_2022-12-01_shift-4_english/q10_opt_b.png",
@@ -235,14 +227,8 @@
       "correct_answer": "c",
       "explanation": "The pattern followed here is: Hence, the correct answer is \"Option 3\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option figure that is embedded in the given figure. (Rotation is not allowed.)",
-      "question_image": "img/papers/2022_2022-12-01_shift-4_english/q10_question.png",
-      "option_images": {
-        "a": "img/papers/2022_2022-12-01_shift-4_english/q10_opt_a.png",
-        "b": "img/papers/2022_2022-12-01_shift-4_english/q10_opt_b.png",
-        "c": "img/papers/2022_2022-12-01_shift-4_english/q10_opt_c.png",
-        "d": "img/papers/2022_2022-12-01_shift-4_english/q10_opt_d.png"
-      }
+      "text_html": "Select the option figure that is embedded in the given figure. (Rotation is not allowed.) a. b. c. d.",
+      "question_image": "img/papers/2022_2022-12-01_shift-4_english/q10_question.png"
     },
     {
       "id": 11,
@@ -301,10 +287,10 @@
     {
       "id": 15,
       "section": "reasoning",
-      "text": "Which figure should replace the question mark (?) if the series were to be continued?",
+      "text": "Which figure should replace the question mark (?) if the series were to be continued? a. b. c. d.",
       "options": {
         "a": "img/papers/2022_2022-12-01_shift-4_english/q15_opt_a.png",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "b": "img/papers/2022_2022-12-01_shift-4_english/q15_opt_b.png",
         "c": "img/papers/2022_2022-12-01_shift-4_english/q15_opt_c.png",
         "d": "img/papers/2022_2022-12-01_shift-4_english/q15_opt_d.png"
       },
@@ -314,12 +300,13 @@
       "correct_answer": "a",
       "explanation": "The logic followed here is Two type of movements are followed. Step (1): The elements which are sitting in the corner, moving clockwise direction . The elements are sitting on the side, moving anticlockwise direction. This movement happens at every alternative time. Step (2): Left side elements are moving anti-clockwise direction. The right side elements are moving clockwise direction. The elements which are placed in the middle interchange their position. This movement happens at every alternat",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Which figure should replace the question mark (?) if the series were to be continued?",
+      "text_html": "Which figure should replace the question mark (?) if the series were to be continued? a. b. c. d.",
       "question_image": "img/papers/2022_2022-12-01_shift-4_english/q15_question.png",
       "option_images": {
         "a": "img/papers/2022_2022-12-01_shift-4_english/q15_opt_a.png",
         "c": "img/papers/2022_2022-12-01_shift-4_english/q15_opt_c.png",
-        "d": "img/papers/2022_2022-12-01_shift-4_english/q15_opt_d.png"
+        "d": "img/papers/2022_2022-12-01_shift-4_english/q15_opt_d.png",
+        "b": "img/papers/2022_2022-12-01_shift-4_english/q15_opt_b.png"
       }
     },
     {
@@ -343,9 +330,9 @@
     {
       "id": 17,
       "section": "reasoning",
-      "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "text": "A paper is folded and cut as shown below. How will it appear when unfolded? a. b. c. d.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2022_2022-12-01_shift-4_english/q17_opt_a.png",
         "b": "img/papers/2022_2022-12-01_shift-4_english/q17_opt_b.png",
         "c": "img/papers/2022_2022-12-01_shift-4_english/q17_opt_c.png",
         "d": "img/papers/2022_2022-12-01_shift-4_english/q17_opt_d.png"
@@ -356,12 +343,13 @@
       "correct_answer": "d",
       "explanation": "The pattern followed here is: The unfolding pattern of the paper is shown below step by step. Hence, the correct answer is \"Option 4\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded? a. b. c. d.",
       "question_image": "img/papers/2022_2022-12-01_shift-4_english/q17_question.png",
       "option_images": {
         "b": "img/papers/2022_2022-12-01_shift-4_english/q17_opt_b.png",
         "c": "img/papers/2022_2022-12-01_shift-4_english/q17_opt_c.png",
-        "d": "img/papers/2022_2022-12-01_shift-4_english/q17_opt_d.png"
+        "d": "img/papers/2022_2022-12-01_shift-4_english/q17_opt_d.png",
+        "a": "img/papers/2022_2022-12-01_shift-4_english/q17_opt_a.png"
       }
     },
     {
@@ -493,7 +481,7 @@
     {
       "id": 25,
       "section": "reasoning",
-      "text": "By interchanging the given two signs and numbers which of the following equation will be not correct? × and –, 8 and 4 I. 4 + 3× 8 – 2 ÷ 1 = 3 II. 8 × 2 – 4 + 6 ÷ 2 = 11",
+      "text": "By interchanging the given two signs and numbers which of the following equation will be not correct? × and –, 8 and 4 I. 4 + 3× 8 – 2 ÷ 1 = 3 II. 8 × 2 – 4 + 6 ÷ 2 = 11 General Awareness",
       "options": {
         "a": "Both I and II",
         "b": "Only II",
@@ -506,7 +494,7 @@
       "correct_answer": "b",
       "explanation": "The pattern followed here is: Given: × and –, 8 and 4 After interchanging the sign and number we get the; 1) 4 + 3 × 8 – 2 ÷ 1 = 3 ⇒ 8 + 3 - 4 × 2 ÷ 1= 3 ⇒ 8 + 3 -4 × 2= 3 ⇒8 + 3- 8 = 3 ⇒11 - 8= 3 ⇒ 3 = 3 (This equation is correct) 2) 8 × 2 – 4 + 6 ÷ 2 = 11 ⇒ 4 - 2 × 8 +6 ÷ 2= 11 ⇒ 4 -2 × 8+ 3 = 11 ⇒4- 16+ 3= 11 ⇒ 7 - 16 = 11 ⇒ - 9 ≠ 11 (This equation is not correct) So, only the equation II is incorrect. Hence, the correct answer is \"Only II\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "By interchanging the given two signs and numbers which of the following equation will be not correct? × and –, 8 and 4 I. 4 + 3× 8 – 2 ÷ 1 = 3 II. 8 × 2 – 4 + 6 ÷ 2 = 11"
+      "text_html": "By interchanging the given two signs and numbers which of the following equation will be not correct? × and –, 8 and 4 I. 4 + 3× 8 – 2 ÷ 1 = 3 II. 8 × 2 – 4 + 6 ÷ 2 = 11 General Awareness"
     },
     {
       "id": 26,
@@ -943,7 +931,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "In which of the following states was ‘Kudumbashree,’ a women-oriented, community– -based, poverty-reduction programme implemented? 51. _______________.",
+      "text": "In which of the following states was ‘Kudumbashree,’ a women-oriented, community– -based, poverty-reduction programme implemented? Quantitative Aptitude 51. _______________. 16 cos ​ − 3 6 π 12 cos ​ = 6 π",
       "options": {
         "a": "0",
         "b": "2",
@@ -956,16 +944,16 @@
       "correct_answer": "b",
       "explanation": "The correct answer is Kerala. Key Points Kudumbashree is the poverty eradication and women empowerment program implemented by the State Poverty Eradication Mission (SPEM) of the Government of Kerala . The name Kudumbashree in the Malayalam language means ‘ prosperity of the family ’. Kudumbashree was set up in 1997 following the recommendations of a three- member Task Force appointed by the State government. Its formation was in the context of the devolution of powers to the Panchayat Raj Instit",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "In which of the following states was ‘Kudumbashree,’ a women-oriented, community– -based, poverty-reduction programme implemented? 51. _______________."
+      "text_html": "In which of the following states was ‘Kudumbashree,’ a women-oriented, community– -based, poverty-reduction programme implemented? Quantitative Aptitude 51. _______________. 16 cos ​ − 3 6 π 12 cos ​ = 6 π"
     },
     {
       "id": 52,
       "section": "quant",
-      "text": "Two equal circles of radius 8 cm intersect each other in such a way that each passes through the centre of the other. The length of the common chord is: cm cm cm cm",
+      "text": "Two equal circles of radius 8 cm intersect each other in such a way that each passes through the centre of the other. The length of the common chord is: a. cm b. cm c. cm d. cm 8 ​3 ​3 2 ​3 4 ​3",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2022_2022-12-01_shift-4_english/q52_opt_a.png",
+        "b": "img/papers/2022_2022-12-01_shift-4_english/q52_opt_b.png",
+        "c": "img/papers/2022_2022-12-01_shift-4_english/q52_opt_c.png",
         "d": "img/papers/2022_2022-12-01_shift-4_english/q52_opt_d.png"
       },
       "marks": 2,
@@ -974,15 +962,19 @@
       "correct_answer": "a",
       "explanation": "Given: The radius of the circles is 8 cm Calculation: 16 cos ​ − 3 6 π 12 cos ​ = 6 π 16 × ( ​) − 2 ​3 3 12 × ​ 2 ​3 16 × ( ​) − 8 3 ​3 6 ​3 6 ​ − 3 6 ​3 According to the diagram, AD = DB O 1O 2 = 8 Again O 1A = O 2A = 8 [Radius of the circle] ∠ADO 1 = 90° O 1D = O 2D = 4 AD = √(64 - 16) ⇒ √48 = 4√3 AB = 2 × 4√3 = 8√3 ∴ The length of the common chord is 8√3 cm",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "Two equal circles of radius 8 cm intersect each other in such a way that each passes through the centre of the other. The length of the common chord is: cm cm cm cm",
+      "text_html": "Two equal circles of radius 8 cm intersect each other in such a way that each passes through the centre of the other. The length of the common chord is: a. cm b. cm c. cm d. cm 8 ​3 ​3 2 ​3 4 ​3",
       "option_images": {
-        "d": "img/papers/2022_2022-12-01_shift-4_english/q52_opt_d.png"
-      }
+        "d": "img/papers/2022_2022-12-01_shift-4_english/q52_opt_d.png",
+        "a": "img/papers/2022_2022-12-01_shift-4_english/q52_opt_a.png",
+        "b": "img/papers/2022_2022-12-01_shift-4_english/q52_opt_b.png",
+        "c": "img/papers/2022_2022-12-01_shift-4_english/q52_opt_c.png"
+      },
+      "question_image": "img/papers/2022_2022-12-01_shift-4_english/q52_question.png"
     },
     {
       "id": 53,
       "section": "quant",
-      "text": "The table given below shows the number of bicycle sold by six companies. 16 cos ​ − 3 6 π 12 cos ​ = 6 π 8 ​3 ​3 2 ​3 4 ​3 Companies Bicycle A 60 B 90 C 120 D 165 E 180 F 120 What are the ratio of number of bicycle sold by B to the number of bicycle sold by D?",
+      "text": "The table given below shows the number of bicycle sold by six companies. Companies Bicycle A 60 B 90 C 120 D 165 E 180 F 120 What are the ratio of number of bicycle sold by B to the number of bicycle sold by D?",
       "options": {
         "a": "11 ∶ 5",
         "b": "11 ∶ 6",
@@ -995,12 +987,12 @@
       "correct_answer": "d",
       "explanation": "Given: Companies Bicycle A 60 B 90 C 120 D 165 E 180 F 120 Calculation: Bicycle sold by B = 90 Bicycle sold by D = 165 The ratio of the number of bicycles sold by B to the number of bicycles sold by D ⇒ 90 : 165 ⇒ 6 : 11 ∴ Option 4 is the correct answer.",
       "lucent_reference": "Ratio & Proportion — Lucent Maths",
-      "text_html": "The table given below shows the number of bicycle sold by six companies. 16 cos ​ − 3 6 π 12 cos ​ = 6 π 8 ​3 ​3 2 ​3 4 ​3 Companies Bicycle A 60 B 90 C 120 D 165 E 180 F 120 What are the ratio of number of bicycle sold by B to the number of bicycle sold by D?"
+      "text_html": "The table given below shows the number of bicycle sold by six companies. Companies Bicycle A 60 B 90 C 120 D 165 E 180 F 120 What are the ratio of number of bicycle sold by B to the number of bicycle sold by D?"
     },
     {
       "id": 54,
       "section": "quant",
-      "text": "A chord of length 42 cm is drawn in a circle having a diameter of 58 cm. What is the minimum distance of another parallel chord of length 40 cm in the same circle from a 42 cm long chord?",
+      "text": "A chord of length 42 cm is drawn in a circle having a diameter of 58 cm. What is the minimum distance of another parallel chord of length 40 cm in the same circle from a 42 cm long chord? Answer: b ⇒ (OM) 2 = (841 – 441) ⇒ (OM) 2 = 400 ⇒ OM = 20 cm Now, PQ = 40 cm and OB = 29 NQ = PN = 40/2 = 20 In ΔONQ (OQ) 2 = (ON) 2 + (NQ) 2 ⇒ (29) 2 = (OM) 2 + (20) 2 ⇒ 841 = (OM) 2 + 400 ⇒ (OM) 2 = (841 – 400) ⇒ (OM) 2 = 441 ⇒ OM = 21 cm So according to the question. ⇒ 21 - 20 ⇒ 1 ∴ T he minimum distance between the two chords is 1 cm.",
       "options": {
         "a": "4 cm",
         "b": "1 cm",
@@ -1013,7 +1005,7 @@
       "correct_answer": "b",
       "explanation": "Given: The diameter of the circle = 58 cm The length of one chord = 42 cm The length of another chord = 40 cm Formula used: H 2 = B 2 + P 2 Calculation: AB and PQ are two chords, and O is the center of the circle. M is the midpoint of AB and N is the midpoint of PQ OB = OQ = 29 cm [radius of the circle] AB = 42 cm and OB = 29 Then, AM = MB = 42/2 = 21 In ΔMOB (OB) 2 = (OM) 2 + (MB) 2 ⇒ (29) 2 = (OM) 2 + (21) 2 ⇒ 841 = (OM) 2 + 441 ⇒ (OM) 2 = (841 – 441) ⇒ (OM) 2 = 400 ⇒ OM = 20 cm Now, PQ = 40 c",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "A chord of length 42 cm is drawn in a circle having a diameter of 58 cm. What is the minimum distance of another parallel chord of length 40 cm in the same circle from a 42 cm long chord?"
+      "text_html": "A chord of length 42 cm is drawn in a circle having a diameter of 58 cm. What is the minimum distance of another parallel chord of length 40 cm in the same circle from a 42 cm long chord? Answer: b ⇒ (OM) 2 = (841 – 441) ⇒ (OM) 2 = 400 ⇒ OM = 20 cm Now, PQ = 40 cm and OB = 29 NQ = PN = 40/2 = 20 In ΔONQ (OQ) 2 = (ON) 2 + (NQ) 2 ⇒ (29) 2 = (OM) 2 + (20) 2 ⇒ 841 = (OM) 2 + 400 ⇒ (OM) 2 = (841 – 400) ⇒ (OM) 2 = 441 ⇒ OM = 21 cm So according to the question. ⇒ 21 - 20 ⇒ 1 ∴ T he minimum distance between the two chords is 1 cm."
     },
     {
       "id": 55,
@@ -1054,7 +1046,7 @@
     {
       "id": 57,
       "section": "quant",
-      "text": "The value of",
+      "text": "The value of ​ 428×428−428×348+348×348 428×428×428+348×348×348",
       "options": {
         "a": "776",
         "b": "62080",
@@ -1067,7 +1059,7 @@
       "correct_answer": "a",
       "explanation": "Given: Concept used: (a + b) = (a 3 + b 3)/a 2 - ab + b 2 Calculation: Using (a + b) = (a 3 + b 3 )/a 2 - ab + b 2 ⇒ ∴ Option 1 is the correct answer.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "The value of"
+      "text_html": "The value of ​ 428×428−428×348+348×348 428×428×428+348×348×348"
     },
     {
       "id": 58,
@@ -1090,7 +1082,7 @@
     {
       "id": 59,
       "section": "quant",
-      "text": "Raju, Ravi and Ashok contested an election. 5% votes polled were invalid. Raju got 30% of the total votes. Ravi got 32% of the total votes. The winner got 5136 more votes than the person who received the least number of votes. Find the total number of votes polled. ​ 428×428−428×348+348×348 428×428×428+348×348×348",
+      "text": "Raju, Ravi and Ashok contested an election. 5% votes polled were invalid. Raju got 30% of the total votes. Ravi got 32% of the total votes. The winner got 5136 more votes than the person who received the least number of votes. Find the total number of votes polled.",
       "options": {
         "a": "171200",
         "b": "64200",
@@ -1103,7 +1095,7 @@
       "correct_answer": "a",
       "explanation": "Given: 5% of votes polled were invalid. Raju got 30% of the total votes. Ravi got 32% of the total votes. Winner got 5136 more votes than the person who received the least number of votes. Calculation: Let the total number of votes be 100. 5% of votes polled were invalid = 5 votes Raju got 30% of the total votes = 30 votes Ravi got 32% of the total votes = 32 votes Ashok got = 100 - (30 + 32 + 5) = 33 votes Raju got least no. of votes and Ashok got highest no. of votes. Difference between votes ",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "Raju, Ravi and Ashok contested an election. 5% votes polled were invalid. Raju got 30% of the total votes. Ravi got 32% of the total votes. The winner got 5136 more votes than the person who received the least number of votes. Find the total number of votes polled. ​ 428×428−428×348+348×348 428×428×428+348×348×348"
+      "text_html": "Raju, Ravi and Ashok contested an election. 5% votes polled were invalid. Raju got 30% of the total votes. Ravi got 32% of the total votes. The winner got 5136 more votes than the person who received the least number of votes. Find the total number of votes polled."
     },
     {
       "id": 60,
@@ -1126,7 +1118,7 @@
     {
       "id": 61,
       "section": "quant",
-      "text": "If and a + b = 5c, where c > 0, then the value of c is ________________.",
+      "text": "If and a + b = 5c, where c > 0, then the value of c is ________________. ​ = ab−bc−ca a +b +c −1024 2 2 2 −2",
       "options": {
         "a": "8",
         "b": "4",
@@ -1139,12 +1131,12 @@
       "correct_answer": "a",
       "explanation": "Given : Formula used : (a + b - c) 2 = a 2 + b 2 + c 2 + 2ab - 2bc - 2ca Calculations : According to the question = - 2 ⇒ a 2 + b 2 + c 2 - 1024 = -2ab + 2bc + 2ca ⇒ a 2 + b 2 + c 2 + 2ab - 2bc - 2ca = 1024 ⇒ (a + b - c) 2 = 1024 ⇒ a + b - c = 32 Put a + b = 5c ⇒ 5c - c = 32 ⇒ 4c = 32 c = 8 ​ = ab−bc−ca a +b +c −1024 2 2 2 −2 ​ ab−bc−ca a +b +c −1024 2 2 2 ∴ Option 1 is the correct choice.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "If and a + b = 5c, where c &gt; 0, then the value of c is ________________."
+      "text_html": "If and a + b = 5c, where c &gt; 0, then the value of c is ________________. ​ = ab−bc−ca a +b +c −1024 2 2 2 −2"
     },
     {
       "id": 62,
       "section": "quant",
-      "text": "The pie chart given below shows the production of 6 different factories. The total production of all these 6 factories are 22000. The production of a particular factory is shown as a percent of total production of all these 6 factories. ​ = ab−bc−ca a +b +c −1024 2 2 2 −2 P1 = The value of average production of A, C, D and F. P2 = The difference between the production of B and E. What is the value of (P1 + P2)?",
+      "text": "The pie chart given below shows the production of 6 different factories. The total production of all these 6 factories are 22000. The production of a particular factory is shown as a percent of total production of all these 6 factories. P1 = The value of average production of A, C, D and F. P2 = The difference between the production of B and E. What is the value of (P1 + P2)?",
       "options": {
         "a": "2525",
         "b": "6545",
@@ -1157,7 +1149,7 @@
       "correct_answer": "d",
       "explanation": "Given: Calculation: The average of A, C, D and F = (37 + 20 + 4 + 10)/4 = 17.5% The difference between the production of B and E is 16 - 13 = 3% Now (P1 + P2) = 17.75 + 3 = 20.5% Now according to the question: ⇒ 20.75% of 22000 ⇒ 4565 ∴ Option 4 is the correct answer.",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "The pie chart given below shows the production of 6 different factories. The total production of all these 6 factories are 22000. The production of a particular factory is shown as a percent of total production of all these 6 factories. ​ = ab−bc−ca a +b +c −1024 2 2 2 −2 P1 = The value of average production of A, C, D and F. P2 = The difference between the production of B and E. What is the value of (P1 + P2)?",
+      "text_html": "The pie chart given below shows the production of 6 different factories. The total production of all these 6 factories are 22000. The production of a particular factory is shown as a percent of total production of all these 6 factories. P1 = The value of average production of A, C, D and F. P2 = The difference between the production of B and E. What is the value of (P1 + P2)?",
       "question_image": "img/papers/2022_2022-12-01_shift-4_english/q62_question.png"
     },
     {
@@ -1201,10 +1193,10 @@
       "section": "quant",
       "text": "If Cos A = , find cot A.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2022_2022-12-01_shift-4_english/q65_opt_a.png",
+        "b": "img/papers/2022_2022-12-01_shift-4_english/q65_opt_b.png",
+        "c": "img/papers/2022_2022-12-01_shift-4_english/q65_opt_c.png",
+        "d": "img/papers/2022_2022-12-01_shift-4_english/q65_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1212,7 +1204,14 @@
       "correct_answer": "a",
       "explanation": "Given: Cos A = 9/41 Formula used: cot A = cos A/sin A Cos 2 A + sin 2 A = 1 Calculation: Cos 2 A + sin 2 A = 1 ⇒ ( 9/41) 2 + sin 2 A = 1 ⇒ sin 2 A = 1 - 81/1681 ⇒ sin 2 A = 1600/1681 ⇒ sinA = 40/41 ⇒ cot A = cos A/sin A ⇒ cot A = 9/40 ∴ Option 1 is the correct answer.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If Cos A = , find cot A."
+      "text_html": "If Cos A = , find cot A.",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-01_shift-4_english/q65_opt_a.png",
+        "b": "img/papers/2022_2022-12-01_shift-4_english/q65_opt_b.png",
+        "c": "img/papers/2022_2022-12-01_shift-4_english/q65_opt_c.png",
+        "d": "img/papers/2022_2022-12-01_shift-4_english/q65_opt_d.png"
+      },
+      "question_image": "img/papers/2022_2022-12-01_shift-4_english/q65_question.png"
     },
     {
       "id": 66,
@@ -1235,7 +1234,7 @@
     {
       "id": 67,
       "section": "quant",
-      "text": "In the given triangle, CD is the bisector of ∠BCA. CD = DA. If ∠BDC = 76°, What is the degree measure of ∠CBD? ​ 41 9 ​ 40 9 ​ 40 41 ​ 9 40 ​ 41 9",
+      "text": "In the given triangle, CD is the bisector of ∠BCA. CD = DA. If ∠BDC = 76°, What is the degree measure of ∠CBD?",
       "options": {
         "a": "32°",
         "b": "76°",
@@ -1248,7 +1247,7 @@
       "correct_answer": "d",
       "explanation": "Given: CD is the bisector of ∠BCA. CD = DA ∠BDC = 76° Concept Used: The two angles of an isosceles triangle, opposite to equal sides, are equal in measure. Angle Sum Property = Sum of all the three angles of a triangle is 180°. Calculation: In triangle ABC, CD is the bisector of ∠BCA. ⇒ ∠BCD = ∠DCA = θ Since, CD = DA [Given] ⇒ ∠DCA = ∠CAD = θ ⇒ ∠BDC = 76° [Given] ⇒ ∠BDC = ∠DCA + ∠CAD ⇒ θ + θ = 76° ⇒ 2θ = 76° ⇒ θ = 38° In triangle CBD, ∠BCD + ∠CDB + ∠CBD = 180° ⇒ θ + 76° + ∠CBD = 180° ⇒ 38° + 76°",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "In the given triangle, CD is the bisector of ∠BCA. CD = DA. If ∠BDC = 76°, What is the degree measure of ∠CBD? ​ 41 9 ​ 40 9 ​ 40 41 ​ 9 40 ​ 41 9"
+      "text_html": "In the given triangle, CD is the bisector of ∠BCA. CD = DA. If ∠BDC = 76°, What is the degree measure of ∠CBD?"
     },
     {
       "id": 68,
@@ -1328,10 +1327,10 @@
       "section": "quant",
       "text": "If tan 2 θ = 1 - a 2, then the value of sec θ + tan 3 θ cosec θ is:",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2022_2022-12-01_shift-4_english/q72_opt_a.png",
+        "b": "img/papers/2022_2022-12-01_shift-4_english/q72_opt_b.png",
+        "c": "img/papers/2022_2022-12-01_shift-4_english/q72_opt_c.png",
+        "d": "img/papers/2022_2022-12-01_shift-4_english/q72_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1339,12 +1338,18 @@
       "correct_answer": "c",
       "explanation": "Given: tan 2 θ = 1 - a 2 Concept Used: Secθ = 1/cosθ, tanθ = sinθ/cosθ, sinθ = 1/cosecθ Sec 2θ – tan 2θ = 1 Calculation: Secθ = 1/cosθ, tanθ = sinθ/cosθ, sinθ = 1/cosecθ Sec 2θ – tan 2θ = 1 We have to calculate, sec θ + tan 3 θ cosec θ Now, given that, tan 2θ = 1 – a 2 ⇒ sec 2θ – 1 = 1 – a 2 ∴ Option 3 is the correct answer.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If tan 2 θ = 1 - a 2, then the value of sec θ + tan 3 θ cosec θ is:"
+      "text_html": "If tan 2 θ = 1 - a 2, then the value of sec θ + tan 3 θ cosec θ is:",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-01_shift-4_english/q72_opt_a.png",
+        "b": "img/papers/2022_2022-12-01_shift-4_english/q72_opt_b.png",
+        "c": "img/papers/2022_2022-12-01_shift-4_english/q72_opt_c.png",
+        "d": "img/papers/2022_2022-12-01_shift-4_english/q72_opt_d.png"
+      }
     },
     {
       "id": 73,
       "section": "quant",
-      "text": "Two-thirds of a certain distance was covered at the speed of 45 km/h, one-fourth at the speed of 60 km/h and the rest at the speed of 75 km/h. Find the average speed per hour for the whole journey. (correct to 2 decimal places) (2 −a) ​2 3 (a − 2 1) ​2 3 (2 −a ) 2 ​2 3 a ​2 3",
+      "text": "Two-thirds of a certain distance was covered at the speed of 45 km/h, one-fourth at the speed of 60 km/h and the rest at the speed of 75 km/h. Find the average speed per hour for the whole journey. (correct to 2 decimal places)",
       "options": {
         "a": "51.25 km/h",
         "b": "45.75 km/h",
@@ -1357,7 +1362,7 @@
       "correct_answer": "d",
       "explanation": "∵Avg Speed of a Journey = (Total Distance travelled) ÷ (Total time Taken) Let the total Distance Travelled = 1200x km ⇒ Two-thirds of Journey = 800x km ⇒one- fourth of Journey = 300x km ⇒ Remaining Journey = 100x km ∵ Speed × Time = Distance ​ = ​ + ​ × ​ cos θ 1 cos θ 3 sin θ 3 sinθ 1 = ​ 1 + ​ cos θ 1 [ cos θ 2 sin θ 2 ] = ​ × ​ = ​ cos θ 1 cos θ 2 1 cos θ 3 1 ​ ⇒ ​ = 2 −a cos θ 2 1 2 ⇒ ​ = 2 −a cos θ 3 1 [ 2] ​2 3 For Two-thirds of Journey Time Taken = t 1 hrs Distance Travelled = x/4 km Spee",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "Two-thirds of a certain distance was covered at the speed of 45 km/h, one-fourth at the speed of 60 km/h and the rest at the speed of 75 km/h. Find the average speed per hour for the whole journey. (correct to 2 decimal places) (2 −a) ​2 3 (a − 2 1) ​2 3 (2 −a ) 2 ​2 3 a ​2 3"
+      "text_html": "Two-thirds of a certain distance was covered at the speed of 45 km/h, one-fourth at the speed of 60 km/h and the rest at the speed of 75 km/h. Find the average speed per hour for the whole journey. (correct to 2 decimal places)"
     },
     {
       "id": 74,
@@ -1380,7 +1385,7 @@
     {
       "id": 75,
       "section": "quant",
-      "text": "Damani purchased an item costing ₹7,500 and paid ₹3,500 as a down payment for the same. If the simple interest charged for the remaining amount is 9% per annum and Damani cleared all dues after 4 months of the purchase, how much did Damani pay after 4 months as interest?",
+      "text": "Damani purchased an item costing ₹7,500 and paid ₹3,500 as a down payment for the same. If the simple interest charged for the remaining amount is 9% per annum and Damani cleared all dues after 4 months of the purchase, how much did Damani pay after 4 months as interest? English Language",
       "options": {
         "a": "₹120",
         "b": "₹100",
@@ -1393,7 +1398,7 @@
       "correct_answer": "a",
       "explanation": "Given: Purchased an item at Rs. 7500 Down-payment paid = Rs. 3500 Rate = 9% Time = 4 months Formula used: SI = 1 year = 12 months 4 month = Calculations: Amount left to be paid = Rs. (7500 - 3500) = Rs. 4000 SI = = 40 × 3 = 120 ∴ The answer is Rs. 120",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "Damani purchased an item costing ₹7,500 and paid ₹3,500 as a down payment for the same. If the simple interest charged for the remaining amount is 9% per annum and Damani cleared all dues after 4 months of the purchase, how much did Damani pay after 4 months as interest?"
+      "text_html": "Damani purchased an item costing ₹7,500 and paid ₹3,500 as a down payment for the same. If the simple interest charged for the remaining amount is 9% per annum and Damani cleared all dues after 4 months of the purchase, how much did Damani pay after 4 months as interest? English Language"
     },
     {
       "id": 76,
@@ -1519,7 +1524,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is option 1), i.e., 'new .' Key Points Let's look at the meaning of the given word : Word Meaning modern relating to the present time; or something new. (वर्तमान समय से संबंधित; या कुछ नया) Let's look at the meaning of the words given in the options: Word Meaning new recently created or having started to exist recently. (हाल ही में बनाया गया है या हाल ही में अस्तित्व में आया है) flashy looking too bright, big, and expensive in a way that is intended to get attention and admira",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Select the most appropriate synonym of the bracketed word to fill in the blank. For Rahul, everything was a _________ (modern) experience until he stepped onto the field."
+      "text_html": "Select <strong><u>the</u></strong> most appropriate synonym of the bracketed word to fill in the blank. For Rahul, everything was a _________ (modern) experience until he stepped onto the field."
     },
     {
       "id": 83,
@@ -1555,7 +1560,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is option 1), i.e., 'Ethical .' Key Points Let's look at the meaning of the given word : Word Meaning Moral relating to the standards of good or bad behaviour, fairness, honesty, etc. that each person believes in, rather than to laws. (अच्छे या बुरे व्यवहार, निष्पक्षता, ईमानदारी आदि के मानकों से संबंधित है, जिसमें प्रत्येक व्यक्ति कानूनों के बजाय विश्वास करता है) Let's look at the meanings of the other given options: Word Meaning Ethical relating to moral principles or the bra",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Select the most appropriate synonym of the given word. Moral"
+      "text_html": "Select <strong><u>the</u></strong> most appropriate synonym of the given word. Moral"
     },
     {
       "id": 85,
@@ -1609,7 +1614,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is option 2), i.e., 'delicious .' Key Points Let's look at the meaning of the given word : Word Meaning delectable looking or tasting extremely good, and giving great pleasure. (बहुत अच्छा लग रहा है या चख रहा है, और बहुत खुशी दे रहा है) Let's look at the meaning of the words given in the options: Word Meaning Stale no longer new or fresh, usually as a result of being kept for too long. (अब नया या ताजा नहीं है, आमतौर पर बहुत लंबे समय तक रखे जाने के परिणामस्वरूप) Delicious havin",
       "lucent_reference": "Data Interpretation — Lucent Maths",
-      "text_html": "Choose the most appropriate meaning of the underlined word in the given sentence. Even though Margaret had already eaten a large meal, she could not resist eating two slices of the delectable pie."
+      "text_html": "Choose <strong><u>the</u></strong> most appropriate meaning of the underlined word in the given sentence. Even though Margaret had already eaten a large meal, she could not resist eating two slices of the delectable pie."
     },
     {
       "id": 88,
@@ -1681,7 +1686,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is option 4), i.e., 'cursed .' Key Points Let's look at the meanings of the given word and marked option: Word Meaning blessed holy; bringing you happiness, luck, or something you need. (पवित्र; आपके लिए खुशी, भाग्य, या आपकी जरूरत की कोई चीज लाना) cursed experiencing bad luck caused by a magic curse; experiencing problems and unhappiness. (एक जादू अभिशाप के कारण दुर्भाग्य का अनुभव करना; समस्याओं और दुख का अनुभव करना) Let's look at the meanings of the other given options: Word ",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Select the most appropriate ANTONYM of the underlined word in the given sentence. God has clearly blessed human beings for his glory."
+      "text_html": "Select the most appropriate ANTONYM of the underlined word in the given sentence. God has <strong><u>clearly</u></strong> blessed human beings for his glory."
     },
     {
       "id": 92,
@@ -1699,7 +1704,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is option 1), i.e., 'Narcissist .' Key Points Let's look at the meaning of the marked option : Word Meaning Narcissist someone who has too much love or admiration for himself or herself. (कोई व्यक्ति जिसे स्वयं के लिए बहुत अधिक प्यार या प्रशंसा है) Example : Your husband is a narcissist. Let's look at the meanings of the other given options: Word Meaning Lunatic a person who has a mental illness. (एक व्यक्ति जिसे मानसिक बीमारी है) Stoic determined not to complain or show your ",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. A person in love with himself"
+      "text_html": "Select <strong><u>the</u></strong> option that can be used as a one-word substitute for the given group of words. A person in love with himself"
     },
     {
       "id": 93,
@@ -1735,7 +1740,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is option 3), i.e., 'Ominous .' Key Points Let's look at the meaning of the marked option : Word Meaning Ominous suggesting that something unpleasant is likely to happen. (यह सुझाव देना कि कुछ अप्रिय होने की संभावना है) Example : There were ominous dark clouds gathering overhead. Let's look at the meanings of the other given options: Word Meaning Desolate (of a place) having no living things; empty. ((किसी स्थान का) जिसमें कोई जीवित वस्तु न हो; खाली) Suspicious making you feel",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. Giving the worrying impression that something bad is going to happen"
+      "text_html": "Select <strong><u>the</u></strong> option that can be used as a one-word substitute for the given group of words. Giving the worrying impression that something bad is going to happen"
     },
     {
       "id": 95,
@@ -1812,7 +1817,7 @@
     {
       "id": 99,
       "section": "quant",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The Romans had developed a (1)____ for chariot racing. The (2)_____ of the game are so excited that sometimes it may (3)____ into chaos, confusion and riots. The (4)_____ in which racing took place was called a circus. The (5)____ one was the Circus Maximus in Rome, that could hold up to 3,85,000 spectators, which shows the popularity of the sport. Select the most appropriate option to fill in blank no. 4.",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The Romans had developed a (1)____ for chariot racing. The (2)_____ of the game are so excited that sometimes it may (3)____ into chaos, confusion and riots. The (4)_____ in which racing took place was called a circus. The (5)____ one was the Circus Maximus in Rome, that could hold up to 3,85,000 spectators, which shows the popularity of the sport. Select the most appropriate option to fill in blank no. 4. Answer: a convert into chaos, confusion and riots. The (4) stadium in which racing took place was called a circus. The (5) largest one was the Circus Maximus in Rome, that could hold up to 3,85,000 spectators, which shows the popularity of the sport.",
       "options": {
         "a": "stadium",
         "b": "circuit",
@@ -1825,7 +1830,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is option 1) i.e. 'stadium .' Key Points Let's look at the meaning of the words given in the options: Word Meaning stadium a large closed area of land with rows of seats around the sides and often with no roof, used for sports events and musical performances. (पक्षों के चारों ओर सीटों की पंक्तियों के साथ भूमि का एक बड़ा बंद क्षेत्र और अक्सर बिना छत के, खेल आयोजनों और संगीत प्रदर्शन के लिए उपयोग किया जाता है) circuit something shaped approximately like a circle, especially a ro",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The Romans had developed a (1)____ for chariot racing. The (2)_____ of the game are so excited that sometimes it may (3)____ into chaos, confusion and riots. The (4)_____ in which racing took place was called a circus. The (5)____ one was the Circus Maximus in Rome, that could hold up to 3,85,000 spectators, which shows the popularity of the sport. Select the most appropriate option to fill in blank no. 4."
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The Romans had developed a (1)____ for chariot racing. The (2)_____ of the game are so excited that sometimes it may (3)____ into chaos, confusion and riots. The (4)_____ in which racing took place was called a circus. The (5)____ one was the Circus Maximus in Rome, that could hold up to 3,85,000 spectators, which shows the popularity of the sport. Select the most appropriate option to fill in blank no. 4. Answer: a convert into chaos, confusion and riots. The (4) stadium in which racing took place was called a circus. The (5) largest one was the Circus Maximus in Rome, that could hold up to 3,85,000 spectators, which shows the popularity of the sport."
     },
     {
       "id": 100,

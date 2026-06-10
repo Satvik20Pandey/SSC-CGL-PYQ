@@ -48,7 +48,7 @@
         "a": "img/papers/2023_2023-07-14_shift-1_english/q1_opt_a.png",
         "b": "img/papers/2023_2023-07-14_shift-1_english/q1_opt_b.png",
         "c": "img/papers/2023_2023-07-14_shift-1_english/q1_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-14_shift-1_english/q1_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -61,13 +61,14 @@
       "option_images": {
         "a": "img/papers/2023_2023-07-14_shift-1_english/q1_opt_a.png",
         "b": "img/papers/2023_2023-07-14_shift-1_english/q1_opt_b.png",
-        "c": "img/papers/2023_2023-07-14_shift-1_english/q1_opt_c.png"
+        "c": "img/papers/2023_2023-07-14_shift-1_english/q1_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-1_english/q1_opt_d.png"
       }
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Three statements are given, followed by four conclusions numbered I, II, III and IV. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.\n\nStatements:\nSome desks are trays.\nSome trays are plates.\nSome plates are desks.\n\nConclusions:\nI. All desks are plates.\nII. All plates are desks.\nIII. Some plates are trays.\nIV. All trays are desks.",
+      "text": "Warcraft Three statements are given, followed by four conclusions numbered I, II, III and IV. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.\n\nStatements:\nSome desks are trays.\nSome trays are plates.\nSome plates are desks.\n\nConclusions:\nI. All desks are plates.\nII. All plates are desks.\nIII. Some plates are trays.\nIV. All trays are desks. Warcraft",
       "options": {
         "a": "Only conclusion III follows",
         "b": "Only conclusion IV follows",
@@ -80,12 +81,12 @@
       "correct_answer": "a",
       "explanation": "The least possible Venn diagram is: Conclusions: I. All desks are plates. → Does not follow (As, Some plates are desks → desks are plates) II. All plates are desks. → Does not follow (As, Some plates are desks) III. Some plates are trays. → Follows (As, Some trays are plates) IV. All trays are desks. → Does not follow (As, Some desks are trays → trays are desks) Hence, the correct answer is \"Only conclusion III follows\".",
       "lucent_reference": "Syllogism — Lucent: Reasoning",
-      "text_html": "Three statements are given, followed by four conclusions numbered I, II, III and IV. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>Some desks are trays.<br>Some trays are plates.<br>Some plates are desks.<br><br><br><strong>Conclusions:</strong><br>I. All desks are plates.<br>II. All plates are desks.<br>III. Some plates are trays.<br>IV. All trays are desks."
+      "text_html": "Warcraft Three statements are given, followed by four conclusions numbered I, II, III and IV. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>Some desks are trays.<br>Some trays are plates.<br>Some plates are desks.<br><br><br><strong>Conclusions:</strong><br>I. All desks are plates.<br>II. All plates are desks.<br>III. Some plates are trays.<br>IV. All trays are desks. Warcraft"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Skin : Touch :: Nose : ?",
+      "text": "Warranty Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Skin : Touch :: Nose : ? Warranty",
       "options": {
         "a": "Smell",
         "b": "Taste",
@@ -98,12 +99,12 @@
       "correct_answer": "a",
       "explanation": "The logic followed here is: Skin: Touch → We perceive the sense of touch by our skin. Similarly, Nose : ?→ We perceive the sense of smell by our nose. Hence, the correct answer is \"Smell\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Skin : Touch :: Nose : ?"
+      "text_html": "Warranty Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Skin : Touch :: Nose : ? Warranty"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Ganesh was taking a walk with his mother’s brother’s father’s granddaughter. Who was he walking with?",
+      "text": "Wardrobe Ganesh was taking a walk with his mother’s brother’s father’s granddaughter. Who was he walking with? Wardrobe",
       "options": {
         "a": "Daughter",
         "b": "Mother",
@@ -116,12 +117,12 @@
       "correct_answer": "c",
       "explanation": "By using the symbols in the table given below, we can draw the following family tree: Ganesh was taking a walk with his mother’s brother’s → Mother's brother is Uncle of Ganesh. Mother's brother's father is Grandfather of Ganesh. Mother’s brother’s father’s granddaughter → Grandfather's granddaughter is daughter of Ganesh's uncle. Therefore, Ganesh is walking with his cousin. Hence, the correct answer is \"Cousin\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Ganesh was taking a walk with his mother’s brother’s father’s granddaughter. Who was he walking with?"
+      "text_html": "Wardrobe Ganesh was taking a walk with his mother’s brother’s father’s granddaughter. Who was he walking with? Wardrobe"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "Wardenship",
+      "text": "Wardenship Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
       "options": {
         "a": "3, 6, 5, 2, 1, 4",
         "b": "3, 5, 6, 2, 1, 4",
@@ -134,7 +135,8 @@
       "correct_answer": "d",
       "explanation": "The correct mirror image of the given figure when the mirror is placed at MN is shown below: Hence, the correct answer is \"Option 4\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Wardenship"
+      "text_html": "Wardenship Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
+      "question_image": "img/papers/2023_2023-07-14_shift-1_english/q6_question.png"
     },
     {
       "id": 7,
@@ -175,7 +177,7 @@
     {
       "id": 9,
       "section": "reasoning",
-      "text": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-14_shift-1_english/q9_opt_a.png",
         "b": "img/papers/2023_2023-07-14_shift-1_english/q9_opt_b.png",
@@ -188,14 +190,8 @@
       "correct_answer": "c",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols are moved as shown below. From Figure (2) to (3): The symbols are moved as shown below and the symbol O changes into a star. From Figure (3) to (4): The symbols are moved as shown below. From Figure (4) to Answer Figure (5): The symbols are moved as shown below and the symbol D changes into C. Hence, the correct answer is \"Option (3)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
-      "question_image": "img/papers/2023_2023-07-14_shift-1_english/q9_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-14_shift-1_english/q9_opt_a.png",
-        "b": "img/papers/2023_2023-07-14_shift-1_english/q9_opt_b.png",
-        "c": "img/papers/2023_2023-07-14_shift-1_english/q9_opt_c.png",
-        "d": "img/papers/2023_2023-07-14_shift-1_english/q9_opt_d.png"
-      }
+      "text_html": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-14_shift-1_english/q9_question.png"
     },
     {
       "id": 10,
@@ -214,10 +210,7 @@
       "explanation": "As 1 and 6 are the common faces on both the dice, the remaining faces 2 and 5 are opposite to each other. As 1 and 5 are the common faces on both the dice, the remaining faces 6 and 4 are opposite to each other. Clearly, the remaining number 3 will be opposite to 1. Hence, the correct answer is \"3\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing ‘1’.",
-      "question_image": "img/papers/2023_2023-07-14_shift-1_english/q10_question.png",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-14_shift-1_english/q10_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-14_shift-1_english/q10_question.png"
     },
     {
       "id": 11,
@@ -258,11 +251,11 @@
     {
       "id": 13,
       "section": "reasoning",
-      "text": "Select the figure from the options that can replace the question mark (?) and complete the given pattern.",
+      "text": "Select the figure from the options that can replace the question mark (?) and complete the given pattern. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-14_shift-1_english/q13_opt_a.png",
         "b": "img/papers/2023_2023-07-14_shift-1_english/q13_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2023_2023-07-14_shift-1_english/q13_opt_c.png",
         "d": "img/papers/2023_2023-07-14_shift-1_english/q13_opt_d.png"
       },
       "marks": 2,
@@ -271,22 +264,23 @@
       "correct_answer": "d",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols are moved as shown below. From Figure (2) to (3): The symbols are moved as shown below. From Figure (3) to (4): The symbols are moved as shown below. From Figure (4) to Answer Figure (5): The symbols are moved as shown below. Hence, the correct answer is \"Option (4)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure from the options that can replace the question mark (?) and complete the given pattern.",
+      "text_html": "Select the figure from the options that can replace the question mark (?) and complete the given pattern. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-14_shift-1_english/q13_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-14_shift-1_english/q13_opt_a.png",
         "b": "img/papers/2023_2023-07-14_shift-1_english/q13_opt_b.png",
-        "d": "img/papers/2023_2023-07-14_shift-1_english/q13_opt_d.png"
+        "d": "img/papers/2023_2023-07-14_shift-1_english/q13_opt_d.png",
+        "c": "img/papers/2023_2023-07-14_shift-1_english/q13_opt_c.png"
       }
     },
     {
       "id": 14,
       "section": "reasoning",
-      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Ticket, Aeroplane, Rail",
+      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Ticket, Aeroplane, Rail a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-14_shift-1_english/q14_opt_a.png",
         "b": "img/papers/2023_2023-07-14_shift-1_english/q14_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2023_2023-07-14_shift-1_english/q14_opt_c.png",
         "d": "img/papers/2023_2023-07-14_shift-1_english/q14_opt_d.png"
       },
       "marks": 2,
@@ -295,12 +289,13 @@
       "correct_answer": "a",
       "explanation": "The Venn diagram that best illustrates the relationship between Ticket, Aeroplane, and Rail is shown below: We need ticket to travel on Rail and Aeroplane. Hence, 'option 1' is the correct answer.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Ticket, Aeroplane, Rail",
+      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Ticket, Aeroplane, Rail a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-14_shift-1_english/q14_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-14_shift-1_english/q14_opt_a.png",
         "b": "img/papers/2023_2023-07-14_shift-1_english/q14_opt_b.png",
-        "d": "img/papers/2023_2023-07-14_shift-1_english/q14_opt_d.png"
+        "d": "img/papers/2023_2023-07-14_shift-1_english/q14_opt_d.png",
+        "c": "img/papers/2023_2023-07-14_shift-1_english/q14_opt_c.png"
       }
     },
     {
@@ -392,9 +387,7 @@
       "explanation": "As 6 and 5 are the common faces on both the dice, the remaining faces 4 and 3 are opposite to each other. Hence, '3' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing &#x27;4&#x27;.",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-14_shift-1_english/q19_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-14_shift-1_english/q19_question.png"
     },
     {
       "id": 20,
@@ -489,7 +482,7 @@
     {
       "id": 25,
       "section": "reasoning",
-      "text": "Which two signs should be interchanged to make the given equation correct? 588 ÷ 28 × 32 + 72 – 160 = 760",
+      "text": "Which two signs should be interchanged to make the given equation correct? 588 ÷ 28 × 32 + 72 – 160 = 760 General Awareness",
       "options": {
         "a": "– and +",
         "b": "÷ and –",
@@ -502,12 +495,12 @@
       "correct_answer": "a",
       "explanation": "1. – and + 588 ÷ 28 × 32 - 72 + 160 = 760 ⇒ 21 × 32 - 72 + 160 = 760 ⇒ 672- 72 + 160 = 760 ⇒ 832 - 72 = 760 ⇒ 760 = 760 2. ÷ and – 588 - 28 × 32 + 72 ÷ 160 = 760 ⇒ 588 - 896 + 0.45 = 760 ⇒ 588.45 - 896 = 760 ⇒ -307.55 ≠ 760 3. + and × 588 ÷ 28 + 32 × 72 – 160 = 760 ⇒ 21 + 2304 - 160 = 760 ⇒ 2325 - 160 = 760 ⇒ 2165 ≠ 760 4. ÷ and + 588 + 28 × 32 ÷ 72 – 160 = 760 ⇒ 588 + 28 × 0.45 - 160 = 760 ⇒ 588 + 12.6 - 160 = 760 ⇒ 600.6 - 160 = 760 ⇒ 440.6 ≠ 760 Hence, '– and +' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which two signs should be interchanged to make the given equation correct? 588 ÷ 28 × 32 + 72 – 160 = 760"
+      "text_html": "Which two signs should be interchanged to make the given equation correct? 588 ÷ 28 × 32 + 72 – 160 = 760 General Awareness"
     },
     {
       "id": 26,
       "section": "gk",
-      "text": "The length of the badminton court for singles is:",
+      "text": "The length of the badminton court for singles is: Answer: d",
       "options": {
         "a": "13.44 m",
         "b": "13.55 m",
@@ -520,7 +513,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is 13.40 m. Key Points Badminton:- It is a racquet sport played using racquets to hit a shuttlecock across a net. Badminton is often played as a casual outdoor activity in a yard or on a beach; formal games are played on a rectangular indoor court. Points are scored by striking the shuttlecock with the racquet and landing it within the other team's half of the court. Badminton courts:- It's width for singles is 5.18 m and for doubles it is 6.1 m. The badminton net is placed at",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "The length of the badminton court for singles is:"
+      "text_html": "The length of the badminton court for singles is: Answer: d"
     },
     {
       "id": 27,
@@ -831,7 +824,7 @@
     {
       "id": 44,
       "section": "gk",
-      "text": "On the basis of tribal population (2011), identify the option that arranges the following states in ascending order.",
+      "text": "On the basis of tribal population (2011), identify the option that arranges the following states in ascending order. A. Madhya Pradesh B. Maharashtra C. Odisha",
       "options": {
         "a": "(A), (B), (C)",
         "b": "(B), (A), (C)",
@@ -844,7 +837,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is (C), (B), (A). Key Points Tribal population:- The tribal population of a state refers to the number of people belonging to various tribal communities residing in that state. According to the 2011 census, Madhya Pradesh had the highest tribal population among the three states mentioned. Maharashtra had the second highest tribal population, while Odishahad the lowest. Additional Information According to Census-2011, the number of scheduled tribes in India is 10,42,81,034. It ",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "On the basis of tribal population (2011), identify the option that arranges the following states in ascending order."
+      "text_html": "On the basis of tribal population (2011), identify the option that arranges the following states in ascending order. A. Madhya Pradesh B. Maharashtra C. Odisha"
     },
     {
       "id": 45,
@@ -885,7 +878,7 @@
     {
       "id": 47,
       "section": "gk",
-      "text": "Match the columns. Colum-A (Class) Column-B (Common name) i. Chlorophyceae Brown algae ii. Phaeophyceae Green algae iii. Rhodophyceae Blue-green algae iv. Cyanophyceae Red algae",
+      "text": "Match the columns. Colum-A (Class) Column-B (Common name) i. Chlorophyceae a. Brown algae ii. Phaeophyceae b. Green algae iii. Rhodophyceae c. Blue-green algae iv. Cyanophyceae d. Red algae",
       "options": {
         "a": "i - b, ii - c, iii - a, iv - d",
         "b": "i - b, ii - a, iii - d, iv - c",
@@ -898,7 +891,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is i - b, ii - a, iii - d, iv - c. Key Points Chlorophyceae:- It is a class of green algae, distinguished mainly on the basis of ultrastructural morphology. They are usually green due to the dominance of pigments chlorophyll a and chlorophyll b. The chloroplast may be discoid, plate-like, reticulate, cup-shaped, spiral- or ribbon-shaped in different species. Most of the members have one or more storage bodies called pyrenoids located in the chloroplast. Pyrenoids contain prote",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Match the columns. Colum-A (Class) Column-B (Common name) i. Chlorophyceae Brown algae ii. Phaeophyceae Green algae iii. Rhodophyceae Blue-green algae iv. Cyanophyceae Red algae"
+      "text_html": "Match the columns. Colum-A (Class) Column-B (Common name) i. Chlorophyceae a. Brown algae ii. Phaeophyceae b. Green algae iii. Rhodophyceae c. Blue-green algae iv. Cyanophyceae d. Red algae"
     },
     {
       "id": 48,
@@ -939,7 +932,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "Which of the following Articles of the Indian Constitution are related to citizenship?",
+      "text": "Which of the following Articles of the Indian Constitution are related to citizenship? Quantitative Aptitude",
       "options": {
         "a": "Articles 15 to 21",
         "b": "Articles 5 to 11",
@@ -952,16 +945,16 @@
       "correct_answer": "b",
       "explanation": "The correct answer is Articles 5 to 11. Key Points Articles 5 to 11 of the Indian Constitution are related to citizenship. Article 5: Citizenship at the commencement of the Constitution At the commencement of this Constitution every person who has his domicile in the territory of India. Article 6: It provided rights of citizenship of certain persons who have migrated to India from Pakistan. Article 7: Provided Rights of citizenship of certain migrants to Pakistan. Article 8: Provided Rights of c",
       "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
-      "text_html": "Which of the following Articles of the Indian Constitution are related to citizenship?"
+      "text_html": "Which of the following Articles of the Indian Constitution are related to citizenship? Quantitative Aptitude"
     },
     {
       "id": 51,
       "section": "quant",
       "text": "If A is 95% of B, then what per cent of A is B?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-14_shift-1_english/q51_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-1_english/q51_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-1_english/q51_opt_c.png",
         "d": "img/papers/2023_2023-07-14_shift-1_english/q51_opt_d.png"
       },
       "marks": 2,
@@ -973,7 +966,10 @@
       "text_html": "If A is 95% of B, then what per cent of A is B?",
       "question_image": "img/papers/2023_2023-07-14_shift-1_english/q51_question.png",
       "option_images": {
-        "d": "img/papers/2023_2023-07-14_shift-1_english/q51_opt_d.png"
+        "d": "img/papers/2023_2023-07-14_shift-1_english/q51_opt_d.png",
+        "a": "img/papers/2023_2023-07-14_shift-1_english/q51_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-1_english/q51_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-1_english/q51_opt_c.png"
       }
     },
     {
@@ -997,11 +993,11 @@
     {
       "id": 53,
       "section": "quant",
-      "text": "A can complete a piece of work in 25 days while B can complete the same work in 30 days. They work on alternate basis, starting with A. Both A and B follow this pattern for 5 days and then A leaves the work. In how many days will B finish the remaining work? 110 ​% 19 3 104 ​% 19 7 108 ​% 19 17 105 ​% 19 5 24 ​5 2 5 ​5 2 5 ​5 3",
+      "text": "A can complete a piece of work in 25 days while B can complete the same work in 30 days. They work on alternate basis, starting with A. Both A and B follow this pattern for 5 days and then A leaves the work. In how many days will B finish the remaining work? a. b. c. 24 ​5 2 5 ​5 2 5 ​5 3 d. 24 ​5 3",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-14_shift-1_english/q53_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-1_english/q53_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-1_english/q53_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -1010,7 +1006,12 @@
       "correct_answer": "a",
       "explanation": "Given: A and B can complete the work in 25 days and 30 days. A and B work alternatively = 5 days Formula used: Work = Efficiency × Time Calculation: Total work = LCM of (25, 30) Total work = 150 unit The efficiency of A = 150/25 = 6 unit/day The efficiency of B = 150/30 = 5 unit/day A and B work alternatively for 5 days, starting with A, then ⇒ 6 × 3 + 5 × 2 = 28 unit Remaining work = 150 - 28 Remaining work = 122 The Time taken by B to complete the remaining work = 122/5 = 24(2/5) days ∴ The re",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "A can complete a piece of work in 25 days while B can complete the same work in 30 days. They work on alternate basis, starting with A. Both A and B follow this pattern for 5 days and then A leaves the work. In how many days will B finish the remaining work? 110 ​% 19 3 104 ​% 19 7 108 ​% 19 17 105 ​% 19 5 24 ​5 2 5 ​5 2 5 ​5 3"
+      "text_html": "A can complete a piece of work in 25 days while B can complete the same work in 30 days. They work on alternate basis, starting with A. Both A and B follow this pattern for 5 days and then A leaves the work. In how many days will B finish the remaining work? a. b. c. 24 ​5 2 5 ​5 2 5 ​5 3 d. 24 ​5 3",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-14_shift-1_english/q53_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-1_english/q53_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-1_english/q53_opt_c.png"
+      }
     },
     {
       "id": 54,
@@ -1035,10 +1036,10 @@
       "section": "quant",
       "text": "8 men can complete a work in 45 days. 8 women can complete the same work in 18 days. In how many days will 5 men and 8 women, together, complete the same work?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-14_shift-1_english/q55_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-1_english/q55_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-1_english/q55_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-1_english/q55_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1046,7 +1047,13 @@
       "correct_answer": "c",
       "explanation": "Given: Total time taken by 8 men to complete the work = 45 days Total time taken by 8 women to complete the work = 18 days Formula used: Total work = Total efficiency × Total time Calculation: Let, M = Man and W = Woman So, 8M × 45 = 8W × 18 ⇒ M/W = 2/5 ∴ A man can do = 2 work/day ∴ A woman can do = 5 work/day Total work = (8 × 2) × 45 = 720 The total work done by 5 men and 8 women for one day = (5 × 2) + (8 × 5) = 50 So, the total time is taken by them ⇒ 720/50 ⇒ 14(2/5) ∴ The work will be comp",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "8 men can complete a work in 45 days. 8 women can complete the same work in 18 days. In how many days will 5 men and 8 women, together, complete the same work?"
+      "text_html": "8 men can complete a work in 45 days. 8 women can complete the same work in 18 days. In how many days will 5 men and 8 women, together, complete the same work?",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-14_shift-1_english/q55_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-1_english/q55_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-1_english/q55_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-1_english/q55_opt_d.png"
+      }
     },
     {
       "id": 56,
@@ -1105,7 +1112,7 @@
     {
       "id": 59,
       "section": "quant",
-      "text": "If sin (a + b) = 1 and cos (a - b) = , then find a.",
+      "text": "If sin (a + b) = 1 and cos (a - b) = , then find a. ​2 1",
       "options": {
         "a": "75°",
         "b": "30°",
@@ -1118,7 +1125,8 @@
       "correct_answer": "a",
       "explanation": "Given: sin(A + B) = 1 and cos(A - B) = 1/2 Formula used: sin90° = 1 cos60° = 1/2 Calculation: sin(A + B) = 1 ⇒ sin(A + B) = sin90° ⇒ A + B = 90° ....(1) Again, cos(A – B) = 1/2 ⇒ cos(A – B) = cos60° ⇒ A – B = 60° .....(2) Adding equation (1) and (2), we get ⇒ A + B + A – B = (90° + 60°) ⇒ 2A = 150° ⇒ A = (150/2) ⇒ A = 75° The value of a is 75 °.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If sin (a + b) = 1 and cos (a - b) = , then find a."
+      "text_html": "If sin (a + b) = 1 and cos (a - b) = , then find a. ​2 1",
+      "question_image": "img/papers/2023_2023-07-14_shift-1_english/q59_question.png"
     },
     {
       "id": 60,
@@ -1141,12 +1149,12 @@
     {
       "id": 61,
       "section": "quant",
-      "text": "If , then what is the value of ? ​2 1 7b − ​ = 4b 1 7 16b + 2 ​ 49b2 1",
+      "text": "If , then what is the value of ? 7b − ​ = 4b 1 7 16b + 2 ​ 49b2 1",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-14_shift-1_english/q61_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-1_english/q61_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-1_english/q61_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-1_english/q61_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1154,7 +1162,13 @@
       "correct_answer": "c",
       "explanation": "Formula used (a - b)2 = a2 + b2 - 2ab Calculation Multiplying the expression by 4/7. ⇒ 4/7 × (7b - 1/4b) = 7 × 4/7 ⇒ 4b - 1/7b = 4 Squaring both sides: ⇒ (4b - 1/7b)2 = 42 ⇒ - 2 × 4 × 1/7 = 16 16b + 2 ​ 49b2 1 ⇒ = 16 + 8/7 ⇒ = 120/7 The value is 120/7.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "If , then what is the value of ? ​2 1 7b − ​ = 4b 1 7 16b + 2 ​ 49b2 1"
+      "text_html": "If , then what is the value of ? 7b − ​ = 4b 1 7 16b + 2 ​ 49b2 1",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-14_shift-1_english/q61_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-1_english/q61_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-1_english/q61_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-1_english/q61_opt_d.png"
+      }
     },
     {
       "id": 62,
@@ -1177,12 +1191,12 @@
     {
       "id": 63,
       "section": "quant",
-      "text": "In the given figure, PAB is a secant and PT is a tangent to the circle from P. If PT = 8 cm, PA = 6 cm and AB = x cm, then the value of x is: ​ 49 80 ​ 7 104 ​ 7 120 ​2 7 ​ 3 14 ​3 4 ​ 9 14 ​3 1",
+      "text": "In the given figure, PAB is a secant and PT is a tangent to the circle from P. If PT = 8 cm, PA = 6 cm and AB = x cm, then the value of x is:",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-14_shift-1_english/q63_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-1_english/q63_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-1_english/q63_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-1_english/q63_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1190,8 +1204,14 @@
       "correct_answer": "a",
       "explanation": "Given: PT = 8 cm PA = 6 cm Formula used PT2 = PA × PB Here, PT is tangent Calculation: Let AB be \"x\" PT2 = PA × PB 82 = 6(6 + x) 32/3 = 6 + x x = 14/3 The value of AB is 14/3 cm.",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "In the given figure, PAB is a secant and PT is a tangent to the circle from P. If PT = 8 cm, PA = 6 cm and AB = x cm, then the value of x is: ​ 49 80 ​ 7 104 ​ 7 120 ​2 7 ​ 3 14 ​3 4 ​ 9 14 ​3 1",
-      "question_image": "img/papers/2023_2023-07-14_shift-1_english/q63_question.png"
+      "text_html": "In the given figure, PAB is a secant and PT is a tangent to the circle from P. If PT = 8 cm, PA = 6 cm and AB = x cm, then the value of x is:",
+      "question_image": "img/papers/2023_2023-07-14_shift-1_english/q63_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-14_shift-1_english/q63_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-1_english/q63_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-1_english/q63_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-1_english/q63_opt_d.png"
+      }
     },
     {
       "id": 64,
@@ -1227,7 +1247,8 @@
       "correct_answer": "d",
       "explanation": "Calculation: ⇒ 6500 + 6500 × 25/100 ⇒ 6500 + 1625 ⇒ 8125 The gross amount should be 8125 (in Rs. crores) in 2019-2020, if the total cost remained the same.",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "The following bar chart represents the gross amount (in Rs. crores) and total cost (Rs. crores) of a firm. In order to make a profit of 25%, what should the gross amount have been (in Rs. crores) in 2019-2020, if the total cost remained the same?"
+      "text_html": "The following bar chart represents the gross amount (in Rs. crores) and total cost (Rs. crores) of a firm. In order to make a profit of 25%, what should the gross amount have been (in Rs. crores) in 2019-2020, if the total cost remained the same?",
+      "question_image": "img/papers/2023_2023-07-14_shift-1_english/q65_question.png"
     },
     {
       "id": 66,
@@ -1268,9 +1289,9 @@
     {
       "id": 68,
       "section": "quant",
-      "text": "If cos θ = , then tan2 θ cos2 θ = ? ​ 2 ​3 ​ ​3 1",
+      "text": "If cos θ = , then tan2 θ cos2 θ = ? a. ​ 2 ​3 ​ ​3 1 b. c. ​4 1 ​2 1",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-14_shift-1_english/q68_opt_a.png",
         "b": "[Image/Figure option — refer to original paper PDF]",
         "c": "[Image/Figure option — refer to original paper PDF]",
         "d": "√3"
@@ -1281,7 +1302,10 @@
       "correct_answer": "b",
       "explanation": "Given cos θ = Formula used: cos 30º = tan 30 º = 1/ Calculation ⇒ tan2 θ cos2 θ ⇒ (1/ )2 ×( )2 ⇒ 1/3 × 3/4 ⇒ 1/4 The value of expression is 1/4.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If cos θ = , then tan2 θ cos2 θ = ? ​ 2 ​3 ​ ​3 1"
+      "text_html": "If cos θ = , then tan2 θ cos2 θ = ? a. ​ 2 ​3 ​ ​3 1 b. c. ​4 1 ​2 1",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-14_shift-1_english/q68_opt_a.png"
+      }
     },
     {
       "id": 69,
@@ -1322,7 +1346,7 @@
     {
       "id": 71,
       "section": "quant",
-      "text": "The volume of a sphere of radius 4.2 cm is: ​4 1 ​2 1 Use π = ​ ( 7 22)",
+      "text": "The volume of a sphere of radius 4.2 cm is: Use π = ​ ( 7 22)",
       "options": {
         "a": "310.464 cm3",
         "b": "312.725 cm3",
@@ -1335,7 +1359,7 @@
       "correct_answer": "a",
       "explanation": "Given: The radius of a solid metallic sphere = 4.2 cm Formula used: Volume of a sphere = (4/3)πr3 Calculations: The volume of the sphere: (4/3) × (22/7) × 4.2 × 4.2 × 4.2 ⇒ 4 × 22 × 0.2 × 4.2 × 4.2 ⇒ 310.464 cm3 The volume of a sphere is 310.464 cm3",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "The volume of a sphere of radius 4.2 cm is: ​4 1 ​2 1 Use π = ​ ( 7 22)"
+      "text_html": "The volume of a sphere of radius 4.2 cm is: Use π = ​ ( 7 22)"
     },
     {
       "id": 72,
@@ -1443,7 +1467,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is \"Over.\" Key Points Let us understand the meaning of the given and the marked words: \"Under\" means below the surface of something; covered by something. Example: Most of an iceberg is under the water. \"Over\" means above or higher than something. Example: He threw a ball over the fence. In the given sentence, the dog is climbing under the fence, so the opposite would be climbing over the fence. Hence, the correct answer is option 1. Additional Information In option 2, Sink: T",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate ANTONYM of the underlined word. Her dog can climb under the fence."
+      "text_html": "Select <strong><u>the</u></strong> most appropriate ANTONYM of the underlined word. Her dog can climb under the fence."
     },
     {
       "id": 78,
@@ -1515,7 +1539,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is \"Arrogant.\" Key Points Let us understand the meaning of the given and the marked words: \"Servile\" means excessively willing to please or obey others. Example: He bowed his head in a servile manner. \"Arrogant\" means having an exaggerated sense of one's own importance or abilities. Example: He is a very arrogant and rude person. Thus, it is clear that \"arrogant\" is the opposite of \"servile.\" Hence, the correct answer is option 1. Additional Information In option 2, Sheepish m",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the most appropriate ANTONYM of the underlined word in the given sentence. Henry is so servile that other people take advantage of him."
+      "text_html": "Select <strong><u>the</u></strong> most appropriate ANTONYM of the underlined word in the given sentence. Henry is so servile that other people take advantage of him."
     },
     {
       "id": 82,
@@ -1569,7 +1593,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is \"enthusiastic.\" Key Points Let us understand the meaning of the given and the marked words: Zealous means having great energy or enthusiasm in pursuit of a cause or an objective. (किसी कारण या उद्देश्य की प्राप्ति के लिए अत्यधिक ऊर्जा या उत्साह होना) Example: She was zealous about her job and worked tirelessly to achieve her goals. Enthusiastic means having or showing intense and eager enjoyment, interest, or approval. (तीव्र और उत्सुक आनंद, रुचि होना या दिखाना) Example: He",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. Zealous"
+      "text_html": "Select <strong><u>the</u></strong> most appropriate synonym of the given word. Zealous"
     },
     {
       "id": 85,
@@ -1587,7 +1611,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"impress\". Key Points Let us understand the meaning of the given and the marked words: \"Persuade\" means to convince someone to do or believe something. Example: It was difficult to persuade her. \"Impress\" means to make someone feel admiration or respect. Example: She is always trying to impress people. Thus, it is correct that the word \"impress\" can substitute the word \"persuade.\" Hence, the correct answer is option 4. Additional Information Option 1, \"halt\", means to stop ",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the most appropriate option that can substitute the underlined word in the given sentence. She had an ability to persuade others."
+      "text_html": "Select <strong><u>the</u></strong> most appropriate option that can substitute the underlined word in the given sentence. She had an ability to persuade others."
     },
     {
       "id": 86,
@@ -1605,7 +1629,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is \"instil\". Key Points Let us understand the meaning of the given and the marked words: The verb \"inculcate\" used in the sentence means to impress something upon the mind of another through repetition or persistent urging. Example: He tried to inculcate self respect into his pupils. \"Instil\" means to gradually but firmly establish (an idea or attitude) in a person's mind. Example: He wished to instil a sense of right and wrong into his children. Both \"inculcate\" and \"instil\" ",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the most appropriate option that can substitute the underlined segment in the given sentence. We must remember that what we teach our children is what we inculcate in them."
+      "text_html": "Select <strong><u>the</u></strong> most appropriate option that can substitute the underlined segment in the given sentence. We must remember that what we teach our children is what we inculcate in them."
     },
     {
       "id": 87,
@@ -1641,7 +1665,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is \"Weak.\" Key Points Let us understand the meaning of the given and the marked words: \"Feeble\" means lacking physical strength or frail. Example: She is very old and feeble now. Synonyms of feeble are weak, frail, delicate, and powerless. \"Weak\" means having little energy or strength; not strong. Example: The child was very weak. Thus, it is clear that the word \"weak\" is the synonym of the word \"feeble.\" Hence, the correct answer is option 3. Additional Information Unheedful ",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. Feeble"
+      "text_html": "Select <strong><u>the</u></strong> most appropriate synonym of the given word. Feeble"
     },
     {
       "id": 89,
@@ -1682,7 +1706,7 @@
     {
       "id": 91,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. used local deposits of ore to produce iron which was widely used for the manufacture of implements and tools of daily use. pumping air that kept the charcoal burning. nineteenth century. refining iron.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. In Bihar and Central India, in particular, every district had smelters that used local deposits of ore to produce iron which was widely used for the manufacture of implements and tools of daily use.\nB. The smelting was done by men while women worked on the bellows, pumping air that kept the charcoal burning.\nC. But iron smelting in India was extremely common till the end of the nineteenth century.\nD. Production of Wootz steel required a highly specialised technique of refining iron.",
       "options": {
         "a": "ACDB",
         "b": "DCAB",
@@ -1695,15 +1719,13 @@
       "correct_answer": "b",
       "explanation": "The correct answer is \"DCAB.\" Key Points Among the given sentences, Sentence D mentions the subject of the passage. Thus, we will place sentence D at the beginning of the passage. Sentence D talks about the production of Wootz steel which required a highly specialized technique of refining iron. This implies that iron smelting was not a simple process. Further, sentence C states that iron smelting was extremely common in India till the end of the nineteenth century. This indicates that iron smel",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. used local deposits of ore to produce iron which was widely used for the manufacture of implements and tools of daily use. pumping air that kept the charcoal burning. nineteenth century. refining iron.",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-14_shift-1_english/q91_opt_d.png"
-      }
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. In Bihar and Central India, in particular, every district had smelters that used local deposits of ore to produce iron which was widely used for the manufacture of implements and tools of daily use.<br>B. The smelting was done by men while women worked on the bellows, pumping air that kept the charcoal burning.<br>C. But iron smelting in India was extremely common till the end of the nineteenth century.<br>D. Production of Wootz steel required a highly specialised technique of refining iron.",
+      "question_image": "img/papers/2023_2023-07-14_shift-1_english/q91_question.png"
     },
     {
       "id": 92,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. weighed up to a thousand pounds. often visited by a thin, middle-aged man with a notebook. red-hot and then weigh them again.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. He repeated the experiment, increasing the amount until he had weighed up to a thousand pounds.\nB. During the spring of 1717, the iron foundries in a remote district were often visited by a thin, middle-aged man with a notebook.\nC. Three cauldrons were next prepared under his directions.\nD. He would weigh out two pounds of iron, have them heated till they were red-hot and then weigh them again.",
       "options": {
         "a": "BDAC",
         "b": "ABDC",
@@ -1716,7 +1738,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is \"BDAC.\" Key Points The paragraph is about a middle-aged man visiting iron foundries and conducting an experiment. Thus, we will place sentence B at the beginning of the passage. Further, sentence D explains what the man used to do in the iron foundaries. Sentence A further explains how he repeated the experiment with increasing amounts of iron until he reached a thousand pounds. Sentence C finally explains how three cauldrons were prepared under his directions. Thus, it can",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. weighed up to a thousand pounds. often visited by a thin, middle-aged man with a notebook. red-hot and then weigh them again.",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. He repeated the experiment, increasing the amount until he had weighed up to a thousand pounds.<br>B. During the spring of 1717, the iron foundries in a remote district were often visited by a thin, middle-aged man with a notebook.<br>C. Three cauldrons were next prepared under his directions.<br>D. He would weigh out two pounds of iron, have them heated till they were red-hot and then weigh them again.",
       "question_image": "img/papers/2023_2023-07-14_shift-1_english/q92_question.png"
     },
     {
@@ -1740,7 +1762,7 @@
     {
       "id": 94,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. means tricolour, on 22 July 1947. which is domestically spun Indian cotton.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. The top band is made of saffron, which symbolises power and courage.\nB. The constituent assembly adopted our national flag, Tiranga, which means tricolour, on 22 July 1947.\nC. As a symbol of nationalism and freedom, it is fashioned from khadi, which is domestically spun Indian cotton.\nD. It features three horizontal stripes that are all the same width.",
       "options": {
         "a": "CBAD",
         "b": "CBDA",
@@ -1753,7 +1775,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is \"BCDA.\" Key Points The paragraph is about India's national flag, Tiranga. Sentence B provides the context of when the flag was adopted. Sentence C explains the significance of the materials used to make the flag. Sentence A describes the colors and their symbolism. Sentence D provides a physical description of the flag's design. Thus, the correct order of the given sentence would therefore be \"BCDA.\" Hence, the correct answer is option 3.",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. means tricolour, on 22 July 1947. which is domestically spun Indian cotton.",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. The top band is made of saffron, which symbolises power and courage.<br>B. The constituent assembly adopted our national flag, Tiranga, which means tricolour, on 22 July 1947.<br>C. As a symbol of nationalism and freedom, it is fashioned from khadi, which is domestically spun Indian cotton.<br>D. It features three horizontal stripes that are all the same width.",
       "question_image": "img/papers/2023_2023-07-14_shift-1_english/q94_question.png"
     },
     {

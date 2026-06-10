@@ -61,7 +61,7 @@
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (6, 14, 40) (10, 14, 48)",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (6, 14, 40) (10, 14, 48) BHMQ →",
       "options": {
         "a": "(11, 5, 87)",
         "b": "(5, 9, 28)",
@@ -74,12 +74,12 @@
       "correct_answer": "b",
       "explanation": "Given: (6, 14, 40) (10, 14, 48) Logic: [{(First no.) + (Second no.)} × 2] (6, 14, 40) → ⇒ [(6 + 14) × 2] ⇒ (20 × 2) = 40 (10, 14, 48) → ⇒ [(10 + 14) × 2] ⇒ (24 × 2) = 48 Checking all the given options: 1. (11, 5, 87) → ⇒ [(11 + 5) × 2] ⇒ (16 × 2) = 32 2. (5, 9, 28) → ⇒ [(5 + 9) × 2] ⇒ (14 × 2) = 28 3. (5, 6, 45) → ⇒ [(5 + 6) × 2] ⇒ (11 × 2) = 22 4. (10, 5, 91) → ⇒ [(10 + 5) × 2] ⇒ (12 × 2) = 30 Here, (5, 9, 28) shows a similar relation to the given set of numbers. Hence, the correct answer is \"O",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (6, 14, 40) (10, 14, 48)"
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (6, 14, 40) (10, 14, 48) BHMQ →"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "A # B means 'A is the father of B' A @ B means 'A is the brother of B' A & B means 'A is the son of B' If H & I @ J # K @ L, then how is J related to L?",
+      "text": "A # B means 'A is the father of B' A @ B means 'A is the brother of B' A & B means 'A is the son of B' If H & I @ J # K @ L, then how is J related to L? PTXA → (5, 6, 45) → ⇒ [(5 + 6) × 2] ⇒ (11 × 2) = 22",
       "options": {
         "a": "Brother",
         "b": "Father",
@@ -92,12 +92,12 @@
       "correct_answer": "b",
       "explanation": "Preparing the family tree diagram by using the following symbol: As per the given data: A is Symbol # @ & Means Father Brother Son of B Given expression: 'H & I @ J # K @ L' H is the son of I, I is the brother of J, J is the father of K and K is the brother of L. Here, J is the father of L. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "A # B means &#x27;A is the father of B&#x27; A @ B means &#x27;A is the brother of B&#x27; A &amp; B means &#x27;A is the son of B&#x27; If H &amp; I @ J # K @ L, then how is J related to L?"
+      "text_html": "A # B means &#x27;A is the father of B&#x27; A @ B means &#x27;A is the brother of B&#x27; A &amp; B means &#x27;A is the son of B&#x27; If H &amp; I @ J # K @ L, then how is J related to L? PTXA → (5, 6, 45) → ⇒ [(5 + 6) × 2] ⇒ (11 × 2) = 22"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (1000, 100, 10) (38, 19, 2) (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (1000, 100, 10) (38, 19, 2) (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) HNSW → Here, in 'PTXA' different logic is followed. Hence, the correct answer is \"Option (3)\". (10, 5, 91) → ⇒ [(10 + 5) × 2] ⇒ (12 × 2) = 30 Here, (5, 9, 28) shows a similar relation to the given set of numbers. Hence, the correct answer is \"Option (2)\".",
       "options": {
         "a": "(125, 25, 5)",
         "b": "(5, 5, 5)",
@@ -110,7 +110,7 @@
       "correct_answer": "a",
       "explanation": "Given: (1000, 100, 10) (38, 19, 2) Logic: Third number = [(First no.) ÷ (Second no.)] (1000, 100, 10) → ⇒ (1000 ÷ 100) = 10 (38, 19, 2) → ⇒ (38 ÷ 19) = 2 Checking all the given options: 1. (125, 25, 5) → ⇒ (125 ÷ 25) = 5 2. (5, 5, 5) → ⇒ (5 ÷ 5) = 1 3. (3, 3, 9) → ⇒ (3 ÷ 3) = 1 4. (16, 8, 4) → ⇒ (16 ÷ 8) = 2 Here, (125, 25, 5) shows a similar relation to the given set of numbers. Hence, the correct answer is \"Option (1)\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (1000, 100, 10) (38, 19, 2) (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)"
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (1000, 100, 10) (38, 19, 2) (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) HNSW → Here, in &#x27;PTXA&#x27; different logic is followed. Hence, the correct answer is &quot;Option (3)&quot;. (10, 5, 91) → ⇒ [(10 + 5) × 2] ⇒ (12 × 2) = 30 Here, (5, 9, 28) shows a similar relation to the given set of numbers. Hence, the correct answer is &quot;Option (2)&quot;."
     },
     {
       "id": 5,
@@ -133,12 +133,12 @@
     {
       "id": 6,
       "section": "reasoning",
-      "text": "If '+' means 'multiplication', '-' means 'division', '×' means 'subtraction' and '÷' means 'addition', then what is the value of the following expression? 26 + 342 - 19 × 73 ÷ 14",
+      "text": "If '+' means 'multiplication', '-' means 'division', '×' means 'subtraction' and '÷' means 'addition', then what is the value of the following expression? 26 + 342 - 19 × 73 ÷ 14 The motorboat starts from a point and covers a certain distance along the current in 4 h 10 min. Find the time taken by the motorboat to come back to its initial point.",
       "options": {
-        "a": "481",
-        "b": "409",
-        "c": "524",
-        "d": "510"
+        "a": "4 h 10 min",
+        "b": "5 h 10 min",
+        "c": "5 h 50 min",
+        "d": "6 h 10 min"
       },
       "marks": 2,
       "negative": 0.5,
@@ -146,7 +146,7 @@
       "correct_answer": "b",
       "explanation": "Here, we use the BODMAS table given below: As per the given data: Symbol Means + Multiplication - Division × Subtraction ÷ Addition Given: ⇒ 26 + 342 - 19 × 73 ÷ 14 After changing the sign as per the table: ⇒ 26 ×342 ÷ 19 - 73 + 14 Apply BODMAS rule: ⇒ 26 × 18 - 73 + 14 ⇒ 468 - 73 + 14 ⇒ 482 - 73 = 409 ⇒ '26 × 342 ÷ 19 - 73 + 14 = 409' Here, the value of the equation is '409' Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "If &#x27;+&#x27; means &#x27;multiplication&#x27;, &#x27;-&#x27; means &#x27;division&#x27;, &#x27;×&#x27; means &#x27;subtraction&#x27; and &#x27;÷&#x27; means &#x27;addition&#x27;, then what is the value of the following expression? 26 + 342 - 19 × 73 ÷ 14"
+      "text_html": "If &#x27;+&#x27; means &#x27;multiplication&#x27;, &#x27;-&#x27; means &#x27;division&#x27;, &#x27;×&#x27; means &#x27;subtraction&#x27; and &#x27;÷&#x27; means &#x27;addition&#x27;, then what is the value of the following expression? 26 + 342 - 19 × 73 ÷ 14 The motorboat starts from a point and covers a certain distance along the current in 4 h 10 min. Find the time taken by the motorboat to come back to its initial point."
     },
     {
       "id": 7,
@@ -165,20 +165,17 @@
       "explanation": "Here, we use the figure (1) and (3) to find opposite faces, From the common number (1) written faces number in the clockwise direction. Here, the opposite of face showing 2 is face showing 5. Hence, the correct answer is \"Option (4)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Three different positions of the same dice are shown. Find the number on the face opposite to the face showing &#x27;2&#x27;.",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-20_shift-4_english/q7_opt_a.png",
-        "d": "img/papers/2023_2023-07-20_shift-4_english/q7_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-20_shift-4_english/q7_question.png"
     },
     {
       "id": 8,
       "section": "reasoning",
-      "text": "Select the Venn diagram that best represents the relationship between the following classes. Dolphins, Sharks. Sea creatures",
+      "text": "Select the Venn diagram that best represents the relationship between the following classes. Dolphins, Sharks. Sea creatures a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-20_shift-4_english/q8_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-4_english/q8_opt_b.png",
         "c": "img/papers/2023_2023-07-20_shift-4_english/q8_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-20_shift-4_english/q8_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -186,12 +183,13 @@
       "correct_answer": "b",
       "explanation": "Given: Dolphins, Sharks. Sea creatures The Venn diagram for the given classes is: Dolphins and sharks both are different sea creatures. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the Venn diagram that best represents the relationship between the following classes. Dolphins, Sharks. Sea creatures",
+      "text_html": "Select the Venn diagram that best represents the relationship between the following classes. Dolphins, Sharks. Sea creatures a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-20_shift-4_english/q8_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-20_shift-4_english/q8_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-4_english/q8_opt_b.png",
-        "c": "img/papers/2023_2023-07-20_shift-4_english/q8_opt_c.png"
+        "c": "img/papers/2023_2023-07-20_shift-4_english/q8_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-4_english/q8_opt_d.png"
       }
     },
     {
@@ -215,12 +213,12 @@
     {
       "id": 10,
       "section": "reasoning",
-      "text": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-20_shift-4_english/q10_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-4_english/q10_opt_b.png",
         "c": "img/papers/2023_2023-07-20_shift-4_english/q10_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-20_shift-4_english/q10_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -228,12 +226,13 @@
       "correct_answer": "d",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols C and K change into O and T, a line is added at the bottom and the arrow rotates 45º in the clockwise direction. From Figure (2) to (3): A new symbol C is added, S changes into B, a line is added at the bottom and the arrow rotates 135 º in the clockwise direction. From Figure (3) to (4): The symbols C and T change into O and L, a line is added at the bottom and the arrow rotates 45º in the clockwise direction.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text_html": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-20_shift-4_english/q10_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-20_shift-4_english/q10_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-4_english/q10_opt_b.png",
-        "c": "img/papers/2023_2023-07-20_shift-4_english/q10_opt_c.png"
+        "c": "img/papers/2023_2023-07-20_shift-4_english/q10_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-4_english/q10_opt_d.png"
       }
     },
     {
@@ -275,12 +274,12 @@
     {
       "id": 13,
       "section": "reasoning",
-      "text": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure :",
+      "text": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure : a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-20_shift-4_english/q13_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-4_english/q13_opt_b.png",
         "c": "img/papers/2023_2023-07-20_shift-4_english/q13_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-20_shift-4_english/q13_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -288,18 +287,19 @@
       "correct_answer": "d",
       "explanation": "The mirror image of the given figure is : Hence, the correct answer is \"Option (4)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure :",
+      "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure : a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-20_shift-4_english/q13_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-20_shift-4_english/q13_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-4_english/q13_opt_b.png",
-        "c": "img/papers/2023_2023-07-20_shift-4_english/q13_opt_c.png"
+        "c": "img/papers/2023_2023-07-20_shift-4_english/q13_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-4_english/q13_opt_d.png"
       }
     },
     {
       "id": 14,
       "section": "reasoning",
-      "text": "Select the option figure in which the given figure is embedded (rotation is not allowed).",
+      "text": "Select the option figure in which the given figure is embedded (rotation is not allowed). a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-20_shift-4_english/q14_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-4_english/q14_opt_b.png",
@@ -312,14 +312,8 @@
       "correct_answer": "d",
       "explanation": "The embedded part of this image is: Hence, the correct answer is \"Option (4)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option figure in which the given figure is embedded (rotation is not allowed).",
-      "question_image": "img/papers/2023_2023-07-20_shift-4_english/q14_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-20_shift-4_english/q14_opt_a.png",
-        "b": "img/papers/2023_2023-07-20_shift-4_english/q14_opt_b.png",
-        "c": "img/papers/2023_2023-07-20_shift-4_english/q14_opt_c.png",
-        "d": "img/papers/2023_2023-07-20_shift-4_english/q14_opt_d.png"
-      }
+      "text_html": "Select the option figure in which the given figure is embedded (rotation is not allowed). a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-20_shift-4_english/q14_question.png"
     },
     {
       "id": 15,
@@ -360,12 +354,12 @@
     {
       "id": 17,
       "section": "reasoning",
-      "text": "Select the correct mirror image from the following options, when the mirror is placed on the right side of the given figure.",
+      "text": "Select the correct mirror image from the following options, when the mirror is placed on the right side of the given figure. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-20_shift-4_english/q17_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-4_english/q17_opt_b.png",
         "c": "img/papers/2023_2023-07-20_shift-4_english/q17_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-20_shift-4_english/q17_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -373,12 +367,13 @@
       "correct_answer": "b",
       "explanation": "The mirror image of the given figure is : Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image from the following options, when the mirror is placed on the right side of the given figure.",
+      "text_html": "Select the correct mirror image from the following options, when the mirror is placed on the right side of the given figure. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-20_shift-4_english/q17_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-20_shift-4_english/q17_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-4_english/q17_opt_b.png",
-        "c": "img/papers/2023_2023-07-20_shift-4_english/q17_opt_c.png"
+        "c": "img/papers/2023_2023-07-20_shift-4_english/q17_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-4_english/q17_opt_d.png"
       }
     },
     {
@@ -420,9 +415,9 @@
     {
       "id": 20,
       "section": "reasoning",
-      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Mothers, Sisters and Females",
+      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Mothers, Sisters and Females a. b. c. d.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-20_shift-4_english/q20_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-4_english/q20_opt_b.png",
         "c": "img/papers/2023_2023-07-20_shift-4_english/q20_opt_c.png",
         "d": "img/papers/2023_2023-07-20_shift-4_english/q20_opt_d.png"
@@ -433,12 +428,14 @@
       "correct_answer": "b",
       "explanation": "Given: Mothers, Sisters and Females The Venn diagram for the given classes is: Mothers and sisters are females and some sisters can be mothers too. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Mothers, Sisters and Females",
+      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Mothers, Sisters and Females a. b. c. d.",
       "option_images": {
         "b": "img/papers/2023_2023-07-20_shift-4_english/q20_opt_b.png",
         "c": "img/papers/2023_2023-07-20_shift-4_english/q20_opt_c.png",
-        "d": "img/papers/2023_2023-07-20_shift-4_english/q20_opt_d.png"
-      }
+        "d": "img/papers/2023_2023-07-20_shift-4_english/q20_opt_d.png",
+        "a": "img/papers/2023_2023-07-20_shift-4_english/q20_opt_a.png"
+      },
+      "question_image": "img/papers/2023_2023-07-20_shift-4_english/q20_question.png"
     },
     {
       "id": 21,
@@ -456,7 +453,8 @@
       "correct_answer": "b",
       "explanation": "Given: 131, 132, 141, 166, 215, ?, 417 Logic: Addition of the square of consecutive odd numbers. Here, the missing term is '296'. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which number would replace the question mark (?) in the following number series? 131, 132, 141, 166, 215, ?, 417"
+      "text_html": "Which number would replace the question mark (?) in the following number series? 131, 132, 141, 166, 215, ?, 417",
+      "question_image": "img/papers/2023_2023-07-20_shift-4_english/q21_question.png"
     },
     {
       "id": 22,
@@ -479,7 +477,7 @@
     {
       "id": 23,
       "section": "reasoning",
-      "text": "Each vowel in the word \"PURITAN\" is changed to the previous letter in the following letter in the English alphabetical series. In the newly formed word, how many alphabets are there in the English alphabetical series between the alphabet which is 1st from the left and 6th from the right?",
+      "text": "Each vowel in the word \"PURITAN\" is changed to the previous letter in the English alphabetical series and each consonant is changed to the following letter in the English alphabetical series. In the newly formed word, how many alphabets are there in the English alphabetical series between the alphabet which is 1st from the left and 6th from the right?",
       "options": {
         "a": "One",
         "b": "Two",
@@ -492,15 +490,15 @@
       "correct_answer": "b",
       "explanation": "Given word: \"PURITAN\" After changing each vowel in the word \"PURITAN\" into the previous letter in the English alphabetical series and each consonant into the following letter in the English alphabetical series. \"PURITAN\" → QTSHUZM The 1st alphabet from the left is Q and the 6th alphabet from the right is T. Two alphabets R and S come between Q and T. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Each vowel in the word &quot;PURITAN&quot; is changed to the previous letter in the following letter in the English alphabetical series. In the newly formed word, how many alphabets are there in the English alphabetical series between the alphabet which is 1st from the left and 6th from the right?"
+      "text_html": "Each vowel in the word &quot;PURITAN&quot; is changed to the previous letter in the English alphabetical series and each consonant is changed to the following letter in the English alphabetical series. In the newly formed word, how many alphabets are there in the English alphabetical series between the alphabet which is 1st from the left and 6th from the right?"
     },
     {
       "id": 24,
       "section": "reasoning",
-      "text": "Select the figure from the options that can replace the question mark (?) and complete the given pattern.",
+      "text": "Select the figure from the options that can replace the question mark (?) and complete the given pattern. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-20_shift-4_english/q24_opt_a.png",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "b": "img/papers/2023_2023-07-20_shift-4_english/q24_opt_b.png",
         "c": "img/papers/2023_2023-07-20_shift-4_english/q24_opt_c.png",
         "d": "img/papers/2023_2023-07-20_shift-4_english/q24_opt_d.png"
       },
@@ -510,18 +508,19 @@
       "correct_answer": "a",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols move as shown below. From Figure (2) to (3): The symbols move as shown below. From Figure (3) to (4): The symbols move as shown below. From Figure (4) to Answer Figure (5): The symbols move as shown below. Hence, the correct answer is \"Option (1)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure from the options that can replace the question mark (?) and complete the given pattern.",
+      "text_html": "Select the figure from the options that can replace the question mark (?) and complete the given pattern. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-20_shift-4_english/q24_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-20_shift-4_english/q24_opt_a.png",
         "c": "img/papers/2023_2023-07-20_shift-4_english/q24_opt_c.png",
-        "d": "img/papers/2023_2023-07-20_shift-4_english/q24_opt_d.png"
+        "d": "img/papers/2023_2023-07-20_shift-4_english/q24_opt_d.png",
+        "b": "img/papers/2023_2023-07-20_shift-4_english/q24_opt_b.png"
       }
     },
     {
       "id": 25,
       "section": "reasoning",
-      "text": "Which of the following letter-clusters will replace the question mark (?) in the given series? BFZV, EIXT, HLVR, ?, NRRN",
+      "text": "Which of the following letter-clusters will replace the question mark (?) in the given series? BFZV, EIXT, HLVR, ?, NRRN General Awareness",
       "options": {
         "a": "KNTP",
         "b": "KNSP",
@@ -534,7 +533,7 @@
       "correct_answer": "c",
       "explanation": "Here, we use the table given below: Logic: (3) is added to the position value of the first and second alphabet and (2) is subtracted from the position value of the third and fourth alphabet. Here, 'KOTP' is the missing term. Hence, the correct answer is \"Option (3)\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which of the following letter-clusters will replace the question mark (?) in the given series? BFZV, EIXT, HLVR, ?, NRRN"
+      "text_html": "Which of the following letter-clusters will replace the question mark (?) in the given series? BFZV, EIXT, HLVR, ?, NRRN General Awareness"
     },
     {
       "id": 26,
@@ -629,7 +628,7 @@
     {
       "id": 31,
       "section": "gk",
-      "text": "Which of the following statements is/are correct regarding the Finance Commission of India? members. on the government and the government needs to grant funds according to the advice of the Commission, of the Finance Commission.",
+      "text": "Which of the following statements is/are correct regarding the Finance Commission of India? A. The Finance Commission consist of a Chairman and four other members. B. The recommendations made by the Finance Commission are binding on the government and the government needs to grant funds according to the advice of the Commission, C. Article 280 of the Indian Constitution talks about the recommendations of the Finance Commission.",
       "options": {
         "a": "A and B only",
         "b": "A, B and C",
@@ -642,7 +641,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is A only. Key Points The correct answer is option 3 (A only). The Finance Commission of India is a Constitutional body established under Article 280 of the Indian Constitution. The Commission consists of a Chairman and four other members appointed by the President of India. The recommendations made by the Finance Commission are advisory in nature and not binding on the government. The government may accept or reject the recommendations. The Commission recommends the distribut",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Which of the following statements is/are correct regarding the Finance Commission of India? members. on the government and the government needs to grant funds according to the advice of the Commission, of the Finance Commission."
+      "text_html": "Which of the following statements is/are correct regarding the Finance Commission of India? A. The Finance Commission consist of a Chairman and four other members. B. The recommendations made by the Finance Commission are binding on the government and the government needs to grant funds according to the advice of the Commission, C. Article 280 of the Indian Constitution talks about the recommendations of the Finance Commission."
     },
     {
       "id": 32,
@@ -971,7 +970,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "The colours of the squares used in a chessboard are ________ .",
+      "text": "The colours of the squares used in a chessboard are ________ . Quantitative Aptitude",
       "options": {
         "a": "white and black",
         "b": "red and black",
@@ -984,7 +983,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is white and black. Key Points The colours of the squares used in a chessboard are white and black. This is because the chessboard is designed to have a contrasting pattern of light and dark squares to make it easier to distinguish between the pieces. Red and black or white and green would not provide the necessary contrast for the chess pieces to stand out. White and red would also not work as it would be too bright and could cause eye strain. Option 1 is the correct answer a",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "The colours of the squares used in a chessboard are ________ ."
+      "text_html": "The colours of the squares used in a chessboard are ________ . Quantitative Aptitude"
     },
     {
       "id": 51,
@@ -1020,7 +1019,8 @@
       "correct_answer": "d",
       "explanation": "Calculation 360° → 100% 1° → 100/360 = 5/18 The students who appeared for the exam in section = 58° ⇒ 58° → 58 × 5/18 = 16.1% The answer is 16.1%",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "The following pie charts show the data of the number of appeared and passed student of class 12 in sections A, B, C, D and E. What is the percentage of students who appeared for the exam in section E (correct to one decimal place)?"
+      "text_html": "The following pie charts show the data of the number of appeared and passed student of class 12 in sections A, B, C, D and E. What is the percentage of students who appeared for the exam in section E (correct to one decimal place)?",
+      "question_image": "img/papers/2023_2023-07-20_shift-4_english/q52_question.png"
     },
     {
       "id": 53,
@@ -1133,7 +1133,7 @@
     {
       "id": 59,
       "section": "quant",
-      "text": "A 15 cm long perpendicular is drawn from the centre of a circle to a 40 cm long chord. Find the diameter of the circle.",
+      "text": "A 15 cm long perpendicular is drawn from the centre of a circle to a 40 cm long chord. Find the diameter of the circle. Answer: c OA2 = OP2 + PB2 OA2 = 152 + 202 OA2 = 225 + 400 OA2 = 625 ⇒ OA = √625 ⇒ 25 Now, Diameter of the circle = 2 × Radius ⇒ 2 × 25 ⇒ 50 cm ∴ The diameter of the circle is 50 cm.",
       "options": {
         "a": "52 cm",
         "b": "48 cm",
@@ -1146,12 +1146,12 @@
       "correct_answer": "c",
       "explanation": "Given : A 15 cm long perpendicular is drawn from the centre of a circle to a 40 cm long chord Concept used : The line is drawn from the centre of a circle towards a chord always divides the chord in two equal parts and also perpendicular to the chord. Calculations : Let the centre of the circle be 'O' and 'OA' = OB is the radius Let the chord be 'AB' where 'P' is the midpoint of the chord. The length of chord AC is 40 cm so PA is equal to 20 cm Now according to the question OA2 = OP2 + PB2 OA2 =",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "A 15 cm long perpendicular is drawn from the centre of a circle to a 40 cm long chord. Find the diameter of the circle."
+      "text_html": "A 15 cm long perpendicular is drawn from the centre of a circle to a 40 cm long chord. Find the diameter of the circle. Answer: c OA2 = OP2 + PB2 OA2 = 152 + 202 OA2 = 225 + 400 OA2 = 625 ⇒ OA = √625 ⇒ 25 Now, Diameter of the circle = 2 × Radius ⇒ 2 × 25 ⇒ 50 cm ∴ The diameter of the circle is 50 cm."
     },
     {
       "id": 60,
       "section": "quant",
-      "text": "If (x + ) = 3 , and x > 1, what is the value of (x8 - )?",
+      "text": "If (x + ) = 3 , and x > 1, what is the value of (x8 - )? ​x 1 ​2 ​ x8 1 ​7 ​ 11 ​7 ​7",
       "options": {
         "a": "24364",
         "b": "24384",
@@ -1164,17 +1164,17 @@
       "correct_answer": "c",
       "explanation": "Formula used (a + b) = a2 + b2 + 2ab. a8 - b8 = (a4 + b4)(a4 - b4) Calculation ⇒ x + 1/x = 3√2 ⇒ (x +1/x)2 = 18 ⇒ x2 + 1/x2 + 2 = 18 ⇒ x2 + 1/x2 = 16 ⇒ (x2 + 1/x2)2 = 162 ⇒ x4 + 1/x4 + 2 = 256 ⇒ x4 + 1/x4 = 254 ⇒ x4 + 1/x4 - 2 = 254 - 2 ⇒ (x2 - 1/x2 )2 = 252 ⇒ x2 - 1/x2 = 6√7 ⇒ x8 - 1/x8 = (x4 + 1/x4 )(x4 - 1/x4 ) = 254 × 16 × 6√7 = 24384√7 The answer is 24384√7.",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "If (x + ) = 3 , and x &gt; 1, what is the value of (x8 - )?"
+      "text_html": "If (x + ) = 3 , and x &gt; 1, what is the value of (x8 - )? ​x 1 ​2 ​ x8 1 ​7 ​ 11 ​7 ​7"
     },
     {
       "id": 61,
       "section": "quant",
-      "text": "In a ΔABC, DE ∥ BC, where D is a point on AB and E is a point on AC. If DE divides the area of ΔABC into two equal parts, then DB ∶ AB is equal to : ∶ ∶ + 1 + 1 ∶ - 1 ∶",
+      "text": "In a ΔABC, DE ∥ BC, where D is a point on AB and E is a point on AC. If DE divides the area of ΔABC into two equal parts, then DB ∶ AB is equal to : a. ∶ b. ∶ + 1 c. + 1 ∶ d. - 1 ∶ ​2 ​3 ​2 ​2 √2 ​2 ​2 ​2",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-20_shift-4_english/q61_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-4_english/q61_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-4_english/q61_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-4_english/q61_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1182,8 +1182,14 @@
       "correct_answer": "d",
       "explanation": "Concept used The ratio of the areas of two similar triangles is equal to the ratio of the squares of the corresponding sides & medians. Calculation As DE divides the area of ΔABC into two equal parts. ∴ D and E are the midpoint of AB and AC ΔABC ∼ ΔADE ∴ ΔABC/ΔADE = AB2/AD2 ⇒ AB2 /AD2= 2 ⇒ AB = √2AD ⇒ AB = √2(AB - DB) ⇒ √2AB - AB = √2DB ⇒ AB(√2 - 1) = √2DB ∴ DB/AB = (√2 - 1)/√2 The answer is (√2 - 1) : √2",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "In a ΔABC, DE ∥ BC, where D is a point on AB and E is a point on AC. If DE divides the area of ΔABC into two equal parts, then DB ∶ AB is equal to : ∶ ∶ + 1 + 1 ∶ - 1 ∶",
-      "question_image": "img/papers/2023_2023-07-20_shift-4_english/q61_question.png"
+      "text_html": "In a ΔABC, DE ∥ BC, where D is a point on AB and E is a point on AC. If DE divides the area of ΔABC into two equal parts, then DB ∶ AB is equal to : a. ∶ b. ∶ + 1 c. + 1 ∶ d. - 1 ∶ ​2 ​3 ​2 ​2 √2 ​2 ​2 ​2",
+      "question_image": "img/papers/2023_2023-07-20_shift-4_english/q61_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-20_shift-4_english/q61_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-4_english/q61_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-4_english/q61_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-4_english/q61_opt_d.png"
+      }
     },
     {
       "id": 62,
@@ -1206,12 +1212,12 @@
     {
       "id": 63,
       "section": "quant",
-      "text": "In a right-angle triangle, the hypotenuse is 5 cm and the base is 3 cm. If one angle is θ, then tan θ is equal to : ​x 1 ​2 ​ x8 1 ​7 ​ 11 ​7 ​7 ​2 ​3 ​2 ​2 √2 ​2 ​2 ​2",
+      "text": "In a right-angle triangle, the hypotenuse is 5 cm and the base is 3 cm. If one angle is θ, then tan θ is equal to :",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-20_shift-4_english/q63_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-4_english/q63_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-4_english/q63_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-4_english/q63_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1219,7 +1225,13 @@
       "correct_answer": "a",
       "explanation": "Given The hypotenuse is 5 cm and the base is 3 cm. Concept used tan θ = perpendicular/Base(P/B) H2 = P2 + B2 Calculation H2 = P2 + B2 = 52 = P2 + 32 = P2 = 25 - 9 = 16 = P = 4 tan θ = 4/3 The answer is 4/3.",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "In a right-angle triangle, the hypotenuse is 5 cm and the base is 3 cm. If one angle is θ, then tan θ is equal to : ​x 1 ​2 ​ x8 1 ​7 ​ 11 ​7 ​7 ​2 ​3 ​2 ​2 √2 ​2 ​2 ​2"
+      "text_html": "In a right-angle triangle, the hypotenuse is 5 cm and the base is 3 cm. If one angle is θ, then tan θ is equal to :",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-20_shift-4_english/q63_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-4_english/q63_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-4_english/q63_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-4_english/q63_opt_d.png"
+      }
     },
     {
       "id": 64,
@@ -1260,7 +1272,7 @@
     {
       "id": 66,
       "section": "quant",
-      "text": "A vertical pole of 28 m height casts a 19.2 m long shadow. At the same time, find the length of the shadow cast by another pole of 52.5 m height. ​3 4 ​3 5 ​5 3 ​4 5",
+      "text": "A vertical pole of 28 m height casts a 19.2 m long shadow. At the same time, find the length of the shadow cast by another pole of 52.5 m height. Answer: a Confusion Points As the position of the sun is fixed at a particular time and both buildings are on the same sides of the sun, the angle made by the shadow with the horizon must be equal.",
       "options": {
         "a": "36 m",
         "b": "35 m",
@@ -1273,12 +1285,12 @@
       "correct_answer": "a",
       "explanation": "Given: The height of the pole is 28 m and it casts a shadow 19.2 m long. The shadow cast by the tower is 52.5 m long. Concepts used: The similarity of triangles using AA(angle-angle) rule The ratio of corresponding sides of similar triangles is equal. Calculation: In ΔABC and ΔEDC, ∠ABC = ∠EDC (each 90°) ∠ACB = ∠ECD (Common angle) ∴ ΔABC ∼ ΔEDC (By AA rule). ⇒ AB/ED = BC/DC ⇒ 52.5/28 = BC/19.2 ⇒ BC = 52.5 × 19.2/28 ⇒ BC = 36 m. ∴ The length of the shadow cast by another pole of 52.5 m heightis 3",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "A vertical pole of 28 m height casts a 19.2 m long shadow. At the same time, find the length of the shadow cast by another pole of 52.5 m height. ​3 4 ​3 5 ​5 3 ​4 5"
+      "text_html": "A vertical pole of 28 m height casts a 19.2 m long shadow. At the same time, find the length of the shadow cast by another pole of 52.5 m height. Answer: a Confusion Points As the position of the sun is fixed at a particular time and both buildings are on the same sides of the sun, the angle made by the shadow with the horizon must be equal."
     },
     {
       "id": 67,
       "section": "quant",
-      "text": "Find the value of",
+      "text": "Find the value of ​ + sin 49 cos 41 ​ cos 39 sin 51",
       "options": {
         "a": "4",
         "b": "2",
@@ -1291,7 +1303,7 @@
       "correct_answer": "b",
       "explanation": "Concept used sin (90° – θ) = cos θ and cos (90° – θ) = sin θ Calculation ⇒ cos41/sin49 + sin51/cos39 sin (90° – 39) = cos 39 and cos (90° – 49) = sin49 ⇒ sin49/sin49 + cos39/cos39 ⇒ 1 + 1 = 2 The answer is 2.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Find the value of"
+      "text_html": "Find the value of ​ + sin 49 cos 41 ​ cos 39 sin 51"
     },
     {
       "id": 68,
@@ -1314,7 +1326,7 @@
     {
       "id": 69,
       "section": "quant",
-      "text": "The length, breadth and height of a cuboid are in the ratio 1 ∶ 2 ∶ 3. The length, breadth and height of the cuboid are increased by 200%, 300% ​ + sin 49 cos 41 ​ cos 39 sin 51 and 300%, respectively. Then compared to the original volume, the increase in the volume of the cuboid will be :",
+      "text": "The length, breadth and height of a cuboid are in the ratio 1 ∶ 2 ∶ 3. The length, breadth and height of the cuboid are increased by 200%, 300% and 300%, respectively. Then compared to the original volume, the increase in the volume of the cuboid will be :",
       "options": {
         "a": "47 times",
         "b": "26 times",
@@ -1327,7 +1339,7 @@
       "correct_answer": "a",
       "explanation": "Given: The length, breadth and height of a cuboid are in the ratio 1 : 2 : 3. Formula used: Volume of cuboid = Length(L) × Breadth(B) × Height(H) Calculation: Let the Length, breadth and height of the cuboid be 100, 200, and 300 respectively. Volume of cuboid = 100 × 200 × 300 = 6000000 Length increased by 200%, Breadth increase by 300% and height by 300% Now, new length = 300, breadth = 800 and height = 1200 respectively ⇒ new volume of cuboid = 300 × 800 × 1200 = 288000000 Increase in volume =",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "The length, breadth and height of a cuboid are in the ratio 1 ∶ 2 ∶ 3. The length, breadth and height of the cuboid are increased by 200%, 300% ​ + sin 49 cos 41 ​ cos 39 sin 51 and 300%, respectively. Then compared to the original volume, the increase in the volume of the cuboid will be :"
+      "text_html": "The length, breadth and height of a cuboid are in the ratio 1 ∶ 2 ∶ 3. The length, breadth and height of the cuboid are increased by 200%, 300% and 300%, respectively. Then compared to the original volume, the increase in the volume of the cuboid will be :"
     },
     {
       "id": 70,
@@ -1435,7 +1447,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is \"Involve.\" Key Points Let us understand the meanings of the given and the marked words: Immerse means to involve oneself deeply in a particular activity or interest.(तल्लीन) Example: I saw him fully immersed in his studies. Involve is a synonym of immerse. \"Involve\" means to take part into something fully.(सम्मिलित करना) Example: She likes to involve herself deeply in books. Hence, the correct answer is option 3. Additional Information Emerge means to become visible or know",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. Immerse"
+      "text_html": "Select the most appropriate synonym of the given word. <strong><u>Immerse</u></strong>"
     },
     {
       "id": 77,
@@ -1476,7 +1488,7 @@
     {
       "id": 79,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. gross record for more than a decade after its release. recounts the Titanic's fateful 1912 voyage.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. It centres on the sinking of the RMS Titanic.\nB. The film proved immensely popular, holding the all-time box-office gross record for more than a decade after its release.\nC. Titanic is an American romantic adventure film released in 1997.\nD. Most of the film's story is then told in flashbacks as the protagonist recounts the Titanic's fateful 1912 voyage.",
       "options": {
         "a": "CDAB",
         "b": "BADC",
@@ -1489,7 +1501,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is \"CADB.\" Key Points In the given question, we can understand that the subject is the film \"Titanic.\" Now, the sentence C is introducing the subject of the passage. Further, the sentence A explains the central theme of the passage. Later on, the sentence D explains how most of the story is told in flashbacks. At the end, the sentence B ends the passage and has a concluding tone to it. Thus, it is clear that the correct order is \"CADB.\" Hence, the correct answer is option 3.",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. gross record for more than a decade after its release. recounts the Titanic&#x27;s fateful 1912 voyage.",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. It centres on the sinking of the RMS Titanic.<br>B. The film proved immensely popular, holding the all-time box-office gross record for more than a decade after its release.<br>C. Titanic is an American romantic adventure film released in 1997.<br>D. Most of the film&#x27;s story is then told in flashbacks as the protagonist recounts the Titanic&#x27;s fateful 1912 voyage.",
       "question_image": "img/papers/2023_2023-07-20_shift-4_english/q79_question.png"
     },
     {
@@ -1531,7 +1543,7 @@
     {
       "id": 82,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. outcomes, many employees are unable to enjoy a proper work life. or relationship issues, lack of support system at home and competitive focus on acquiring material symbols of success and career advancement. to stress. revenues and profits which, in effect, have put many jobs at risk resulting in the frequency of counselling support and guidance going up significantly.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. Due to tight deadlines for delivery and increased focus on performance outcomes, many employees are unable to enjoy a proper work life.\nB. Stress could emanate out of various situations such as lifestyle, health or relationship issues, lack of support system at home and competitive focus on acquiring material symbols of success and career advancement.\nC. In today's fast-moving world, many young professionals are vulnerable to stress.\nD. To add to this, the current economy has impacted many companies' revenues and profits which, in effect, have put many jobs at risk resulting in the frequency of counselling support and guidance going up significantly.",
       "options": {
         "a": "DABC",
         "b": "ABCD",
@@ -1544,10 +1556,8 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"CBAD.\" Key Points In the given question, Sentence C introduces the topic of stress among young professionals in today's fast-moving world. Sentence B explains the various sources of stress, including lifestyle, health, relationships, lack of support, and competitive focus on success and career advancement. Sentence A specifically mentions the impact of work-related stress due to tight deadlines and performance pressure. Sentence D provides additional context by highlightin",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. outcomes, many employees are unable to enjoy a proper work life. or relationship issues, lack of support system at home and competitive focus on acquiring material symbols of success and career advancement. to stress. revenues and profits which, in effect, have put many jobs at risk resulting in the frequency of counselling support and guidance going up significantly.",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-20_shift-4_english/q82_opt_d.png"
-      }
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. Due to tight deadlines for delivery and increased focus on performance outcomes, many employees are unable to enjoy a proper work life.<br>B. Stress could emanate out of various situations such as lifestyle, health or relationship issues, lack of support system at home and competitive focus on acquiring material symbols of success and career advancement.<br>C. In today&#x27;s fast-moving world, many young professionals are vulnerable to stress.<br>D. To add to this, the current economy has impacted many companies&#x27; revenues and profits which, in effect, have put many jobs at risk resulting in the frequency of counselling support and guidance going up significantly.",
+      "question_image": "img/papers/2023_2023-07-20_shift-4_english/q82_question.png"
     },
     {
       "id": 83,
@@ -1583,7 +1593,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is \"at risk.\" Key Points Let us understand the meaning of the given and the marked words: Vulnerable means weak and easy to hurt physically or emotionally. Example: Poor organization left the troops vulnerable to enemy attack. Among the given options, the phrase in option 1 means \"at risk\" means exposed to harm or danger. Example: 23 million people in Africa are at risk from starvation. Thus, it can be concluded that the phrase \"at risk\" is the correct synonym of the word \"vul",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the underlined word. From the outset of the pandemic, the United Nations system mobilised early and comprehensively. It led on the global health response, provided life-saving humanitarian assistance to the most vulnerable, established instruments for rapid responses to the socio-economic impact and laid out a broad policy agenda for action on all fronts."
+      "text_html": "Select <strong><u>the</u></strong> most appropriate synonym of the underlined word. From the outset of the pandemic, the United Nations system mobilised early and comprehensively. It led on the global health response, provided life-saving humanitarian assistance to the most vulnerable, established instruments for rapid responses to the socio-economic impact and laid out a broad policy agenda for action on all fronts."
     },
     {
       "id": 85,
@@ -1673,7 +1683,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is \"Hidden.\" Key Points In the given question, let us understand the meaning of the given and the marked words: The word 'evident' means clearly visible or noticeable. Example: She ate the cake with evident delight. The antonym of 'evident' is 'hidden', which means not easily noticed or seen. Example: The file was hidden under the bed. Therefore, the most appropriate antonym for 'evident' in the given sentence is 'hidden'. Hence, the correct answer is option 1. Additional Info",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate ANTONYM of the underlined word. It was evident from his gestures that he was feeling guilty."
+      "text_html": "Select the most appropriate ANTONYM of the underlined word. It was <strong><u>evident</u></strong> from his gestures that he was feeling guilty."
     },
     {
       "id": 90,
@@ -1709,7 +1719,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is Option (4) \"Courageous.\" Key Points Let us understand the meaning of the given and the marked words: Nervous - feeling anxious, apprehensive, or lacking confidence. Example: I was very nervous before the interview. Courageous - Not deterred by danger or pain; brave. Example: The courageous firefighter saved the child from the burning building. Therefore, the correct antonym of nervous is courageous. Hence, the correct answer is option 4. Additional Information Option 1 (Hes",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate ANTONYM of the given word. Nervous"
+      "text_html": "Select <strong><u>the</u></strong> most appropriate ANTONYM of the given word. Nervous"
     },
     {
       "id": 92,
@@ -1727,7 +1737,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is \"Careless.\" Key Points Let us understand the meaning of the given and the marked words: Meticulous means showing great attention to detail, very careful and precise. Example: She is a meticulous kid. The antonym of meticulous is careless, which means not giving sufficient attention or thought to avoiding harm or errors. Example: You should not be careless about your belongings. Hence, the correct answer is option 3. Additional Information Heedful means paying attention; att",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate antonym of the given word. Meticulous"
+      "text_html": "Select <strong><u>the</u></strong> most appropriate antonym of the given word. Meticulous"
     },
     {
       "id": 93,
@@ -1781,7 +1791,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is \"Aid.\" Key Points Antonym of Hinder means the opposite of it. Hinder means to obstruct or prevent, while Aid means to assist or support. Aid is the opposite of Hinder because it implies helping or facilitating, rather than obstructing or impeding. Examples of Aid as an antonym of Hinder: The new software will aid in increasing productivity, whereas the old system hindered our progress. Hence, the correct answer is option 2. Additional Information Monitor (Option 1) means to",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate ANTONYM of the given word. Hinder"
+      "text_html": "Select the most appropriate ANTONYM of the given word. <strong><u>Hinder</u></strong>"
     },
     {
       "id": 96,

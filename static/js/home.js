@@ -147,7 +147,9 @@ function renderPerformanceHTML(data) {
         '<tr><td>' + escapeHtml(a.paper_label) + '</td><td><strong>' + a.score + '</strong>/' + a.max_score +
         '</td><td>' + a.correct + '/' + a.wrong + '/' + a.unattempted +
         '</td><td class="' + (a.passed ? 'status-pass' : 'status-fail') + '">' + (a.passed ? 'PASS' : 'FAIL') +
-        '</td><td>' + new Date(a.attempted_at).toLocaleDateString() + '</td></tr>'
+        '</td><td>' + new Date(a.attempted_at).toLocaleDateString() + '</td>' +
+        '<td><a href="/instructions?name=' + encodeURIComponent(data.name) +
+        '&paper_id=' + encodeURIComponent(a.paper_id) + '" class="btn-link">Re-attempt</a></td></tr>'
     ).join('');
 
     return '<div class="perf-head"><div><h2>' + escapeHtml(data.name) + '</h2>' +
@@ -162,7 +164,7 @@ function renderPerformanceHTML(data) {
         '<div class="section-panel-body"><div class="daily-bars">' + (dailyBars || '<div class="no-data">No activity</div>') + '</div></div></div>' +
         '<div class="section-panel"><div class="section-panel-head">Exam History</div>' +
         '<div class="section-panel-body">' + (data.attempts.length ?
-        '<table class="data-table"><thead><tr><th>Paper</th><th>Score</th><th>C/W/U</th><th>Result</th><th>Date</th></tr></thead><tbody>' +
+        '<table class="data-table"><thead><tr><th>Paper</th><th>Score</th><th>C/W/U</th><th>Result</th><th>Date</th><th></th></tr></thead><tbody>' +
         historyRows + '</tbody></table>' : '<div class="no-data">No exams attempted yet.</div>') + '</div></div>';
 }
 

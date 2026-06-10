@@ -74,7 +74,9 @@ function renderResult(data) {
         '<button class="filter-btn" data-filter="unattempted">Unattempted (' + data.unattempted + ')</button></div>' +
         '<div id="answerCards">' + answerCards + '</div></div></div>' +
         '<div class="result-actions">' +
-        '<a href="/" class="btn-primary">Attempt Another Paper</a>' +
+        '<a href="/instructions?name=' + encodeURIComponent(data.candidate_name) +
+        '&paper_id=' + encodeURIComponent(data.paper_id) + '" class="btn-primary">Re-attempt This Paper</a>' +
+        '<a href="/" class="btn-outline">Attempt Another Paper</a>' +
         '<a href="/performance?name=' + encodeURIComponent(data.candidate_name) + '" class="btn-outline">Performance Report</a></div>';
 }
 

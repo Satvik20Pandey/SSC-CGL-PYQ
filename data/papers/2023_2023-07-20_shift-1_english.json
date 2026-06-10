@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing '6'.",
+      "text": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing '6'. Dissolve",
       "options": {
         "a": "1",
         "b": "4",
@@ -56,13 +56,13 @@
       "correct_answer": "b",
       "explanation": "Here, we use the figure (1) and (2) to find opposite faces, From the common number (1) written faces number in the clockwise direction. Here, the opposite of face showing 6 is face showing 4. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing &#x27;6&#x27;.",
+      "text_html": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing &#x27;6&#x27;. Dissolve",
       "question_image": "img/papers/2023_2023-07-20_shift-1_english/q1_question.png"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Which of the following numbers will replace the question mark (?) in the given series? 18, 23, ?, 41, 54, 71",
+      "text": "Which of the following numbers will replace the question mark (?) in the given series? 18, 23, ?, 41, 54, 71 Display",
       "options": {
         "a": "29",
         "b": "30",
@@ -75,7 +75,7 @@
       "correct_answer": "b",
       "explanation": "Given: 18, 23, ?, 41, 54, 71 The logic followed in the given series is: Here, the missing term is '30'. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which of the following numbers will replace the question mark (?) in the given series? 18, 23, ?, 41, 54, 71"
+      "text_html": "Which of the following numbers will replace the question mark (?) in the given series? 18, 23, ?, 41, 54, 71 Display"
     },
     {
       "id": 3,
@@ -85,7 +85,7 @@
         "a": "img/papers/2023_2023-07-20_shift-1_english/q3_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-1_english/q3_opt_b.png",
         "c": "img/papers/2023_2023-07-20_shift-1_english/q3_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-20_shift-1_english/q3_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -98,13 +98,14 @@
       "option_images": {
         "a": "img/papers/2023_2023-07-20_shift-1_english/q3_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-1_english/q3_opt_b.png",
-        "c": "img/papers/2023_2023-07-20_shift-1_english/q3_opt_c.png"
+        "c": "img/papers/2023_2023-07-20_shift-1_english/q3_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-1_english/q3_opt_d.png"
       }
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter- cluster is related to the third letter-cluster. RAT : IZG :: YUM : BFN :: SIP : ?",
+      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter- cluster is related to the third letter-cluster. RAT : IZG :: YUM : BFN :: SIP : ? Disturb Answer: c Here, 'SIP : HRK' is the correct pair. Hence, the correct answer is \"Option (3)\". Disturb The correct order is '5, 2, 6, 1, 3, 4'. Hence, the correct answer is \"Option (3)\". (9, 5, 28) → ⇒ [{(9)2 - (5)2} ÷ 2] ⇒ [(81 - 25) ÷ 2] ⇒ (56 ÷ 2) = 28 Here, (9, 5, 28) shows a similar relation to the given set of numbers. Hence, the correct answer is \"Option (4)\". (20, 30, 40) → ⇒ [(20 + 40) × 2] ⇒ (60 × 2) = 120 Here, (19, 80, 21) shows a similar relation to the given set of numbers. Hence, the correct answer is \"Option (1)\".",
       "options": {
         "a": "GJK",
         "b": "GRK",
@@ -117,12 +118,12 @@
       "correct_answer": "c",
       "explanation": "Here, we use the table given below: Logic: Opposite alphabet is written. RAT : IZG → YUM : BNF → Similarly, for 'SIP : ?' → Here, 'SIP : HRK' is the correct pair. Hence, the correct answer is \"Option (3)\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter- cluster is related to the third letter-cluster. RAT : IZG :: YUM : BFN :: SIP : ?"
+      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter- cluster is related to the third letter-cluster. RAT : IZG :: YUM : BFN :: SIP : ? Disturb Answer: c Here, &#x27;SIP : HRK&#x27; is the correct pair. Hence, the correct answer is &quot;Option (3)&quot;. Disturb The correct order is &#x27;5, 2, 6, 1, 3, 4&#x27;. Hence, the correct answer is &quot;Option (3)&quot;. (9, 5, 28) → ⇒ [{(9)2 - (5)2} ÷ 2] ⇒ [(81 - 25) ÷ 2] ⇒ (56 ÷ 2) = 28 Here, (9, 5, 28) shows a similar relation to the given set of numbers. Hence, the correct answer is &quot;Option (4)&quot;. (20, 30, 40) → ⇒ [(20 + 40) × 2] ⇒ (60 × 2) = 120 Here, (19, 80, 21) shows a similar relation to the given set of numbers. Hence, the correct answer is &quot;Option (1)&quot;."
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "In a certain code language, 'BARBIE' is written as '222', 'ELSA' is written as '148'. How will 'ARIEL' be written in that language?",
+      "text": "In a certain code language, 'BARBIE' is written as '222', 'ELSA' is written as '148'. How will 'ARIEL' be written in that language? Displace",
       "options": {
         "a": "325",
         "b": "225",
@@ -135,7 +136,7 @@
       "correct_answer": "b",
       "explanation": "Here, we use the table given below: Logic: Code = [(Addition of all letter's position value) × (Number of letters)] 'BARBIE' is written as '222' → 'ELSA' is written as '148' → Similarly, 'ARIEL' will be written as: Here, the code for 'ARIEL' is '225'. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "In a certain code language, &#x27;BARBIE&#x27; is written as &#x27;222&#x27;, &#x27;ELSA&#x27; is written as &#x27;148&#x27;. How will &#x27;ARIEL&#x27; be written in that language?"
+      "text_html": "In a certain code language, &#x27;BARBIE&#x27; is written as &#x27;222&#x27;, &#x27;ELSA&#x27; is written as &#x27;148&#x27;. How will &#x27;ARIEL&#x27; be written in that language? Displace"
     },
     {
       "id": 6,
@@ -145,7 +146,7 @@
         "a": "img/papers/2023_2023-07-20_shift-1_english/q6_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-1_english/q6_opt_b.png",
         "c": "img/papers/2023_2023-07-20_shift-1_english/q6_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-20_shift-1_english/q6_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -158,7 +159,8 @@
       "option_images": {
         "a": "img/papers/2023_2023-07-20_shift-1_english/q6_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-1_english/q6_opt_b.png",
-        "c": "img/papers/2023_2023-07-20_shift-1_english/q6_opt_c.png"
+        "c": "img/papers/2023_2023-07-20_shift-1_english/q6_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-1_english/q6_opt_d.png"
       }
     },
     {
@@ -218,7 +220,7 @@
     {
       "id": 10,
       "section": "reasoning",
-      "text": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-20_shift-1_english/q10_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-1_english/q10_opt_b.png",
@@ -231,22 +233,16 @@
       "correct_answer": "b",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols move as shown below. From Figure (2) to (3): The symbols move as shown below. From Figure (3) to (4): The symbols move as shown below. From Figure (4) to Answer Figure (5): The symbols move as shown below. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
-      "question_image": "img/papers/2023_2023-07-20_shift-1_english/q10_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-20_shift-1_english/q10_opt_a.png",
-        "b": "img/papers/2023_2023-07-20_shift-1_english/q10_opt_b.png",
-        "c": "img/papers/2023_2023-07-20_shift-1_english/q10_opt_c.png",
-        "d": "img/papers/2023_2023-07-20_shift-1_english/q10_opt_d.png"
-      }
+      "text_html": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-20_shift-1_english/q10_question.png"
     },
     {
       "id": 11,
       "section": "reasoning",
-      "text": "Select the figure that will come next in the following figure series.",
+      "text": "Select the figure that will come next in the following figure series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-20_shift-1_english/q11_opt_a.png",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "b": "img/papers/2023_2023-07-20_shift-1_english/q11_opt_b.png",
         "c": "img/papers/2023_2023-07-20_shift-1_english/q11_opt_c.png",
         "d": "img/papers/2023_2023-07-20_shift-1_english/q11_opt_d.png"
       },
@@ -256,12 +252,13 @@
       "correct_answer": "a",
       "explanation": "Logic: The figure repeats alternatively. From Figure (1) to (3): Similarly, From Figure (2) to (4): Hence, the correct answer is \"Option (1)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will come next in the following figure series.",
+      "text_html": "Select the figure that will come next in the following figure series. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-20_shift-1_english/q11_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-20_shift-1_english/q11_opt_a.png",
         "c": "img/papers/2023_2023-07-20_shift-1_english/q11_opt_c.png",
-        "d": "img/papers/2023_2023-07-20_shift-1_english/q11_opt_d.png"
+        "d": "img/papers/2023_2023-07-20_shift-1_english/q11_opt_d.png",
+        "b": "img/papers/2023_2023-07-20_shift-1_english/q11_opt_b.png"
       }
     },
     {
@@ -411,12 +408,12 @@
     {
       "id": 21,
       "section": "reasoning",
-      "text": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure:",
+      "text": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure: a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-20_shift-1_english/q21_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-1_english/q21_opt_b.png",
         "c": "img/papers/2023_2023-07-20_shift-1_english/q21_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-20_shift-1_english/q21_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -424,18 +421,19 @@
       "correct_answer": "c",
       "explanation": "The mirror image of the given figure is : Hence, the correct answer is \"Option (3)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure:",
+      "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure: a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-20_shift-1_english/q21_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-20_shift-1_english/q21_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-1_english/q21_opt_b.png",
-        "c": "img/papers/2023_2023-07-20_shift-1_english/q21_opt_c.png"
+        "c": "img/papers/2023_2023-07-20_shift-1_english/q21_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-1_english/q21_opt_d.png"
       }
     },
     {
       "id": 22,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given combination when the mirror is placed at 'PQ' as shown.",
+      "text": "Select the correct mirror image of the given combination when the mirror is placed at 'PQ' as shown. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-20_shift-1_english/q22_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-1_english/q22_opt_b.png",
@@ -448,13 +446,8 @@
       "correct_answer": "c",
       "explanation": "The mirror image of the given figure is : Hence, the correct answer is \"Option (3)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given combination when the mirror is placed at &#x27;PQ&#x27; as shown.",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-20_shift-1_english/q22_opt_a.png",
-        "b": "img/papers/2023_2023-07-20_shift-1_english/q22_opt_b.png",
-        "c": "img/papers/2023_2023-07-20_shift-1_english/q22_opt_c.png",
-        "d": "img/papers/2023_2023-07-20_shift-1_english/q22_opt_d.png"
-      }
+      "text_html": "Select the correct mirror image of the given combination when the mirror is placed at &#x27;PQ&#x27; as shown. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-20_shift-1_english/q22_question.png"
     },
     {
       "id": 23,
@@ -477,7 +470,7 @@
     {
       "id": 24,
       "section": "reasoning",
-      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Football fans, Cricket fans, Doctors",
+      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Football fans, Cricket fans, Doctors a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-20_shift-1_english/q24_opt_a.png",
         "b": "img/papers/2023_2023-07-20_shift-1_english/q24_opt_b.png",
@@ -490,7 +483,7 @@
       "correct_answer": "a",
       "explanation": "Given: Football fans, Cricket fans, Doctors The Venn diagram for the given classes is: A football fan can be a doctor and a cricket fan too. Hence, the correct answer is \"Option (1)\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Football fans, Cricket fans, Doctors",
+      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Football fans, Cricket fans, Doctors a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-20_shift-1_english/q24_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-20_shift-1_english/q24_opt_a.png",
@@ -502,7 +495,7 @@
     {
       "id": 25,
       "section": "reasoning",
-      "text": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. First row: 15, 3, 252 Second row: 11, 5, 246 Third row: 9, 6, ? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+      "text": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. First row: 15, 3, 252 Second row: 11, 5, 246 Third row: 9, 6, ? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) General Awareness",
       "options": {
         "a": "277",
         "b": "299",
@@ -515,7 +508,7 @@
       "correct_answer": "d",
       "explanation": "Given: First row: 15, 3, 252 Second row: 11, 5, 246 Third row: 9, 6, ? Logic: 'Row wise' First row → Third no. = [(First no.)2 + (Second no.)3] The first row (15, 3, 252) → ⇒ [(15)2 + (3)3] ⇒ (225 + 27) = 252 The second row (11, 5, 246) → ⇒ [(11)2 + (5)3 ] ⇒ (121 + 125) = 246 Similarly, for the third row (9, 6, ?) → ⇒ [(9)2 + (6)3] ⇒ (81 + 216) = 297 Here, the question mark is replaced by '297'. Hence, the correct answer is \"Option (4)\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. First row: 15, 3, 252 Second row: 11, 5, 246 Third row: 9, 6, ? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)"
+      "text_html": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. First row: 15, 3, 252 Second row: 11, 5, 246 Third row: 9, 6, ? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) General Awareness"
     },
     {
       "id": 26,
@@ -646,7 +639,7 @@
     {
       "id": 33,
       "section": "gk",
-      "text": "Which of the following is the correct match of the column-A with column-B? Column-A (Name of Disease) Column-B (Affected Organs) i. Alzheimer's diseases Salivary glands ii. Diphtheria Reproductive tract iii. Gonorrhoea Brain iv. Mumps Nose and throat",
+      "text": "Which of the following is the correct match of the column-A with column-B? Column-A (Name of Disease) Column-B (Affected Organs) i. Alzheimer's diseases a. Salivary glands ii. Diphtheria b. Reproductive tract iii. Gonorrhoea c. Brain iv. Mumps d. Nose and throat",
       "options": {
         "a": "i - c, ii - a, iii - b, iv - d",
         "b": "i - d, ii - c, iii - b, iv - a",
@@ -659,7 +652,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is i - c, ii - d, iii - b, iv - a. Key Points Alzheimer's disease:- It affects the brain, Diphtheria affects the nose and throat, Gonorrhoea affects the reproductive tract, and Mumps affects the salivary glands. Alzheimer's disease is a progressive brain disorder that affects memory, thinking, and behavior. It is the most common cause of dementia among older adults. Diphtheria:- It is a bacterial infection that affects the nose, throat, and sometimes the skin. It can cause bre",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Which of the following is the correct match of the column-A with column-B? Column-A (Name of Disease) Column-B (Affected Organs) i. Alzheimer&#x27;s diseases Salivary glands ii. Diphtheria Reproductive tract iii. Gonorrhoea Brain iv. Mumps Nose and throat"
+      "text_html": "Which of the following is the correct match of the column-A with column-B? Column-A (Name of Disease) Column-B (Affected Organs) i. Alzheimer&#x27;s diseases a. Salivary glands ii. Diphtheria b. Reproductive tract iii. Gonorrhoea c. Brain iv. Mumps d. Nose and throat"
     },
     {
       "id": 34,
@@ -790,7 +783,7 @@
     {
       "id": 41,
       "section": "gk",
-      "text": "Which of the following is a negative effect of Green Revolution in India? (i) Depletion of groundwater table (ii) Deterioration in the quality of soil (iii) Increased input cost",
+      "text": "Which of the following is a negative effect of Green Revolution in India? (i) Depletion of groundwater table (ii) Deterioration in the quality of soil (iii) Increased input cost Answer: c Positive Effects: The Green Revolution led to a significant increase in food production, reduced food prices, and improved food security in India. It also created new job opportunities and increased rural income. Sustainable Agriculture: It refers to an agricultural system that is environmentally friendly, socially just, and economically viable. It promotes the use of organic farming practices, crop diversification, and conservation of natural resources.",
       "options": {
         "a": "(ii) and (iii)",
         "b": "(i) and (ii)",
@@ -803,7 +796,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is (i), (ii) and (iii). Key Points Green Revolution:- It was a significant development in India's agricultural sector that aimed to increase agricultural productivity and reduce food insecurity. However, it also had some negative effects. Depletion of groundwater table:- The Green Revolution promoted the use of high-yielding crop varieties, which required more water for irrigation. As a result, farmers started extracting groundwater at an unsustainable rate, leading to a decli",
       "lucent_reference": "Geography — Lucent GK Chapter 9-12",
-      "text_html": "Which of the following is a negative effect of Green Revolution in India? (i) Depletion of groundwater table (ii) Deterioration in the quality of soil (iii) Increased input cost"
+      "text_html": "Which of the following is a negative effect of Green Revolution in India? (i) Depletion of groundwater table (ii) Deterioration in the quality of soil (iii) Increased input cost Answer: c Positive Effects: The Green Revolution led to a significant increase in food production, reduced food prices, and improved food security in India. It also created new job opportunities and increased rural income. Sustainable Agriculture: It refers to an agricultural system that is environmentally friendly, socially just, and economically viable. It promotes the use of organic farming practices, crop diversification, and conservation of natural resources."
     },
     {
       "id": 42,
@@ -952,7 +945,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "Who among the following was defeated by Mauryan emperor Chandragupta Maurya?",
+      "text": "Who among the following was defeated by Mauryan emperor Chandragupta Maurya? Quantitative Aptitude",
       "options": {
         "a": "Seleucus Nicator",
         "b": "Cassander",
@@ -965,7 +958,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is Seleucus Nicator. Key Points Mauryan emperor Chandragupta Maurya:- He was the founder of the Mauryan Empire in ancient India. He defeated a number of rulers and warlords to establish his empire, including the Nanda dynasty that ruled Magadha before him. Seleucus Nicator:- He was a Greek general who served under Alexander the Great and later became the founder of the Seleucid Empire in Persia. According to ancient sources, the two rulers fought a war in which Seleucus was de",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Who among the following was defeated by Mauryan emperor Chandragupta Maurya?"
+      "text_html": "Who among the following was defeated by Mauryan emperor Chandragupta Maurya? Quantitative Aptitude"
     },
     {
       "id": 51,
@@ -1026,10 +1019,10 @@
       "section": "quant",
       "text": "If sin x = , then what is the value of tan x + cot x = ?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-20_shift-1_english/q54_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-1_english/q54_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-1_english/q54_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-1_english/q54_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1037,17 +1030,24 @@
       "correct_answer": "a",
       "explanation": "Given:- sin x = (3/10) Formula used:- 1 + tan2x = sec2x secx = 1/cosx tan x = sin x/cos x Calculation:- ⇒ tanx + cotx ⇒ tanx + 1/tanx ⇒ (1 + tan2 x )/tanx ⇒ sec2 x /tanx ⇒ 1/sinx cosx [cosx = (√100 - 9)/10] ⇒ 1/(3/10)(√91/10) = 100/3√91 ∴ The required answer is 100/3√ 91.",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "If sin x = , then what is the value of tan x + cot x = ?"
+      "text_html": "If sin x = , then what is the value of tan x + cot x = ?",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-20_shift-1_english/q54_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-1_english/q54_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-1_english/q54_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-1_english/q54_opt_d.png"
+      },
+      "question_image": "img/papers/2023_2023-07-20_shift-1_english/q54_question.png"
     },
     {
       "id": 55,
       "section": "quant",
-      "text": "The marked price of a frock is Rs. 4,500. It is to be sold at Rs. 2,400 at two successive discounts. If the first discount is 20%, then the second discount will be:",
+      "text": "The marked price of a frock is Rs. 4,500. It is to be sold at Rs. 2,400 at two successive discounts. If the first discount is 20%, then the second discount will be: c. d. 66 ​% 3 1 33 ​% 3 1",
       "options": {
-        "a": "40%",
-        "b": "30%",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-20_shift-1_english/q55_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-1_english/q55_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-1_english/q55_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-1_english/q55_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1055,7 +1055,13 @@
       "correct_answer": "d",
       "explanation": "Given: The marked price of a frock is Rs. 4,500. It is to be sold at Rs. 2,400 at two successive discounts Calculation: MP of the article = Rs. 4500 SP of the article after getting 20% discount = 4500 × (80/100) = 3600 Second SP of the article = Rs. 2400 Second discount = 3600 – 2400 = 1200 ∴ Discount percentage = 1200/3600 × 100 = 100/3% ∴ The correct option is 4",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "The marked price of a frock is Rs. 4,500. It is to be sold at Rs. 2,400 at two successive discounts. If the first discount is 20%, then the second discount will be:"
+      "text_html": "The marked price of a frock is Rs. 4,500. It is to be sold at Rs. 2,400 at two successive discounts. If the first discount is 20%, then the second discount will be: c. d. 66 ​% 3 1 33 ​% 3 1",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-20_shift-1_english/q55_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-1_english/q55_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-1_english/q55_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-1_english/q55_opt_d.png"
+      }
     },
     {
       "id": 56,
@@ -1163,7 +1169,8 @@
       "correct_answer": "a",
       "explanation": "Calculation: Percentage increase in the sale of earphones from 2017 to 2020 is, ⇒ (84 - 49.70)/ 49.7 × 100 = 69% ​ 2 sin 35 +sin 55 ( 2 ∘ 2 ∘) sec 90 −θ −cot θ 2( ∘ ) 2 ∴ The correct option is 1",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "Study the bar graph carefully and answer the question that follows. The following bar graph shows the sale of Bluetooth earphones on online market places over the years. Find the approx. percentage increase in the sale of earphones from 2017 to 2020."
+      "text_html": "Study the bar graph carefully and answer the question that follows. The following bar graph shows the sale of Bluetooth earphones on online market places over the years. Find the approx. percentage increase in the sale of earphones from 2017 to 2020.",
+      "question_image": "img/papers/2023_2023-07-20_shift-1_english/q61_question.png"
     },
     {
       "id": 62,
@@ -1186,12 +1193,12 @@
     {
       "id": 63,
       "section": "quant",
-      "text": "In the given figure, the length of arc AB is equal to 3 times radius r of the circle. Find the area of sector OAB in terms of radius r.",
+      "text": "In the given figure, the length of arc AB is equal to 3 times radius r of the circle. Find the area of sector OAB in terms of radius r. c. ​r 2 1 2",
       "options": {
-        "a": "1.5 r2",
-        "b": "2.5 r2",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "3 r2"
+        "a": "img/papers/2023_2023-07-20_shift-1_english/q63_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-1_english/q63_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-1_english/q63_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-1_english/q63_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1199,13 +1206,19 @@
       "correct_answer": "a",
       "explanation": "Formula used: Area of an arc = θ/360 × πr2 . θ = arc / radius Calculation: Here the arc = 3r So, θ = 3r / r ⇒ 3 The area of the sector OAB is, ⇒ 3/360 × 180 × r2 ⇒ 3/2 r2= 1.5 r2.",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "In the given figure, the length of arc AB is equal to 3 times radius r of the circle. Find the area of sector OAB in terms of radius r.",
-      "question_image": "img/papers/2023_2023-07-20_shift-1_english/q63_question.png"
+      "text_html": "In the given figure, the length of arc AB is equal to 3 times radius r of the circle. Find the area of sector OAB in terms of radius r. c. ​r 2 1 2",
+      "question_image": "img/papers/2023_2023-07-20_shift-1_english/q63_question.png",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-20_shift-1_english/q63_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-1_english/q63_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-1_english/q63_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-1_english/q63_opt_d.png"
+      }
     },
     {
       "id": 64,
       "section": "quant",
-      "text": "The average age of a group of friends is 27 years. If 4 new friends whose average age is 25 years join them, the average age of the entire group becomes 26 years. How many people were there in the group initially? ​r 2 1 2",
+      "text": "The average age of a group of friends is 27 years. If 4 new friends whose average age is 25 years join them, the average age of the entire group becomes 26 years. How many people were there in the group initially?",
       "options": {
         "a": "3",
         "b": "4",
@@ -1218,17 +1231,17 @@
       "correct_answer": "b",
       "explanation": "Given: The average age of a group of friends is 27 years. If 4 new friends whose average age is 25 years join them, the average age of the entire group becomes 26 years. Calculation:- Let's denote the initial number of friends in the group as \"N\". The sum of the ages of the initial N friends = 27N. After 4 new friends join the group, the average age becomes 26 years. Now, the total sum of ages of the entire group after the 4 new friends join, ⇒ 26 (N + 4). According to this question, ⇒ 27N + 4 ×",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "The average age of a group of friends is 27 years. If 4 new friends whose average age is 25 years join them, the average age of the entire group becomes 26 years. How many people were there in the group initially? ​r 2 1 2"
+      "text_html": "The average age of a group of friends is 27 years. If 4 new friends whose average age is 25 years join them, the average age of the entire group becomes 26 years. How many people were there in the group initially?"
     },
     {
       "id": 65,
       "section": "quant",
-      "text": "Simplify the expression , provided (1 + m) ≠ 0.",
+      "text": "Simplify the expression , provided (1 + m) ≠ 0. a. b. ​ (1+m)2 1 −m 2 2 ​ 1−m 1+m ​ 1+m 1−m",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "0",
-        "d": "1"
+        "a": "img/papers/2023_2023-07-20_shift-1_english/q65_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-1_english/q65_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-1_english/q65_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-1_english/q65_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1236,7 +1249,13 @@
       "correct_answer": "b",
       "explanation": "Calculation: ⇒ (1+m)(1-m) / (1+m)2 ⇒ ∴ The correct option is 2",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Simplify the expression , provided (1 + m) ≠ 0."
+      "text_html": "Simplify the expression , provided (1 + m) ≠ 0. a. b. ​ (1+m)2 1 −m 2 2 ​ 1−m 1+m ​ 1+m 1−m",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-20_shift-1_english/q65_opt_a.png",
+        "b": "img/papers/2023_2023-07-20_shift-1_english/q65_opt_b.png",
+        "c": "img/papers/2023_2023-07-20_shift-1_english/q65_opt_c.png",
+        "d": "img/papers/2023_2023-07-20_shift-1_english/q65_opt_d.png"
+      }
     },
     {
       "id": 66,
@@ -1259,7 +1278,7 @@
     {
       "id": 67,
       "section": "quant",
-      "text": "If (a3 + b3 + c3 - 3abc) = 405, and (a + b + c) = 15, find the value of (a - b)2 + (b - c)2+(c - a)2. ​ (1+m)2 1 −m 2 2 ​ 1−m 1+m ​ 1+m 1−m",
+      "text": "If (a3 + b3 + c3 - 3abc) = 405, and (a + b + c) = 15, find the value of (a - b)2 + (b - c)2+(c - a)2.",
       "options": {
         "a": "27",
         "b": "54",
@@ -1272,7 +1291,7 @@
       "correct_answer": "b",
       "explanation": "Given: (a3 + b3 + c3 - 3abc) = 405, and (a + b + c) = 15 Concept used: (a3 + b3 + c3 - 3abc) = 1/2 (a + b + c) (a - b)2 + (b - c)2+(c - a)2. Calculation: (a3 + b3 + c3 - 3abc) = 1/2 (a + b + c) (a - b)2 + (b - c)2 +(c - a)2 . ⇒ 405 = 1/2 × 15 (a - b)2 + (b - c)2 +(c - a)2 . ⇒ (a - b)2 + (b - c)2 +(c - a)2 . = 810 / 15 ⇒ (a - b)2 + (b - c)2 +(c - a)2 = 54 ∴ The correct option is 2",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "If (a3 + b3 + c3 - 3abc) = 405, and (a + b + c) = 15, find the value of (a - b)2 + (b - c)2+(c - a)2. ​ (1+m)2 1 −m 2 2 ​ 1−m 1+m ​ 1+m 1−m"
+      "text_html": "If (a3 + b3 + c3 - 3abc) = 405, and (a + b + c) = 15, find the value of (a - b)2 + (b - c)2+(c - a)2."
     },
     {
       "id": 68,
@@ -1362,14 +1381,14 @@
       "correct_answer": "d",
       "explanation": "Calculation: The percentage of candidates that qualified from Goa over those that appeared from Goa in 2012 ⇒ (810/7800) × 100 = 10.38 The percentage of candidates that qualified from Goa over those that appeared from Goa in 2013 ⇒ (800/7500) × 100 = 10.66 The percentage of candidates that qualified from Goa over those that appeared from Goa in 2014 ⇒ (920/8800) × 100 = 10.45 The percentage of candidates that qualified from Goa over those that appeared from Goa in 2015 ⇒ (850/7200) × 100 = 11.80",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "Study the given table and answer the question that follows. The table shows the number of candidates who appeared (App), qualified (Qual) and were selected (Sel) in a competitive examination from four states Delhi, Goa, Karnataka, and Maharashtra over the years 2012 to 2016. -0.5) Years Delhi Goa Karnataka Maharashtra App Qual Sel App Qual Sel App Qual Sel App Qual Sel 2012 8000 850 94 7800 810 82 7500 720 78 8200 680 85 2013 4800 500 48 7500 800 65 5600 620 85 6800 600 70 2014 9500 850 90 8800 920 86 7000 650 70 7800 720 84 2015 9000 800 70 7200 850 75 8500 950 80 5700 485 60 2016 7500 640 82 7400 560 70 4800 400 48 6500 525 65 The percentage of candidates that qualified from Goa over those that appeared from Goa is highest in the year ______."
+      "text_html": "Study the given table and answer the question that follows. The table shows the number of candidates who appeared (App), qualified (Qual) and were selected (Sel) in a competitive examination from four states Delhi, Goa, Karnataka, and Maharashtra over the years<table class=\"question-table\"><thead><tr><th>Col 1</th><th>Col 2</th><th>Col 3</th><th>Col 4</th><th>Col 5</th><th>Col 6</th><th>Col 7</th><th>Col 8</th><th>Col 9</th><th>Col 10</th><th>Col 11</th><th>Col 12</th><th>Col 13</th></tr></thead><tbody><tr><td>2012</td><td>8000</td><td>850</td><td>94</td><td>7800</td><td>810</td><td>82</td><td>7500</td><td>720</td><td>78</td><td>8200</td><td>680</td><td>85</td></tr><tr><td>2013</td><td>4800</td><td>500</td><td>48</td><td>7500</td><td>800</td><td>65</td><td>5600</td><td>620</td><td>85</td><td>6800</td><td>600</td><td>70</td></tr><tr><td>2014</td><td>9500</td><td>850</td><td>90</td><td>8800</td><td>920</td><td>86</td><td>7000</td><td>650</td><td>70</td><td>7800</td><td>720</td><td>84</td></tr><tr><td>2015</td><td>9000</td><td>800</td><td>70</td><td>7200</td><td>850</td><td>75</td><td>8500</td><td>950</td><td>80</td><td>5700</td><td>485</td><td>60</td></tr><tr><td>2016</td><td>7500</td><td>640</td><td>82</td><td>7400</td><td>560</td><td>70</td><td>4800</td><td>400</td><td>48</td><td>6500</td><td>525</td><td>65</td></tr></tbody></table><br>The percentage of candidates that qualified from Goa over those that appeared from Goa is highest in the year ______."
     },
     {
       "id": 73,
       "section": "quant",
-      "text": "A sum of money becomes of itself in 2 years at a certain rate of simple interest. The rate per annum is: ​7 8 6 ​% 7 3",
+      "text": "A sum of money becomes of itself in 2 years at a certain rate of simple interest. The rate per annum is: a. ​7 8 6 ​% 7 3 b. c. d. 8 ​% 7 1 7 ​% 7 1 7 ​% 7 3",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-20_shift-1_english/q73_opt_a.png",
         "b": "[Image/Figure option — refer to original paper PDF]",
         "c": "[Image/Figure option — refer to original paper PDF]",
         "d": "[Image/Figure option — refer to original paper PDF]"
@@ -1380,7 +1399,10 @@
       "correct_answer": "c",
       "explanation": "Given: A sum of money becomes of itself in 2 years at a certain rate of simple interest Formula used: Simple interest = P × R × T / 100 [ P = principal, R = rate of interest, T = time] Calculation: ​7 8 Let,R =rate of interest Let principal is = P As per the formula, P/7 = P× R × 2 / 100 ⇒ R = 50/7 = ∴ The correct option is3",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "A sum of money becomes of itself in 2 years at a certain rate of simple interest. The rate per annum is: ​7 8 6 ​% 7 3"
+      "text_html": "A sum of money becomes of itself in 2 years at a certain rate of simple interest. The rate per annum is: a. ​7 8 6 ​% 7 3 b. c. d. 8 ​% 7 1 7 ​% 7 1 7 ​% 7 3",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-20_shift-1_english/q73_opt_a.png"
+      }
     },
     {
       "id": 74,
@@ -1403,7 +1425,7 @@
     {
       "id": 75,
       "section": "quant",
-      "text": "If one man or two women or three boys can finish a work in 121 days, then how many days will one man, one woman and one boy together take to finish the same work? 8 ​% 7 1 7 ​% 7 1 7 ​% 7 3",
+      "text": "If one man or two women or three boys can finish a work in 121 days, then how many days will one man, one woman and one boy together take to finish the same work?",
       "options": {
         "a": "66",
         "b": "55",
@@ -1416,7 +1438,7 @@
       "correct_answer": "a",
       "explanation": "Given: M or 2W or, 3B can finish a work = 121 days Concept used: (M1 × T1)/W1 = (M2 × T2)/W2 Where, M → Men T → Time W → Work Calculations: M = 2W ⇒ W = M/2 M = 3B ⇒ B = M/3 M + W + B ⇒ M + (M/3) + (M/2) ⇒ 11M/6 (M1 × T1)/W1 = (M2 × T2)/W2 ⇒ (1 × 121)/1 = ((11M/6) × T2)/1 ⇒ T2 = 66 days ∴ Time taken by one man, one woman and one boys together to finish the work is 66 days",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "If one man or two women or three boys can finish a work in 121 days, then how many days will one man, one woman and one boy together take to finish the same work? 8 ​% 7 1 7 ​% 7 1 7 ​% 7 3"
+      "text_html": "If one man or two women or three boys can finish a work in 121 days, then how many days will one man, one woman and one boy together take to finish the same work?"
     },
     {
       "id": 76,
@@ -1452,7 +1474,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is \"pious.\" Key Points The word 'nefarious' means wicked or criminal. (पापी, दुष्ट, अपराधी, अधर्मी, जघन्य) Example: That was a nefarious activity. \"Pious\" means devout or righteous. (धर्म में गहरा विश्‍वास करने या प्रदर्शित करने वाला; भक्त, धर्मपरायण) Example:She is a pious follower of the faith, never missing her prayers. In this context, the teacher did not stop the person from entering the hall because they could tell that their intentions were not wicked or criminal. The a",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Direction: Select the most appropriate ANTONYM of the word given in brackets to fill in the blank. The teacher could judge that his intentions were ______, (nefarious) so he was not stopped from entering the hall."
+      "text_html": "Direction: Select the most appropriate ANTONYM of the word given in brackets to fill in the blank. The teacher could judge that his intentions were ______, (<strong><u>nefarious</u></strong>) so he was not stopped from entering the hall."
     },
     {
       "id": 78,
@@ -1655,7 +1677,7 @@
     {
       "id": 89,
       "section": "english",
-      "text": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. family.",
+      "text": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. Both, Ratan and Moti were idlers and did not work.\nB. Their wives had introduced order and industry in the house.\nC. Ratan and Moti's wives would work hard and would earn the bread for their family.\nD. This made them lazier.",
       "options": {
         "a": "CDAB",
         "b": "ABDC",
@@ -1668,7 +1690,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"ACBD.\" Key Points Sentence A mentions that both Ratan and Moti were idlers and did not work. So, the first sentence must be A . Sentence C talks about how Ratan and Moti's wives would work hard and earn for their families. As C adds more information to the context of A, so C must follow A. Sentence B explains how their wives introduced order and industry in the house. So B must follow C. Sentence D states that this made Ratan and Moti even lazier. So, the last sentence mus",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. family.",
+      "text_html": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. Both, Ratan and Moti were idlers and did not work.<br>B. Their wives had introduced order and industry in the house.<br>C. Ratan and Moti&#x27;s wives would work hard and would earn the bread for their family.<br>D. This made them lazier.",
       "question_image": "img/papers/2023_2023-07-20_shift-1_english/q89_question.png"
     },
     {
@@ -1692,7 +1714,7 @@
     {
       "id": 91,
       "section": "english",
-      "text": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. being the real traditional medical professional. practitioners in African societies and to classify the extent to which each uses medicinal plants. intercept the evil deeds of a witch.",
+      "text": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. The first is the herbalist, who generally enjoys the prestige and reputation of being the real traditional medical professional.\nB. Over the years, I have come to distinguish three types of medical practitioners in African societies and to classify the extent to which each uses medicinal plants.\nC. Thirdly, the witch doctor, the practitioner who is credited with the ability to intercept the evil deeds of a witch.\nD. The second group represents the divine healers.",
       "options": {
         "a": "BDAC",
         "b": "BADC",
@@ -1705,11 +1727,8 @@
       "correct_answer": "b",
       "explanation": "The correct answer is \"BADC.\" Key Points The paragraph discusses three types of medical practitioners in African societies and their use of medicinal plants in sentence B. So, the first sentence must be B. Sentence A is discussing the first type, the herbalist, who is considered the traditional medical professional. So, A must follow B. Sentence D is discussing the second type, the divine healer, which is associated with religious or spiritual practices. So, D must follow A. Sentence C is discus",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. being the real traditional medical professional. practitioners in African societies and to classify the extent to which each uses medicinal plants. intercept the evil deeds of a witch.",
-      "option_images": {
-        "c": "img/papers/2023_2023-07-20_shift-1_english/q91_opt_c.png",
-        "d": "img/papers/2023_2023-07-20_shift-1_english/q91_opt_d.png"
-      }
+      "text_html": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. The first is the herbalist, who generally enjoys the prestige and reputation of being the real traditional medical professional.<br>B. Over the years, I have come to distinguish three types of medical practitioners in African societies and to classify the extent to which each uses medicinal plants.<br>C. Thirdly, the witch doctor, the practitioner who is credited with the ability to intercept the evil deeds of a witch.<br>D. The second group represents the divine healers.",
+      "question_image": "img/papers/2023_2023-07-20_shift-1_english/q91_question.png"
     },
     {
       "id": 92,
@@ -1763,7 +1782,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is \"ramify.\" Key Points The word \"sever\" means to cut or separate something from the main body. (किसी वस्‍तु के दो टुकड़े करना; किसी वस्‍तु को काट देना) Example:The builders accidentally sever a water pipe. \"Ramify\" means to branch out or divide into smaller parts. (छोटे भागों में शाखा लगाना या बाँटना) Example: Younger branches of the family moved beyond the parish boundaries and ramified the surname widely. In this context, the hunter only managed to cut off the paw of the wo",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the underlined word. The hunter drew his bow, but only managed to sever the paw of the wolf before the wolf ran off."
+      "text_html": "Select the most appropriate synonym of the underlined word. The hunter drew his bow, but only managed to <strong><u>sever</u></strong> the paw of the wolf before the wolf ran off."
     },
     {
       "id": 95,

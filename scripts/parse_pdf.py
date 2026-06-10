@@ -203,7 +203,9 @@ def parse_questions(text: str) -> list[dict]:
     section_idx = 0
     questions: list[dict] = []
     current_q: dict | None = None
-    option_pattern = re.compile(r"^([a-d])\.\s*(.*)", re.I)
+    option_pattern = re.compile(r"^([a-d])\.\s*(.*)")  # lowercase only — A. B. C. D. are jumbled sentences
+    jumbled_para = re.compile(r"^([A-D])\.\s+.+")
+    jumbled_parts = re.compile(r"^([P-S])\)\s+.+")
 
     lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
     skip_patterns = [
@@ -254,6 +256,9 @@ def parse_questions(text: str) -> list[dict]:
                 continue
 
         if current_q:
+            if jumbled_para.match(line) or jumbled_parts.match(line):
+                current_q["text"] += "\n" + line
+                continue
             opt_m = option_pattern.match(line)
             if opt_m:
                 letter = opt_m.group(1).lower()
@@ -261,9 +266,8 @@ def parse_questions(text: str) -> list[dict]:
                 if not opt_text:
                     opt_text = "[Image/Figure option — refer to original paper PDF]"
                 current_q["options"][letter] = opt_text
-            elif not option_pattern.match(line) and line != "(+2, -0.5)":
-                if line != "(+2, -0.5)" and not line.startswith("(+"):
-                    current_q["text"] += " " + line
+            elif line != "(+2, -0.5)" and not line.startswith("(+"):
+                current_q["text"] += " " + line
 
     if current_q:
         questions.append(current_q)

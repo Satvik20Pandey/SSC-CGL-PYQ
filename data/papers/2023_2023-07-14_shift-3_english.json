@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13- Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (9, 3, 30) (10, 3, 33)",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13- Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (9, 3, 30) (10, 3, 33) Pancakes",
       "options": {
         "a": "(12, 3, 39)",
         "b": "(9, 7, 98)",
@@ -56,14 +56,14 @@
       "correct_answer": "a",
       "explanation": "The logic followed here is: Logic: (First number number + 1) × Second number = Third number (9, 3, 30) → (9 + 1) × 3 = 10 × 3 = 30 (10, 3, 33) → (10 + 1) × 3 = 11 × 3 = 33 Similarly, (12, 3, 39) → (12 + 1) × 3 = 13 × 3 = 39 Hence, '(12, 3, 39)' is the correct answer.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13- Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (9, 3, 30) (10, 3, 33)"
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13- Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (9, 3, 30) (10, 3, 33) Pancakes"
     },
     {
       "id": 2,
       "section": "reasoning",
       "text": "Select the figure that will replace the question mark (?) in the following figure series.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q2_opt_a.png",
         "b": "img/papers/2023_2023-07-14_shift-3_english/q2_opt_b.png",
         "c": "img/papers/2023_2023-07-14_shift-3_english/q2_opt_c.png",
         "d": "img/papers/2023_2023-07-14_shift-3_english/q2_opt_d.png"
@@ -79,13 +79,14 @@
       "option_images": {
         "b": "img/papers/2023_2023-07-14_shift-3_english/q2_opt_b.png",
         "c": "img/papers/2023_2023-07-14_shift-3_english/q2_opt_c.png",
-        "d": "img/papers/2023_2023-07-14_shift-3_english/q2_opt_d.png"
+        "d": "img/papers/2023_2023-07-14_shift-3_english/q2_opt_d.png",
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q2_opt_a.png"
       }
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Which of the following terms will replace the question mark (?) in the given series? PGLT, RHNU, TIPV, VJRW, ?",
+      "text": "Which of the following terms will replace the question mark (?) in the given series? PGLT, RHNU, TIPV, VJRW, ? Panicked",
       "options": {
         "a": "WKUX",
         "b": "XLTX",
@@ -98,12 +99,12 @@
       "correct_answer": "d",
       "explanation": "The logic followed here is: Hence, 'XKTX' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which of the following terms will replace the question mark (?) in the given series? PGLT, RHNU, TIPV, VJRW, ?"
+      "text_html": "Which of the following terms will replace the question mark (?) in the given series? PGLT, RHNU, TIPV, VJRW, ? Panicked"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. R _ _ ODRMN _ _ _ MN _ DR _ NO _",
+      "text": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. R _ _ ODRMN _ _ _ MN _ DR _ NO _ Pancreas",
       "options": {
         "a": "MNODROMD",
         "b": "MNODRODM",
@@ -116,7 +117,7 @@
       "correct_answer": "a",
       "explanation": "1. MNODROMD → R M N OD / RMN O D / R MN O D / R M NO D 2. MNODRODM → R M N OD / RMN O D / R MN O D / R D NO M 3. NMODROMD → R N M OD / RMN O D / R MN O D / R M NO D 4. MNDOROMD → R M N OD / RMN D O / R MN O D / R M NO D In option 1, RMNOD is repeated. Hence, ‘MNODROMD’ is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. R _ _ ODRMN _ _ _ MN _ DR _ NO _"
+      "text_html": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. R _ _ ODRMN _ _ _ MN _ DR _ NO _ Pancreas"
     },
     {
       "id": 5,
@@ -135,23 +136,17 @@
       "explanation": "The figure that will replace the question mark (?) in the following figure series is: In the below given figure, the arrangement changes its position by rotating 90° clockwise. In the below given figure, the arrangement changes its position by rotating 90 ° anti- cloc kwise. Hence, ‘option 1’ is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
-      "question_image": "img/papers/2023_2023-07-14_shift-3_english/q5_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-14_shift-3_english/q5_opt_a.png",
-        "b": "img/papers/2023_2023-07-14_shift-3_english/q5_opt_b.png",
-        "c": "img/papers/2023_2023-07-14_shift-3_english/q5_opt_c.png",
-        "d": "img/papers/2023_2023-07-14_shift-3_english/q5_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-14_shift-3_english/q5_question.png"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (12, 8, 80) (16, 10, 131)",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (12, 8, 80) (16, 10, 131) Panther",
       "options": {
-        "a": "(14, 12, 126)",
-        "b": "(13, 4, 160)",
-        "c": "(9, 6, 54)",
-        "d": "(11, 5, 55)"
+        "a": "1, 4, 2, 3, 5, 6",
+        "b": "4, 1, 2, 3, 5, 6",
+        "c": "1, 4, 2, 3, 6, 5",
+        "d": "2, 1, 4, 3, 6, 5"
       },
       "marks": 2,
       "negative": 0.5,
@@ -159,7 +154,7 @@
       "correct_answer": "c",
       "explanation": "The logic followed here is: Logic: (First number)2 - (Second number ÷ 2)3 = Third number (12, 8, 80) → 122 - (8 ÷ 2)3 = 144 - 43 = 144 - 64 = 80 (16, 10, 131) → 162 - (10 ÷ 2)3 = 256 - 53 = 256 - 125 = 131 Similarly, (9, 6, 54) → 92 - (6 ÷ 2)3 = 81 - 33 = 81 - 27 = 54 Hence, '(9, 6, 54)' is the correct answer.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (12, 8, 80) (16, 10, 131)"
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (12, 8, 80) (16, 10, 131) Panther"
     },
     {
       "id": 8,
@@ -200,7 +195,7 @@
     {
       "id": 10,
       "section": "reasoning",
-      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. MOC : MKW :: SEL : GUN :: DKR : ?",
+      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. MOC : MKW :: SEL : GUN :: DKR : ? Answer: c Hence, 'VOH' is the correct answer.",
       "options": {
         "a": "VNH",
         "b": "VOG",
@@ -213,12 +208,12 @@
       "correct_answer": "c",
       "explanation": "The logic followed here is: Similarly, Hence, 'VOH' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. MOC : MKW :: SEL : GUN :: DKR : ?"
+      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. MOC : MKW :: SEL : GUN :: DKR : ? Answer: c Hence, &#x27;VOH&#x27; is the correct answer."
     },
     {
       "id": 11,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-14_shift-3_english/q11_opt_a.png",
         "b": "img/papers/2023_2023-07-14_shift-3_english/q11_opt_b.png",
@@ -231,14 +226,8 @@
       "correct_answer": "c",
       "explanation": "The correct mirror image of the given figure when the mirror is placed at MN is shown below: Hence, 'option 3' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
-      "question_image": "img/papers/2023_2023-07-14_shift-3_english/q11_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-14_shift-3_english/q11_opt_a.png",
-        "b": "img/papers/2023_2023-07-14_shift-3_english/q11_opt_b.png",
-        "c": "img/papers/2023_2023-07-14_shift-3_english/q11_opt_c.png",
-        "d": "img/papers/2023_2023-07-14_shift-3_english/q11_opt_d.png"
-      }
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-14_shift-3_english/q11_question.png"
     },
     {
       "id": 12,
@@ -369,7 +358,7 @@
     {
       "id": 19,
       "section": "reasoning",
-      "text": "If, 'C @ S' means 'C is the father of S', 'C * S' means 'C is the brother of S', 'C # S' means 'C is the sister of S', 'C $ S' means 'C is the daughter of S', 'C = S' means 'C is the mother of S', then how is Z related to Q in the following expression? Q $ R @ S * T $ Z",
+      "text": "If, 'C @ S' means 'C is the father of S', 'C * S' means 'C is the brother of S', 'C # S' means 'C is the sister of S', 'C $ S' means 'C is the daughter of S', 'C = S' means 'C is the mother of S', then how is Z related to Q in the following expression? Q $ R @ S * T $ Z Answer: b Clearly, Z is mother of Q. Hence, ‘Mother’ is the correct answer.",
       "options": {
         "a": "Brother's wife",
         "b": "Mother",
@@ -382,7 +371,7 @@
       "correct_answer": "b",
       "explanation": "C is Symbol @ * # $ = Meaning Father Brother Sister Daughter Mother to S Q Z → Q is daughter of R, R is father of S, S is brother of T, T is daughter of Z By using the symbols in the table given below, we can draw the following family tree: R@S ∗T Clearly, Z is mother of Q. Hence, ‘Mother’ is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "If, &#x27;C @ S&#x27; means &#x27;C is the father of S&#x27;, &#x27;C * S&#x27; means &#x27;C is the brother of S&#x27;, &#x27;C # S&#x27; means &#x27;C is the sister of S&#x27;, &#x27;C $ S&#x27; means &#x27;C is the daughter of S&#x27;, &#x27;C = S&#x27; means &#x27;C is the mother of S&#x27;, then how is Z related to Q in the following expression? Q $ R @ S * T $ Z"
+      "text_html": "If, &#x27;C @ S&#x27; means &#x27;C is the father of S&#x27;, &#x27;C * S&#x27; means &#x27;C is the brother of S&#x27;, &#x27;C # S&#x27; means &#x27;C is the sister of S&#x27;, &#x27;C $ S&#x27; means &#x27;C is the daughter of S&#x27;, &#x27;C = S&#x27; means &#x27;C is the mother of S&#x27;, then how is Z related to Q in the following expression? Q $ R @ S * T $ Z Answer: b Clearly, Z is mother of Q. Hence, ‘Mother’ is the correct answer."
     },
     {
       "id": 20,
@@ -423,12 +412,12 @@
     {
       "id": 22,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given figure when the mirror is placed at AB.",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at AB. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-14_shift-3_english/q22_opt_a.png",
         "b": "img/papers/2023_2023-07-14_shift-3_english/q22_opt_b.png",
         "c": "img/papers/2023_2023-07-14_shift-3_english/q22_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-14_shift-3_english/q22_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -436,12 +425,13 @@
       "correct_answer": "c",
       "explanation": "The correct mirror image of the given figure when the mirror is placed at AB is shown below: Hence, 'option 3' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at AB.",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at AB. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-14_shift-3_english/q22_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-14_shift-3_english/q22_opt_a.png",
         "b": "img/papers/2023_2023-07-14_shift-3_english/q22_opt_b.png",
-        "c": "img/papers/2023_2023-07-14_shift-3_english/q22_opt_c.png"
+        "c": "img/papers/2023_2023-07-14_shift-3_english/q22_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-3_english/q22_opt_d.png"
       }
     },
     {
@@ -465,9 +455,9 @@
     {
       "id": 24,
       "section": "reasoning",
-      "text": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure:",
+      "text": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure: a. b. c. d.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q24_opt_a.png",
         "b": "img/papers/2023_2023-07-14_shift-3_english/q24_opt_b.png",
         "c": "img/papers/2023_2023-07-14_shift-3_english/q24_opt_c.png",
         "d": "img/papers/2023_2023-07-14_shift-3_english/q24_opt_d.png"
@@ -478,18 +468,19 @@
       "correct_answer": "a",
       "explanation": "The answer figures which is the exact mirror image of the given problem figure when the mirror is held at the right side is: Hence, 'option 1' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure:",
+      "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure: a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-14_shift-3_english/q24_question.png",
       "option_images": {
         "b": "img/papers/2023_2023-07-14_shift-3_english/q24_opt_b.png",
         "c": "img/papers/2023_2023-07-14_shift-3_english/q24_opt_c.png",
-        "d": "img/papers/2023_2023-07-14_shift-3_english/q24_opt_d.png"
+        "d": "img/papers/2023_2023-07-14_shift-3_english/q24_opt_d.png",
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q24_opt_a.png"
       }
     },
     {
       "id": 25,
       "section": "reasoning",
-      "text": "Two different positions of the same dice have different colours - White, Red, Blue, Yellow, Green and Black - written on it. Identify the colour on the face opposite the face showing 'Blue'.",
+      "text": "Two different positions of the same dice have different colours - White, Red, Blue, Yellow, Green and Black - written on it. Identify the colour on the face opposite the face showing 'Blue'. General Awareness",
       "options": {
         "a": "White",
         "b": "Black",
@@ -502,7 +493,7 @@
       "correct_answer": "b",
       "explanation": "As Red and White are the common faces on both the dice, the remaining faces Black and Blue are opposite to each other. Hence, ‘Black’ is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Two different positions of the same dice have different colours - White, Red, Blue, Yellow, Green and Black - written on it. Identify the colour on the face opposite the face showing &#x27;Blue&#x27;.",
+      "text_html": "Two different positions of the same dice have different colours - White, Red, Blue, Yellow, Green and Black - written on it. Identify the colour on the face opposite the face showing &#x27;Blue&#x27;. General Awareness",
       "question_image": "img/papers/2023_2023-07-14_shift-3_english/q25_question.png"
     },
     {
@@ -940,7 +931,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "The suitability of post tensioning is good for:",
+      "text": "The suitability of post tensioning is good for: Quantitative Aptitude",
       "options": {
         "a": "edge spans",
         "b": "break spans",
@@ -953,17 +944,17 @@
       "correct_answer": "c",
       "explanation": "The correct answer is longs spans. Key Points Post tensioning is a construction technique that involves the use of high- strength steel strands or cables to reinforce concrete structures. The suitability of post tensioning depends on various factors such as span length, design requirements, and construction constraints. Post tensioning allows for longer spans to be achieved without the need for intermediate supports. This is because the high-strength steel cables can provide the necessary tensil",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "The suitability of post tensioning is good for:"
+      "text_html": "The suitability of post tensioning is good for: Quantitative Aptitude"
     },
     {
       "id": 51,
       "section": "quant",
       "text": "Virat can complete a work in 30 days and Daniel is 60% more efficient than Virat to complete the same work. Find the total time taken by Daniel to complete the work.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q51_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-3_english/q51_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-3_english/q51_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-3_english/q51_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -971,7 +962,13 @@
       "correct_answer": "b",
       "explanation": "Given Daniel is 60% more efficient than Virat. Virat can complete a work in 30 days. Concept Efficiency is inversely related to time. Work done = efficiency × time Calculation Let the efficiency of Virat is 100 So, the efficiency of Daniel is 160 The ratio of efficiency, Virat: Daniel = 100: 160 ⇒ 5 : 8 It is inversely related to time Ratio of time = 8 : 5 8 : 5 = 30 : x So, 8 → 30 days then 1 → 30/8 days ⇒ 5 = x → 150/8 days = 75/4 = 18(3/4) days Daniel can complete a work in 18(3/4) days.",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "Virat can complete a work in 30 days and Daniel is 60% more efficient than Virat to complete the same work. Find the total time taken by Daniel to complete the work."
+      "text_html": "Virat can complete a work in 30 days and Daniel is 60% more efficient than Virat to complete the same work. Find the total time taken by Daniel to complete the work.",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q51_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-3_english/q51_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-3_english/q51_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-3_english/q51_opt_d.png"
+      }
     },
     {
       "id": 52,
@@ -994,12 +991,12 @@
     {
       "id": 53,
       "section": "quant",
-      "text": "If sin 23° = , then the value of sec 23° - sin 67° is __________. 16 ​ days 5 3 18 ​ days 4 3 19 ​ days 3 5 17 ​ days 3 5 ​b a ​ b ​ b +a 2 2 a2 ​ b ​ b −a 2 2 a2 ​ ab b −a 2 2 ​ ​ b −a 2 2 a2",
+      "text": "If sin 23° = , then the value of sec 23° - sin 67° is __________.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q53_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-3_english/q53_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-3_english/q53_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-3_english/q53_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1007,7 +1004,14 @@
       "correct_answer": "b",
       "explanation": "Given: sin 23° = a/b Concepts used: In a right-angled triangle, applying Pythagoras Theorem, H2 = P2 + B2 ⇒ P2 = H2 – B2 P → Perpendicular, B → base, H → Hypotenuse of right-angled triangle sinθ = P/H cosθ = B/H tanθ = P/B Calculation: sin23° = P/H = a/b On comparing, ⇒ P = a units and H = b units Using Pythagoras' Theorem, ⇒ B2 = H2 – P2 ⇒ B2 = b2 – a2 ⇒ B = √b2 – a2 ⇒ sec23° = H/B = b/√b2 – a2 ⇒ Cos23° = sin67° = √b2 – a2 /b sec 23° - sin 67° ⇒ b / √b2 – a2 - √b2 – a2 /b sec 23° - sin 67° ⇒ Th",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If sin 23° = , then the value of sec 23° - sin 67° is __________. 16 ​ days 5 3 18 ​ days 4 3 19 ​ days 3 5 17 ​ days 3 5 ​b a ​ b ​ b +a 2 2 a2 ​ b ​ b −a 2 2 a2 ​ ab b −a 2 2 ​ ​ b −a 2 2 a2"
+      "text_html": "If sin 23° = , then the value of sec 23° - sin 67° is __________.",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q53_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-3_english/q53_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-3_english/q53_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-3_english/q53_opt_d.png"
+      },
+      "question_image": "img/papers/2023_2023-07-14_shift-3_english/q53_question.png"
     },
     {
       "id": 54,
@@ -1048,10 +1052,10 @@
     {
       "id": 56,
       "section": "quant",
-      "text": "In an office, a typing work can be finished by Monika in 6 hours, Anita in 8 hours and Manju in 5 hours if they work alone. How much time (in hours) will they take if they work together? 3 ​ 59 3 2 ​ 59 2",
+      "text": "In an office, a typing work can be finished by Monika in 6 hours, Anita in 8 hours and Manju in 5 hours if they work alone. How much time (in hours) will they take if they work together? a. b. 3 ​ 59 3 2 ​ 59 2 c. d. 2 ​5 2 2 ​ 57 2",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q56_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-3_english/q56_opt_b.png",
         "c": "[Image/Figure option — refer to original paper PDF]",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
@@ -1061,7 +1065,11 @@
       "correct_answer": "b",
       "explanation": "Given: Monika can do the work in 6 days Anita can do the work in 8 days Manju can do the work in 5 days Formula used: Work done = Time taken × Efficiency Time taken ∝ 1/Efficiency Calculation: 1st day work by A = 1/6 2nd day work by B = 1/8 3rd day work by C = 1/5 Work completed in 1 day working together: ⇒ 1/6 + 1/8 + 1/5 ⇒ (20 + 15 + 24)/120 = 59/120 Time taken to complete the work ⇒ 120/59 ⇒ 2(2/59) The entire work be finished in 2(2/59) days. Alternate Method Time Total work (LCM of time) Ef",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "In an office, a typing work can be finished by Monika in 6 hours, Anita in 8 hours and Manju in 5 hours if they work alone. How much time (in hours) will they take if they work together? 3 ​ 59 3 2 ​ 59 2"
+      "text_html": "In an office, a typing work can be finished by Monika in 6 hours, Anita in 8 hours and Manju in 5 hours if they work alone. How much time (in hours) will they take if they work together? a. b. 3 ​ 59 3 2 ​ 59 2 c. d. 2 ​5 2 2 ​ 57 2",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q56_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-3_english/q56_opt_b.png"
+      }
     },
     {
       "id": 57,
@@ -1102,7 +1110,7 @@
     {
       "id": 59,
       "section": "quant",
-      "text": "Two friends P and Q simultaneously start running from same point around a circular track. They run in the same direction. P runs at 6 m/sec and Q runs at b m/sec. If they cross each other at exactly two points on the 2 ​5 2 2 ​ 57 2 circular track and b is a natural number less than 6, then how many values can b take?",
+      "text": "Two friends P and Q simultaneously start running from same point around a circular track. They run in the same direction. P runs at 6 m/sec and Q runs at b m/sec. If they cross each other at exactly two points on the circular track and b is a natural number less than 6, then how many values can b take?",
       "options": {
         "a": "3",
         "b": "1",
@@ -1115,7 +1123,7 @@
       "correct_answer": "b",
       "explanation": "Given P runs at 6 m/sec and Q runs at b m/sec. they cross each other at exactly two points on the circular track and b is a natural number less than 6. Formula used Time = Distance/relative speed When running in the same direction, relative speed = a - b. Calculation Let track length be equal to T. Time taken to meet for the first time = T/(6 - b) or T/(b - 6) Time taken for a lap for A = T/6 Time taken for a lap for B = T/b The first meeting is planned to take place at the specified starting po",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "Two friends P and Q simultaneously start running from same point around a circular track. They run in the same direction. P runs at 6 m/sec and Q runs at b m/sec. If they cross each other at exactly two points on the 2 ​5 2 2 ​ 57 2 circular track and b is a natural number less than 6, then how many values can b take?"
+      "text_html": "Two friends P and Q simultaneously start running from same point around a circular track. They run in the same direction. P runs at 6 m/sec and Q runs at b m/sec. If they cross each other at exactly two points on the circular track and b is a natural number less than 6, then how many values can b take?"
     },
     {
       "id": 60,
@@ -1230,10 +1238,10 @@
       "section": "quant",
       "text": "If = 15 and = 16, then the value of sin2β is ___________.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q66_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-3_english/q66_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-3_english/q66_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-3_english/q66_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1241,17 +1249,23 @@
       "correct_answer": "d",
       "explanation": "Given = 15 = 16 Calculation Sec α = cos β/15 ......(1) sin β = 16 × Sec α .....(2) Putting the value of eq (1) in eq (2) ⇒ sin β = 16 × cos β/15 ⇒ sin β/ cos β = 16/ 15 ⇒ P /B = 16/ 15 sin2β = P2/H2 H2 = P2 + B2 H2 = 256 + 225 H2 = 481 ​ sec α cos β ​ sec α sin β sin2 β = 256 /481 The value is 256/481.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If = 15 and = 16, then the value of sin2β is ___________."
+      "text_html": "If = 15 and = 16, then the value of sin2β is ___________.",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q66_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-3_english/q66_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-3_english/q66_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-3_english/q66_opt_d.png"
+      }
     },
     {
       "id": 67,
       "section": "quant",
       "text": "What is the value of sin 30° + cos 30° + tan 30°",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q67_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-3_english/q67_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-3_english/q67_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-3_english/q67_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1259,17 +1273,23 @@
       "correct_answer": "a",
       "explanation": "Formula used sin 30° = 1/2 cos 30° = √3/2 tan 30° = 1/√ 3 Calculation sin 30° + cos 30° + tan 30° = 1/2 + √3/2 + 1/ √ 3 ⇒ (√3 + 3 + 2)/2 √ 3 ⇒ The value is",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "What is the value of sin 30° + cos 30° + tan 30°"
+      "text_html": "What is the value of sin 30° + cos 30° + tan 30°",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q67_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-3_english/q67_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-3_english/q67_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-3_english/q67_opt_d.png"
+      }
     },
     {
       "id": 68,
       "section": "quant",
       "text": "If sec2 θ + tan2 θ = , then the value of sec4 θ - tan4 θ is: ​ sec α cos β ​ sec α sin β ​ 256 481 − ​ 256 481 − ​ 481 256 ​ 481 256 ​ 2 ​3 5+ ​3 ​ 2 ​3 5− ​3 ​ ​3 5+ ​3 ​ ​3 5− ​3 ​ 18 25",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q68_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-3_english/q68_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-3_english/q68_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-3_english/q68_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1277,7 +1297,13 @@
       "correct_answer": "d",
       "explanation": "Given: sec2 θ + tan2 θ = 25/18 Formula used: sec2 θ - tan2 θ = 1 ​ 2 ​3 5+ ​3 ​ 2 ​3 5+ ​3 (sec2 θ + tan2 θ)(sec2 θ - tan2 θ) = sec4 θ - tan4 θ Calculation ⇒ (sec2 θ + tan2 θ)( sec2 θ - tan2 θ) = sec4 θ - tan4 θ ⇒ 25/18 × 1 = sec4 θ - tan4 θ ⇒ sec4 θ - tan4 θ = 25/18 The value is 25/18.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If sec2 θ + tan2 θ = , then the value of sec4 θ - tan4 θ is: ​ sec α cos β ​ sec α sin β ​ 256 481 − ​ 256 481 − ​ 481 256 ​ 481 256 ​ 2 ​3 5+ ​3 ​ 2 ​3 5− ​3 ​ ​3 5+ ​3 ​ ​3 5− ​3 ​ 18 25"
+      "text_html": "If sec2 θ + tan2 θ = , then the value of sec4 θ - tan4 θ is: ​ sec α cos β ​ sec α sin β ​ 256 481 − ​ 256 481 − ​ 481 256 ​ 481 256 ​ 2 ​3 5+ ​3 ​ 2 ​3 5− ​3 ​ ​3 5+ ​3 ​ ​3 5− ​3 ​ 18 25",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q68_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-3_english/q68_opt_b.png",
+        "c": "img/papers/2023_2023-07-14_shift-3_english/q68_opt_c.png",
+        "d": "img/papers/2023_2023-07-14_shift-3_english/q68_opt_d.png"
+      }
     },
     {
       "id": 69,
@@ -1318,10 +1344,10 @@
     {
       "id": 71,
       "section": "quant",
-      "text": "Simplify the following expression. ​ 25 18 ​ 12 25 ​ 9 25 ​ 18 25 [ ​ × 34 85 ​ − 18 1 {( ​ ÷ 69 46 ​) − 135 27 ( ​ ÷ 129 86 ​)} of ​] 91 14 36 112",
+      "text": "Simplify the following expression. [ ​ × 34 85 ​ − 18 1 {( ​ ÷ 69 46 ​) − 135 27 ( ​ ÷ 129 86 ​)} of ​] 91 14 36 112",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q71_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-3_english/q71_opt_b.png",
         "c": "img/papers/2023_2023-07-14_shift-3_english/q71_opt_c.png",
         "d": "img/papers/2023_2023-07-14_shift-3_english/q71_opt_d.png"
       },
@@ -1331,11 +1357,14 @@
       "correct_answer": "d",
       "explanation": "Given : BODMAS Rule: Calculation : ⇒ [5/2 × 1/18 - {(2/3 × 5) - (2/3 × 13/2)} × 28/9 ⇒ [5/36 - {-1 } × 28/9 ⇒ [5/36 + 28/9 ⇒ (5 + 112)/36 ⇒ 117 /36 ⇒ 13 /4 ∴ The answer is 3(1/4).",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Simplify the following expression. ​ 25 18 ​ 12 25 ​ 9 25 ​ 18 25 [ ​ × 34 85 ​ − 18 1 {( ​ ÷ 69 46 ​) − 135 27 ( ​ ÷ 129 86 ​)} of ​] 91 14 36 112",
+      "text_html": "Simplify the following expression. [ ​ × 34 85 ​ − 18 1 {( ​ ÷ 69 46 ​) − 135 27 ( ​ ÷ 129 86 ​)} of ​] 91 14 36 112",
       "option_images": {
         "c": "img/papers/2023_2023-07-14_shift-3_english/q71_opt_c.png",
-        "d": "img/papers/2023_2023-07-14_shift-3_english/q71_opt_d.png"
-      }
+        "d": "img/papers/2023_2023-07-14_shift-3_english/q71_opt_d.png",
+        "a": "img/papers/2023_2023-07-14_shift-3_english/q71_opt_a.png",
+        "b": "img/papers/2023_2023-07-14_shift-3_english/q71_opt_b.png"
+      },
+      "question_image": "img/papers/2023_2023-07-14_shift-3_english/q71_question.png"
     },
     {
       "id": 72,
@@ -1358,7 +1387,7 @@
     {
       "id": 73,
       "section": "quant",
-      "text": "What is the central angle corresponding to the sector indicating the expenses incurred on Health? 3 ​5 1 3 ​4 3 3 ​2 1 3 ​4 1",
+      "text": "What is the central angle corresponding to the sector indicating the expenses incurred on Health?",
       "options": {
         "a": "72°",
         "b": "54°",
@@ -1371,7 +1400,7 @@
       "correct_answer": "d",
       "explanation": "Calculation: The central angle corresponding to the sector indicates the expenses incurred on Health: ⇒ 50000 → 360° ⇒ 15000 → (360°/50000) × 15000 ⇒ 15000 → 36 × 3 ⇒ 15000 → 108° The central angle corresponding to the sector indicates the expenses incurred on Health is 108 °.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "What is the central angle corresponding to the sector indicating the expenses incurred on Health? 3 ​5 1 3 ​4 3 3 ​2 1 3 ​4 1"
+      "text_html": "What is the central angle corresponding to the sector indicating the expenses incurred on Health?"
     },
     {
       "id": 74,
@@ -1430,7 +1459,7 @@
     {
       "id": 77,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. discrimination against women in a male-dominated society. right to human dignity and equality. C .In 'Shakespeare's Sister', Virginia Woolf explores the plight of women in society in England during the 15th and 16th centuries. against women.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. Through a subtle analysis, Woolf raises certain concerns regarding discrimination against women in a male-dominated society.\nB. It's also against the need for freedom of expression in women, and the right to human dignity and equality. C .In 'Shakespeare's Sister', Virginia Woolf explores the plight of women in society in England during the 15th and 16th centuries.\nD. It is against the denial of education to the girl-child and violence against women.",
       "options": {
         "a": "BACD",
         "b": "DCBA",
@@ -1443,7 +1472,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"CADB.\" Key Points The subject of the passage is regarding Virginia Woolf's 'Shakespeare's Sister.\" Thus, we will place the sentence C at the beginning of the passage. Virginia Woolf's essay 'Shakespeare's Sister' explores the challenges faced by women in a male-dominated society. Thus, sentence A will follow sentence C in the passage. Further in sentence D, Woolf's analysis raises concerns about discrimination against women, denial of education to girls, and violence again",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. discrimination against women in a male-dominated society. right to human dignity and equality. C .In &#x27;Shakespeare&#x27;s Sister&#x27;, Virginia Woolf explores the plight of women in society in England during the 15th and 16th centuries. against women.",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. Through a subtle analysis, Woolf raises certain concerns regarding discrimination against women in a male-dominated society.<br>B. It&#x27;s also against the need for freedom of expression in women, and the right to human dignity and equality. C .In &#x27;Shakespeare&#x27;s Sister&#x27;, Virginia Woolf explores the plight of women in society in England during the 15th and 16th centuries.<br>D. It is against the denial of education to the girl-child and violence against women.",
       "question_image": "img/papers/2023_2023-07-14_shift-3_english/q77_question.png"
     },
     {
@@ -1462,7 +1491,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"Misanthrope.\" Key Points Let us understand the meaning of the given words: Masochist: A person who enjoys pain or humiliation. Example: I'm not a masochist who wants to be bullied. Pervert: A person whose behavior is considered abnormal or deviant. Example: Jack is a pervert who likes to watch children through his window. Hermit: A person who lives in solitude, away from society. Example: Emily is a hermit who lives in a remote cabin in the mountains. Misanthrope is a noun",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. A person who hates and avoids other people"
+      "text_html": "Select <strong><u>the</u></strong> option that can be used as a one-word substitute for the given group of words. A person who hates and avoids other people"
     },
     {
       "id": 79,
@@ -1498,7 +1527,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is \"increase.\" Key Points Let us understand the meaning of the given and the marked words: The word 'curtail' means to reduce or limit something. Example: The power of the trade unions should not be curtailed. The opposite of 'curtail' is 'increase', which means to make something larger or more. Example: The population of the country continues to increase. Therefore, the most appropriate antonym to fill in the blank is 'increase'. Hence, the correct answer is option 3. Hinglis",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the most appropriate ANTONYM of the word given in brackets to fill in the blank. The gradual ___________ (curtail) in the expenditures made them tensed."
+      "text_html": "Select the most appropriate ANTONYM of the word given in brackets to fill in the blank. The gradual ___________ (<strong><u>curtail</u></strong>) in the expenditures made them tensed."
     },
     {
       "id": 81,
@@ -1516,7 +1545,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"Harmful.\" Key Points Let us understand the meaning of the given and the marked words: \"Insidious\" means something that is harmful or dangerous but is not easily noticeable. Example: The insidious virus spread silently among the population, causing widespread illness. Synonyms of insidious include treacherous, deceitful, and sneaky. \"Harmful\" means something likely to be damaging; injurious. Example: Fast food is harmful to your health. Thus, it is clear that the word \"harm",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. Insidious"
+      "text_html": "Select <strong><u>the</u></strong> most appropriate synonym of the given word. Insidious"
     },
     {
       "id": 82,
@@ -1534,7 +1563,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"Authentic.\" Key Points Let us understand the meaning of the given and the marked words: \"Spurious\" means fake or false. Example: The document seems spurious to me. \"Authentic\" means genuine or real. Example: Those evidences were authentic. The sentence suggests that the Picasso painting was not a real one, but a fake one that the thief was caught with. Therefore, the opposite or antonym of \"spurious\" would be \"authentic,\" which means that the painting is a genuine Picasso.",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the most appropriate ANTONYM of the underlined word in the given sentence. The thief was caught with a spurious Picasso painting."
+      "text_html": "Select <strong><u>the</u></strong> most appropriate ANTONYM of the underlined word in the given sentence. The thief was caught with a spurious Picasso painting."
     },
     {
       "id": 83,
@@ -1606,7 +1635,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is \"Mint.\" Key Points Let us understand the meaning of the given words: \"Hutch\" is a noun that means a cage or container for small animals like rabbits or guinea pigs. \"Hangar\" is a noun that means a large building where aircraft are kept. \"Mint\" is a noun that means a place where coins, medals, or tokens are made. It can also refer to the process of producing currency. Example: The new coins were made in the mint located in the city center. \"Monastery\" is a noun that means a ",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. A place where coins, medals, or tokens are made"
+      "text_html": "Select <strong><u>the</u></strong> option that can be used as a one-word substitute for the given group of words. A place where coins, medals, or tokens are made"
     },
     {
       "id": 87,
@@ -1696,7 +1725,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"Unsteady.\" Key Points Let us understand the meaning of the given and the marked words: The word 'staunch' means loyal or committed. (वफादार या प्रतिबद्ध) Example: She is a staunch supporter of the team. The antonym of 'staunch' is 'unsteady', which means unreliable or inconsistent. (अविश्वसनीय या असंगत) Example: I am a bit unsteady on my feet. Therefore, the correct answer is Option 4, Unsteady. Hence, the correct answer is option 4. Additional Information Option 1, Resolu",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the most appropriate ANTONYM of the underlined word in the given sentence. Israel has been a staunch ally of the United States."
+      "text_html": "Select the most appropriate ANTONYM of the underlined word in the given sentence. Israel has been a <strong><u>staunch</u></strong> ally of the United States."
     },
     {
       "id": 92,
@@ -1732,7 +1761,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is \"Flourish.\" Key Points Let us understand the meaning of the given and the marked words: \"Abound\" means to exist in large numbers. Example: Animals abound in the forest. \"Flourish\" means to thrive or prosper abundantly, which is synonymous with the word \"abound\". Example: The garden is flourishing with all sorts of colorful flowers. Thus, it is clear that the word \"flourish\" is the appropriate synonym of the word \"abound.\" Hence, the correct answer is option 2. Additional In",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. Abound"
+      "text_html": "Select <strong><u>the</u></strong> most appropriate synonym of the given word. Abound"
     },
     {
       "id": 94,
@@ -1768,7 +1797,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is \"Apostate.\" Key Points Let us understand the meaning of the given words: Egotist is a noun that refers to a person who is excessively conceited or self-centered. Priest is a noun that refers to a religious leader who performs sacred ceremonies and offers spiritual guidance. Apostate is a noun that refers to a person who abandons a religious or political belief or principle. Thus, it can substitute the given phrase. Example: After years of practicing Islam, he became an apos",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. A person who abandons religion"
+      "text_html": "Select <strong><u>the</u></strong> option that can be used as a one-word substitute for the given group of words. A person who abandons religion"
     },
     {
       "id": 96,
@@ -1845,7 +1874,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Global warming is one of the biggest environmental (1)_______. facing the world today. The primary cause of global warming is the (2)_______, of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The (3)_______. effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented (4)______to reduce greenhouse gas emissions. However, individuals can also play a role in (5)______ warming by making small changes to their daily habits, such as reducing their energy consumption and driving less. Select the most appropriate option to fill in blank no. 5. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Global warming is one of the biggest environmental (1)_______. facing the world today. The primary cause of global warming is the (2)_______, of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The (3)_______. effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented (4)______to reduce greenhouse gas emissions. However, individuals can also play a role in (5)______ warming by making small changes to their daily habits, such as reducing their energy consumption and driving less. Answers",
       "options": {
         "a": "exacerbating",
         "b": "mitigating",
@@ -1858,7 +1887,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is \"mitigating\". Key Points 'Mitigating' means reducing the severity or intensity of something. The sentence suggests that something is being done to reduce the negative impact of a certain situation. Grammatically, the word 'mitigating' fits in the blank as it agrees with the verb 'fill' (present participle form). Therefore, the correct answer is \"Option 2\". Additional Information Exacerbating means making the situation worse, which is opposite to what is required in the sent",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Global warming is one of the biggest environmental (1)_______. facing the world today. The primary cause of global warming is the (2)_______, of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth&#x27;s temperature to rise. The (3)_______. effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented (4)______to reduce greenhouse gas emissions. However, individuals can also play a role in (5)______ warming by making small changes to their daily habits, such as reducing their energy consumption and driving less. Select the most appropriate option to fill in blank no. 5. Answers"
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Global warming is one of the biggest environmental (1)_______. facing the world today. The primary cause of global warming is the (2)_______, of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth&#x27;s temperature to rise. The (3)_______. effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented (4)______to reduce greenhouse gas emissions. However, individuals can also play a role in (5)______ warming by making small changes to their daily habits, such as reducing their energy consumption and driving less. Answers"
     }
   ],
   "pdf_path": "question_papers/2023/2023-07-14_shift-3_english.pdf"

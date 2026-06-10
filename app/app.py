@@ -109,7 +109,13 @@ def instructions():
     paper = load_paper(paper_id)
     if not name or not paper:
         return render_template("index.html", papers=load_papers_catalog(), years=[], error="Invalid selection.")
-    return render_template("instructions.html", name=name, paper=paper)
+    previously_attempted = paper_id in get_completed_papers(name)
+    return render_template(
+        "instructions.html",
+        name=name,
+        paper=paper,
+        previously_attempted=previously_attempted,
+    )
 
 
 @app.route("/exam")

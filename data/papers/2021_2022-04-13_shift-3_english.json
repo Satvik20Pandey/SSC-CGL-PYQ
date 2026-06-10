@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Two different positions of the same dice are show, the six faces of which are numbered from 1 to 6. Select the number that will be on the face opposite to the one having 4.",
+      "text": "Two different positions of the same dice are show, the six faces of which are numbered from 1 to 6. Select the number that will be on the face opposite to the one having 4. Displaying",
       "options": {
         "a": "6",
         "b": "2",
@@ -56,17 +56,13 @@
       "correct_answer": "d",
       "explanation": "In first and second dice 2, 3 are common in both dice. First dice is rotated 180 0 vertically and then 90 0 horizontally in anti-clockwise direction. ∴ Here, the opposite face of side '4' is side '5'. Hence, the correct answer is \"5\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Two different positions of the same dice are show, the six faces of which are numbered from 1 to 6. Select the number that will be on the face opposite to the one having 4.",
-      "question_image": "img/papers/2021_2022-04-13_shift-3_english/q1_question.png",
-      "option_images": {
-        "a": "img/papers/2021_2022-04-13_shift-3_english/q1_opt_a.png",
-        "b": "img/papers/2021_2022-04-13_shift-3_english/q1_opt_b.png"
-      }
+      "text_html": "Two different positions of the same dice are show, the six faces of which are numbered from 1 to 6. Select the number that will be on the face opposite to the one having 4. Displaying",
+      "question_image": "img/papers/2021_2022-04-13_shift-3_english/q1_question.png"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. DJRZ, HDZP, LXHF, PRPV, ?",
+      "text": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. DJRZ, HDZP, LXHF, PRPV, ? Sketching",
       "options": {
         "a": "TMXK",
         "b": "ULYL",
@@ -79,12 +75,8 @@
       "correct_answer": "d",
       "explanation": "The logic followed here is :- Hence, the correct answer is \"TLXL\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. DJRZ, HDZP, LXHF, PRPV, ?",
-      "option_images": {
-        "a": "img/papers/2021_2022-04-13_shift-3_english/q2_opt_a.png",
-        "b": "img/papers/2021_2022-04-13_shift-3_english/q2_opt_b.png",
-        "d": "img/papers/2021_2022-04-13_shift-3_english/q2_opt_d.png"
-      }
+      "text_html": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. DJRZ, HDZP, LXHF, PRPV, ? Sketching",
+      "question_image": "img/papers/2021_2022-04-13_shift-3_english/q2_question.png"
     },
     {
       "id": 3,
@@ -93,7 +85,7 @@
       "options": {
         "a": "img/papers/2021_2022-04-13_shift-3_english/q3_opt_a.png",
         "b": "img/papers/2021_2022-04-13_shift-3_english/q3_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2021_2022-04-13_shift-3_english/q3_opt_c.png",
         "d": "img/papers/2021_2022-04-13_shift-3_english/q3_opt_d.png"
       },
       "marks": 2,
@@ -107,18 +99,19 @@
       "option_images": {
         "a": "img/papers/2021_2022-04-13_shift-3_english/q3_opt_a.png",
         "b": "img/papers/2021_2022-04-13_shift-3_english/q3_opt_b.png",
-        "d": "img/papers/2021_2022-04-13_shift-3_english/q3_opt_d.png"
+        "d": "img/papers/2021_2022-04-13_shift-3_english/q3_opt_d.png",
+        "c": "img/papers/2021_2022-04-13_shift-3_english/q3_opt_c.png"
       }
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Select the number from among the given options that can replace the question mark (?) in the following series. 7, 11, 14, 25, 29, 55, ?",
+      "text": "Select the number from among the given options that can replace the question mark (?) in the following series. 7, 11, 14, 25, 29, 55, ? Framing",
       "options": {
-        "a": "90",
-        "b": "60",
-        "c": "59",
-        "d": "95"
+        "a": "3, 4, 2, 1",
+        "b": "2, 1, 4, 3",
+        "c": "2, 3, 4, 1",
+        "d": "4, 3, 1, 2"
       },
       "marks": 2,
       "negative": 0.5,
@@ -126,10 +119,8 @@
       "correct_answer": "b",
       "explanation": "The logic followed here is :- Hence, the correct answer is \"60\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the number from among the given options that can replace the question mark (?) in the following series. 7, 11, 14, 25, 29, 55, ?",
-      "option_images": {
-        "d": "img/papers/2021_2022-04-13_shift-3_english/q4_opt_d.png"
-      }
+      "text_html": "Select the number from among the given options that can replace the question mark (?) in the following series. 7, 11, 14, 25, 29, 55, ? Framing",
+      "question_image": "img/papers/2021_2022-04-13_shift-3_english/q4_question.png"
     },
     {
       "id": 5,
@@ -188,12 +179,12 @@
     {
       "id": 8,
       "section": "reasoning",
-      "text": "The sequence of folding a piece of paper (figures i and ii) and the manner in which the folded paper has been cut (figure iii) is shown in the following figures. Select the option that would most closely resemble the unfolded form of figure (iii).",
+      "text": "The sequence of folding a piece of paper (figures i and ii) and the manner in which the folded paper has been cut (figure iii) is shown in the following figures. Select the option that would most closely resemble the unfolded form of figure (iii). a. b. c. d.",
       "options": {
         "a": "img/papers/2021_2022-04-13_shift-3_english/q8_opt_a.png",
         "b": "img/papers/2021_2022-04-13_shift-3_english/q8_opt_b.png",
         "c": "img/papers/2021_2022-04-13_shift-3_english/q8_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2021_2022-04-13_shift-3_english/q8_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -201,12 +192,13 @@
       "correct_answer": "c",
       "explanation": "After unfolding the paper the figure formed is as shown below : Hence, the correct answer is \"Option 3\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "The sequence of folding a piece of paper (figures i and ii) and the manner in which the folded paper has been cut (figure iii) is shown in the following figures. Select the option that would most closely resemble the unfolded form of figure (iii).",
+      "text_html": "The sequence of folding a piece of paper (figures i and ii) and the manner in which the folded paper has been cut (figure iii) is shown in the following figures. Select the option that would most closely resemble the unfolded form of figure (iii). a. b. c. d.",
       "question_image": "img/papers/2021_2022-04-13_shift-3_english/q8_question.png",
       "option_images": {
         "a": "img/papers/2021_2022-04-13_shift-3_english/q8_opt_a.png",
         "b": "img/papers/2021_2022-04-13_shift-3_english/q8_opt_b.png",
-        "c": "img/papers/2021_2022-04-13_shift-3_english/q8_opt_c.png"
+        "c": "img/papers/2021_2022-04-13_shift-3_english/q8_opt_c.png",
+        "d": "img/papers/2021_2022-04-13_shift-3_english/q8_opt_d.png"
       }
     },
     {
@@ -284,7 +276,7 @@
     {
       "id": 13,
       "section": "reasoning",
-      "text": "Select the correct water image of the given combination of numbers.",
+      "text": "Select the correct water image of the given combination of numbers. a. b. c. d.",
       "options": {
         "a": "img/papers/2021_2022-04-13_shift-3_english/q13_opt_a.png",
         "b": "img/papers/2021_2022-04-13_shift-3_english/q13_opt_b.png",
@@ -297,7 +289,7 @@
       "correct_answer": "a",
       "explanation": "The water image of the given figure is as shown below : Detailed Explanation: The line PQ is water image. The numbers \"8965423\" has first number '8'. So, the water image should be \" \" ⇒ Option 2 is eliminated. The numbers \"8965423\" has second number '9'. So, the water image should be \" \" ⇒ Option 3 is eliminated. The numbers \"8965423\" has third number '6'. So, the water image should be \" \" ⇒ Option 4 is eliminated. Hence, the correct answer is \"Option 1\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the correct water image of the given combination of numbers.",
+      "text_html": "Select the correct water image of the given combination of numbers. a. b. c. d.",
       "question_image": "img/papers/2021_2022-04-13_shift-3_english/q13_question.png",
       "option_images": {
         "a": "img/papers/2021_2022-04-13_shift-3_english/q13_opt_a.png",
@@ -363,11 +355,11 @@
     {
       "id": 18,
       "section": "reasoning",
-      "text": "Which of the option figures when rotated 180° clockwise and then 45° anticlockwise will result in the given question figure?",
+      "text": "Which of the option figures when rotated 180° clockwise and then 45° anticlockwise will result in the given question figure? a. b. c. d.",
       "options": {
         "a": "img/papers/2021_2022-04-13_shift-3_english/q18_opt_a.png",
         "b": "img/papers/2021_2022-04-13_shift-3_english/q18_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2021_2022-04-13_shift-3_english/q18_opt_c.png",
         "d": "img/papers/2021_2022-04-13_shift-3_english/q18_opt_d.png"
       },
       "marks": 2,
@@ -376,18 +368,19 @@
       "correct_answer": "c",
       "explanation": "The pattern followed here is:- By choosing the options and the options figure is rotated 180° clockwise and then 45° anticlockwise. By choosing the second way the figure of Option (3) the steps are as follows : 1) The figure when rotated 180° clockwise is : 2) Then the figure is rotated in 45° anticlockwise is : Thus the final obtained figure is the given question figure. Hence, the correct answer is \"Option 3\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Which of the option figures when rotated 180° clockwise and then 45° anticlockwise will result in the given question figure?",
+      "text_html": "Which of the option figures when rotated 180° clockwise and then 45° anticlockwise will result in the given question figure? a. b. c. d.",
       "question_image": "img/papers/2021_2022-04-13_shift-3_english/q18_question.png",
       "option_images": {
         "a": "img/papers/2021_2022-04-13_shift-3_english/q18_opt_a.png",
         "b": "img/papers/2021_2022-04-13_shift-3_english/q18_opt_b.png",
-        "d": "img/papers/2021_2022-04-13_shift-3_english/q18_opt_d.png"
+        "d": "img/papers/2021_2022-04-13_shift-3_english/q18_opt_d.png",
+        "c": "img/papers/2021_2022-04-13_shift-3_english/q18_opt_c.png"
       }
     },
     {
       "id": 19,
       "section": "reasoning",
-      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
       "options": {
         "a": "img/papers/2021_2022-04-13_shift-3_english/q19_opt_a.png",
         "b": "img/papers/2021_2022-04-13_shift-3_english/q19_opt_b.png",
@@ -400,23 +393,17 @@
       "correct_answer": "b",
       "explanation": "The image that replace ? in the given series is as shown below : The line in middle divides the box in two equal halves in all boxes. The rectangular box rotated 180 0 and moved one step from figure to figure. Circle is moved one step in anti-clockwise from figure to figure. Arrow is rotated 90 0 clockwise and moved one step in clockwise from figure to figure. Hence, the correct answer is \"Option 2\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
-      "question_image": "img/papers/2021_2022-04-13_shift-3_english/q19_question.png",
-      "option_images": {
-        "a": "img/papers/2021_2022-04-13_shift-3_english/q19_opt_a.png",
-        "b": "img/papers/2021_2022-04-13_shift-3_english/q19_opt_b.png",
-        "c": "img/papers/2021_2022-04-13_shift-3_english/q19_opt_c.png",
-        "d": "img/papers/2021_2022-04-13_shift-3_english/q19_opt_d.png"
-      }
+      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
+      "question_image": "img/papers/2021_2022-04-13_shift-3_english/q19_question.png"
     },
     {
       "id": 20,
       "section": "reasoning",
-      "text": "Select the Venn diagram that best represents the relationship between the following. Human, Teacher, Clerk, Peon",
+      "text": "Select the Venn diagram that best represents the relationship between the following. Human, Teacher, Clerk, Peon a. b. c. d.",
       "options": {
         "a": "img/papers/2021_2022-04-13_shift-3_english/q20_opt_a.png",
         "b": "img/papers/2021_2022-04-13_shift-3_english/q20_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2021_2022-04-13_shift-3_english/q20_opt_c.png",
         "d": "img/papers/2021_2022-04-13_shift-3_english/q20_opt_d.png"
       },
       "marks": 2,
@@ -425,12 +412,13 @@
       "correct_answer": "d",
       "explanation": "The least possible Venn diagram for the given relation is as shown below : All teachers are human. All clerks are human. All peon are human. Hence, the correct answer \"Option 4\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the Venn diagram that best represents the relationship between the following. Human, Teacher, Clerk, Peon",
+      "text_html": "Select the Venn diagram that best represents the relationship between the following. Human, Teacher, Clerk, Peon a. b. c. d.",
       "question_image": "img/papers/2021_2022-04-13_shift-3_english/q20_question.png",
       "option_images": {
         "a": "img/papers/2021_2022-04-13_shift-3_english/q20_opt_a.png",
         "b": "img/papers/2021_2022-04-13_shift-3_english/q20_opt_b.png",
-        "d": "img/papers/2021_2022-04-13_shift-3_english/q20_opt_d.png"
+        "d": "img/papers/2021_2022-04-13_shift-3_english/q20_opt_d.png",
+        "c": "img/papers/2021_2022-04-13_shift-3_english/q20_opt_c.png"
       }
     },
     {
@@ -509,7 +497,7 @@
     {
       "id": 25,
       "section": "reasoning",
-      "text": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster. KCH : GXS :: TJD : ?",
+      "text": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster. KCH : GXS :: TJD : ? General Awareness",
       "options": {
         "a": "QNW",
         "b": "PQW",
@@ -522,7 +510,7 @@
       "correct_answer": "b",
       "explanation": "The logic followed here is :- KCH : GXS Similarly, TJD : ? Hence, the correct answer is \"PQW\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster. KCH : GXS :: TJD : ?"
+      "text_html": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster. KCH : GXS :: TJD : ? General Awareness"
     },
     {
       "id": 26,
@@ -959,7 +947,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "Which of the following mountains is located near the river Dhauliganga?",
+      "text": "Which of the following mountains is located near the river Dhauliganga? Quantitative Aptitude",
       "options": {
         "a": "Kamet",
         "b": "Anamudi",
@@ -972,17 +960,17 @@
       "correct_answer": "c",
       "explanation": "The correct answer isNanda Devi. Key Points Nanda Devimountains are located near the river Dhauliganga. It is located in Chamoli Garhwal district of Uttarakhand, between the Rishiganga valley on the west and the Goriganga valley on the east. The peak, whose name means \"Bliss-Giving Goddess\" , is regarded as the patron goddess of the Garhwal and Kumaon Himalayas. It is India's second-highest mountain which is approached through the Rishi Ganga gorge, one of the deepest in the world. The peak of t",
       "lucent_reference": "Geography — Lucent GK Chapter 9-12",
-      "text_html": "Which of the following mountains is located near the river Dhauliganga?"
+      "text_html": "Which of the following mountains is located near the river Dhauliganga? Quantitative Aptitude"
     },
     {
       "id": 51,
       "section": "quant",
       "text": "If sin 2θ - cos 2θ - 3sinθ + 2 = 0, 0° < θ < 90°, then what is the value of 1 + secθ + tanθ?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2021_2022-04-13_shift-3_english/q51_opt_a.png",
+        "b": "img/papers/2021_2022-04-13_shift-3_english/q51_opt_b.png",
+        "c": "img/papers/2021_2022-04-13_shift-3_english/q51_opt_c.png",
+        "d": "img/papers/2021_2022-04-13_shift-3_english/q51_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -990,7 +978,14 @@
       "correct_answer": "b",
       "explanation": "Given: sin 2 θ - cos 2 θ - 3sinθ + 2 = 0, 0° < θ < 90° Formula used: cos 2 θ = 1 - sin 2 θ Calculation: sin 2 θ - cos 2 θ - 3sinθ + 2 = 0 ⇒ sin 2 θ - (1 - sin 2 θ) - 3sinθ + 2 = 0 ⇒ sin 2 θ - 1 + sin 2 θ - 3sinθ + 2 = 0 ⇒ 2sin 2 θ - 3sinθ + 1 = 0 ⇒ 2sin 2 θ - 2sinθ - sinθ + 1 = 0 ⇒ 2sinθ (sinθ - 1) - 1 (sinθ - 1) = 0 ⇒ (2sinθ - 1) ( sinθ - 1 ) = 0 ⇒ sinθ - 1 = 0 ⇒ sinθ = 1 ⇒ θ = 90° [Not possible because 0° < θ < 90° ] ⇒ 2sinθ - 1 = 0 ⇒ sinθ = 1/2 ⇒ θ = 30° Then, 1 + secθ + tanθ = 1 + sec30° + t",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If sin 2θ - cos 2θ - 3sinθ + 2 = 0, 0° &lt; θ &lt; 90°, then what is the value of 1 + secθ + tanθ?"
+      "text_html": "If sin 2θ - cos 2θ - 3sinθ + 2 = 0, 0° &lt; θ &lt; 90°, then what is the value of 1 + secθ + tanθ?",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-13_shift-3_english/q51_opt_a.png",
+        "b": "img/papers/2021_2022-04-13_shift-3_english/q51_opt_b.png",
+        "c": "img/papers/2021_2022-04-13_shift-3_english/q51_opt_c.png",
+        "d": "img/papers/2021_2022-04-13_shift-3_english/q51_opt_d.png"
+      },
+      "question_image": "img/papers/2021_2022-04-13_shift-3_english/q51_question.png"
     },
     {
       "id": 52,
@@ -1008,16 +1003,17 @@
       "correct_answer": "d",
       "explanation": "Given: The price of one vanilla cake = ₹9 The price of one chocolate cake = ₹10 Total number of cakes sold in the week = 10500 Calculation: The total number of cakes sold on Friday = (10/100) × 10500 = 1050 The ratio of vanilla cakes sold to chocolate cakes sold on Friday = 4 ∶ 3 The number of vanilla cake sold = (4/7) × 1050 = 600 The number of chocolate cake sold = 1050 - 600 = 450 The total sale = (600 × 9) + (450 × 10) = 5400 + 4500 = 9900 ∴ The total amount earned (in₹) by selling all vanil",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "Study the given pie-chart and answer the question that follows. The chart represents the percentage-wise distribution of total number of vanilla cakes and chocolate cakes sold every day in a week. Total number of cakes sold in a week = 10500. The ratio of vanilla cakes sold to chocolate cakes sold on Friday is 4 : 3. If the selling price of one vanilla cake is ₹9 and that of one chocolate cake is ₹10, then the total amount earned (in ₹) by selling all the vanilla cakes and chocolate cakes on Friday is:"
+      "text_html": "Study the given pie-chart and answer the question that follows. The chart represents the percentage-wise distribution of total number of vanilla cakes and chocolate cakes sold every day in a week. Total number of cakes sold in a week = 10500. The ratio of vanilla cakes sold to chocolate cakes sold on Friday is 4 : 3. If the selling price of one vanilla cake is ₹9 and that of one chocolate cake is ₹10, then the total amount earned (in ₹) by selling all the vanilla cakes and chocolate cakes on Friday is:",
+      "question_image": "img/papers/2021_2022-04-13_shift-3_english/q52_question.png"
     },
     {
       "id": 53,
       "section": "quant",
-      "text": "If the nine-digit number 9m2365n48 is completely divisible by 88, what is the value of (m 2 × n 2), for the smallest value of n, where m and n are natural numbers? −1 − ​3 1 + ​3 −1 + ​3 1 − ​3 54.",
+      "text": "If the nine-digit number 9m2365n48 is completely divisible by 88, what is the value of (m 2 × n 2), for the smallest value of n, where m and n are natural numbers? 54. a. b. ​ ​ (sec ∅−tan ∅) (1 + sin ∅) ÷ cos ∅=? 2 2 2 cot ∅ 2 cos ∅ 2",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "1",
+        "a": "img/papers/2021_2022-04-13_shift-3_english/q53_opt_a.png",
+        "b": "img/papers/2021_2022-04-13_shift-3_english/q53_opt_b.png",
+        "c": "img/papers/2021_2022-04-13_shift-3_english/q53_opt_c.png",
         "d": "-1"
       },
       "marks": 2,
@@ -1026,7 +1022,12 @@
       "correct_answer": "a",
       "explanation": "Given: The given number = 9m2365n48 Concept used: Divisibility rule of 8: If the last three digits of a number are divisible by 8, the number will be divisible by 8 Divisibility rule of 11: The provided integer is divisible if the difference between the sum of the digits at odd places and the sum of the digits at even places is 0 or divisible by 11. Calculation: 9m2365n48 is divisible by 88 So, 9m2365n48 is divisible by 8 and 11 ⇒ n48 should be divisible by 8 Put n = 2, 248 is divisible by 8 Hen",
       "lucent_reference": "Number System — Lucent Maths Ch. 1-3",
-      "text_html": "If the nine-digit number 9m2365n48 is completely divisible by 88, what is the value of (m 2 × n 2), for the smallest value of n, where m and n are natural numbers? −1 − ​3 1 + ​3 −1 + ​3 1 − ​3 54."
+      "text_html": "If the nine-digit number 9m2365n48 is completely divisible by 88, what is the value of (m 2 × n 2), for the smallest value of n, where m and n are natural numbers? 54. a. b. ​ ​ (sec ∅−tan ∅) (1 + sin ∅) ÷ cos ∅=? 2 2 2 cot ∅ 2 cos ∅ 2",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-13_shift-3_english/q53_opt_a.png",
+        "b": "img/papers/2021_2022-04-13_shift-3_english/q53_opt_b.png",
+        "c": "img/papers/2021_2022-04-13_shift-3_english/q53_opt_c.png"
+      }
     },
     {
       "id": 55,
@@ -1049,7 +1050,7 @@
     {
       "id": 56,
       "section": "quant",
-      "text": "The length of the shadow on the ground of a tall tree of height 45 m is m. What is the angle (in degrees) of elevation of the sun?",
+      "text": "The length of the shadow on the ground of a tall tree of height 45 m is m. What is the angle (in degrees) of elevation of the sun? 15 ​3",
       "options": {
         "a": "30°",
         "b": "45°",
@@ -1062,12 +1063,12 @@
       "correct_answer": "c",
       "explanation": "​ cos θ 2 ​(1+sin θ) cos θ 2 (1−sin θ)2 2 Given: The height of the tree = 45 m The length of the shadow of the tree = 15√3 m Calculation: The height of the tree (BC) = 45 m The length of the shadow of the tree (AB) = 15√3 m The angle of elevation = ∠CAB tan ∠CAB = BC/AB ⇒ tan ∠CAB = 45/15√3 ⇒ tan ∠CAB = √3 ⇒ tan ∠CAB = tan 60° ⇒ ∠CAB = 60° ∴ T he angle (in degrees) of elevation of the sun is 60°",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "The length of the shadow on the ground of a tall tree of height 45 m is m. What is the angle (in degrees) of elevation of the sun?"
+      "text_html": "The length of the shadow on the ground of a tall tree of height 45 m is m. What is the angle (in degrees) of elevation of the sun? 15 ​3"
     },
     {
       "id": 57,
       "section": "quant",
-      "text": "The base of a triangle is increased by 40%. By what percentage (correct to two decimal places) should its height be increased so that the area increases by 60%? ​ ​ (sec ∅−tan ∅) (1 + sin ∅) ÷ cos ∅=? 2 2 2 cot ∅ 2 cos ∅ 2 15 ​3",
+      "text": "The base of a triangle is increased by 40%. By what percentage (correct to two decimal places) should its height be increased so that the area increases by 60%?",
       "options": {
         "a": "15.54%",
         "b": "18.62%",
@@ -1080,7 +1081,7 @@
       "correct_answer": "d",
       "explanation": "Given: The base of a triangle is increased by 40% The area of a triangle is increased by 60% Formula used: Area of a triangle = (1/2) × Base × Height Calculation: Let, the base of old triangle = b; the base of new triangle = b × (140/100) = 7b/5 The height of the old triangle = h; the height of the new triangle = h 1 So, ⇒ (7/5)h 1/h = 8/5 ⇒ 7h 1= 8h ⇒ h1 /h = 8/7 The height increases = [(8 - 7)/7] × 100 = (1/7) × 100 = 14.285...% ≈ 14.29% (correct to two decimal places) ∴ The height of the tria",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "The base of a triangle is increased by 40%. By what percentage (correct to two decimal places) should its height be increased so that the area increases by 60%? ​ ​ (sec ∅−tan ∅) (1 + sin ∅) ÷ cos ∅=? 2 2 2 cot ∅ 2 cos ∅ 2 15 ​3"
+      "text_html": "The base of a triangle is increased by 40%. By what percentage (correct to two decimal places) should its height be increased so that the area increases by 60%?"
     },
     {
       "id": 58,
@@ -1139,12 +1140,12 @@
     {
       "id": 61,
       "section": "quant",
-      "text": "What is the value of p, if 25(3 + 4p) ÷ 12 of 5 - 3 × 8 = 6?",
+      "text": "What is the value of p, if 25(3 + 4p) ÷ 12 of 5 - 3 × 8 = 6? b. c. 15 ​3 1 17 ​4 1",
       "options": {
-        "a": "69",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "72"
+        "a": "img/papers/2021_2022-04-13_shift-3_english/q61_opt_a.png",
+        "b": "img/papers/2021_2022-04-13_shift-3_english/q61_opt_b.png",
+        "c": "img/papers/2021_2022-04-13_shift-3_english/q61_opt_c.png",
+        "d": "img/papers/2021_2022-04-13_shift-3_english/q61_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1152,7 +1153,13 @@
       "correct_answer": "c",
       "explanation": "Given: 25 (3 + 4p) ÷ 12 of 5 - 3 × 8 = 6 Calculation: 25 (3 + 4p) ÷ 12 of 5 - 3 × 8 = 6 ⇒ 25 (3 + 4p) ÷ 60 - 3 × 8 = 6 ⇒ ⇒ ⇒ (15 + 20p - 288)/12 = 6 ⇒ 15 + 20p - 288 = 72 ⇒ 20p = 72 + 288 - 15 = 345 ⇒ p = 345/20 = 69/4 = ∴ The value of p is",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "What is the value of p, if 25(3 + 4p) ÷ 12 of 5 - 3 × 8 = 6?"
+      "text_html": "What is the value of p, if 25(3 + 4p) ÷ 12 of 5 - 3 × 8 = 6? b. c. 15 ​3 1 17 ​4 1",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-13_shift-3_english/q61_opt_a.png",
+        "b": "img/papers/2021_2022-04-13_shift-3_english/q61_opt_b.png",
+        "c": "img/papers/2021_2022-04-13_shift-3_english/q61_opt_c.png",
+        "d": "img/papers/2021_2022-04-13_shift-3_english/q61_opt_d.png"
+      }
     },
     {
       "id": 62,
@@ -1211,7 +1218,7 @@
     {
       "id": 65,
       "section": "quant",
-      "text": "The curved surface area of a right circular cylinder is 616 cm 2 and the area of its base is 38.5 cm 2. What is the volume (in cm 3) of the cylinder? (Take ) 15 ​3 1 17 ​4 1 π = ​ 7 22",
+      "text": "The curved surface area of a right circular cylinder is 616 cm 2 and the area of its base is 38.5 cm 2. What is the volume (in cm 3) of the cylinder? (Take ) π = ​ 7 22",
       "options": {
         "a": "1243",
         "b": "1408",
@@ -1224,17 +1231,17 @@
       "correct_answer": "c",
       "explanation": "Given: The curved surface area of a right circular cylinder = 616 cm 2 T he area of the base of the right circular cylinder = 38.5 cm 2 Formula used: The area of the base of a right circular cylinder = π × (radius) 2 The curved surface area of a right circular cylinder = 2 × π × (radius) × (height) The volume of a right circular cylinder = π × (radius) 2 × (height) Calculation: Let, radius = R So, π × R2 = 38.5 ⇒ 22/7 × R 2 = 77/2 ⇒ R 2 = (77/2) × (7/22) = 49/4 .....(1) ⇒ R = 7/2 cm Also, 2 × (2",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "The curved surface area of a right circular cylinder is 616 cm 2 and the area of its base is 38.5 cm 2. What is the volume (in cm 3) of the cylinder? (Take ) 15 ​3 1 17 ​4 1 π = ​ 7 22"
+      "text_html": "The curved surface area of a right circular cylinder is 616 cm 2 and the area of its base is 38.5 cm 2. What is the volume (in cm 3) of the cylinder? (Take ) π = ​ 7 22"
     },
     {
       "id": 66,
       "section": "quant",
-      "text": "An isosceles ΔMNP is inscribed in a circle. If MN = MP = cm, and NP = 32 cm, what is the radius (in cm) of the circle?",
+      "text": "An isosceles ΔMNP is inscribed in a circle. If MN = MP = cm, and NP = 32 cm, what is the radius (in cm) of the circle? b. c. 16 ​5 20 ​5 18 ​5",
       "options": {
-        "a": "18",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "20"
+        "a": "img/papers/2021_2022-04-13_shift-3_english/q66_opt_a.png",
+        "b": "img/papers/2021_2022-04-13_shift-3_english/q66_opt_b.png",
+        "c": "img/papers/2021_2022-04-13_shift-3_english/q66_opt_c.png",
+        "d": "img/papers/2021_2022-04-13_shift-3_english/q66_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1242,13 +1249,19 @@
       "correct_answer": "d",
       "explanation": "Given: MN = MP = 16√5 cm NP = 32 cm Formula used: Area of a triangle = (1/2) × Base × Height Circumradius = ABC/4Δ Where. A, B, and C are three sides of the triangle Δ = Area of the triangle Calculation: MD is perpendicular to NP So, ND = DP = 32/2 = 16 cm MD = √[(16√5) 2- (16) 2] = √(1280 - 256) = √1024 = 32 cm Area of ΔMNP = (1/2) × 32 × 32 = 512 cm 2 Circumradius = (16√5 × 16√5 × 32)/(4 × 512) = 20 cm ∴ T he radius (in cm) of the circle is 20 cm",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "An isosceles ΔMNP is inscribed in a circle. If MN = MP = cm, and NP = 32 cm, what is the radius (in cm) of the circle?",
-      "question_image": "img/papers/2021_2022-04-13_shift-3_english/q66_question.png"
+      "text_html": "An isosceles ΔMNP is inscribed in a circle. If MN = MP = cm, and NP = 32 cm, what is the radius (in cm) of the circle? b. c. 16 ​5 20 ​5 18 ​5",
+      "question_image": "img/papers/2021_2022-04-13_shift-3_english/q66_question.png",
+      "option_images": {
+        "a": "img/papers/2021_2022-04-13_shift-3_english/q66_opt_a.png",
+        "b": "img/papers/2021_2022-04-13_shift-3_english/q66_opt_b.png",
+        "c": "img/papers/2021_2022-04-13_shift-3_english/q66_opt_c.png",
+        "d": "img/papers/2021_2022-04-13_shift-3_english/q66_opt_d.png"
+      }
     },
     {
       "id": 67,
       "section": "quant",
-      "text": "Let ΔABC ~ ΔPQR and If AB = 10 cm, BC = 7 cm and AC = 16 cm, then PR (in cm) is equal to:",
+      "text": "Let ΔABC ~ ΔPQR and If AB = 10 cm, BC = 7 cm and AC = 16 cm, then PR (in cm) is equal to: = ar(△QPR) ar(△ABC) ​ 169 64",
       "options": {
         "a": "13",
         "b": "21",
@@ -1261,16 +1274,16 @@
       "correct_answer": "d",
       "explanation": "Given: ΔABC ~ ΔPQR ar(ΔABC)/ar(ΔQPR ) = 64/169 AB = 10 cm, BC = 7 cm and AC = 16 cm Concept used: The ratio of the areas of two similar triangles is equal to the ratio of the squares of the corresponding sides Calculation: ar(ΔABC)/ar(ΔQPR) = AC 2/PR 2 ⇒ 64/169 = 16 2 /PR 2 ⇒ 8/13 = 16 /PR ⇒ PR = (13 × 16)/8 = 26 cm ∴ PR (in cm) is equal to 26 cm",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Let ΔABC ~ ΔPQR and If AB = 10 cm, BC = 7 cm and AC = 16 cm, then PR (in cm) is equal to:"
+      "text_html": "Let ΔABC ~ ΔPQR and If AB = 10 cm, BC = 7 cm and AC = 16 cm, then PR (in cm) is equal to: = ar(△QPR) ar(△ABC) ​ 169 64"
     },
     {
       "id": 68,
       "section": "quant",
-      "text": "The following bar graph shows the total number of youth (in lakhs) and the number of employed youth (in lakhs) in 5 states A, B, C, D and E. What is the percentage of employed youth in states A and E taken together? 16 ​5 20 ​5 18 ​5 = ar(△QPR) ar(△ABC) ​ 169 64 88 ​ 21 8 88 ​ 21 2 82 ​ 21 8",
+      "text": "The following bar graph shows the total number of youth (in lakhs) and the number of employed youth (in lakhs) in 5 states A, B, C, D and E. What is the percentage of employed youth in states A and E taken together? a. b. c. 88 ​ 21 8 88 ​ 21 2 82 ​ 21 8 d. 88 ​ 21 1",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2021_2022-04-13_shift-3_english/q68_opt_a.png",
+        "b": "img/papers/2021_2022-04-13_shift-3_english/q68_opt_b.png",
+        "c": "img/papers/2021_2022-04-13_shift-3_english/q68_opt_c.png",
         "d": "img/papers/2021_2022-04-13_shift-3_english/q68_opt_d.png"
       },
       "marks": 2,
@@ -1279,10 +1292,14 @@
       "correct_answer": "b",
       "explanation": "Given: The following bar graph shows the total number of youth (in lakhs) and the number of employed youth (in lakhs) in 5 states A, B, C, D, and E. Calculation: The total number of youth (in lakhs) in states A and E = 12 + 9 = 21 The total number of employed youth (in lakhs) in states A and E = 10.5 + 8 = 18.5 The percentage = (18.5/21) × 100 = ∴ The percentage of employed youth in states A and E taken together is",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "The following bar graph shows the total number of youth (in lakhs) and the number of employed youth (in lakhs) in 5 states A, B, C, D and E. What is the percentage of employed youth in states A and E taken together? 16 ​5 20 ​5 18 ​5 = ar(△QPR) ar(△ABC) ​ 169 64 88 ​ 21 8 88 ​ 21 2 82 ​ 21 8",
+      "text_html": "The following bar graph shows the total number of youth (in lakhs) and the number of employed youth (in lakhs) in 5 states A, B, C, D and E. What is the percentage of employed youth in states A and E taken together? a. b. c. 88 ​ 21 8 88 ​ 21 2 82 ​ 21 8 d. 88 ​ 21 1",
       "option_images": {
-        "d": "img/papers/2021_2022-04-13_shift-3_english/q68_opt_d.png"
-      }
+        "d": "img/papers/2021_2022-04-13_shift-3_english/q68_opt_d.png",
+        "a": "img/papers/2021_2022-04-13_shift-3_english/q68_opt_a.png",
+        "b": "img/papers/2021_2022-04-13_shift-3_english/q68_opt_b.png",
+        "c": "img/papers/2021_2022-04-13_shift-3_english/q68_opt_c.png"
+      },
+      "question_image": "img/papers/2021_2022-04-13_shift-3_english/q68_question.png"
     },
     {
       "id": 69,
@@ -1341,7 +1358,7 @@
     {
       "id": 72,
       "section": "quant",
-      "text": "Let x cm 2 be the surface area and y cm 3 be the volume of a sphere such that y = 14x. What is the radius (in cm) of the sphere? 88 ​ 21 1",
+      "text": "Let x cm 2 be the surface area and y cm 3 be the volume of a sphere such that y = 14x. What is the radius (in cm) of the sphere?",
       "options": {
         "a": "68",
         "b": "42",
@@ -1354,7 +1371,7 @@
       "correct_answer": "b",
       "explanation": "Given: T he surface area of a sphere = x cm 2 The volume of a sphere = y cm 3 y = 14x Formula used: The surface area of a sphere = 4 × π × (radius) 2 The volume of a sphere = (4/3) × π × (radius) 3 Calculation: Let, radius = R So, 4πR 2= x .....(1) Also, (4/3)πR 3= y ⇒ (4/3)πR 3 = 14x [∵ y = 14x] .....(2) Multiplying equation (1) by 14, 56πR 2 = 14x .....(3) Justifying equations (2) and (3), (4/3)πR 3 = 56πR 2 ⇒ (4/3)R = 56 ⇒ R = 42 cm ∴ T he radius (in cm) of the sphere is 42 cm",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "Let x cm 2 be the surface area and y cm 3 be the volume of a sphere such that y = 14x. What is the radius (in cm) of the sphere? 88 ​ 21 1"
+      "text_html": "Let x cm 2 be the surface area and y cm 3 be the volume of a sphere such that y = 14x. What is the radius (in cm) of the sphere?"
     },
     {
       "id": 73,
@@ -1372,7 +1389,8 @@
       "correct_answer": "a",
       "explanation": "Given: The bar graph shows the exports of cars of type A and B (in ₹ millions) from 2014 to 2018. Calculation: T he total exports (in ₹ millions) of cars of type A in 2016 and 2018 = 275 + 300 = 575 The total exports (in ₹ millions) of cars of type B in 2015 and 2017 = 250 + 275 = 525 The ratio = 575 : 525 = 23 : 21 ∴ The ratio of the total exports of cars of type A in 2016 and 2018 to the total exports of cars of type B in 2015 and 2017 is 23 : 21",
       "lucent_reference": "Ratio & Proportion — Lucent Maths",
-      "text_html": "Study the given bar graph and answer the question that follows. The bar graph shows the exports of cars of type A and B (in ₹ millions) from 2014 to 2018. What is the ratio of the total exports of cars of type A in 2016 and 2018 to the total exports of cars of type B in 2015 and 2017?"
+      "text_html": "Study the given bar graph and answer the question that follows. The bar graph shows the exports of cars of type A and B (in ₹ millions) from 2014 to 2018. What is the ratio of the total exports of cars of type A in 2016 and 2018 to the total exports of cars of type B in 2015 and 2017?",
+      "question_image": "img/papers/2021_2022-04-13_shift-3_english/q73_question.png"
     },
     {
       "id": 74,
@@ -1444,7 +1462,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is ' Popular '. Key Points The most appropriate synonym of the given word ' Trendy ' is ' Popular '. Trendy : of, in, or pertaining to the latest trend or style. (नवीनतम प्रवृत्ति या शैली से संबंधित, में या उससे संबंधित) Example: the trendy young generation... Popular : liked by many people or by most people in a group. (लोकप्रिय, अधिकतर लोगों को पसंद) Example: a popular holiday resort... Correct Answer:Popular. Additional Information Let's look at the meaning of other words: ",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. Trendy"
+      "text_html": "Select the most appropriate synonym of the given word. <strong><u>Trendy</u></strong>"
     },
     {
       "id": 78,
@@ -1516,7 +1534,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is ' Protect '. Key Points The most appropriate antonym of the given word ' Ransack ' is ' Protect '. Ransack : to search a place, making it untidy and causing damage, usually because you are looking for something. (सामान को उलट-पुलट करते हुए और हानि पहुँचाते हुए किसी स्‍थान पर वस्‍तु विशेष की खोजबीन करना) Example: The house had been ransacked by burglars. Protect : to keep somebody/something safe; to defend somebody/something. (व्‍यक्ति या वस्‍तु को सुरक्षित रखना; व्‍यक्ति या",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate ANTONYM of the given word. Ransack"
+      "text_html": "Select the most appropriate ANTONYM of the given word. <strong><u>Ransack</u></strong>"
     },
     {
       "id": 82,
@@ -1588,7 +1606,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is ' Ultimately '. Key Points The most appropriate synonym of the given word ' Eventually ' is ' Ultimately '. Eventually : in the end; finally. (अंत में; अंततोगत्‍वा) Example: He eventually managed to persuade his parents to let him buy a motorbike. Ultimately : in the end. (अंततोगत्‍वा, आख़िरकार) Example: Ultimately , the decision is yours. Correct Answer:Ultimately. Additional Information Let's look at the meaning of other words: Primarily : more than anything else; mainly.",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. Eventually"
+      "text_html": "Select the most appropriate synonym of the given word. <strong><u>Eventually</u></strong>"
     },
     {
       "id": 86,
@@ -1624,7 +1642,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is ' Periphery '. Key Points The most appropriate antonym of the given word ' Centre ' is ' Periphery '. Centre : the middle point or part of something. (किसी वस्‍तु का मध्य बिंदु या भाग) Example: I work in the centre of New Delhi. Periphery : the outer edge of a particular area. (क्षेत्र-विशेष का बाहरी सिरा; परिधि) Example: industrial development on the periphery of the town... Correct Answer:Periphery. Additional Information Let's look at the meaning of other words: Clear : ",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate ANTONYM of the given word. Centre"
+      "text_html": "Select the most appropriate ANTONYM of the given word. <strong><u>Centre</u></strong>"
     },
     {
       "id": 88,
@@ -1660,12 +1678,12 @@
       "correct_answer": "a",
       "explanation": "The correct answer is 'A difficult situation'. Key Points The most appropriate meaning of the given idiom 'In a tight corner' is 'A difficult situation'. In a tight corner: in a bad position. (खराब स्थिति में) Example: The city is in a tight corner financially. Correct Answer:A difficult situation.",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the option that gives the most appropriate meaning of the underlined idiom. You have put me in a tight corner by telling me to keep quiet."
+      "text_html": "Select <strong><u>the</u></strong> option that gives the most appropriate meaning of the underlined idiom. You have put me in a tight corner by telling me to keep quiet."
     },
     {
       "id": 90,
       "section": "english",
-      "text": "Given below are four jumbled sentences. Select the option that gives their correct order.",
+      "text": "Given below are four jumbled sentences. Select the option that gives their correct order. A. Finally, it can be termed as the channel for all trade, and what is more important, of all ideas. B. It also provides framework to all economic development. C. It is the road which determines the site of many cities and the growth and nourishment of all. D. The road is one of the great fundamental institutions of mankind.",
       "options": {
         "a": "BDAC",
         "b": "DBAC",
@@ -1678,7 +1696,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is 'DCBA'. Key Points The given question is an example of a Para Jumble. We know that the first statement of a para jumbled question is usually an independent general statement, a noun, a universal fact, starting of an incident, or it starts with 'most' or 'once'. Sentence D will be the starting line as it contains the main idea of the parajumble i.e. importance of the road for mankind. However, Sentence C states that it is the road that determines the site of many cities and ",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Given below are four jumbled sentences. Select the option that gives their correct order.",
+      "text_html": "Given below are four jumbled sentences. Select the option that gives their correct order. A. Finally, it can be termed as the channel for all trade, and what is more important, of all ideas. B. It also provides framework to all economic development. C. It is the road which determines the site of many cities and the growth and nourishment of all. D. The road is one of the great fundamental institutions of mankind.",
       "question_image": "img/papers/2021_2022-04-13_shift-3_english/q90_question.png"
     },
     {

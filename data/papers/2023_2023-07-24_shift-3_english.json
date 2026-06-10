@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Three of the following four triads are alike in a certain way as they are formed by performing same mathematical operations among themselves and thus form a group. Which triad does NOT belong to that group?",
+      "text": "Three of the following four triads are alike in a certain way as they are formed by performing same mathematical operations among themselves and thus form a group. Which triad does NOT belong to that group? Elite Breakdown",
       "options": {
         "a": "11 : 21 : 121",
         "b": "2 : 3 : 4",
@@ -56,7 +56,7 @@
       "correct_answer": "c",
       "explanation": "Logic: [(First no.) : {(First no. × 2) - 1} : (First no.)2] Checking all the given options: (1) 11 : 21 : 121 → [(11) : {(11 × 2) - 1} : (11)2] (2) 2 : 3 : 4 → [(2) : {(2 × 2) - 1} : (2)2] (3) 7 : 15 : 49 → [(7) : {(7 × 2) + 1} : (7)2] (4) 9 : 17 : 81 → [(9) : {(9 × 2) - 1} : (9)2] Here, in (7 : 15 : 49) different logic is followed. Hence, the correct answer is \"7 : 15 : 49 \".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Three of the following four triads are alike in a certain way as they are formed by performing same mathematical operations among themselves and thus form a group. Which triad does NOT belong to that group?"
+      "text_html": "Three of the following four triads are alike in a certain way as they are formed by performing same mathematical operations among themselves and thus form a group. Which triad does NOT belong to that group? Elite Breakdown"
     },
     {
       "id": 2,
@@ -65,7 +65,7 @@
       "options": {
         "a": "img/papers/2023_2023-07-24_shift-3_english/q2_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-3_english/q2_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q2_opt_c.png",
         "d": "img/papers/2023_2023-07-24_shift-3_english/q2_opt_d.png"
       },
       "marks": 2,
@@ -79,13 +79,14 @@
       "option_images": {
         "a": "img/papers/2023_2023-07-24_shift-3_english/q2_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-3_english/q2_opt_b.png",
-        "d": "img/papers/2023_2023-07-24_shift-3_english/q2_opt_d.png"
+        "d": "img/papers/2023_2023-07-24_shift-3_english/q2_opt_d.png",
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q2_opt_c.png"
       }
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "The fifteenth day of the month of June is a Saturday. What will be the last day of the next month which has 31 days?",
+      "text": "The fifteenth day of the month of June is a Saturday. What will be the last day of the next month which has 31 days? Elaborate Breathe",
       "options": {
         "a": "Tuesday",
         "b": "Monday",
@@ -98,17 +99,17 @@
       "correct_answer": "d",
       "explanation": "The fifteenth day of the month of June is a Saturday. Saturday falls on these dates: 15 + 7 = 22 22 + 7 = 29 And the last day of June, i.e, 30 June is Sunday. And 1st of July will be Monday. Monday falls on these dates: 1 + 7 = 8 8 + 7 = 15 15 + 7 = 22 22 + 7 = 29 30th is Tuesday and 31st is Wednesday. Hence, the correct answer is \"Wednesday\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "The fifteenth day of the month of June is a Saturday. What will be the last day of the next month which has 31 days?"
+      "text_html": "The fifteenth day of the month of June is a Saturday. What will be the last day of the next month which has 31 days? Elaborate Breathe"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Elongate",
+      "text": "Elongate Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below. Portugal : Lisbon Breeze Elongate",
       "options": {
-        "a": "3, 4, 1, 5, 2",
-        "b": "3, 5, 1, 4, 2",
-        "c": "4, 3, 5, 1, 2",
-        "d": "3, 5, 2, 4, 1"
+        "a": "Mozambique : Matola",
+        "b": "Turkey : Istanbul",
+        "c": "New Zealand : Canberra",
+        "d": "Italy : Rome"
       },
       "marks": 2,
       "negative": 0.5,
@@ -116,17 +117,18 @@
       "correct_answer": "d",
       "explanation": "Logic: The first word is a country, and the second word is its capital city. Portugal: Lisbon → Lisbon is the capital of Portugal. Similarly, Italy: Rome → Rome is the capital of Italy. Here ' Italy: Rome' is the correct pair. Hence, the correct answer is \" Italy: Rome \". Additional Information Country Capital Mozambique Maputo Turkey Ankara New Zealand Wellington",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Elongate"
+      "text_html": "Elongate Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below. Portugal : Lisbon Breeze Elongate",
+      "question_image": "img/papers/2023_2023-07-24_shift-3_english/q5_question.png"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "Select the correct combination of mathematical signs to sequentially replace the @ signs and to balance the given equation. 72 @ 9 @3 @ 6 @ 6 @ 6 @ 6",
+      "text": "Select the correct combination of mathematical signs to sequentially replace the @ signs and to balance the given equation. 72 @ 9 @3 @ 6 @ 6 @ 6 @ 6 Breakfast",
       "options": {
-        "a": "÷, ×, +, =, -, +",
-        "b": "÷, ×, +, =,  × , -",
-        "c": "×, ÷, =, -, +, ×",
-        "d": "+. ×, =, -, ÷, +"
+        "a": "1, 3, 6, 4, 5, 2",
+        "b": "1, 6, 3, 4, 5, 2",
+        "c": "1, 3, 6, 5, 4, 2",
+        "d": "1, 6, 3, 5, 4, 2"
       },
       "marks": 2,
       "negative": 0.5,
@@ -134,7 +136,7 @@
       "correct_answer": "b",
       "explanation": "Here, we use the BODMAS table given below: Given: ⇒ 72 @ 9 @3 @ 6 @ 6 @ 6 @ 6 (1) ÷, ×, +, =, -, + ⇒ 72 @ 9 @3 @ 6 @ 6 @ 6 @ 6 After putting the signs: ⇒ 72 ÷ 9 × 3 + 6 = 6 - 6 + 6 Apply BODMAS rule: ⇒ 8 × 3 + 6 = 12 - 6 ⇒ 24 + 6 = 6 ⇒ 30 = 6 Here, the equation is not satisfied. (2) ÷, ×, +, =, × , - ⇒ 72 @ 9 @3 @ 6 @ 6 @ 6 @ 6 After putting the signs: ⇒72 ÷ 9 × 3 + 6 = 6 × 6 - 6 Apply BODMAS rule: ⇒ 8 × 3 + 6 = 36 - 6 ⇒ 24 + 6 = 30 ⇒ 30 = 30 Here, the equation is satisfied. (3) ×, ÷, =, -, +, ×",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the correct combination of mathematical signs to sequentially replace the @ signs and to balance the given equation. 72 @ 9 @3 @ 6 @ 6 @ 6 @ 6"
+      "text_html": "Select the correct combination of mathematical signs to sequentially replace the @ signs and to balance the given equation. 72 @ 9 @3 @ 6 @ 6 @ 6 @ 6 Breakfast"
     },
     {
       "id": 7,
@@ -157,12 +159,12 @@
     {
       "id": 8,
       "section": "reasoning",
-      "text": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-24_shift-3_english/q8_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-3_english/q8_opt_b.png",
         "c": "img/papers/2023_2023-07-24_shift-3_english/q8_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-24_shift-3_english/q8_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -170,12 +172,13 @@
       "correct_answer": "a",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols are moved as shown below. From Figure (2) to (3): The symbols are moved as shown below and the symbol L changes into (=). From Figure (3) to (4): The symbols are moved as shown below. From Figure (4) to Answer Figure (5): The symbols are moved as shown below and the symbol O changes into 6. Hence, the correct answer is \"Option (1)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text_html": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-24_shift-3_english/q8_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-24_shift-3_english/q8_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-3_english/q8_opt_b.png",
-        "c": "img/papers/2023_2023-07-24_shift-3_english/q8_opt_c.png"
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q8_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-3_english/q8_opt_d.png"
       }
     },
     {
@@ -195,11 +198,7 @@
       "explanation": "As 2 and 1 are the common faces on both the dice, the remaining faces 6 and 5 are opposite to each other. As 5 and 2 are the common faces on both the dice, the remaining faces 1 and 4 are opposite to each other. Remaining faces 2 and 3 will be opposite to each other. Hence, '2' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Three different positions of the same dice are shown. Find the number on the face opposite to the face showing &#x27;3&#x27;.",
-      "question_image": "img/papers/2023_2023-07-24_shift-3_english/q9_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-24_shift-3_english/q9_opt_a.png",
-        "d": "img/papers/2023_2023-07-24_shift-3_english/q9_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-24_shift-3_english/q9_question.png"
     },
     {
       "id": 10,
@@ -258,7 +257,7 @@
     {
       "id": 13,
       "section": "reasoning",
-      "text": "Select the correct mirror image from the following options, when the mirror is placed on the right side of the given figure.",
+      "text": "Select the correct mirror image from the following options, when the mirror is placed on the right side of the given figure. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-24_shift-3_english/q13_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-3_english/q13_opt_b.png",
@@ -271,14 +270,8 @@
       "correct_answer": "d",
       "explanation": "The correct mirror image from the following options, when the mirror is placed on the right side of the given figure is shown below: Hence, 'option 4' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image from the following options, when the mirror is placed on the right side of the given figure.",
-      "question_image": "img/papers/2023_2023-07-24_shift-3_english/q13_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-24_shift-3_english/q13_opt_a.png",
-        "b": "img/papers/2023_2023-07-24_shift-3_english/q13_opt_b.png",
-        "c": "img/papers/2023_2023-07-24_shift-3_english/q13_opt_c.png",
-        "d": "img/papers/2023_2023-07-24_shift-3_english/q13_opt_d.png"
-      }
+      "text_html": "Select the correct mirror image from the following options, when the mirror is placed on the right side of the given figure. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-24_shift-3_english/q13_question.png"
     },
     {
       "id": 14,
@@ -355,11 +348,11 @@
     {
       "id": 18,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given combination when the mirror is placed at line MN as shown.",
+      "text": "Select the correct mirror image of the given combination when the mirror is placed at line MN as shown. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-24_shift-3_english/q18_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-3_english/q18_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q18_opt_c.png",
         "d": "img/papers/2023_2023-07-24_shift-3_english/q18_opt_d.png"
       },
       "marks": 2,
@@ -368,23 +361,24 @@
       "correct_answer": "d",
       "explanation": "Select the correct mirror image of the given combination when the mirror is placed at line MN as shown. Hence, 'option 4' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given combination when the mirror is placed at line MN as shown.",
+      "text_html": "Select the correct mirror image of the given combination when the mirror is placed at line MN as shown. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-24_shift-3_english/q18_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-24_shift-3_english/q18_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-3_english/q18_opt_b.png",
-        "d": "img/papers/2023_2023-07-24_shift-3_english/q18_opt_d.png"
+        "d": "img/papers/2023_2023-07-24_shift-3_english/q18_opt_d.png",
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q18_opt_c.png"
       }
     },
     {
       "id": 19,
       "section": "reasoning",
-      "text": "Select the option figure which is embedded in the given figure(rotation is NOT allowed).",
+      "text": "Select the option figure which is embedded in the given figure(rotation is NOT allowed). a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-24_shift-3_english/q19_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-3_english/q19_opt_b.png",
         "c": "img/papers/2023_2023-07-24_shift-3_english/q19_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-24_shift-3_english/q19_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -392,12 +386,13 @@
       "correct_answer": "b",
       "explanation": "The image embedded in given figure is as shown below: Hence, 'option 2' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option figure which is embedded in the given figure(rotation is NOT allowed).",
+      "text_html": "Select the option figure which is embedded in the given figure(rotation is NOT allowed). a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-24_shift-3_english/q19_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-24_shift-3_english/q19_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-3_english/q19_opt_b.png",
-        "c": "img/papers/2023_2023-07-24_shift-3_english/q19_opt_c.png"
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q19_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-3_english/q19_opt_d.png"
       }
     },
     {
@@ -475,7 +470,7 @@
     {
       "id": 25,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (6, 4, 8) (17, 6, 28)",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (6, 4, 8) (17, 6, 28) General Awareness",
       "options": {
         "a": "(8, 3, 12)",
         "b": "(12, 9, 11)",
@@ -488,7 +483,7 @@
       "correct_answer": "d",
       "explanation": "Given: (6, 4, 8) (17, 6, 28) Logic: First no. = [(Second no. + Third no.) ÷ 2] (6, 4, 8) → ⇒ [(4 + 8) ÷ 2] ⇒ (12 ÷ 2) = 6 (17, 6, 28) → ⇒ [(6 + 28) ÷ 2] ⇒ (34 ÷ 2) = 17 Checking all the given options: 1.(8, 3, 12) ⇒ [(12 + 3) ÷ 2] ⇒ (15 ÷ 2) = 7.5 2. (12, 9, 11) ⇒ [(9 + 11) ÷ 2] ⇒ (20 ÷ 2) = 10 3. (11, 4, 19) ⇒ [(19 + 4) ÷ 2] ⇒ (23 ÷ 2) = 11.5 4. (13, 5, 21) ⇒ [(5 + 21) ÷ 2] ⇒ (26 ÷ 2) = 13 Here, (13, 5, 21)shows a similar relation to the given set of numbers. Hence, the correct answer is \"Optio",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (6, 4, 8) (17, 6, 28)"
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (6, 4, 8) (17, 6, 28) General Awareness"
     },
     {
       "id": 26,
@@ -925,7 +920,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "The Union Ministry of Environment, Forest, and Climate Change notified the E-Waste Management Rules in 2022. These rules are supposed to come into force from __________.",
+      "text": "The Union Ministry of Environment, Forest, and Climate Change notified the E-Waste Management Rules in 2022. These rules are supposed to come into force from __________. Quantitative Aptitude",
       "options": {
         "a": "1 April 2023",
         "b": "1 July 2023",
@@ -938,7 +933,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is 1 April 2023. Key Points The E-Waste Management Rules notified by the Union Ministry of Environment, Forest, and Climate Change will come into force from April 1, 2023. These rules are aimed at regulating the management of e-waste, which is a major environmental hazard due to the presence of toxic substances. The rules mandate the producers of electronic products to collect and dispose of e-waste in an environmentally sound manner. The rules also require the establishment o",
       "lucent_reference": "Geography — Lucent GK Chapter 9-12",
-      "text_html": "The Union Ministry of Environment, Forest, and Climate Change notified the E-Waste Management Rules in 2022. These rules are supposed to come into force from __________."
+      "text_html": "The Union Ministry of Environment, Forest, and Climate Change notified the E-Waste Management Rules in 2022. These rules are supposed to come into force from __________. Quantitative Aptitude"
     },
     {
       "id": 51,
@@ -961,12 +956,12 @@
     {
       "id": 52,
       "section": "quant",
-      "text": "Simplify the following. 10-3 10-3",
+      "text": "Simplify the following. a. 10-3 b. c. 10-3 d. ​ 0.05×0.05−0.015×0.05+0.015×0.015 0.01×0.01×0.01+0.003×0.003×0.003 ​× 15 13 ​ × 25 13 103 ​× 25 13 ​ × 15 13 103",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-24_shift-3_english/q52_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-3_english/q52_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q52_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-3_english/q52_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -974,7 +969,13 @@
       "correct_answer": "c",
       "explanation": "Given: Formula used: a3 + b3 = (a + b)(a2 - ab + b2) Calculation: ⇒ (0.013 + 0.0033 )/(5 × 0.01× 5 × 0.01 - 5 × 0.01 × 5 × 0.003 + 5 × 0.003 × 5 × 0.003) ⇒ (0.013 + 0.0033 )/(25 × 0.01 × 0.01 - 25 × 0.01 × 0.003 + 25 × 0.003 × 0.003) ​ 0.05×0.05−0.015×0.05+0.015×0.015 0.01×0.01×0.01+0.003×0.003×0.003 ​ 0.05×0.05−0.015×0.05+0.015×0.015 0.01×0.01×0.01+0.003×0.003×0.003 ⇒ (0.013 + 0.0033)/25(0.012 - 0.01 × 0.003 + 0.0032 ) ⇒ (0.01 + 0.003)/25 ⇒ 13/25 × 10- 3 ∴ The value is 13/25 × 10-3",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Simplify the following. 10-3 10-3"
+      "text_html": "Simplify the following. a. 10-3 b. c. 10-3 d. ​ 0.05×0.05−0.015×0.05+0.015×0.015 0.01×0.01×0.01+0.003×0.003×0.003 ​× 15 13 ​ × 25 13 103 ​× 25 13 ​ × 15 13 103",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-24_shift-3_english/q52_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-3_english/q52_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q52_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-3_english/q52_opt_d.png"
+      }
     },
     {
       "id": 53,
@@ -997,11 +998,11 @@
     {
       "id": 54,
       "section": "quant",
-      "text": "Two circles with radii 22 cm and 16 cm touch each other externally. The length of the direct common tangent is: cm cm cm cm",
+      "text": "Two circles with radii 22 cm and 16 cm touch each other externally. The length of the direct common tangent is: a. cm b. cm c. cm d. cm 4 ​ 22 8 ​ 11 4 ​ 11 8 ​ 22",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-24_shift-3_english/q54_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-3_english/q54_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q54_opt_c.png",
         "d": "img/papers/2023_2023-07-24_shift-3_english/q54_opt_d.png"
       },
       "marks": 2,
@@ -1010,10 +1011,14 @@
       "correct_answer": "d",
       "explanation": "Given: Radius (R) = 22 cm radius (r) = 16 cm Formula Used: Length of common tangent = 2√(R × r) R & r are radii Calculation: Solution: Length of common tangent = 2√(22 × 16) = 2√(352cm2) = 2 × 4 √(22cm2) = 8 √(22 ) Therefore, the length of the common tangent between the two circles is approximately8√(22 ) cm.",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "Two circles with radii 22 cm and 16 cm touch each other externally. The length of the direct common tangent is: cm cm cm cm",
+      "text_html": "Two circles with radii 22 cm and 16 cm touch each other externally. The length of the direct common tangent is: a. cm b. cm c. cm d. cm 4 ​ 22 8 ​ 11 4 ​ 11 8 ​ 22",
       "option_images": {
-        "d": "img/papers/2023_2023-07-24_shift-3_english/q54_opt_d.png"
-      }
+        "d": "img/papers/2023_2023-07-24_shift-3_english/q54_opt_d.png",
+        "a": "img/papers/2023_2023-07-24_shift-3_english/q54_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-3_english/q54_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q54_opt_c.png"
+      },
+      "question_image": "img/papers/2023_2023-07-24_shift-3_english/q54_question.png"
     },
     {
       "id": 55,
@@ -1036,7 +1041,7 @@
     {
       "id": 56,
       "section": "quant",
-      "text": "If tan x = , then the value of is: 4 ​ 22 8 ​ 11 4 ​ 11 8 ​ 22 ​5 7 ​ 15 sin x+21 cos x 9 sin x− ​ cos x 5 42",
+      "text": "If tan x = , then the value of is: ​5 7 ​ 15 sin x+21 cos x 9 sin x− ​ cos x 5 42",
       "options": {
         "a": "0",
         "b": "1",
@@ -1049,7 +1054,7 @@
       "correct_answer": "c",
       "explanation": "Given tan x = 7/5 Formula used tan x = P/B sin x = P/H cos x = B/H Calculation tan x = 7/5 = P/B H2 = P2 + B2 H2 = 72 + 52 H2 = 49 + 25 = 74 h = √74. ⇒ (9 × 7/√74 - 42/5 × 5/√74)/(15 × 7/√74 + 21 × 5/√74) ⇒ (21/√74)/(210/√74) ⇒ 21/210 ⇒ 0.1 The value is 0.1",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "If tan x = , then the value of is: 4 ​ 22 8 ​ 11 4 ​ 11 8 ​ 22 ​5 7 ​ 15 sin x+21 cos x 9 sin x− ​ cos x 5 42"
+      "text_html": "If tan x = , then the value of is: ​5 7 ​ 15 sin x+21 cos x 9 sin x− ​ cos x 5 42"
     },
     {
       "id": 57,
@@ -1074,10 +1079,10 @@
       "section": "quant",
       "text": "If , the find the value of the expression .",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-24_shift-3_english/q58_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-3_english/q58_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q58_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-3_english/q58_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1085,12 +1090,18 @@
       "correct_answer": "c",
       "explanation": "Given a/b = 7/6 Concept used Combining ratio Calculation a/b = 7/6 = k a = 7k and b = 6k ⇒ ⇒ (6 × 7k + 13 × 6k)/(6 × 7k - 13 × 6k) ⇒ (120k)/( - 36 k) ⇒ -10/3 The value is -10/3.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "If , the find the value of the expression ."
+      "text_html": "If , the find the value of the expression .",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-24_shift-3_english/q58_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-3_english/q58_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q58_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-3_english/q58_opt_d.png"
+      }
     },
     {
       "id": 59,
       "section": "quant",
-      "text": "In a 200-m linear race, if A gives B a start of 25 m, then A wins the race by 10 seconds. Alternatively, if A gives B a start of 45 m, the race ends in a dead heat. How long does A take to run 200m? ​ = b a ​6 7 ​ 6a−13b 6a+13b − ​ 10 3 ​ 3 10 − ​ 3 10 ​ 10 3",
+      "text": "In a 200-m linear race, if A gives B a start of 25 m, then A wins the race by 10 seconds. Alternatively, if A gives B a start of 45 m, the race ends in a dead heat. How long does A take to run 200m?",
       "options": {
         "a": "78 seconds",
         "b": "77 seconds",
@@ -1103,7 +1114,7 @@
       "correct_answer": "d",
       "explanation": "Given In a 200-m linear race, if A gives B a start of 25 m, then A wins the race by 10 seconds. Formula used Distance = speed × time Calculation Let’s assume speed of A as va and speed of B as vb Then, in a 200 M race distance run by A = 200 m Distance run by B after getting head start of 25 M = 175 m Time taken by A = 200/va ​ 6a−13b 6a+13b Time taken by B = 175/vb Since B lacks behind by 10 sec therefore Time taken by B is more as compare to that of A by 10 sec, ⇒ 175/v b - 200/va = 10 if A gi",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "In a 200-m linear race, if A gives B a start of 25 m, then A wins the race by 10 seconds. Alternatively, if A gives B a start of 45 m, the race ends in a dead heat. How long does A take to run 200m? ​ = b a ​6 7 ​ 6a−13b 6a+13b − ​ 10 3 ​ 3 10 − ​ 3 10 ​ 10 3"
+      "text_html": "In a 200-m linear race, if A gives B a start of 25 m, then A wins the race by 10 seconds. Alternatively, if A gives B a start of 45 m, the race ends in a dead heat. How long does A take to run 200m?"
     },
     {
       "id": 60,
@@ -1164,10 +1175,10 @@
       "section": "quant",
       "text": "A can complete a work in 9 days and B in 12 days. If they work together on it for 5 days, then the fraction of the work left is:",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-24_shift-3_english/q63_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-3_english/q63_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q63_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-3_english/q63_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1175,7 +1186,13 @@
       "correct_answer": "b",
       "explanation": "Given: Time taken by A to complete the work = 9 days Time taken by B to complete the work = 12 days Calculation: Total work = L.C.M. of (12, 9) = 36 units Efficiency of A = 36/9 = 4 units/day Efficiency of B = 36/12 = 3 units/day Combined efficiency of A and B = (3 + 4) = 7 units/day If they work together on it for 5 days = 7 × 5 = 35 unit The fraction of the work left is = 1/36 The fraction of the work left is 1/36",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "A can complete a work in 9 days and B in 12 days. If they work together on it for 5 days, then the fraction of the work left is:"
+      "text_html": "A can complete a work in 9 days and B in 12 days. If they work together on it for 5 days, then the fraction of the work left is:",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-24_shift-3_english/q63_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-3_english/q63_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q63_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-3_english/q63_opt_d.png"
+      }
     },
     {
       "id": 64,
@@ -1198,7 +1215,7 @@
     {
       "id": 65,
       "section": "quant",
-      "text": "The interest on a certain deposit at 4.5% p.a. is ₹135 in one year. How much will the additional interest in one year be on the same deposit at 5% p.a.? ​ 35 1 ​ 36 1 ​ 36 5 ​ 36 35",
+      "text": "The interest on a certain deposit at 4.5% p.a. is ₹135 in one year. How much will the additional interest in one year be on the same deposit at 5% p.a.?",
       "options": {
         "a": "₹16",
         "b": "₹15",
@@ -1211,7 +1228,7 @@
       "correct_answer": "b",
       "explanation": "Given: Initial R = 4.5 % Initial interest = Rs. 135 New R = 5% Formula used: Simple Interest = (Principle × Rate per annum ×Time)/100 Calculation: Let deposit = Rs. a ⇒ 135 = (a x 4.5 x 1)/100 ⇒ a = 3000 Now, Simple interest on 5% = (3000 x 5 x 1)/100 ⇒ 150 Additional interest = 150 - 135 = Rs. 15 ∴ Additional interest in one year = Rs. 15 Shortcut Trick If 4.5 = 135 ⇒ 1 = 30 ⇒ 5 = 5 x 30 = 150 Additional interest = 150 - 135 = Rs.15 ∴ Additional interest in one year is 15.",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "The interest on a certain deposit at 4.5% p.a. is ₹135 in one year. How much will the additional interest in one year be on the same deposit at 5% p.a.? ​ 35 1 ​ 36 1 ​ 36 5 ​ 36 35"
+      "text_html": "The interest on a certain deposit at 4.5% p.a. is ₹135 in one year. How much will the additional interest in one year be on the same deposit at 5% p.a.?"
     },
     {
       "id": 66,
@@ -1234,7 +1251,7 @@
     {
       "id": 67,
       "section": "quant",
-      "text": "The centroid of an equilateral triangle PQR is L. If PQ = 6 cm, the length of PL is: cm cm cm cm",
+      "text": "The centroid of an equilateral triangle PQR is L. If PQ = 6 cm, the length of PL is: cm cm cm cm ​3 ​3 ​3 ​3",
       "options": {
         "a": "2",
         "b": "4",
@@ -1247,12 +1264,12 @@
       "correct_answer": "a",
       "explanation": "Given: Equilateral triangle PQR with side PQ = 6 cm Formula Used: Circumradius of Equilateral triangle = side of equilateral triangle/√3 Concept Used: Centroid Divide the median in the ratio 2 : 1 All the centres of the Equilateral triangle lie at the same point. Be it circumcenter, orthocenter, incentre, and centroid. Calculation: Since all the centres lie at the same point L, PL is also the circumradius of Equilateral Triangle PQR Using the above formula, PL = PQ/√3 ⇒ PL = 6/√3 ⇒ PL = 2√3 cm. ",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "The centroid of an equilateral triangle PQR is L. If PQ = 6 cm, the length of PL is: cm cm cm cm"
+      "text_html": "The centroid of an equilateral triangle PQR is L. If PQ = 6 cm, the length of PL is: cm cm cm cm ​3 ​3 ​3 ​3"
     },
     {
       "id": 68,
       "section": "quant",
-      "text": "Simplify the given expression. 15 - (-5) × {4 - (7 - 3)} ÷ [3 × {5 + (-3) × (-6)}] ​3 ​3 ​3 ​3",
+      "text": "Simplify the given expression. 15 - (-5) × {4 - (7 - 3)} ÷ [3 × {5 + (-3) × (-6)}]",
       "options": {
         "a": "21",
         "b": "15",
@@ -1265,7 +1282,7 @@
       "correct_answer": "b",
       "explanation": "Given : 15 - (-5) × {4 - (7 - 3)} ÷ [3 × {5 + (-3) × (-6)}] BODMAS Rule: Calculation : 15 - (-5) × {4 - (7 - 3)} ÷ [3 × {5 + (-3) × (-6)}] ⇒ 15 - (-5) × {0} ÷ [3 × {5 + 18}] ⇒ 15 + 5 × 0 × 1/69 ⇒15 + 0 = 15 ∴ The answer is 15",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Simplify the given expression. 15 - (-5) × {4 - (7 - 3)} ÷ [3 × {5 + (-3) × (-6)}] ​3 ​3 ​3 ​3"
+      "text_html": "Simplify the given expression. 15 - (-5) × {4 - (7 - 3)} ÷ [3 × {5 + (-3) × (-6)}]"
     },
     {
       "id": 69,
@@ -1283,12 +1300,13 @@
       "correct_answer": "c",
       "explanation": "Calculation The number of marbles Madhuri has = 180 360° → 36 marbles 180 ° → 18 The number of marbles Madhuri has is 18",
       "lucent_reference": "Data Interpretation — Lucent Maths",
-      "text_html": "Study the given pie-chart and answer the question that follows. If the pie-chart shows the distribution of 36 marbles among 3 persons, then the number of marbles Madhuri has is:"
+      "text_html": "Study the given pie-chart and answer the question that follows. If the pie-chart shows the distribution of 36 marbles among 3 persons, then the number of marbles Madhuri has is:",
+      "question_image": "img/papers/2023_2023-07-24_shift-3_english/q69_question.png"
     },
     {
       "id": 70,
       "section": "quant",
-      "text": "A person spends 25% of his income on goods of daily uses. Furthermore, he spends 18% of the rest on house rent and 16% of the rest on travel. After that, only Rs. 861 is left with him. What is his salary?",
+      "text": "A person spends 25% of his income on goods of daily uses. Furthermore, he spends 18% of the rest on house rent and 16% of the rest on travel. After that, only Rs. 861 is left with him. What is his salary? ​3 1 ​3 2 ​3 1 ​3 1",
       "options": {
         "a": "Rs. 1852",
         "b": "Rs. 1666",
@@ -1301,17 +1319,17 @@
       "correct_answer": "b",
       "explanation": "Given: Spending on daily uses = 25% Spending on house rent = 18% Spending on travel = 16% Saving = Rs. 861 Calculation: Let total salary = a 25% = 1/4 18% = 9/50 16% = 4/25 ⇒ a × 3/4 × 41/50 × 21/25 = 861 ⇒ a = (861 × 50 × 25 × 4)/(3 × 41 × 21) ⇒ a = 5000/3 ⇒ a = 1666(2/3). The total salary is 1666(2/3).",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "A person spends 25% of his income on goods of daily uses. Furthermore, he spends 18% of the rest on house rent and 16% of the rest on travel. After that, only Rs. 861 is left with him. What is his salary?"
+      "text_html": "A person spends 25% of his income on goods of daily uses. Furthermore, he spends 18% of the rest on house rent and 16% of the rest on travel. After that, only Rs. 861 is left with him. What is his salary? ​3 1 ​3 2 ​3 1 ​3 1"
     },
     {
       "id": 71,
       "section": "quant",
-      "text": "If sin θ + cosec θ = , then the value of sin3 θ + cosec3 θ = ___________.",
+      "text": "If sin θ + cosec θ = , then the value of sin3 θ + cosec3 θ = ___________. b. c. d. ​5 3 ​5 ​ ​5 1 2 ​5",
       "options": {
-        "a": "0",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-24_shift-3_english/q71_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-3_english/q71_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q71_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-3_english/q71_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1319,17 +1337,24 @@
       "correct_answer": "d",
       "explanation": "Given: sin θ + cosec θ = √5 Concept used: x3 + 1/x3 = (x + 1/x)3 - 3(x + 1/x) Calculation: sin θ + cosec θ = √5 ⇒ sin θ + 1/sin θ = √5 Now, sin3 θ + 1/sin3 θ = (√5)3 - 3(√5) ⇒ 5√5 - 3√5 = 2√5 ∴ The required answer is 2 √5.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If sin θ + cosec θ = , then the value of sin3 θ + cosec3 θ = ___________."
+      "text_html": "If sin θ + cosec θ = , then the value of sin3 θ + cosec3 θ = ___________. b. c. d. ​5 3 ​5 ​ ​5 1 2 ​5",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-24_shift-3_english/q71_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-3_english/q71_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q71_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-3_english/q71_opt_d.png"
+      },
+      "question_image": "img/papers/2023_2023-07-24_shift-3_english/q71_question.png"
     },
     {
       "id": 72,
       "section": "quant",
       "text": "If cosec θ + cot θ = , then what is the value of cosec θ?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-24_shift-3_english/q72_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-3_english/q72_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q72_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-3_english/q72_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1337,7 +1362,14 @@
       "correct_answer": "a",
       "explanation": "Given : cosec θ + cot θ = 3/2 Formula used : cosec2θ - cot2θ = (cosec θ + cot θ)(cosec θ - cot θ) = 1 Calculations : cosec θ + cot θ = 3/2 ....(1) cosec θ - cot θ = 2/3 ....(2) Solving equations 1 and 2 , we get 2cosec θ = 13/6 ⇒ cosec θ = 13/12 ∴ cosec θ is equal to 13/12.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If cosec θ + cot θ = , then what is the value of cosec θ?"
+      "text_html": "If cosec θ + cot θ = , then what is the value of cosec θ?",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-24_shift-3_english/q72_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-3_english/q72_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-3_english/q72_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-3_english/q72_opt_d.png"
+      },
+      "question_image": "img/papers/2023_2023-07-24_shift-3_english/q72_question.png"
     },
     {
       "id": 73,
@@ -1360,7 +1392,7 @@
     {
       "id": 74,
       "section": "quant",
-      "text": "If the diameter of a sphere is 7 cm, then find the volume of the sphere. (use π = ) (Rounded up to two places of decimal).",
+      "text": "If the diameter of a sphere is 7 cm, then find the volume of the sphere. (use π = ) (Rounded up to two places of decimal). 7 22",
       "options": {
         "a": "184 cm3",
         "b": "201.34 cm3",
@@ -1373,12 +1405,12 @@
       "correct_answer": "d",
       "explanation": "Given: The diameter of a sphere is 7 cm. Formula used: The volume of a sphere = (4/3)πR3 Where R → The radius of the sphere Calculations: ⇒ (4/3)πR3 ⇒ 4/3 × 22/7 × 3.53 ⇒ 4/3 × 22/7 × 42.875 ⇒ 179.67 cm3 The volume of the sphere is 179.67 cm3",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "If the diameter of a sphere is 7 cm, then find the volume of the sphere. (use π = ) (Rounded up to two places of decimal)."
+      "text_html": "If the diameter of a sphere is 7 cm, then find the volume of the sphere. (use π = ) (Rounded up to two places of decimal). 7 22"
     },
     {
       "id": 75,
       "section": "quant",
-      "text": "Study the given bar graph carefully and answer the following question. What is the difference between the average demand and the average production of the three companies taken together? 7 22",
+      "text": "Study the given bar graph carefully and answer the following question. What is the difference between the average demand and the average production of the three companies taken together?",
       "options": {
         "a": "1,272",
         "b": "1,530",
@@ -1391,7 +1423,7 @@
       "correct_answer": "d",
       "explanation": "Formula used: Average of N numbers = sum of N numbers/N Calculation: Average demand of all 3 companies = (3800 + 4532 + 5318)/3 = 4550 Average production of all 3 companies = (3620 + 2829 + 2833)/3 = 3094 Required difference = 4550 - 3094 = 1456 ∴ The correct answer is 1456.",
       "lucent_reference": "Data Interpretation — Lucent Maths",
-      "text_html": "Study the given bar graph carefully and answer the following question. What is the difference between the average demand and the average production of the three companies taken together? 7 22"
+      "text_html": "Study the given bar graph carefully and answer the following question. What is the difference between the average demand and the average production of the three companies taken together?"
     },
     {
       "id": 76,
@@ -1432,7 +1464,7 @@
     {
       "id": 78,
       "section": "english",
-      "text": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. sports competition. and was revived in the late 19th century. amateur status, but in the 1980s many events were opened to professional athletes. in basketball and football (soccer).",
+      "text": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. The Olympic Games have come to be regarded as the world's foremost sports competition.\nB. Olympic Games is an athletic festival that originated in ancient Greece and was revived in the late 19th century.\nC. Before the 1970s, the Games were officially limited to competitors with amateur status, but in the 1980s many events were opened to professional athletes.\nD. Currently, the Games are open to all, even the top professional athletes in basketball and football (soccer).",
       "options": {
         "a": "ABDC",
         "b": "BCDA",
@@ -1445,10 +1477,8 @@
       "correct_answer": "b",
       "explanation": "The correct answer is\"BCDA.\" Key Points The sequence is arranged to provide a logical and chronological flow of information about the Olympic Games. Here's the reasoning for the sequence: Sentence B: It introduces the Olympic Games, mentioning its origin in ancient Greece and its revival in the late 19th century. This sets the historical context. Sentence C: It introduces a historical aspect by mentioning that before the 1970s, the Games were limited to amateur competitors. This provides additio",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. sports competition. and was revived in the late 19th century. amateur status, but in the 1980s many events were opened to professional athletes. in basketball and football (soccer).",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-24_shift-3_english/q78_opt_d.png"
-      }
+      "text_html": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. The Olympic Games have come to be regarded as the world&#x27;s foremost sports competition.<br>B. Olympic Games is an athletic festival that originated in ancient Greece and was revived in the late 19th century.<br>C. Before the 1970s, the Games were officially limited to competitors with amateur status, but in the 1980s many events were opened to professional athletes.<br>D. Currently, the Games are open to all, even the top professional athletes in basketball and football (soccer).",
+      "question_image": "img/papers/2023_2023-07-24_shift-3_english/q78_question.png"
     },
     {
       "id": 79,
@@ -1484,7 +1514,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"Sincerely.\" Key Points The word \"Earnestly\" means with sincere and intense conviction; seriously. (दृढ़निश्‍चय के साथ) Example: He stood with his hands on his hips, his head tilted slightly as he listened earnestly to questions. The synonym of \"Earnestly\" is \"Sincerely.\" The word \"Sincerely\" means in a sincere or genuine way. (निष्‍ठापूर्वक, सच्‍चाई से) Example: I am sincerely grateful to you for all your help. Therefore, the correct answer is Option 4. Additional Informat",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Direction: Select the most appropriate synonym of the given word. Earnestly"
+      "text_html": "Direction: Select the most appropriate synonym of the given word. <strong><u>Earnestly</u></strong>"
     },
     {
       "id": 81,
@@ -1556,7 +1586,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is \"Declared.\" Key Points The word \"Announced\" means to make something known publicly and officially. (घोषणा करना, ऐलान करना) Example: They announced that our train had been delayed. The synonym of \"Announced\" is \"Declared.\" The word \"Declared\" means to state something publicly and officially or to make something known in a firm, clear way. ((कोई बात) सार्वजनिक और आधिकारिक रूप से घोषित करना, (किसी बात की) घोषणा करना) Example: They declared their support for the proposal. There",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Direction: Select the most appropriate synonym of the given word. Announced"
+      "text_html": "Direction: Select the most appropriate synonym of the given word. <strong><u>Announced</u></strong>"
     },
     {
       "id": 85,
@@ -1574,12 +1604,12 @@
       "correct_answer": "c",
       "explanation": "The correct answer is \"Twisted.\" Key Points The word \"Crooked\" means not straight or even, bent. (मुड़ा-तुड़ा, टेढ़ा-मेढ़ा) Example: That picture is crooked. The synonym of \"Announced\" is \"Declared.\" The word \"Twisted\" means bent so that the original shape is changed or destroyed. (इस प्रकार मोड़ा जाता है कि मूल आकार बदल जाए या नष्ट हो जाए) Example: It was a twisted tree trunk. Therefore, the correct answer is Option 3. Additional Information Admirable: that you admire; excellent. (प्रशंसनीय; श्",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Direction: Select the most appropriate synonym of the given word. Crooked"
+      "text_html": "Direction: Select the most appropriate synonym of the given word. <strong><u>Crooked</u></strong>"
     },
     {
       "id": 86,
       "section": "english",
-      "text": "Direction: The sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. world and some elements are estranged from the reality so as to take us to an unreal world. necessary means through which the SF is usually understood. premises often in a fantastical manner in a narrative.",
+      "text": "Direction: The sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. We recognise some aspects of an SF narrative with the realities of this world and some elements are estranged from the reality so as to take us to an unreal world.\nB. Therefore, it is often suggested that 'cognitive estrangement' is a necessary means through which the SF is usually understood.\nC. Science Fiction is a genre which manifests in itself the use of scientific premises often in a fantastical manner in a narrative.\nD. It is highly seeped into the reality of this world.",
       "options": {
         "a": "CDBA",
         "b": "BCAD",
@@ -1592,7 +1622,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is \"CDBA .\" Key Points The correct sequence is arranged to provide a logical flow of information about science fiction (SF) and its characteristics. Sentence C: It introduces the definition of science fiction, stating that it is a genre that uses scientific premises, often in a fantastical manner in a narrative. This sets the foundation for understanding what science fiction is. Sentence D: It follows up by stating that science fiction is highly seeped into the reality of this",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Direction: The sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. world and some elements are estranged from the reality so as to take us to an unreal world. necessary means through which the SF is usually understood. premises often in a fantastical manner in a narrative.",
+      "text_html": "Direction: The sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. We recognise some aspects of an SF narrative with the realities of this world and some elements are estranged from the reality so as to take us to an unreal world.<br>B. Therefore, it is often suggested that &#x27;cognitive estrangement&#x27; is a necessary means through which the SF is usually understood.<br>C. Science Fiction is a genre which manifests in itself the use of scientific premises often in a fantastical manner in a narrative.<br>D. It is highly seeped into the reality of this world.",
       "question_image": "img/papers/2023_2023-07-24_shift-3_english/q86_question.png"
     },
     {
@@ -1683,7 +1713,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is \"complete .\" Key Points The word \"comprehensive\" means complete and including everything that is necessary. (पूर्ण और इसमें वह सब कुछ शामिल है जो आवश्यक है) Example: We offer you a comprehensive training in all aspects of the business. The synonym of \"comprehensive\" is \"complete.\" The word \"complete\" means having or including all parts; with nothing missing. (संपूर्ण; सर्वांशपूर्ण, सारा) Example: I gave a complete list of the stolen items to the police. Therefore, the corre",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Direction: Select the most appropriate synonym of the underlined word. In order to support countries with a concerted approach for an inclusive, and government-led assessment of post-disaster damages, losses, and recovery needs, as well as the development of a comprehensive recovery plan, the European Commission, the World Bank, and the United Nations adopted the Post Disaster Needs Assessment (PDNA) process in 2008."
+      "text_html": "Direction: Select the most appropriate synonym of the underlined word. In order to support countries with a concerted approach for an inclusive, and government-led assessment of post-disaster damages, losses, and recovery needs, as well as the development of a <strong><u>comprehensive</u></strong> recovery plan, the European Commission, the World Bank, and the United Nations adopted the Post Disaster Needs Assessment (PDNA) process in 2008."
     },
     {
       "id": 92,
@@ -1737,7 +1767,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is \"Risky .\" Key Points The word \"Dangerous\" means likely to cause injury or damage. (ख़तरनाक, भयंकर) Example: The men are armed and dangerous. The synonym of \"dangerous\" is \"risky.\" The word \"Risky\" means involving the possibility of something bad happening; dangerous. (जोखिम की संभावना वाला, जोखिम भरा; ख़तरनाक) Example: We shouldn't go there. It's too risky. Therefore, the correct answer is Option 1. Additional Information Beneficial: having a good or useful effect. (लाभकारी",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Direction: Select the most appropriate synonym of the given word from the sentence. Dangerous The traffic police have released a safe advisory that driving without seat belts is risky, beneficial, and fearful for human life."
+      "text_html": "Direction: Select the most appropriate synonym of the given word from the sentence. <strong><u>Dangerous</u></strong> The traffic police have released a safe advisory that driving without seat belts is risky, beneficial, and fearful for human life."
     },
     {
       "id": 95,

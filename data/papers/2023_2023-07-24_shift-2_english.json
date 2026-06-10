@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Which two signs should be interchanged to make the given equation correct? 17 + 10 × 5 ÷ 9 + 18 = 53",
+      "text": "Which two signs should be interchanged to make the given equation correct? 17 + 10 × 5 ÷ 9 + 18 = 53 Casual Subtract",
       "options": {
         "a": "+ and ÷",
         "b": "+ and ×",
@@ -56,7 +56,7 @@
       "correct_answer": "d",
       "explanation": "Here, we use the BODMAS table given below: Given: ⇒ 17 + 10 × 5 ÷ 9 + 18 = 53 (1) + and ÷ ⇒ 17 + 10 × 5 ÷ 9 + 18 = 53 After interchanging the signs: ⇒ 17 ÷ 10 × 5 + 9 ÷ 18 = 53 Apply BODMAS rule: ⇒ 1.7 × 5 + 0.5 ⇒ 8.5 + 0.5 = 9 Here, the equation is not satisfied. (2) + and × ⇒ 17 + 10 × 5 ÷ 9 + 18 = 53 After interchanging the signs: ⇒ 17 × 10 + 5 ÷ 9× 18 = 53 Apply BODMAS rule: ⇒ 17 × 10 + 0.55 × 18 ⇒ 170 + 9.9 = 179.9 Here, the equation is not satisfied. (3) + and­ − ⇒ 17 + 10 × 5 ÷ 9 + 18 = 5",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which two signs should be interchanged to make the given equation correct? 17 + 10 × 5 ÷ 9 + 18 = 53"
+      "text_html": "Which two signs should be interchanged to make the given equation correct? 17 + 10 × 5 ÷ 9 + 18 = 53 Casual Subtract"
     },
     {
       "id": 2,
@@ -65,7 +65,7 @@
       "options": {
         "a": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_c.png",
         "d": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_d.png"
       },
       "marks": 2,
@@ -79,7 +79,8 @@
       "option_images": {
         "a": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_b.png",
-        "d": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_d.png"
+        "d": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_d.png",
+        "c": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_c.png"
       }
     },
     {
@@ -90,7 +91,7 @@
         "a": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_b.png",
         "c": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -103,7 +104,8 @@
       "option_images": {
         "a": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_b.png",
-        "c": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_c.png"
+        "c": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_d.png"
       }
     },
     {
@@ -114,7 +116,7 @@
         "a": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_b.png",
         "c": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -127,7 +129,8 @@
       "option_images": {
         "a": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_b.png",
-        "c": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_c.png"
+        "c": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_d.png"
       }
     },
     {
@@ -135,7 +138,7 @@
       "section": "reasoning",
       "text": "Select the option figure in which the given figure is embedded. (Rotation is NOT allowed.)",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_b.png",
         "c": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_c.png",
         "d": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_d.png"
@@ -151,18 +154,19 @@
       "option_images": {
         "b": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_b.png",
         "c": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_c.png",
-        "d": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_d.png"
+        "d": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_d.png",
+        "a": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_a.png"
       }
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (71, 114, 157) (36, 79, 122)",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (71, 114, 157) (36, 79, 122) Subtle",
       "options": {
-        "a": "(52, 95, 137)",
-        "b": "(25, 68, 111)",
-        "c": "(16, 56, 98)",
-        "d": "(5, 45, 88)"
+        "a": "2, 4, 5, 3, 6, 1",
+        "b": "4, 2, 3, 5, 6, 1",
+        "c": "4, 2, 5, 3, 6, 1",
+        "d": "2, 4, 3, 5, 6, 1"
       },
       "marks": 2,
       "negative": 0.5,
@@ -170,7 +174,7 @@
       "correct_answer": "b",
       "explanation": "Given: (71, 114, 157) (36, 79, 122) Logic: Second no. = [(First no. + Third no.) ÷ 2] (71, 114, 157) → ⇒ [(71 + 157) ÷ 2] ⇒ (228 ÷ 2) = 114 (36, 79, 122) → ⇒ [(36 + 122) ÷ 2] ⇒ (158 ÷ 2) = 79 Checking all the given options: 1. (52, 95, 137) ⇒ [(52 + 137) ÷ 2] ⇒ (189 ÷ 2) = 94.5 2. (25, 68, 111) ⇒ [(25 + 111) ÷ 2] ⇒ (136 ÷ 2) = 68 3. (16, 56, 98) ⇒ [(16 + 98) ÷ 2] ⇒ (114 ÷ 2) = 57 4. (5, 45, 88) ⇒ [(5 + 88) ÷ 2] ⇒ (93 ÷ 2) = 46.5 Here, (25, 68, 111) shows a similar relation to the given set of nu",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (71, 114, 157) (36, 79, 122)"
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (71, 114, 157) (36, 79, 122) Subtle"
     },
     {
       "id": 8,
@@ -374,12 +378,12 @@
     {
       "id": 20,
       "section": "reasoning",
-      "text": "Select the figure that will come next in the following figure series.",
+      "text": "Select the figure that will come next in the following figure series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_b.png",
         "c": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -387,18 +391,19 @@
       "correct_answer": "c",
       "explanation": "From Figure (1) to (4): 90º clockwise rotation. Similarly, From Figure (2) to Answer Figure (5): 90 º clockwise rotation. Hence, the correct answer is \"Option (3)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will come next in the following figure series.",
+      "text_html": "Select the figure that will come next in the following figure series. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-24_shift-2_english/q20_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_b.png",
-        "c": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_c.png"
+        "c": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_d.png"
       }
     },
     {
       "id": 21,
       "section": "reasoning",
-      "text": "Select the correct mirror image from the following options, when the mirror is placed on the right side of the given figure.",
+      "text": "Select the correct mirror image from the following options, when the mirror is placed on the right side of the given figure. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-24_shift-2_english/q21_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-2_english/q21_opt_b.png",
@@ -411,14 +416,8 @@
       "correct_answer": "c",
       "explanation": "The correct mirror image from the following options, when the mirror is placed on the right side of the given figure is shown below: Hence, the correct answer is \"Option 3\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image from the following options, when the mirror is placed on the right side of the given figure.",
-      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q21_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-24_shift-2_english/q21_opt_a.png",
-        "b": "img/papers/2023_2023-07-24_shift-2_english/q21_opt_b.png",
-        "c": "img/papers/2023_2023-07-24_shift-2_english/q21_opt_c.png",
-        "d": "img/papers/2023_2023-07-24_shift-2_english/q21_opt_d.png"
-      }
+      "text_html": "Select the correct mirror image from the following options, when the mirror is placed on the right side of the given figure. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q21_question.png"
     },
     {
       "id": 22,
@@ -477,7 +476,7 @@
     {
       "id": 25,
       "section": "reasoning",
-      "text": "Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. 62 * 11 * 42 * 6 * 18 * 21 * 7",
+      "text": "Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. 62 * 11 * 42 * 6 * 18 * 21 * 7 General Awareness",
       "options": {
         "a": "+, −, =, ×, −, ÷",
         "b": "=, ×, ÷, −, +, ÷",
@@ -490,7 +489,7 @@
       "correct_answer": "b",
       "explanation": "Here, we use the BODMAS table given below: Given: ⇒ 62 * 11 * 42 * 6 * 18 * 21 * 7 (1) +, −, =, ×, −, ÷ ⇒ 62 * 11 * 42 * 6 * 18 * 21 * 7 After putting the signs: ⇒ 62 + 11 - 42 = 6 × 18 -21 ÷ 7 Apply BODMAS rule: ⇒ 73 - 42 = 6 × 18 - 3 ⇒ 31 = 108 - 3 ⇒ 31 = 105 Here, the equation is not satisfied. (2) =, ×, ÷, −, +, ÷ ⇒ 62 * 11 * 42 * 6 * 18 * 21 * 7 After putting the signs: ⇒ 62 = 11 × 42 ÷ 6 - 18 + 21 ÷ 7 Apply BODMAS rule: ⇒ 62 = 11 × 7 - 18 + 3 ⇒ 62 = 77 - 18 + 3 ⇒ 62 = 80 - 18 ⇒ 62 = 62 Her",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. 62 * 11 * 42 * 6 * 18 * 21 * 7"
+      "text_html": "Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. 62 * 11 * 42 * 6 * 18 * 21 * 7 General Awareness"
     },
     {
       "id": 26,
@@ -927,7 +926,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "Which was the first country to incorporate Fundamental Duties in its Constitution?",
+      "text": "Which was the first country to incorporate Fundamental Duties in its Constitution? Quantitative Aptitude",
       "options": {
         "a": "Albania",
         "b": "USSR",
@@ -940,7 +939,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is the USSR. Key Points USSR (Union of Soviet Socialist Republics) was the first country to incorporate Fundamental Duties in its Constitution in 1977. The concept of Fundamental Duties was introduced in the Indian Constitution in 1976 through the 42nd Amendment, but India was not the first country to incorporate it in its Constitution. Fundamental Duties were recommended by the Swaran Singh Committee in 1976, and their importance became apparent during the internal emergency ",
       "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
-      "text_html": "Which was the first country to incorporate Fundamental Duties in its Constitution?"
+      "text_html": "Which was the first country to incorporate Fundamental Duties in its Constitution? Quantitative Aptitude"
     },
     {
       "id": 51,
@@ -963,7 +962,7 @@
     {
       "id": 52,
       "section": "quant",
-      "text": "If Cosec θ + Cot θ = m, find the value of .",
+      "text": "If Cosec θ + Cot θ = m, find the value of . ​ m +1 2 m −1 2",
       "options": {
         "a": "1",
         "b": "0",
@@ -976,12 +975,12 @@
       "correct_answer": "c",
       "explanation": "Identity used: cosec2θ – cot2θ = 1 Calculation: ⇒ cosec θ + cot θ = m ---- (1) ⇒ (cosec θ - cot θ)(cosec θ + cot θ) = 1 ⇒ (cosec θ - cot θ) =1/m ⇒ cosec θ - cot θ = 1/m ---- (2) By adding (1) and (2), we'll get 2cosecθ = m + 1/m cosecθ = (m2 + 1)/2m ...(3) By subtracting (1) and (2), we'll get 2cotθ = m - 1/m ...(4) cotθ = (m2 - 1)/2m ⇒ Putting eq. (3) annd (4) in above expression: ⇒ 2mcotθ/2mcosecθ ⇒ cotθ/ cosecθ ⇒ cosθ The value is cos θ.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If Cosec θ + Cot θ = m, find the value of ."
+      "text_html": "If Cosec θ + Cot θ = m, find the value of . ​ m +1 2 m −1 2"
     },
     {
       "id": 53,
       "section": "quant",
-      "text": "Three numbers are in the ratio . The difference between the smallest and the greatest numbers is 12. Find the number which is NEITHER the smallest NOR the greatest. ​ m +1 2 m −1 2 ​ : 5 4 ​ : 6 5 ​ 10 9",
+      "text": "Three numbers are in the ratio . The difference between the smallest and the greatest numbers is 12. Find the number which is NEITHER the smallest NOR the greatest. ​ : 5 4 ​ : 6 5 ​ 10 9",
       "options": {
         "a": "96",
         "b": "108",
@@ -994,7 +993,7 @@
       "correct_answer": "c",
       "explanation": "Given Three numbers are in the ratio . Calculation ⇒ 4/5 × 12 = 9.6 ⇒ 5/6 × 12 = 10 ⇒ 9/10 × 12 = 10.8 The three numbers are in the ratio = 9.6:10:10.8 Let the numbers be 9.6x, 10x, and 10.8x. ⇒ 10.8x - 9.6x = 12 ⇒ 1.2x = 12 ⇒ x = 10 ​ m +1 2 m −1 2 ​ : 5 4 ​ : 6 5 ​ 10 9 The numbers are 96, 100 and 108 The number which is NEITHER the smallest NOR the greatest is 100. Alternate Method Calculation: LCM of 5, 6 and 10 is 30. 4/5 × 30 = 24 5/6 × 30 = 25 9/10 × 30 = 27 ⇒ A ∶ B ∶ C = 24x ∶ 25x ∶ 27x ",
       "lucent_reference": "Ratio & Proportion — Lucent Maths",
-      "text_html": "Three numbers are in the ratio . The difference between the smallest and the greatest numbers is 12. Find the number which is NEITHER the smallest NOR the greatest. ​ m +1 2 m −1 2 ​ : 5 4 ​ : 6 5 ​ 10 9"
+      "text_html": "Three numbers are in the ratio . The difference between the smallest and the greatest numbers is 12. Find the number which is NEITHER the smallest NOR the greatest. ​ : 5 4 ​ : 6 5 ​ 10 9"
     },
     {
       "id": 54,
@@ -1143,12 +1142,12 @@
     {
       "id": 62,
       "section": "quant",
-      "text": "If tan x = , where x lies in the second quadrant, what is the value of sin x − cot x? − ​ 5 12 ​ 156 209 ​ 156 169 ​ 209 156 ​ 169 144",
+      "text": "If tan x = , where x lies in the second quadrant, what is the value of sin x − cot x?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-24_shift-2_english/q62_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-2_english/q62_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-2_english/q62_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-2_english/q62_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1156,7 +1155,14 @@
       "correct_answer": "a",
       "explanation": "Given tan x = -12/5 Concept tan x = Perpendicular/base Sin x = Perpendicular/hypotenuse Calculation tan x = -12/5 = Perpendicular/base P = 12 and B = - 5 H2 = P2 + B2 H2 = 144 + 25 H2 = 169 H = 13 ⇒ sin x − cot x ⇒ P/H + B/P ...(since cot is also negative in second quadrant) ⇒ (P2 + BH)PH ⇒ (144 + 65)/156 ⇒ 209/156 The value is 209/156.",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "If tan x = , where x lies in the second quadrant, what is the value of sin x − cot x? − ​ 5 12 ​ 156 209 ​ 156 169 ​ 209 156 ​ 169 144"
+      "text_html": "If tan x = , where x lies in the second quadrant, what is the value of sin x − cot x?",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-24_shift-2_english/q62_opt_a.png",
+        "b": "img/papers/2023_2023-07-24_shift-2_english/q62_opt_b.png",
+        "c": "img/papers/2023_2023-07-24_shift-2_english/q62_opt_c.png",
+        "d": "img/papers/2023_2023-07-24_shift-2_english/q62_opt_d.png"
+      },
+      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q62_question.png"
     },
     {
       "id": 63,
@@ -1215,7 +1221,7 @@
     {
       "id": 66,
       "section": "quant",
-      "text": "If = 2√2, what is the value of ?",
+      "text": "If = 2√2, what is the value of ? x + ​ ( x 1) x + ​ ( 6 x61 )",
       "options": {
         "a": "198",
         "b": "216",
@@ -1228,7 +1234,7 @@
       "correct_answer": "a",
       "explanation": "Given: x + 1/x = 2√2 Formula used: If x + 1/x = n then, x2 + 1/x2 = n2 - 2 And (a + b)3 = a3 + b3 + 3ab (a + b) Calculation: x + 1/x = 2√2 ⇒ x2 + 1/x2 = (2√2)2 - 2 ⇒ x2 + 1/x2 = 6 Cubing both side we get ⇒ (x2 + 1/x2)3 = 63 ⇒ x6 + 1/x6 + 3 (x2 × 1/x2) (x2 + 1/x2) = 63 ⇒ x6 + 1/x6 + 3 × 1 × 6 = 63 ⇒ x6 + 1/x6 = 63 - 3 × 6 ⇒ x6 + 1/x6 = 216 - 18 ⇒ x6 + 1/x6 = 198 ∴ The value of x6 + 1/x6 is 198.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "If = 2√2, what is the value of ?"
+      "text_html": "If = 2√2, what is the value of ? x + ​ ( x 1) x + ​ ( 6 x61 )"
     },
     {
       "id": 67,
@@ -1251,7 +1257,7 @@
     {
       "id": 68,
       "section": "quant",
-      "text": "Two men walk from a place at speeds of 9 km/h and 12 km/h, respectively. The first man takes 20 minutes more than the second one to cover the journey. Find the distance of the journey. x + ​ ( x 1) x + ​ ( 6 x61 )",
+      "text": "Two men walk from a place at speeds of 9 km/h and 12 km/h, respectively. The first man takes 20 minutes more than the second one to cover the journey. Find the distance of the journey.",
       "options": {
         "a": "10 km",
         "b": "13 km",
@@ -1264,7 +1270,7 @@
       "correct_answer": "d",
       "explanation": "Given Two men walk from a place at speeds of 9 km/h and 12 km/h, respectively. Formula used Time = distance/speed Calculation 20 min = 1/3 Let the total distance be x km. According to the question x/9 - x/12 = 1/3 ⇒ (4x - 3x)36 = 1/3 ⇒ x/36 = 1/3 ⇒ x = 12 The distance of the journey is 12 km. Shortcut Trick The distance is = [(9 × 12)/(12 - 9)] × 1/3 = 12 km",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "Two men walk from a place at speeds of 9 km/h and 12 km/h, respectively. The first man takes 20 minutes more than the second one to cover the journey. Find the distance of the journey. x + ​ ( x 1) x + ​ ( 6 x61 )"
+      "text_html": "Two men walk from a place at speeds of 9 km/h and 12 km/h, respectively. The first man takes 20 minutes more than the second one to cover the journey. Find the distance of the journey."
     },
     {
       "id": 69,
@@ -1341,7 +1347,7 @@
     {
       "id": 73,
       "section": "quant",
-      "text": "In an election between two candidates, 10% of the voters in the voter list did not cast their vote, whereas 10% of the votes cast were found to be invalid. The winning candidate got 56% of the valid votes and won the election by a margin of 1,458 votes. What is the total number of voters enrolled in the voter list?",
+      "text": "In an election between two candidates, 10% of the voters in the voter list did not cast their vote, whereas 10% of the votes cast were found to be invalid. The winning candidate got 56% of the valid votes and won the election by a margin of 1,458 votes. What is the total number of voters enrolled in the voter list? Answer: b ⇒ x = (1458× 10000)/(81 × 12) ⇒ x = 15000 ∴ Total 15000 voters enrolled in the voter list.",
       "options": {
         "a": "14,000",
         "b": "15,000",
@@ -1354,7 +1360,7 @@
       "correct_answer": "b",
       "explanation": "Given: 10% of the voters did not cast their vote and 10% of the polled vote were found invalid. The winning candidate got 56% of the valid votes and won the election by a margin of 1,458 votes. Concept Used: The percentage is calculated based on 100 i.e. 100 is the base 40% means 40 out of 100 Calculation: Let, the total enrolled voters be x 10% did not cast a vote means cast or polled vote = 9x/10 10% vote is invalid That means valid vote = (90/100) × (9x/10) ⇒ 81x/100 The winning candidate got",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "In an election between two candidates, 10% of the voters in the voter list did not cast their vote, whereas 10% of the votes cast were found to be invalid. The winning candidate got 56% of the valid votes and won the election by a margin of 1,458 votes. What is the total number of voters enrolled in the voter list?"
+      "text_html": "In an election between two candidates, 10% of the voters in the voter list did not cast their vote, whereas 10% of the votes cast were found to be invalid. The winning candidate got 56% of the valid votes and won the election by a margin of 1,458 votes. What is the total number of voters enrolled in the voter list? Answer: b ⇒ x = (1458× 10000)/(81 × 12) ⇒ x = 15000 ∴ Total 15000 voters enrolled in the voter list."
     },
     {
       "id": 74,
@@ -1467,7 +1473,7 @@
     {
       "id": 80,
       "section": "english",
-      "text": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. increasingly becoming a serious problem for the internet. your email box. message, in an attempt to force the message on people who would not otherwise choose to receive it.",
+      "text": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. The so-called harmless activities of a small number of people are increasingly becoming a serious problem for the internet.\nB. You would have seen an increasing amount of 'junk mail' showing up in your email box.\nC. It is basically electronic junk mail or junk newsgroup postings.\nD. Spam is the flooding of the internet with many copies of the same message, in an attempt to force the message on people who would not otherwise choose to receive it.",
       "options": {
         "a": "CADB",
         "b": "BADC",
@@ -1480,7 +1486,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"DABC .\" Key Points The sequence of the sentences is organized to provide a coherent and logical flow of information about the topic of spam on the internet: Introduction to Spam (Sentence D): The paragraph begins with a definition and explanation of what spam is, setting the stage for the topic. Acknowledging the Problem (Sentence A): The last sentence broadens the perspective by stating that the seemingly harmless activities of a small number of people are becoming a seri",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. increasingly becoming a serious problem for the internet. your email box. message, in an attempt to force the message on people who would not otherwise choose to receive it.",
+      "text_html": "Direction: Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. The so-called harmless activities of a small number of people are increasingly becoming a serious problem for the internet.<br>B. You would have seen an increasing amount of &#x27;junk mail&#x27; showing up in your email box.<br>C. It is basically electronic junk mail or junk newsgroup postings.<br>D. Spam is the flooding of the internet with many copies of the same message, in an attempt to force the message on people who would not otherwise choose to receive it.",
       "question_image": "img/papers/2023_2023-07-24_shift-2_english/q80_question.png"
     },
     {
@@ -1535,7 +1541,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"reduction .\" Key Points The word \"mitigation\" means the action of reducing the severity, seriousness, or painfulness of something. (किसी चीज़ की गंभीरता या पीड़ा को कम करने की क्रिया) Example: There has been no significant increase in funding for flood mitigation works. The synonym of \"Mitigation\" is \"Reduction.\" The word \"Reduction\" means the action of becoming or making something less or smaller. (पहले से कम या छोटा होने या करने की क्रिया; कमी, घटाव, कटौती) Example: Redu",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Direction: Select the most appropriate synonym of the underlined word. For many, a warming climatic system is expected to impact the availability of basic necessities like freshwater, food security, and energy, while efforts to redress climate change, both through adaptation and mitigation, will similarly inform and shape the global development agenda."
+      "text_html": "Direction: Select the most appropriate synonym of the underlined word. For many, a warming climatic system is expected to impact the availability of basic necessities like freshwater, food security, and energy, while efforts to redress climate change, both through adaptation and <strong><u>mitigation</u></strong>, will similarly inform and shape the global development agenda."
     },
     {
       "id": 84,
@@ -1643,7 +1649,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is \"worsen .\" Key Points The word \"Rectify\" means to correct something that is wrong. (अशुद्घ को शुद्घ करना) Example: I am determined to take whatever action is necessary to rectify the situation. The antonym of \"Rectify\" is \"Worsen.\" The word \"Worsen\" means to become worse or to make something worse. (बदतर हो जाना या (किसी को) बदतर कर देना) Example: As the company's financial problems worsened, several directors resigned. Therefore, the correct answer is Option 1. Additional ",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Direction: Select the most appropriate ANTONYM of the underlined word in the given sentence. I must have a chance to rectify my error."
+      "text_html": "Direction: Select the most appropriate ANTONYM of the underlined word in the given sentence. I must have a chance to <strong><u>rectify</u></strong> my error."
     },
     {
       "id": 90,
@@ -1733,7 +1739,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is \"Violation .\" Key Points The word \"Transgression\" means an act that goes against a law, rule, or code of conduct; an offence. (अतिक्रमण, उल्लंघन) Example: Adolescence is a period marked by fascination with the transgression of rules. The synonym of \"Transgression\" is \"Violation.\" The word \"Violation\" means the action of violating someone or something. ((मर्यादा का) उल्‍लंघन, हनन) Example: It was clear that they had not acted in violation of the rules. Therefore, the correct",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Direction: Select the most appropriate synonym of the given word. Transgression"
+      "text_html": "Direction: Select the most appropriate synonym of the given word. <strong><u>Transgression</u></strong>"
     },
     {
       "id": 95,

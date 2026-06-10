@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "In a certain code language, 'MOBILE' is coded as BJFZLK and 'TABLET' is coded as QCIZXR. How will 'KINDLE' be coded in the same language?",
+      "text": "In a certain code language, 'MOBILE' is coded as BJFZLK and 'TABLET' is coded as QCIZXR. How will 'KINDLE' be coded in the same language? Typographical",
       "options": {
         "a": "BJALFI",
         "b": "BJBKFI",
@@ -56,12 +56,13 @@
       "correct_answer": "a",
       "explanation": "Logic : Subtraction of (3) and (2) alternately from the position value according to English alphabetic series. So, 'MOBILE' is coded as BJFZLK And, 'TABLET' is coded as QCIZXR Similarly, 'KINDLE' will be coded as : Hence, \"BJALFI \" is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "In a certain code language, &#x27;MOBILE&#x27; is coded as BJFZLK and &#x27;TABLET&#x27; is coded as QCIZXR. How will &#x27;KINDLE&#x27; be coded in the same language?"
+      "text_html": "In a certain code language, &#x27;MOBILE&#x27; is coded as BJFZLK and &#x27;TABLET&#x27; is coded as QCIZXR. How will &#x27;KINDLE&#x27; be coded in the same language? Typographical",
+      "question_image": "img/papers/2023_2023-07-25_shift-3_english/q1_question.png"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Which letter-cluster will replace the question mark (?) to complete the given series? BAWP, ?, DWCH, EUFD, FSIZ",
+      "text": "Which letter-cluster will replace the question mark (?) to complete the given series? BAWP, ?, DWCH, EUFD, FSIZ Typologically",
       "options": {
         "a": "CYZL",
         "b": "CZYL",
@@ -74,12 +75,12 @@
       "correct_answer": "a",
       "explanation": "Logic : First and third letters → (1) and (3) are added to the position value according to English alphabetic series respectively. Second and fourth letters → (2) and (4) are subtracted from the p osition value according to English alphabetic series respectively. So, Hence, \"CYZL \" is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which letter-cluster will replace the question mark (?) to complete the given series? BAWP, ?, DWCH, EUFD, FSIZ"
+      "text_html": "Which letter-cluster will replace the question mark (?) to complete the given series? BAWP, ?, DWCH, EUFD, FSIZ Typologically"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Which two signs and two numbers should be interchanged to make the following equation correct? 840 ÷ 38 - 7 + 10 × 12 = 462",
+      "text": "Which two signs and two numbers should be interchanged to make the following equation correct? 840 ÷ 38 - 7 + 10 × 12 = 462 Typifications",
       "options": {
         "a": "12 and 10, ÷ and +",
         "b": "12 and 38, × and -",
@@ -92,17 +93,17 @@
       "correct_answer": "b",
       "explanation": "Given statement : 840 ÷ 38 - 7 + 10 × 12 = 462 According to the question, after interchanging the signsand numbers: So, Option - (1) : 12 and 10, ÷ and + 840 ÷ 38 - 7 + 10 × 12 = 462 ⇒ 840 + 38 - 7 ÷ 12 × 10 = 462 840 + 38 - 0.58 × 10 = 462 840 + 38 - 5.8 = 462 878 - 5.8 = 462 872.2 ≠ 462 (LHS ≠ RHS) Option - (2) : 12 and 38, × and - 840 ÷ 38 - 7 + 10 × 12 = 462 ⇒ 840 ÷ 12 × 7 + 10 - 38 = 462 70 × 7 + 10 - 38 = 462 490 + 10 - 38 = 462 500 - 38 = 462 462 = 462 (LHS = RHS) Option - (3) : 12 and 7,",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which two signs and two numbers should be interchanged to make the following equation correct? 840 ÷ 38 - 7 + 10 × 12 = 462"
+      "text_html": "Which two signs and two numbers should be interchanged to make the following equation correct? 840 ÷ 38 - 7 + 10 × 12 = 462 Typifications"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Tyrannosaurus",
+      "text": "Tyrannosaurus Select the option that represents the letters that, when placed from left to right in the blanks below, will complete the letter series. N M L _ J N _ L J J _ M L J _ N M _ J J Tyrannosaurus Hence, the correct option is \"4, 3, 1, 2, 5\" .",
       "options": {
-        "a": "4, 3, 1, 2, 5",
-        "b": "5, 2, 1, 3, 4",
-        "c": "2, 3, 5, 1, 4",
-        "d": "2, 3, 5, 4, 1"
+        "a": "J M N J L",
+        "b": "J N L M J",
+        "c": "M N L J M",
+        "d": "M N J L N"
       },
       "marks": 2,
       "negative": 0.5,
@@ -110,7 +111,7 @@
       "correct_answer": "a",
       "explanation": "Given : N M L _ J N _ L J J _ M L J _ N M _ J J By checking options : 1. J M N J L → N M L J J N M L J J N M L J J N M L J J → (It follows the pattern of : NMLJJ - NMLJJ - NMLJJ - NMLJJ) 2. J N L M J → N M L J J N N L J J L M L J M N M J J J → (It doesn't Follows the pattern) 3. M N L J M → N M L M J N N L J J L M L J J N M M J J → (It doesn't Follows the pattern) 4. M N J L N → N M L M J N N L J J J M L J L N M N J J → (It doesn't Follows the pattern) ⇒Option - (1) gives the pattern of \"N M L J",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Tyrannosaurus"
+      "text_html": "Tyrannosaurus Select the option that represents the letters that, when placed from left to right in the blanks below, will complete the letter series. N M L _ J N _ L J J _ M L J _ N M _ J J Tyrannosaurus Hence, the correct option is &quot;4, 3, 1, 2, 5&quot; ."
     },
     {
       "id": 6,
@@ -169,7 +170,7 @@
     {
       "id": 9,
       "section": "reasoning",
-      "text": "Select the figure that will come in place of the question mark (?) in the following figure series.",
+      "text": "Select the figure that will come in place of the question mark (?) in the following figure series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-25_shift-3_english/q9_opt_a.png",
         "b": "img/papers/2023_2023-07-25_shift-3_english/q9_opt_b.png",
@@ -182,14 +183,8 @@
       "correct_answer": "a",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For ' ' element → Next alternate letter according to English alphabetic series is written and shifting in the clockwise direction.. 2) For ' ' element → Increasing in number subsequently. 3) For ' ' element → Decreasing in number subsequently. Final series is : Hence, ‘option - (1)’ is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will come in place of the question mark (?) in the following figure series.",
-      "question_image": "img/papers/2023_2023-07-25_shift-3_english/q9_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-25_shift-3_english/q9_opt_a.png",
-        "b": "img/papers/2023_2023-07-25_shift-3_english/q9_opt_b.png",
-        "c": "img/papers/2023_2023-07-25_shift-3_english/q9_opt_c.png",
-        "d": "img/papers/2023_2023-07-25_shift-3_english/q9_opt_d.png"
-      }
+      "text_html": "Select the figure that will come in place of the question mark (?) in the following figure series. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-25_shift-3_english/q9_question.png"
     },
     {
       "id": 10,
@@ -212,7 +207,7 @@
     {
       "id": 11,
       "section": "reasoning",
-      "text": "If 31 January 2009 was a Saturday, then what was the day of the week on 30 January 2013?",
+      "text": "If 31 January 2009 was a Saturday, then what was the day of the week on 30 January 2013? Answer: b",
       "options": {
         "a": "Tuesday",
         "b": "Wednesday",
@@ -225,7 +220,7 @@
       "correct_answer": "b",
       "explanation": "Given : 31 January 2009 was a Saturday Explanation : The number of odd days from 1 January 2010 to 1 January 2013 : Years Odd days 2010 1 2011 1 2012 0 Total odd days 2 The number of odd days from 1 January 2009 to 30 January 2009 = 30 ÷ 7 = 2 ∴ The number of odd days = 0 + 2 + 2 ⇒ 4 The number of odd days in the leap year 2012 and 2016 = 2 + 2 = 4 ⇒So, Four odd day get added to Saturday because day asked in future. ∴ Wednesday was the day of the week on the 30 January 2013. Hence, \"Wednesday\" i",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "If 31 January 2009 was a Saturday, then what was the day of the week on 30 January 2013?"
+      "text_html": "If 31 January 2009 was a Saturday, then what was the day of the week on 30 January 2013? Answer: b"
     },
     {
       "id": 12,
@@ -244,20 +239,17 @@
       "explanation": "The logic followed here is :- From the given three different cubes taking figure 1 and figure 2 ,the adjacent sides are as shown below : As 1 is common on both figure 1 and figure 2, it is clear that 2, 4, 5 and 6 are adjacent to it and remaining number i.e., 3 will be opposite to it. Opposite pairs: 4 → 2 5 → 6 1 → 3 So, the opposite side of \"1\" will be side \"3\". Hence, the correct answer is \"3\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing &#x27;1&#x27;.",
-      "question_image": "img/papers/2023_2023-07-25_shift-3_english/q12_question.png",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-25_shift-3_english/q12_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-25_shift-3_english/q12_question.png"
     },
     {
       "id": 13,
       "section": "reasoning",
-      "text": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
+      "text": "Select the option figure which is embedded in the given figure (rotation is NOT allowed). a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-25_shift-3_english/q13_opt_a.png",
         "b": "img/papers/2023_2023-07-25_shift-3_english/q13_opt_b.png",
         "c": "img/papers/2023_2023-07-25_shift-3_english/q13_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-25_shift-3_english/q13_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -265,12 +257,13 @@
       "correct_answer": "a",
       "explanation": "Given: The image must not to be rotated Hence, the correct answer is \"Option - (1)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
+      "text_html": "Select the option figure which is embedded in the given figure (rotation is NOT allowed). a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-25_shift-3_english/q13_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-25_shift-3_english/q13_opt_a.png",
         "b": "img/papers/2023_2023-07-25_shift-3_english/q13_opt_b.png",
-        "c": "img/papers/2023_2023-07-25_shift-3_english/q13_opt_c.png"
+        "c": "img/papers/2023_2023-07-25_shift-3_english/q13_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-3_english/q13_opt_d.png"
       }
     },
     {
@@ -294,11 +287,11 @@
     {
       "id": 15,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given figure when the mirror is placed at AB.",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at AB. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-25_shift-3_english/q15_opt_a.png",
         "b": "img/papers/2023_2023-07-25_shift-3_english/q15_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2023_2023-07-25_shift-3_english/q15_opt_c.png",
         "d": "img/papers/2023_2023-07-25_shift-3_english/q15_opt_d.png"
       },
       "marks": 2,
@@ -307,12 +300,13 @@
       "correct_answer": "b",
       "explanation": "The correct mirror image of the given figure when mirror is placed at MN is as shown below: Hence, the correct answer is \"Option - (2)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at AB.",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at AB. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-25_shift-3_english/q15_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-25_shift-3_english/q15_opt_a.png",
         "b": "img/papers/2023_2023-07-25_shift-3_english/q15_opt_b.png",
-        "d": "img/papers/2023_2023-07-25_shift-3_english/q15_opt_d.png"
+        "d": "img/papers/2023_2023-07-25_shift-3_english/q15_opt_d.png",
+        "c": "img/papers/2023_2023-07-25_shift-3_english/q15_opt_c.png"
       }
     },
     {
@@ -354,12 +348,12 @@
     {
       "id": 18,
       "section": "reasoning",
-      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-25_shift-3_english/q18_opt_a.png",
         "b": "img/papers/2023_2023-07-25_shift-3_english/q18_opt_b.png",
         "c": "img/papers/2023_2023-07-25_shift-3_english/q18_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-25_shift-3_english/q18_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -367,18 +361,19 @@
       "correct_answer": "d",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For ' ' element ⇒ Shifting in the pattern : Left above corner → Right below corner → Center → Right above corner → Left above corner 2) For ' ' element ⇒Shifting in the pattern : Center → Right above corner → Left above corner → Right below corner → Center 3) For ' ' element ⇒ Shifting in the pattern : Right below corner → Center → Right above corner → Left above corner → Right below corner 4) Fo",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-25_shift-3_english/q18_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-25_shift-3_english/q18_opt_a.png",
         "b": "img/papers/2023_2023-07-25_shift-3_english/q18_opt_b.png",
-        "c": "img/papers/2023_2023-07-25_shift-3_english/q18_opt_c.png"
+        "c": "img/papers/2023_2023-07-25_shift-3_english/q18_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-3_english/q18_opt_d.png"
       }
     },
     {
       "id": 19,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given figure when the mirror is placed at the right side of the figure.",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at the right side of the figure. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-25_shift-3_english/q19_opt_a.png",
         "b": "img/papers/2023_2023-07-25_shift-3_english/q19_opt_b.png",
@@ -391,14 +386,8 @@
       "correct_answer": "c",
       "explanation": "The correct mirror image of the given figure when mirror is placed at MN is as shown below: Hence, the correct answer is \"Option - (3)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at the right side of the figure.",
-      "question_image": "img/papers/2023_2023-07-25_shift-3_english/q19_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-25_shift-3_english/q19_opt_a.png",
-        "b": "img/papers/2023_2023-07-25_shift-3_english/q19_opt_b.png",
-        "c": "img/papers/2023_2023-07-25_shift-3_english/q19_opt_c.png",
-        "d": "img/papers/2023_2023-07-25_shift-3_english/q19_opt_d.png"
-      }
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at the right side of the figure. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-25_shift-3_english/q19_question.png"
     },
     {
       "id": 20,
@@ -493,7 +482,7 @@
     {
       "id": 25,
       "section": "reasoning",
-      "text": "In a family of four persons there is only one child. B is A's wife and D's daughter. If C is A's daughter, how is C related to D?",
+      "text": "In a family of four persons there is only one child. B is A's wife and D's daughter. If C is A's daughter, how is C related to D? General Awareness",
       "options": {
         "a": "Son's son",
         "b": "Daughter's daughter",
@@ -506,7 +495,7 @@
       "correct_answer": "b",
       "explanation": "According to given conditions, 1) B is A's wife and D's daughter. 2) C is A's daughter 3) In a family of four persons there is only one child. Thus, according to the final family tree C is the granddaughter i.e daughter's daughter of D. Hence, \"Daughter's daughter\" is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "In a family of four persons there is only one child. B is A&#x27;s wife and D&#x27;s daughter. If C is A&#x27;s daughter, how is C related to D?"
+      "text_html": "In a family of four persons there is only one child. B is A&#x27;s wife and D&#x27;s daughter. If C is A&#x27;s daughter, how is C related to D? General Awareness"
     },
     {
       "id": 26,
@@ -943,7 +932,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "The Hindu Mahasabha was founded as a response to muslim fundamentalism in which year?",
+      "text": "The Hindu Mahasabha was founded as a response to muslim fundamentalism in which year? Quantitative Aptitude",
       "options": {
         "a": "1917",
         "b": "1915",
@@ -956,7 +945,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is 1915. Key Points The Hindu Mahasabha was founded in 1915 as a response to the growing influence of Muslim fundamentalism in India. The organization aimed to promote Hindu nationalism and protect the interests of the Hindu community. The Hindu Mahasabha played a significant role in the Indian independence movement and was a vocal critic of the Indian National Congress. The organization was also involved in several controversial incidents, including the assassination of Mahat",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "The Hindu Mahasabha was founded as a response to muslim fundamentalism in which year?"
+      "text_html": "The Hindu Mahasabha was founded as a response to muslim fundamentalism in which year? Quantitative Aptitude"
     },
     {
       "id": 51,
@@ -981,10 +970,10 @@
       "section": "quant",
       "text": "Simplify the following expression.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-25_shift-3_english/q52_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-3_english/q52_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-3_english/q52_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-3_english/q52_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -992,7 +981,13 @@
       "correct_answer": "d",
       "explanation": "Calculation: ⇒ {x2 - 9x + 7x - 63}/{x2 + 7x + 7x + 49} ⇒ {x(x - 9) + 7 (x - 9)}/{x(x + 7) + 7(x + 7)} ⇒ {(x -9) × (x + 7)}/{(x + 7) × (x + 7)} ⇒ ∴ The correct option is 4. ​ x +14x+49 2 x −2x−63 2 ​ x+7 x−9",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Simplify the following expression."
+      "text_html": "Simplify the following expression.",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-25_shift-3_english/q52_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-3_english/q52_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-3_english/q52_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-3_english/q52_opt_d.png"
+      }
     },
     {
       "id": 53,
@@ -1028,12 +1023,13 @@
       "correct_answer": "b",
       "explanation": "Calculation: Total number of female employees = 136000 ⇒ 100% = 136000 ​ ​ 1−cos θ 1+cos θ ​ ​ × ​ 1−cos θ 1+cos θ 1+cos θ 1+cos θ ​ ​ 1 −cos θ 2 2 (1+cos θ)2 ⇒ 1% = 1360 Female employees working in a company in district C = 30% = 1360 × 30 = 40800 Female employees working in a company in district D = 15% = 1360 × 15 = 20400 Total number of female employees in districts C and D = 40800 + 20400 = 61200 ∴ The correct answer is 61200.",
       "lucent_reference": "Data Interpretation — Lucent Maths",
-      "text_html": "The pie chart below shows the distribution of female employees working in a company in five different districts (A, B, C, D and E). Total number of female employees in five districts = 136000 What is the total number of female employees working in a company in district C and district D?"
+      "text_html": "The pie chart below shows the distribution of female employees working in a company in five different districts (A, B, C, D and E). Total number of female employees in five districts = 136000 What is the total number of female employees working in a company in district C and district D?",
+      "question_image": "img/papers/2023_2023-07-25_shift-3_english/q54_question.png"
     },
     {
       "id": 55,
       "section": "quant",
-      "text": "The difference between a discount of 40% and two successive discounts of 30% on a certain bill was ₹220. Find the amount of the bill (in ₹).",
+      "text": "The difference between a discount of 40% and two successive discounts of 30% on a certain bill was ₹220. Find the amount of the bill (in ₹). ( 1) ( 6 1 )",
       "options": {
         "a": "2000",
         "b": "1100",
@@ -1046,12 +1042,12 @@
       "correct_answer": "a",
       "explanation": "Given: Difference between two discounts = Rs.220 Discount (D) = 40% Two successive discounts Discount (D1) = 30%; Discount (D2 ) = 3 0% Formula used: Equivalent discount (D) = D 1 + D 2 - (D 1 × D 2)/100 Calculation: Equivalent discount (D) = 30 + 30 - (30 × 30 )/100 ⇒ 60 - 9 = 51% Difference in discount = (51 - 40)% = 220 ⇒ 11% = 220 ⇒ 1% = Rs.20 Marked price (M.P) = 100% = 20 × 100 = Rs.2000 ∴ The correct answer is Rs.2000.",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "The difference between a discount of 40% and two successive discounts of 30% on a certain bill was ₹220. Find the amount of the bill (in ₹)."
+      "text_html": "The difference between a discount of 40% and two successive discounts of 30% on a certain bill was ₹220. Find the amount of the bill (in ₹). ( 1) ( 6 1 )"
     },
     {
       "id": 56,
       "section": "quant",
-      "text": "If , find the value of",
+      "text": "If , find the value of y + ​ = ( y 1) 4 y + ​ ( 6 y6",
       "options": {
         "a": "2702",
         "b": "2704",
@@ -1064,7 +1060,7 @@
       "correct_answer": "a",
       "explanation": "Given: y + (1/y) = 4 Formula used: If y + (1/y) = P then, y3 + (1/y3) = P3 - 3P Calculation: y + (1/y) = 4 ⇒ y3 + (1/y3) = (4)3 - 3 × 4 ⇒ y3 + (1/y3 ) = 64 - 12 = 52 Squaring both sides ⇒ {y3 + (1/y3)}2 = (52)2 ⇒ y6 + (1/y6) + 2 = 2704 ⇒ y6 + (1/y6) = (2704 - 2) = 2702 ∴ The correct answer is 2702.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "If , find the value of"
+      "text_html": "If , find the value of y + ​ = ( y 1) 4 y + ​ ( 6 y6"
     },
     {
       "id": 57,
@@ -1087,7 +1083,7 @@
     {
       "id": 58,
       "section": "quant",
-      "text": "What is the area of the sector of a circle of radius 8 cm and formed by an arc of length 12 cm? y + ​ = ( y 1) 4 y + ​ ( 6 y6 1 )",
+      "text": "What is the area of the sector of a circle of radius 8 cm and formed by an arc of length 12 cm?",
       "options": {
         "a": "45 cm2",
         "b": "47 cm2",
@@ -1100,7 +1096,7 @@
       "correct_answer": "c",
       "explanation": "Given: Length of an arc = 12 cm Radius of circle = 8 cm Formula used: Length of an arc = (2 × π × R × θ)/360 Area of sector = (π × R2 × θ)/360 Calculation: Length of an arc = (2 × π × R × θ)/360 ⇒ 12 × 360 = 2 × (22/7) × 8 × θ ⇒ θ = (12 × 360 × 7)/(22 × 16) ⇒ θ = (3 × 45 × 7)/11 ⇒ θ = (945/11)° Area of sector = (π × R2 × θ)/360 ⇒ (22/7) × (8)2 × (945/11) × (1/360) ⇒ 2 × 16 × 3 × (1/2) = 16 × 3 ⇒ 48 cm2 ∴ The correct answer is 48 cm2.",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "What is the area of the sector of a circle of radius 8 cm and formed by an arc of length 12 cm? y + ​ = ( y 1) 4 y + ​ ( 6 y6 1 )"
+      "text_html": "What is the area of the sector of a circle of radius 8 cm and formed by an arc of length 12 cm?"
     },
     {
       "id": 59,
@@ -1179,10 +1175,10 @@
       "section": "quant",
       "text": "The rate of simple interest for which ₹9,000 will amount to ₹10,200 in 4 years is:",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-25_shift-3_english/q63_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-3_english/q63_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-3_english/q63_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-3_english/q63_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1190,7 +1186,13 @@
       "correct_answer": "d",
       "explanation": "Given: Principal = Rs.9000 Amount = Rs.10200 Time = 4 years Formula used: Simple interest (S.I) = (P × R × T)/100 Amount (A) = (S.I + P) Where, P = principal; R = rate; T = time Calculation: Simple interest (S.I) = (A - P) ⇒ (10200 - 9000) = Rs.1200 Rate = (1200 × 100)/(9000 × 4) ⇒ (10/3) = 3 % ∴ The correct answer is 3 %.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "The rate of simple interest for which ₹9,000 will amount to ₹10,200 in 4 years is:"
+      "text_html": "The rate of simple interest for which ₹9,000 will amount to ₹10,200 in 4 years is:",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-25_shift-3_english/q63_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-3_english/q63_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-3_english/q63_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-3_english/q63_opt_d.png"
+      }
     },
     {
       "id": 64,
@@ -1339,12 +1341,12 @@
     {
       "id": 72,
       "section": "quant",
-      "text": "If , where θ is an acute angle, then the value of sin (θ + 30°) is:",
+      "text": "If , where θ is an acute angle, then the value of sin (θ + 30°) is: a. c. d. cos θ = 2 ​4 3 2 1 ​ 2 ​3 ​ ​2 1",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "1",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-25_shift-3_english/q72_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-3_english/q72_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-3_english/q72_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-3_english/q72_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1352,17 +1354,23 @@
       "correct_answer": "c",
       "explanation": "Given: Cos2 θ = 3/4 Formula used: Cos 30° = Sin 60° = √3/2 Calculation: Cos2 θ = 3/4 ⇒ cos θ = √(3/4) = √3/2 ⇒ cos θ = cos 30° ⇒ θ = 30° sin (θ + 30°) = sin (30° + 30°) ⇒ sin 60° = √3/2 ∴ The correct answer is √3/2.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If , where θ is an acute angle, then the value of sin (θ + 30°) is:"
+      "text_html": "If , where θ is an acute angle, then the value of sin (θ + 30°) is: a. c. d. cos θ = 2 ​4 3 2 1 ​ 2 ​3 ​ ​2 1",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-25_shift-3_english/q72_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-3_english/q72_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-3_english/q72_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-3_english/q72_opt_d.png"
+      }
     },
     {
       "id": 73,
       "section": "quant",
-      "text": "A can complete a piece of work in 14 days, while A and B together can complete it in 3 days. How long will B alone take to complete it?312312 days days cos θ = 2 ​4 3 2 1 ​ 2 ​3 ​ ​2 1 ​2 1 ​ 14 3 ​ 3 14",
+      "text": "A can complete a piece of work in 14 days, while A and B together can complete it in 3 days. How long will B alone take to complete it?312312 c. days d. days ​2 1 ​ 14 3 ​ 3 14",
       "options": {
-        "a": "4 days",
-        "b": "5 days",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-25_shift-3_english/q73_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-3_english/q73_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-3_english/q73_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-3_english/q73_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1370,12 +1378,18 @@
       "correct_answer": "d",
       "explanation": "Given: A can complete the work = 14 days (A + B) can complete the work = 7/2 days Formula used: Total work = efficiency × time Calculation: Efficiency Person Time Total work 1 A 14 14 4 (A +B) (7/2) Now, Efficiency of B = (4 - 1) = 3 units/day Time taken to complete the work alone = 14/3 days. ∴ The correct answer is 14/3 days.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "A can complete a piece of work in 14 days, while A and B together can complete it in 3 days. How long will B alone take to complete it?312312 days days cos θ = 2 ​4 3 2 1 ​ 2 ​3 ​ ​2 1 ​2 1 ​ 14 3 ​ 3 14"
+      "text_html": "A can complete a piece of work in 14 days, while A and B together can complete it in 3 days. How long will B alone take to complete it?312312 c. days d. days ​2 1 ​ 14 3 ​ 3 14",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-25_shift-3_english/q73_opt_a.png",
+        "b": "img/papers/2023_2023-07-25_shift-3_english/q73_opt_b.png",
+        "c": "img/papers/2023_2023-07-25_shift-3_english/q73_opt_c.png",
+        "d": "img/papers/2023_2023-07-25_shift-3_english/q73_opt_d.png"
+      }
     },
     {
       "id": 74,
       "section": "quant",
-      "text": "If r = 15 (sin θ + cos θ) and s = 16 (sin θ - cos θ), then the value of is ________.",
+      "text": "If r = 15 (sin θ + cos θ) and s = 16 (sin θ - cos θ), then the value of is ________. ​ + 152 r2 ​ 162 s2",
       "options": {
         "a": "8",
         "b": "6",
@@ -1388,7 +1402,7 @@
       "correct_answer": "d",
       "explanation": "Given: r = 15 (sin θ + cos θ) s = 16 (sin θ - cos θ) Formula used: Sin2 θ + cos2 θ = 1 (A + B)2 = A2 + B2 + 2 × A × B (A - B)2 = A2 + B2 - 2 × A × B Calculation: ⇒ r = 15 (sin θ + cos θ) Squaring both sides ⇒ r2 = {15 (sin θ + cos θ)}2 ⇒ 225 × (sin2 θ + cos2 θ + 2sin θ cos θ) ⇒ r2 = 225 × (1 + 2sin θ cos θ) s = 16 (sin θ - cos θ) Squaring both sides ⇒ s2 = {16 (sin θ - cos θ)}2 ⇒ 256 × (sin2 θ + cos2 θ - 2sin θ cos θ) ⇒ s2 = 256 × (1 - 2sin θ cos θ) Now, = 225 × ( 1 + 2sin θ cos θ)/225 + 256 × (",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If r = 15 (sin θ + cos θ) and s = 16 (sin θ - cos θ), then the value of is ________."
+      "text_html": "If r = 15 (sin θ + cos θ) and s = 16 (sin θ - cos θ), then the value of is ________. ​ + 152 r2 ​ 162 s2"
     },
     {
       "id": 75,
@@ -1429,7 +1443,7 @@
     {
       "id": 77,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. environmental solutions for the planet's future. making, companies must use their influence in ways that benefit the public good. strategic decisions have a direct impact on government policy and citizens' lives.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. And also, they contribute to the development of social and environmental solutions for the planet's future.\nB. Companies do play an important role in modern society.\nC. Because of their systematic relevance and their impact on policy- making, companies must use their influence in ways that benefit the public good.\nD. Some corporations have become so large that their activities and strategic decisions have a direct impact on government policy and citizens' lives.",
       "options": {
         "a": "DCAB",
         "b": "DBCA",
@@ -1442,10 +1456,8 @@
       "correct_answer": "d",
       "explanation": "The correct answer is: BDCA. Key Points Sentence B: Companies have a significant influence on various aspects of society. Sentence D: Large corporations can shape government policies and affect the lives of citizens directly. Sentence C: Considering their impact, it is crucial for companies to use their influence in a manner that benefits the public good and aligns with ethical considerations. Sentence A: In addition to their influence, companies can contribute positively by participating in the",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. environmental solutions for the planet&#x27;s future. making, companies must use their influence in ways that benefit the public good. strategic decisions have a direct impact on government policy and citizens&#x27; lives.",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-25_shift-3_english/q77_opt_d.png"
-      }
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. And also, they contribute to the development of social and environmental solutions for the planet&#x27;s future.<br>B. Companies do play an important role in modern society.<br>C. Because of their systematic relevance and their impact on policy- making, companies must use their influence in ways that benefit the public good.<br>D. Some corporations have become so large that their activities and strategic decisions have a direct impact on government policy and citizens&#x27; lives.",
+      "question_image": "img/papers/2023_2023-07-25_shift-3_english/q77_question.png"
     },
     {
       "id": 78,
@@ -1553,7 +1565,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is: Shrink. Key Points Antonym means a word that has the opposite meaning of the given word. Grow means to increase in size or quantity. (आकार या मात्रा में वृद्धि करना) Example: The company implemented effective strategies, leading to a significant grow in its market share. Marked option shrink means to decrease in size or quantity. (आकार या मात्रा में कमी होना) Example: Due to economic challenges, the company had to shrink its workforce to maintain financial stability. There",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate ANTONYM of the given word. Grow"
+      "text_html": "Select <strong><u>the</u></strong> most appropriate ANTONYM of the given word. Grow"
     },
     {
       "id": 84,
@@ -1589,7 +1601,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is: Magnanimous. Key Points Magnanimous means generous and forgiving, which perfectly captures the meaning of the group of words given in the question. (उदार और क्षमाशील) The word comes from the Latin roots Magnus (great) and animus (soul), so it literally means having a great soul. Example: Despite being wronged by his friend, John showed a magnanimous spirit and forgave him. Therefore, the correct answer is option 4. Additional Information Magnificent means impressive or bea",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the option that can be used as a one-word substitute for the given group of words. Kind, generous, and forgiving."
+      "text_html": "Select <strong><u>the</u></strong> option that can be used as a one-word substitute for the given group of words. Kind, generous, and forgiving."
     },
     {
       "id": 86,
@@ -1612,7 +1624,7 @@
     {
       "id": 87,
       "section": "english",
-      "text": "Select the grammatically correct sentence.",
+      "text": "Select the grammatically correct sentence. A. As a nation, India is a united country and shall always remain so. B. As nation, India is a united country and shall always remain so. C. As the nation, India is a united country and shall always remain so. D. As a nation, India is an united country and shall always remain so.",
       "options": {
         "a": "A",
         "b": "B",
@@ -1625,7 +1637,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is: \"As a nation, India is a united country and shall always remain so.\" Key Points The sentence is grammatically correct because it uses the indefinite article \"a\" before \"nation\" to show that India is one of many nations, and not the only one. It also uses the correct verb tense, \"shall always remain,\" to indicate a future certainty. The sentence is structured properly with a subject (\"India\"), verb (\"is\"), and predicate (\"a united country\"). The phrase \"as a nation\" is used",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the grammatically correct sentence."
+      "text_html": "Select the grammatically correct sentence. A. As a nation, India is a united country and shall always remain so. B. As nation, India is a united country and shall always remain so. C. As the nation, India is a united country and shall always remain so. D. As a nation, India is an united country and shall always remain so."
     },
     {
       "id": 88,
@@ -1751,7 +1763,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is: Quandary. Key Points Predicament means a difficult or challenging situation. (एक कठिन या चुनौतीपूर्ण स्थिति) Example: Faced with a financial predicament, she had to make tough decisions to navigate through the tough times. Marked option Quandary means a difficult situation or dilemma. (एक कठिन परिस्थिति या दुविधा) It is a synonym of predicament. Example: After losing his job, John was in a quandary about how to pay his bills. Therefore, the correct answer is option 2. Addi",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. Predicament"
+      "text_html": "Select the most appropriate synonym of the given word. <strong><u>Predicament</u></strong>"
     },
     {
       "id": 95,

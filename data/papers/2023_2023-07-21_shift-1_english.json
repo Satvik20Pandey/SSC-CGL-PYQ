@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Horse : Mare",
+      "text": "Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Horse : Mare Calamity",
       "options": {
         "a": "Bull : Cow",
         "b": "Duck : Chick",
@@ -56,7 +56,7 @@
       "correct_answer": "a",
       "explanation": "Logic : Male name of a s pecies : Female name of a s pecies Horse : Mare ⇒ Horse and mare are male and female counterparts of horse species respectively . So, Option (1) - Bull : Cow → Correct ⇒ Bull and cow are male and female counterparts of cattle species respectively. Option (2) - Duck : Chick → Incorrect ⇒ Duck and chick represents the relation of parent and offspring respectively. Drake and hen are male and female counterparts of duck species respectively Option (3) - Dog : Calf → Incorrec",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Horse : Mare"
+      "text_html": "Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Horse : Mare Calamity"
     },
     {
       "id": 2,
@@ -65,7 +65,7 @@
       "options": {
         "a": "img/papers/2023_2023-07-21_shift-1_english/q2_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-1_english/q2_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2023_2023-07-21_shift-1_english/q2_opt_c.png",
         "d": "img/papers/2023_2023-07-21_shift-1_english/q2_opt_d.png"
       },
       "marks": 2,
@@ -79,13 +79,14 @@
       "option_images": {
         "a": "img/papers/2023_2023-07-21_shift-1_english/q2_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-1_english/q2_opt_b.png",
-        "d": "img/papers/2023_2023-07-21_shift-1_english/q2_opt_d.png"
+        "d": "img/papers/2023_2023-07-21_shift-1_english/q2_opt_d.png",
+        "c": "img/papers/2023_2023-07-21_shift-1_english/q2_opt_c.png"
       }
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair.",
+      "text": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair. Calculus",
       "options": {
         "a": "(8, 62)",
         "b": "(10, 100)",
@@ -98,12 +99,12 @@
       "correct_answer": "b",
       "explanation": "Logic : (Square of 1st number - 2) = 2nd number So, Option - (1) : (8, 62) - 2 = 62 64 - 2 = 62 62 = 62 (LHS = RHS) Option - (2) : (10, 100) - 2 = 100 100 - 2 = 100 98 ≠ 100 (LHS ≠ RHS) Option - (3) : (14, 194) - 2 = 194 196 - 2 = 194 194 = 194 (LHS = RHS) Option - (4) : (12, 142) - 2 = 142 144 - 2 = 142 142 = 142 (LHS = RHS) Hence, \"Option - (2)\" is the correct answer.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair."
+      "text_html": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair. Calculus"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing '2'.",
+      "text": "Calories Three different positions of the same dice are shown. Find the number on the face opposite the face showing '2'. Calories Hence, the correct option is \"1, 2, 3, 6, 4, 5\" .",
       "options": {
         "a": "4",
         "b": "3",
@@ -116,21 +117,18 @@
       "correct_answer": "d",
       "explanation": "The logic followed here is:- From the given three different cubes, figure 1 and figure 3, the adjacent sides are as shown below : As 2 is common in both figure 1 and figure 3, it is clear that 1, 3, 4 and 6 are adjacent to it, and the remaining number i.e., 5 will be opposite to it. Opposite pairs: 4 → 3 1 → 6 5 → 5 So, the opposite side of \"2\" will be side \"5\". Hence, the correct answer is \"5\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing &#x27;2&#x27;.",
-      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q5_question.png",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-21_shift-1_english/q5_opt_d.png"
-      }
+      "text_html": "Calories Three different positions of the same dice are shown. Find the number on the face opposite the face showing &#x27;2&#x27;. Calories Hence, the correct option is &quot;1, 2, 3, 6, 4, 5&quot; .",
+      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q5_question.png"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "Calendar",
+      "text": "Calendar Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 6 ∶ 136 ∶∶ 8 ∶ ? ∶∶ 12 ∶ 568 Calendar",
       "options": {
-        "a": "1, 2, 3, 4, 5, 6",
-        "b": "1, 2, 3, 6, 4, 5",
-        "c": "2, 3, 1, 6, 4, 5",
-        "d": "1, 3, 2, 6, 4, 5"
+        "a": "248",
+        "b": "284",
+        "c": "244",
+        "d": "288"
       },
       "marks": 2,
       "negative": 0.5,
@@ -138,17 +136,17 @@
       "correct_answer": "a",
       "explanation": "Logic : (1st number × 2)2 - 8 = 2nd number So, 6 ∶ 136 - 8 = 136 - 8 = 136 144 - 8 = 136 136 = 136 (LHS = RHS) And, 12 ∶ 568 - 8 = 568 - 8 = 568 576 - 8 = 568 568 = 568 (LHS = RHS) Similarly, (6 × 2)2 (12)2 (12 × 2)2 (24)2 8 ∶ ? - 8 = ? - 8 = ? 256 - 8 = ? 248 = ? Hence, \"248\" is the correct answer.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Calendar"
+      "text_html": "Calendar Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 6 ∶ 136 ∶∶ 8 ∶ ? ∶∶ 12 ∶ 568 Calendar"
     },
     {
       "id": 7,
       "section": "reasoning",
-      "text": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure:",
+      "text": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure: a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-21_shift-1_english/q7_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-1_english/q7_opt_b.png",
         "c": "img/papers/2023_2023-07-21_shift-1_english/q7_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-21_shift-1_english/q7_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -156,12 +154,13 @@
       "correct_answer": "c",
       "explanation": "The correct mirror image of the given figure when mirror is placed at AB is as shown below: Hence, the correct answer is \"Option - (3)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure:",
+      "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure: a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-21_shift-1_english/q7_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-21_shift-1_english/q7_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-1_english/q7_opt_b.png",
-        "c": "img/papers/2023_2023-07-21_shift-1_english/q7_opt_c.png"
+        "c": "img/papers/2023_2023-07-21_shift-1_english/q7_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-1_english/q7_opt_d.png"
       }
     },
     {
@@ -275,7 +274,7 @@
     {
       "id": 14,
       "section": "reasoning",
-      "text": "Select the figure from the options that can replace the question mark and complete the given pattern.",
+      "text": "Select the figure from the options that can replace the question mark and complete the given pattern. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-21_shift-1_english/q14_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-1_english/q14_opt_b.png",
@@ -288,14 +287,8 @@
       "correct_answer": "b",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For ' ' element → Shifting one step forward and one step backward direction 2) For ' ' element → Shifting one step forward direction and then alternately in backward direction. 3) For ' ' element → Shifting alternately in backward direction and then one step forward direction. 4) For ' ' element → Shifting one step forward direction and then alternately in backward direction . 5) For ' ' element ",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure from the options that can replace the question mark and complete the given pattern.",
-      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q14_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-21_shift-1_english/q14_opt_a.png",
-        "b": "img/papers/2023_2023-07-21_shift-1_english/q14_opt_b.png",
-        "c": "img/papers/2023_2023-07-21_shift-1_english/q14_opt_c.png",
-        "d": "img/papers/2023_2023-07-21_shift-1_english/q14_opt_d.png"
-      }
+      "text_html": "Select the figure from the options that can replace the question mark and complete the given pattern. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q14_question.png"
     },
     {
       "id": 15,
@@ -354,7 +347,7 @@
     {
       "id": 18,
       "section": "reasoning",
-      "text": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the odd letter-cluster.",
+      "text": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the odd letter-cluster. Answer: a ∴ Here, 'JPSW' is different from other three alternatives. Hence, the correct answer is \"JPSW\".",
       "options": {
         "a": "JPSW",
         "b": "BEJQ",
@@ -367,17 +360,17 @@
       "correct_answer": "a",
       "explanation": "The logic followed here is :- First and second letter → Difference between the position values according to English alphabetic series is (3). Second and third letter → Difference between the position values according to English alphabetic series is (5). Third and fourth letter → Difference between the position values according to English alphabetic series is (7). 1) JPSW 2) BEJQ 3) CFKR 4) MPUB ∴ Here, 'JPSW' is different from other three alternatives. Hence, the correct answer is \"JPSW\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the odd letter-cluster."
+      "text_html": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the odd letter-cluster. Answer: a ∴ Here, &#x27;JPSW&#x27; is different from other three alternatives. Hence, the correct answer is &quot;JPSW&quot;."
     },
     {
       "id": 19,
       "section": "reasoning",
-      "text": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
+      "text": "Select the option figure which is embedded in the given figure (rotation is NOT allowed). a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-21_shift-1_english/q19_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-1_english/q19_opt_b.png",
         "c": "img/papers/2023_2023-07-21_shift-1_english/q19_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-21_shift-1_english/q19_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -385,20 +378,21 @@
       "correct_answer": "a",
       "explanation": "Given: The image must not to be rotated Hence, the correct answer is \"Option - (1)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
+      "text_html": "Select the option figure which is embedded in the given figure (rotation is NOT allowed). a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-21_shift-1_english/q19_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-21_shift-1_english/q19_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-1_english/q19_opt_b.png",
-        "c": "img/papers/2023_2023-07-21_shift-1_english/q19_opt_c.png"
+        "c": "img/papers/2023_2023-07-21_shift-1_english/q19_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-1_english/q19_opt_d.png"
       }
     },
     {
       "id": 20,
       "section": "reasoning",
-      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Dirham, Dubai, Currency",
+      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Dirham, Dubai, Currency a. b. c. d.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-21_shift-1_english/q20_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-1_english/q20_opt_b.png",
         "c": "img/papers/2023_2023-07-21_shift-1_english/q20_opt_c.png",
         "d": "img/papers/2023_2023-07-21_shift-1_english/q20_opt_d.png"
@@ -409,22 +403,23 @@
       "correct_answer": "b",
       "explanation": "The correct Venn diagram representation is : ⇒As Dirham is one of the type of currency, so it is part of currency. Therefore all Dirham should come in currency. ⇒Dubai is one of the seven Emirates which is different from the currency, therefore it should be shown separately. Hence, \"Option - (2)\" is the correct answer. Additional Information 1. Dirhamis the name of the currencies of Morocco and United Arab Emirates 2. Dubai is one of the seven Emirates. 3. Currency is a medium of exchange for go",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Dirham, Dubai, Currency",
+      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Dirham, Dubai, Currency a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-21_shift-1_english/q20_question.png",
       "option_images": {
         "b": "img/papers/2023_2023-07-21_shift-1_english/q20_opt_b.png",
         "c": "img/papers/2023_2023-07-21_shift-1_english/q20_opt_c.png",
-        "d": "img/papers/2023_2023-07-21_shift-1_english/q20_opt_d.png"
+        "d": "img/papers/2023_2023-07-21_shift-1_english/q20_opt_d.png",
+        "a": "img/papers/2023_2023-07-21_shift-1_english/q20_opt_a.png"
       }
     },
     {
       "id": 21,
       "section": "reasoning",
-      "text": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-21_shift-1_english/q21_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-1_english/q21_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2023_2023-07-21_shift-1_english/q21_opt_c.png",
         "d": "img/papers/2023_2023-07-21_shift-1_english/q21_opt_d.png"
       },
       "marks": 2,
@@ -433,12 +428,13 @@
       "correct_answer": "b",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For ' ' element → No change. 2) For ' ' element → Shaded area change to non-shaded area alternately. → Non-shaded area change to shaded area alternately. Final series is Hence, ‘option - (2)’ is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text_html": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-21_shift-1_english/q21_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-21_shift-1_english/q21_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-1_english/q21_opt_b.png",
-        "d": "img/papers/2023_2023-07-21_shift-1_english/q21_opt_d.png"
+        "d": "img/papers/2023_2023-07-21_shift-1_english/q21_opt_d.png",
+        "c": "img/papers/2023_2023-07-21_shift-1_english/q21_opt_c.png"
       }
     },
     {
@@ -480,12 +476,12 @@
     {
       "id": 24,
       "section": "reasoning",
-      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Women, Mothers, Singers",
+      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Women, Mothers, Singers a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-21_shift-1_english/q24_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-1_english/q24_opt_b.png",
         "c": "img/papers/2023_2023-07-21_shift-1_english/q24_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-21_shift-1_english/q24_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -493,18 +489,19 @@
       "correct_answer": "c",
       "explanation": "The Venn diagram that best represents the relationship between Women, Mothers, Singers is shown below: ⇒ As mother is subset of women category, therefore whole mothers will come in women. ⇒ As some women and mothers can be singer too, therefore some part of both women and mother is common with singer. Hence, the correct answer is \"Option 3\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Women, Mothers, Singers",
+      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Women, Mothers, Singers a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-21_shift-1_english/q24_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-21_shift-1_english/q24_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-1_english/q24_opt_b.png",
-        "c": "img/papers/2023_2023-07-21_shift-1_english/q24_opt_c.png"
+        "c": "img/papers/2023_2023-07-21_shift-1_english/q24_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-1_english/q24_opt_d.png"
       }
     },
     {
       "id": 25,
       "section": "reasoning",
-      "text": "In a certain code language, 'UPSIDE' is coded as 'NJNEAC' and 'GINGER' is coded as 'ZCICBP'. How will 'BRUNCH' be coded in the same language?",
+      "text": "In a certain code language, 'UPSIDE' is coded as 'NJNEAC' and 'GINGER' is coded as 'ZCICBP'. How will 'BRUNCH' be coded in the same language? General Awareness",
       "options": {
         "a": "TKOKYE",
         "b": "VMQKAG",
@@ -517,7 +514,7 @@
       "correct_answer": "d",
       "explanation": "Logic : (7), (6), (5), (4), (3) and (2) are subtracted from the position value according to the English alphabetic series starting with the first letter in the given word respectively. So, 'UPSIDE' is coded as 'NJNEAC' And, 'GINGER' is coded as 'ZCICBP' Similarly, 'BRUNCH' will be coded as : Hence, \"ULPJZF \" is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "In a certain code language, &#x27;UPSIDE&#x27; is coded as &#x27;NJNEAC&#x27; and &#x27;GINGER&#x27; is coded as &#x27;ZCICBP&#x27;. How will &#x27;BRUNCH&#x27; be coded in the same language?"
+      "text_html": "In a certain code language, &#x27;UPSIDE&#x27; is coded as &#x27;NJNEAC&#x27; and &#x27;GINGER&#x27; is coded as &#x27;ZCICBP&#x27;. How will &#x27;BRUNCH&#x27; be coded in the same language? General Awareness"
     },
     {
       "id": 26,
@@ -540,7 +537,7 @@
     {
       "id": 27,
       "section": "gk",
-      "text": "Which of the following organic compounds is synonymous with olefiant gas which is used to make anaesthetics, refrigerants and other chemicals?",
+      "text": "Which of the following organic compounds is synonymous with olefiant gas which is used to make anaesthetics, refrigerants and other chemicals? Answer: c Butane is added to the gasoline and increases its volatility in cold climates. Transformed to isobutane in a refinery process known as isomerization, it can be reacted with certain other hydrocarbon derivatives such as butane to form valuable high-octane constituents of gasoline.",
       "options": {
         "a": "1-Pentene",
         "b": "Methane",
@@ -553,7 +550,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is Ethylene. Key Points Ethylene, also known as the ripening hormone plays a role in plant growth. Ethylene appears as a colorless gas with a sweet odor and taste. It is lighter than air. Ethylene is used in used to make anaesthetics, refrigerants and other chemicals. It is also an important natural plant hormone and is used in agriculture to force the ripening of fruits. The hydrate of ethylene is ethanol. Additional Information Methane This compound contains 1 carbon atom wh",
       "lucent_reference": "General Science — Lucent GK Chapter 1-3",
-      "text_html": "Which of the following organic compounds is synonymous with olefiant gas which is used to make anaesthetics, refrigerants and other chemicals?"
+      "text_html": "Which of the following organic compounds is synonymous with olefiant gas which is used to make anaesthetics, refrigerants and other chemicals? Answer: c Butane is added to the gasoline and increases its volatility in cold climates. Transformed to isobutane in a refinery process known as isomerization, it can be reacted with certain other hydrocarbon derivatives such as butane to form valuable high-octane constituents of gasoline."
     },
     {
       "id": 28,
@@ -954,7 +951,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "Kosala Mahajanapada (6th century BCE) is a part of modern day:",
+      "text": "Kosala Mahajanapada (6th century BCE) is a part of modern day: Quantitative Aptitude",
       "options": {
         "a": "Maharashtra",
         "b": "Haryana",
@@ -967,7 +964,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is Uttar Pradesh. Key Points The Oudh region is the birthplace of the Kosala kingdom. In northern India's state of Uttar Pradesh lies the Oudh. Kosala was one of the strongest states in Northern India in antiquity. Buddha established the Buddhist tradition. Buddhism began to spread after the Kosala Kingdom to several kingdoms. Kosala state gave rise to and established a number of Sramana movements. Additional Information 16 Mahajanpadas and thier capital: Mahajanpada Capital P",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Kosala Mahajanapada (6th century BCE) is a part of modern day:"
+      "text_html": "Kosala Mahajanapada (6th century BCE) is a part of modern day: Quantitative Aptitude"
     },
     {
       "id": 51,
@@ -1011,10 +1008,10 @@
       "section": "quant",
       "text": "If sec A + tan A = 3, then cos A is equal to:",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-21_shift-1_english/q53_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-1_english/q53_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-1_english/q53_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-1_english/q53_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1022,7 +1019,13 @@
       "correct_answer": "b",
       "explanation": "Given : Sec θ + tan θ = 3 Formula used : Sec2 θ - tan2 θ = 1 or (sec θ - tan θ) × (Sec θ + tan θ) = 1 Calculations : (sec θ - tan θ) (sec θ + tan θ) = 1 sec θ - tan θ = 1/3 ....(1) sec θ + tan θ = 3 ....(2) (given) Solving equ (1) and (2) ⇒ Sec θ = 10/6 = 5/3 ⇒ cos θ = 3/5 (cos θ = (1/sec θ) ∴ The answer is 3/5.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If sec A + tan A = 3, then cos A is equal to:"
+      "text_html": "If sec A + tan A = 3, then cos A is equal to:",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-21_shift-1_english/q53_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-1_english/q53_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-1_english/q53_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-1_english/q53_opt_d.png"
+      }
     },
     {
       "id": 54,
@@ -1063,7 +1066,7 @@
     {
       "id": 56,
       "section": "quant",
-      "text": "The volume of a cuboid is twice that of a cube. If the dimensions of the cuboid are (8 m × 8 m ×16 m), the total surface area of the cube is: ​4 3 ​5 3 ​3 5 ​3 4",
+      "text": "The volume of a cuboid is twice that of a cube. If the dimensions of the cuboid are (8 m × 8 m ×16 m), the total surface area of the cube is:",
       "options": {
         "a": "316 m2",
         "b": "288 m2",
@@ -1076,7 +1079,7 @@
       "correct_answer": "d",
       "explanation": "Given: The volume of a cuboid is twice that of a cube. Height = 16 cm Breadth = 8 cm Length = 8 cm Formula Used: The volume of the cuboid = Length × Breadth × Height Volume of cube= (edge)3 Calculation: The volume of the cuboid = 8 × 8 × 16 = 1024 The volume of a cuboid = 2 × volume of a cube. The volume of a cuboid = 2 × (edge)3 (edge)3 = 1024/2 = 512cm edge = 8 cm The total surface area of the cube = 6 × 64 = 384 cm2 ∴ The total surface area of the cube is 384 cm2.",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "The volume of a cuboid is twice that of a cube. If the dimensions of the cuboid are (8 m × 8 m ×16 m), the total surface area of the cube is: ​4 3 ​5 3 ​3 5 ​3 4"
+      "text_html": "The volume of a cuboid is twice that of a cube. If the dimensions of the cuboid are (8 m × 8 m ×16 m), the total surface area of the cube is:"
     },
     {
       "id": 57,
@@ -1275,9 +1278,7 @@
       "explanation": "Calculation Let PD be x cm, then QD = (18 – x) cm PD = PF, QD = QE, RF = RE [tangents] ⇒ QE = (18 – x) cm ⇒ RE = 13 – (18 – x) = x – 5 ⇒ RF = (x – 5) ⇒ PF = 15 – (x - 5) = 20 – x ⇒ 20 – x = x ⇒ 2x = 20 ⇒ x = 20/2 ⇒ x = 10 cm ⇒ PD = 10 The answer is 10.",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
       "text_html": "In the given figure, a circle is inscribed in ΔPQR, such that it touches the sides PQ, QR and RP at points D, E, F, respectively. If the lengths of the sides PQ = 18 cm. QR = 13 cm and RP = 15 cm, then find the length of PD.",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-21_shift-1_english/q67_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q67_question.png"
     },
     {
       "id": 68,
@@ -1318,10 +1319,10 @@
     {
       "id": 70,
       "section": "quant",
-      "text": "A sold an article to B at 25% profit and B further sold it to C by earning a certain profit. If the cost price of C is 30% more than the cost price of A, then find the profit percentage earned by B. 5 ​% 2 1",
+      "text": "A sold an article to B at 25% profit and B further sold it to C by earning a certain profit. If the cost price of C is 30% more than the cost price of A, then find the profit percentage earned by B. a. 5 ​% 2 1 c. 4 ​% 2 1",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "5%",
+        "a": "img/papers/2023_2023-07-21_shift-1_english/q70_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-1_english/q70_opt_b.png",
         "c": "[Image/Figure option — refer to original paper PDF]",
         "d": "4%"
       },
@@ -1331,7 +1332,11 @@
       "correct_answer": "d",
       "explanation": "Given: A sold an article to B at a profit of 25%. B sold it to C at a profit. The cost price of C is 30% more than the cost price of A Concept used: Profit = S.P. – C.P. (S.P. = Selling price, C.P.= Cost price) S.P. = C.P. + (C.P. × profit%) Calculation: Let A buy the article for Rs.100x A sold it to B at [100x + (100x × 25%)] = Rs.125x B bought the article for Rs. 125x C bought the article for = 100x + 100 × 30/100 = 130x C's CP = B's SP Profit earned by B = (130x – 125x) = Rs. 5x Profit% = 5/1",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "A sold an article to B at 25% profit and B further sold it to C by earning a certain profit. If the cost price of C is 30% more than the cost price of A, then find the profit percentage earned by B. 5 ​% 2 1"
+      "text_html": "A sold an article to B at 25% profit and B further sold it to C by earning a certain profit. If the cost price of C is 30% more than the cost price of A, then find the profit percentage earned by B. a. 5 ​% 2 1 c. 4 ​% 2 1",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-21_shift-1_english/q70_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-1_english/q70_opt_b.png"
+      }
     },
     {
       "id": 71,
@@ -1355,7 +1360,7 @@
     {
       "id": 72,
       "section": "quant",
-      "text": "Raghav covers a distance of 3300 m in 45 minutes. What is his speed (in km/h)? 4 ​% 2 1",
+      "text": "Raghav covers a distance of 3300 m in 45 minutes. What is his speed (in km/h)?",
       "options": {
         "a": "5",
         "b": "4.4",
@@ -1368,7 +1373,7 @@
       "correct_answer": "b",
       "explanation": "Given Distance = 3300 Time = 45 minutes Formula used Speed = Distance/Time Calculation ⇒ 3300 m = 3.3 km ⇒ 45 min = 45/60 = 0.75 hours Speed = 3.3/0.75 = 4.4 km/hr. The answer is 4.4 km/hr.",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "Raghav covers a distance of 3300 m in 45 minutes. What is his speed (in km/h)? 4 ​% 2 1"
+      "text_html": "Raghav covers a distance of 3300 m in 45 minutes. What is his speed (in km/h)?"
     },
     {
       "id": 73,
@@ -1387,11 +1392,7 @@
       "explanation": "Given ΔQPS ≅ ΔSRQ Concept used Congruency: Two triangles are said to be congruent if they have all their corresponding sides and angles equal to each other Calculation According to the question, ∠P = ∠R ⇒ 106 = 2x + 12 ⇒ 2x = 94 /2 = 47 ∠QSR = 180 - 52 - 106 = 22 ∠PSQ = ∠SQR = 52 ∠S = 52 + 22 = 74° The answer is 74°.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
       "text_html": "In the given figure, ΔQPS ≅ ΔSRQ. Find the measure of ∠PSR.",
-      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q73_question.png",
-      "option_images": {
-        "c": "img/papers/2023_2023-07-21_shift-1_english/q73_opt_c.png",
-        "d": "img/papers/2023_2023-07-21_shift-1_english/q73_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q73_question.png"
     },
     {
       "id": 74,
@@ -1445,7 +1446,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is 'Irresolution'. Key Points The most appropriate antonym of the given word 'Perseverance' is 'Irresolution'. Perseverance: persistence in doing something despite difficulty or delay in achieving success. (दृढ़ता) Example: His perseverance with the technique illustrates his single- mindedness. Irresolution: hesitancy; uncertainty. (दुबिधा) Example: a moment of irresolution... Correct Answer:Irresolution. Additional Information Let's look at the meaning of other words: Obstina",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate ANTONYM of the given word. Perseverance"
+      "text_html": "Select the most appropriate ANTONYM of the given word. <strong><u>Perseverance</u></strong>"
     },
     {
       "id": 77,
@@ -1504,7 +1505,7 @@
     {
       "id": 80,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. in 1986. strategy on 29 July 2020. to higher education, as well as for vocational training in both urban and rural settings. Restructuring India's educational system is the primary goal of the National Education Policy 2022.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. It superseded India's previous educational strategy, which was created in 1986.\nB. The Indian union cabinet approved the country's national education strategy on 29 July 2020.\nC. And it provides a framework for education from the primary grades up to higher education, as well as for vocational training in both urban and rural settings.\nD. This policy significantly improves India's educational system. Restructuring India's educational system is the primary goal of the National Education Policy 2022.",
       "options": {
         "a": "DBCA",
         "b": "ABDC",
@@ -1517,7 +1518,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is 'BADC'. Key Points The logical sequence of the given question is as follows: B. The Indian union cabinet approved the country's national education strategy on 29 July 2020. This line introduces the inception of the national education strategy in India, signifying an important event where the strategy was officially sanctioned. A. It superseded India's previous educational strategy, which was created in 1986. Here, it's explained that the newly approved strategy replaced the",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. in 1986. strategy on 29 July 2020. to higher education, as well as for vocational training in both urban and rural settings. Restructuring India&#x27;s educational system is the primary goal of the National Education Policy 2022.",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. It superseded India&#x27;s previous educational strategy, which was created in 1986.<br>B. The Indian union cabinet approved the country&#x27;s national education strategy on 29 July 2020.<br>C. And it provides a framework for education from the primary grades up to higher education, as well as for vocational training in both urban and rural settings.<br>D. This policy significantly improves India&#x27;s educational system. Restructuring India&#x27;s educational system is the primary goal of the National Education Policy 2022.",
       "question_image": "img/papers/2023_2023-07-21_shift-1_english/q80_question.png"
     },
     {
@@ -1608,7 +1609,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is 'certain'. Key Points The most appropriate antonym of the word 'Unsure' from the given sentence is: 2) certain. Explanation: \"Unsure\" means uncertain or having doubts. The word that represents the opposite meaning, or antonym, in this context is \"certain,\" indicating a state of confidence or assurance about something. In the sentence, it's mentioned that the date for the retirement surprise is uncertain, hence the opposite of uncertain in this context is \"certain.\" Correct ",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the most appropriate ANTONYM of the word &#x27;Unsure&#x27; from the given sentence. Himanshi is preparing customised gifts and handicrafts for surprising Mehul on his retirement, but the date is not certain yet."
+      "text_html": "Select the most appropriate ANTONYM of the word <strong><u>Unsure</u></strong> from the given sentence. Himanshi is preparing customised gifts and handicrafts for surprising Mehul on his retirement, but the date is not certain yet."
     },
     {
       "id": 86,
@@ -1644,7 +1645,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is 'conceited'. Key Points The most appropriate antonym of the underlined word 'modest' is 'conceited'. Modest: not talking too much about your own abilities, good qualities, etc. [विनम्र, विनीत (अपनी क्षमताओं आदि का बखान न करने वाला)] Example: She got the best results in the exam but she was too modest to tell anyone. Conceited: excessively proud of oneself; vain. (अहंकारी, घमंडी) Example: He’s so conceited—he thinks he’s the best at everything! Correct Answer:conceited. Addi",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate ANTONYM of the underlined word. Her modest behaviour was appreciated by everyone in the assembly."
+      "text_html": "Select the most appropriate ANTONYM of the underlined word. Her <strong><u>modest</u></strong> behaviour was appreciated by everyone in the assembly."
     },
     {
       "id": 88,
@@ -1703,7 +1704,7 @@
     {
       "id": 91,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. amount of water evaporates. concentrated. about ten times the salt content of typical saltwater. E. This is because water flows into the Dead Sea from a single primary tributary, the Jordan River.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. Because of the region's scorching heat and aridity, a considerable amount of water evaporates.\nB. As a result, the salt and other minerals become increasingly concentrated.\nC. It is then unable to exit the lake and is forced to evaporate.\nD. The Dead Sea is one of the saltiest bodies of water on the planet, with about ten times the salt content of typical saltwater. E. This is because water flows into the Dead Sea from a single primary tributary, the Jordan River.",
       "options": {
         "a": "DECAB",
         "b": "DCBAE",
@@ -1716,10 +1717,8 @@
       "correct_answer": "a",
       "explanation": "The correct answer is 'DECAB'. Key Points The given question is an example of a Para Jumble. We know that the first statement of a para jumbled question is usually an independent general statement, a noun, a universal fact, starting of an incident, or it starts with 'most' or 'once'. The correct sequence to form a coherent paragraph is: DECAB. D. The Dead Sea is one of the saltiest bodies of water on the planet, with about ten times the salt content of typical saltwater. E. This is because water",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. amount of water evaporates. concentrated. about ten times the salt content of typical saltwater. E. This is because water flows into the Dead Sea from a single primary tributary, the Jordan River.",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-21_shift-1_english/q91_opt_d.png"
-      }
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. Because of the region&#x27;s scorching heat and aridity, a considerable amount of water evaporates.<br>B. As a result, the salt and other minerals become increasingly concentrated.<br>C. It is then unable to exit the lake and is forced to evaporate.<br>D. The Dead Sea is one of the saltiest bodies of water on the planet, with about ten times the salt content of typical saltwater. E. This is because water flows into the Dead Sea from a single primary tributary, the Jordan River.",
+      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q91_question.png"
     },
     {
       "id": 92,
@@ -1738,15 +1737,12 @@
       "explanation": "The correct answer is 'ACBD'. Key Points The correct sequence to form a coherent paragraph is: ACBD. Let's look at the correct sequence: A) Bauxite is used as a main raw material for the production of aluminium. C) Sodium aluminate is acquired in the next step. B) Precipitation is a pre-final stage for actual production. D) The smelting process actually extracts aluminium as a final product from its oxide. In this sequence, the paragraph starts with the introduction of bauxite as the primary raw",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
       "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A) Bauxite is used as a main raw material for the production of aluminium. B) Precipitation is a pre-final stage for actual production. C) Sodium aluminate is acquired in the next step. D) The smelting process actually extracts aluminium as a final product from its oxide.",
-      "option_images": {
-        "c": "img/papers/2023_2023-07-21_shift-1_english/q92_opt_c.png",
-        "d": "img/papers/2023_2023-07-21_shift-1_english/q92_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q92_question.png"
     },
     {
       "id": 93,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. lovely flowers in the garden. bush. causing the wind to dishevel her hair. E. The small girl adored the outdoors and relished the breeze blowing through her hair.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. She dashed from one side to the other, taking care not to destroy the lovely flowers in the garden.\nB. Karen took a stroll in a lovely garden full of tulips and butterflies.\nC. She discovered a swing constructed of tree branches behind a large bush.\nD. Karen went onto the swing without hesitation and began swinging, causing the wind to dishevel her hair. E. The small girl adored the outdoors and relished the breeze blowing through her hair.",
       "options": {
         "a": "BEACD",
         "b": "DBCAE",
@@ -1759,10 +1755,8 @@
       "correct_answer": "a",
       "explanation": "The correct answer is 'BEACD'. Key Points The most appropriate sequence of the given question is 'BEACD'. B. Karen took a stroll in a lovely garden full of tulips and butterflies. E. The small girl adored the outdoors and relished the breeze blowing through her hair. A. She dashed from one side to the other, taking care not to destroy the lovely flowers in the garden. C. She discovered a swing constructed of tree branches behind a large bush. D. Karen went onto the swing without hesitation and b",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. lovely flowers in the garden. bush. causing the wind to dishevel her hair. E. The small girl adored the outdoors and relished the breeze blowing through her hair.",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-21_shift-1_english/q93_opt_d.png"
-      }
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. She dashed from one side to the other, taking care not to destroy the lovely flowers in the garden.<br>B. Karen took a stroll in a lovely garden full of tulips and butterflies.<br>C. She discovered a swing constructed of tree branches behind a large bush.<br>D. Karen went onto the swing without hesitation and began swinging, causing the wind to dishevel her hair. E. The small girl adored the outdoors and relished the breeze blowing through her hair.",
+      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q93_question.png"
     },
     {
       "id": 94,
@@ -1798,7 +1792,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is 'dual'. Key Points The correctly spelt word that can substitute the underlined word \"duel\" in the sentence is: dual. \"Dual\" means having two aspects or components. In the context of the sentence provided, \"dual attitude\" refers to having two contradictory or conflicting attitudes. The other options don't represent the intended meaning or are misspellings. Correct Sentence:Her dual attitude misguided everyone.",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the correctly spelt option that can substitute the underlined word in the given sentence. Her duel attitude misguides everyone."
+      "text_html": "Select the correctly spelt option that can substitute the underlined word in the given sentence. Her <strong><u>duel</u></strong> attitude misguides everyone."
     },
     {
       "id": 96,

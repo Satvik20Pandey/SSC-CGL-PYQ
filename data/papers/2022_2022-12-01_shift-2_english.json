@@ -57,18 +57,12 @@
       "explanation": "Given: The image must not to be rotated Hence, the correct answer is \"Option - (2)\" .",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
-      "question_image": "img/papers/2022_2022-12-01_shift-2_english/q1_question.png",
-      "option_images": {
-        "a": "img/papers/2022_2022-12-01_shift-2_english/q1_opt_a.png",
-        "b": "img/papers/2022_2022-12-01_shift-2_english/q1_opt_b.png",
-        "c": "img/papers/2022_2022-12-01_shift-2_english/q1_opt_c.png",
-        "d": "img/papers/2022_2022-12-01_shift-2_english/q1_opt_d.png"
-      }
+      "question_image": "img/papers/2022_2022-12-01_shift-2_english/q1_question.png"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "If '+' means '÷', '-' means '+', '×' means '-' and '÷' means ' × ', what will be the value of the following expression? [{(38 × 23) - (4 ÷ 3)} + (6 - 3)] ÷ 2",
+      "text": "If '+' means '÷', '-' means '+', '×' means '-' and '÷' means ' × ', what will be the value of the following expression? [{(38 × 23) - (4 ÷ 3)} + (6 - 3)] ÷ 2 Unseam",
       "options": {
         "a": "6",
         "b": "3",
@@ -81,12 +75,12 @@
       "correct_answer": "a",
       "explanation": "Given :[{(38 × 23) - (4 ÷ 3)} + (6 - 3)] ÷ 2 Given signs + - × ÷ Means ÷ + - × So, after interchanging the signs : ⇒[{(38 - 23) + (4×3)} ÷ (6 + 3)] × 2 ⇒[{15 + 12} ÷ (6 + 3)] × 2 ⇒[27 ÷ 9] × 2 ⇒3 × 2 ⇒ 6 Hence, \"6\" is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "If &#x27;+&#x27; means &#x27;÷&#x27;, &#x27;-&#x27; means &#x27;+&#x27;, &#x27;×&#x27; means &#x27;-&#x27; and &#x27;÷&#x27; means &#x27; × &#x27;, what will be the value of the following expression? [{(38 × 23) - (4 ÷ 3)} + (6 - 3)] ÷ 2"
+      "text_html": "If &#x27;+&#x27; means &#x27;÷&#x27;, &#x27;-&#x27; means &#x27;+&#x27;, &#x27;×&#x27; means &#x27;-&#x27; and &#x27;÷&#x27; means &#x27; × &#x27;, what will be the value of the following expression? [{(38 × 23) - (4 ÷ 3)} + (6 - 3)] ÷ 2 Unseam"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. GAVE ∶ AGEV ∶∶ KEPT ∶ EKTP ∶∶ ACID ∶ ?",
+      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. GAVE ∶ AGEV ∶∶ KEPT ∶ EKTP ∶∶ ACID ∶ ? Unsafe Answer: d Hence, \"CADI\" is the correct answer. Third letter → (8) is added to the position value according to English alphabetic series. While rowing downstream, the downstream speed is the addition of the speed of the boat in still water and the speed of the flow. The volume of the hemisphere must be equal to the volume of the cone. Calculation: The volume of the hemisphere = = cm 3 Let the radius of the base of the right circular cone be R cm. According to the concept, = ⇒ R 2 = 16/9 ⇒ R = 4/3 ⇒ R ≈ 1.3 3 ∴ The radius of the base of the cone is 1.33 cm. ​ 3 2π×43 ​ 3 128π ​ 3 128π ​ 3 π×R ×72 2",
       "options": {
         "a": "CIAD",
         "b": "CAID",
@@ -99,12 +93,12 @@
       "correct_answer": "d",
       "explanation": "The logic followed here is : First letter interchanged position with second letter. Third letter interchanged position with fourth letter. So, GAVE ∶ AGEV And, KEPT ∶ EKTP Similarly, ACID ∶ Hence, \"CADI\" is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. GAVE ∶ AGEV ∶∶ KEPT ∶ EKTP ∶∶ ACID ∶ ?"
+      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. GAVE ∶ AGEV ∶∶ KEPT ∶ EKTP ∶∶ ACID ∶ ? Unsafe Answer: d Hence, &quot;CADI&quot; is the correct answer. Third letter → (8) is added to the position value according to English alphabetic series. While rowing downstream, the downstream speed is the addition of the speed of the boat in still water and the speed of the flow. The volume of the hemisphere must be equal to the volume of the cone. Calculation: The volume of the hemisphere = = cm 3 Let the radius of the base of the right circular cone be R cm. According to the concept, = ⇒ R 2 = 16/9 ⇒ R = 4/3 ⇒ R ≈ 1.3 3 ∴ The radius of the base of the cone is 1.33 cm. ​ 3 2π×43 ​ 3 128π ​ 3 128π ​ 3 π×R ×72 2"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing '2'.",
+      "text": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing '2'. Unsound",
       "options": {
         "a": "4",
         "b": "5",
@@ -117,22 +111,18 @@
       "correct_answer": "a",
       "explanation": "The logic followed here is :- From the given three different cubes taking figure 2 and figure 3 ,the adjacent sides are as shown below : As 4 is common on both figure 2 and figure 3 , it is clear that 1, 3, 5 and 6 are adjacent to it and remaining number i.e., 2 will be opposite to it. Opposite pairs: 1 → 3 2 → 4 5 → 6 So, the opposite side of \"2\" will be side \"4\". Hence, the correct answer is \"4\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing &#x27;2&#x27;.",
-      "question_image": "img/papers/2022_2022-12-01_shift-2_english/q4_question.png",
-      "option_images": {
-        "a": "img/papers/2022_2022-12-01_shift-2_english/q4_opt_a.png",
-        "b": "img/papers/2022_2022-12-01_shift-2_english/q4_opt_b.png"
-      }
+      "text_html": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing &#x27;2&#x27;. Unsound",
+      "question_image": "img/papers/2022_2022-12-01_shift-2_english/q4_question.png"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Select the option that is related to the third number in the same way as the second number is related to the first number and the sixth number is related to the fifth number. 12 ∶ 16 ∶∶ 18 ∶ ?∶∶ 24 : 64",
+      "text": "Select the option that is related to the third number in the same way as the second number is related to the first number and the sixth number is related to the fifth number. 12 ∶ 16 ∶∶ 18 ∶ ?∶∶ 24 : 64 Unsay",
       "options": {
-        "a": "26",
-        "b": "32",
-        "c": "28",
-        "d": "36"
+        "a": "Unseen",
+        "b": "Unsay",
+        "c": "Unseam",
+        "d": "Unsound"
       },
       "marks": 2,
       "negative": 0.5,
@@ -140,17 +130,17 @@
       "correct_answer": "d",
       "explanation": "Logic : (Square root of 2nd number) × 3 = 1st number So, 12 ∶ 16 × 3 = 12 4 × 3 = 12 12 = 12 (LHS = RHS) And, 24 ∶ 64 × 3 = 24 8 × 3 = 24 24 = 24 (LHS = RHS) Similarly, 18 ∶ ? × 3 = 18 = 18 ÷ 3 = 6 = = 36 ​ 16 ​ 64 ​x ​x ​x x (6)2 x Hence, \"36\" is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the third number in the same way as the second number is related to the first number and the sixth number is related to the fifth number. 12 ∶ 16 ∶∶ 18 ∶ ?∶∶ 24 : 64"
+      "text_html": "Select the option that is related to the third number in the same way as the second number is related to the first number and the sixth number is related to the fifth number. 12 ∶ 16 ∶∶ 18 ∶ ?∶∶ 24 : 64 Unsay"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
       "options": {
         "a": "img/papers/2022_2022-12-01_shift-2_english/q6_opt_a.png",
         "b": "img/papers/2022_2022-12-01_shift-2_english/q6_opt_b.png",
         "c": "img/papers/2022_2022-12-01_shift-2_english/q6_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2022_2022-12-01_shift-2_english/q6_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -158,18 +148,19 @@
       "correct_answer": "c",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For small arrow : It rotating in the anti-clockwise direction. 2) For big arrow : It ro tating in the clockwise direction. Final series is : Hence, ‘option - (3)’ is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
       "question_image": "img/papers/2022_2022-12-01_shift-2_english/q6_question.png",
       "option_images": {
         "a": "img/papers/2022_2022-12-01_shift-2_english/q6_opt_a.png",
         "b": "img/papers/2022_2022-12-01_shift-2_english/q6_opt_b.png",
-        "c": "img/papers/2022_2022-12-01_shift-2_english/q6_opt_c.png"
+        "c": "img/papers/2022_2022-12-01_shift-2_english/q6_opt_c.png",
+        "d": "img/papers/2022_2022-12-01_shift-2_english/q6_opt_d.png"
       }
     },
     {
       "id": 7,
       "section": "reasoning",
-      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
       "options": {
         "a": "img/papers/2022_2022-12-01_shift-2_english/q7_opt_a.png",
         "b": "img/papers/2022_2022-12-01_shift-2_english/q7_opt_b.png",
@@ -182,14 +173,8 @@
       "correct_answer": "a",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For ' ' element - Increasing odd number of ' ' are positioned subsequently. 2) For ' ' element - Rotating right 90 °subsequenlty. 3) For ' ' and ' ' element - Neither shifting nor rotating but are positioned alternately at the same position. 4) For ' ' element - Number of lines are increasing subsequently. Final series is : Hence, ‘option - (1)’ is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
-      "question_image": "img/papers/2022_2022-12-01_shift-2_english/q7_question.png",
-      "option_images": {
-        "a": "img/papers/2022_2022-12-01_shift-2_english/q7_opt_a.png",
-        "b": "img/papers/2022_2022-12-01_shift-2_english/q7_opt_b.png",
-        "c": "img/papers/2022_2022-12-01_shift-2_english/q7_opt_c.png",
-        "d": "img/papers/2022_2022-12-01_shift-2_english/q7_opt_d.png"
-      }
+      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
+      "question_image": "img/papers/2022_2022-12-01_shift-2_english/q7_question.png"
     },
     {
       "id": 8,
@@ -320,12 +305,12 @@
     {
       "id": 15,
       "section": "reasoning",
-      "text": "Select the option in which the given figure is embedded (rotation is NOT allowed).",
+      "text": "Select the option in which the given figure is embedded (rotation is NOT allowed). a. b. c. d.",
       "options": {
         "a": "img/papers/2022_2022-12-01_shift-2_english/q15_opt_a.png",
         "b": "img/papers/2022_2022-12-01_shift-2_english/q15_opt_b.png",
         "c": "img/papers/2022_2022-12-01_shift-2_english/q15_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2022_2022-12-01_shift-2_english/q15_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -333,12 +318,13 @@
       "correct_answer": "c",
       "explanation": "Given: The image must not to be rotated Hence, the correct answer is \"Option - (3)\" .",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option in which the given figure is embedded (rotation is NOT allowed).",
+      "text_html": "Select the option in which the given figure is embedded (rotation is NOT allowed). a. b. c. d.",
       "question_image": "img/papers/2022_2022-12-01_shift-2_english/q15_question.png",
       "option_images": {
         "a": "img/papers/2022_2022-12-01_shift-2_english/q15_opt_a.png",
         "b": "img/papers/2022_2022-12-01_shift-2_english/q15_opt_b.png",
-        "c": "img/papers/2022_2022-12-01_shift-2_english/q15_opt_c.png"
+        "c": "img/papers/2022_2022-12-01_shift-2_english/q15_opt_c.png",
+        "d": "img/papers/2022_2022-12-01_shift-2_english/q15_opt_d.png"
       }
     },
     {
@@ -488,7 +474,7 @@
     {
       "id": 25,
       "section": "reasoning",
-      "text": "Which of the following numbers will replace the question mark (?) in the given series? 4, 6, 12, 14, 28, 30, ?",
+      "text": "Which of the following numbers will replace the question mark (?) in the given series? 4, 6, 12, 14, 28, 30, ? General Awareness",
       "options": {
         "a": "62",
         "b": "60",
@@ -501,7 +487,7 @@
       "correct_answer": "b",
       "explanation": "The logic followed here is : Alternate addition of (2) and Multiplication by (2). ⇒4 + 2 = 6 ⇒6 × 2 = 12 ⇒12 + 2 = 14 ⇒14 × 2 = 28 x x x ⇒28 + 2 = 30 ⇒30 × 2 = 60 Hence, \"60\" is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which of the following numbers will replace the question mark (?) in the given series? 4, 6, 12, 14, 28, 30, ?"
+      "text_html": "Which of the following numbers will replace the question mark (?) in the given series? 4, 6, 12, 14, 28, 30, ? General Awareness"
     },
     {
       "id": 26,
@@ -632,7 +618,7 @@
     {
       "id": 33,
       "section": "gk",
-      "text": "Who has taken oath as Bihar Chief Minister for 8 th time?",
+      "text": "Who has taken oath as Bihar Chief Minister for 8 th time? of the text.",
       "options": {
         "a": "Tejaswi Prasad Yadav",
         "b": "Pramod Sawant",
@@ -645,7 +631,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is Nitish Kumar. Key Points Nitish Kumar on 10 August 2022 took oath as the Bihar chief minister for the eighth time. Nitish Kumar has earlier served as the Union Minister under PM Atal Bihari Vajpayee. Tejashwi Yadav was also administered the oath of office as deputy CM in a ceremony at Raj Bhawan. Additional Information Bihar: Capital: Patna Governor: Rajendra Vishwanath Arlekar Lok Sabha seats - 40. Rajya Sabha seats - 16. State Animal - Gaur. State Bird - House sparrow. Na",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Who has taken oath as Bihar Chief Minister for 8 th time?"
+      "text_html": "Who has taken oath as Bihar Chief Minister for 8 th time? of the text."
     },
     {
       "id": 34,
@@ -722,7 +708,7 @@
     {
       "id": 38,
       "section": "gk",
-      "text": "Fundamental Duties were added in the Constitution of India under the leadership of which Prime Minister of India?",
+      "text": "Fundamental Duties were added in the Constitution of India under the leadership of which Prime Minister of India? Answer: c Thus, we can conclude that Fundamental Duties were added to the Constitution of India in 1976.",
       "options": {
         "a": "Narsimha Rao",
         "b": "Charan Singh",
@@ -735,7 +721,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is Indira Gandhi. Key Points It was added to the Constitution of India under the leadership of Indira Gandhi . The Fundamental Duties of citizens were added to the Constitution by the 42nd Amendment in 1976 , upon the recommendations of the Swaran Singh Committee that was constituted by the Government. When the Constitution was adopted in the year 1949, there were no provisions regarding Fundamental Duties to the Citizens though there was a Part III for Fundamental Rights. The",
       "lucent_reference": "Indian Polity — Lucent GK Chapter 13-16",
-      "text_html": "Fundamental Duties were added in the Constitution of India under the leadership of which Prime Minister of India?"
+      "text_html": "Fundamental Duties were added in the Constitution of India under the leadership of which Prime Minister of India? Answer: c Thus, we can conclude that Fundamental Duties were added to the Constitution of India in 1976."
     },
     {
       "id": 39,
@@ -938,7 +924,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "Common name of the compound CaOCl 2 is ________.",
+      "text": "Common name of the compound CaOCl 2 is ________. Quantitative Aptitude",
       "options": {
         "a": "bleaching powder",
         "b": "washing soda",
@@ -951,12 +937,12 @@
       "correct_answer": "a",
       "explanation": "The correct answer is bleaching powder. Key Points Bleaching powder: The chlorine produced on passing electricity through brine solution undergoes a reaction with dry slaked lime [Ca (OH) 2] to produce Bleaching powder. The reaction is as follows: Ca(OH) 2 + Cl 2 → CaOCl 2 + H 2O where, Ca(OH) 2 is calcium hydroxide or dry-slaked lime. Cl 2 is chlorine gas CaOCl 2 is a bleaching powder or calcioxychlorate. Additional Information Bleaching powder is used for several purposes: As a bleaching agent",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Common name of the compound CaOCl 2 is ________."
+      "text_html": "Common name of the compound CaOCl 2 is ________. Quantitative Aptitude"
     },
     {
       "id": 51,
       "section": "quant",
-      "text": "k is a negative number, such that, k + k -1 = -2, then what is the value of ?",
+      "text": "k is a negative number, such that, k + k -1 = -2, then what is the value of ? ​ k +k−5 2 k +4k−2 2",
       "options": {
         "a": "7",
         "b": "1",
@@ -969,12 +955,12 @@
       "correct_answer": "b",
       "explanation": "Given: k is a negative number such that k + k -1 = -2. Concept used: (a + b) 2 = a 2 + 2ab + b 2 Calculation: k + k -1 = -2 ⇒ k 2 + 1 = -2k ⇒ k 2 + 2k + 1 = 0 ⇒ (k + 1) 2 = 0 So, k = -1 Now, ⇒ (Putting k = -1) ⇒ ​ k +k−5 2 k +4k−2 2 ​ (−1) +(−1)−5 2 (−1) +4×(−1)−2 2 ​ 1−1−5 1−4−2 ⇒ ⇒ 1 ∴ The required value is 1.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "k is a negative number, such that, k + k -1 = -2, then what is the value of ?"
+      "text_html": "k is a negative number, such that, k + k -1 = -2, then what is the value of ? ​ k +k−5 2 k +4k−2 2"
     },
     {
       "id": 52,
       "section": "quant",
-      "text": "If , then what is the value of (x 4 + x -4 )?",
+      "text": "If , then what is the value of (x 4 + x -4 )? x + ​ = ( x 1) 5 ​2",
       "options": {
         "a": "2542",
         "b": "2650",
@@ -987,12 +973,12 @@
       "correct_answer": "d",
       "explanation": "Given: Concept used: Calculation: ⇒ ⇒ ⇒ ⇒ ⇒ ∴ The required value of is 2302.",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "If , then what is the value of (x 4 + x -4 )?"
+      "text_html": "If , then what is the value of (x 4 + x -4 )? x + ​ = ( x 1) 5 ​2"
     },
     {
       "id": 53,
       "section": "quant",
-      "text": "A man rows a boat a certain distance downstream in 9 hours, while it takes 18 hours to row the same distance upstream. How many hours will it take him to row three-fifth of the same distance in still water? ​ k +k−5 2 k +4k−2 2 x + ​ = ( x 1) 5 ​2",
+      "text": "A man rows a boat a certain distance downstream in 9 hours, while it takes 18 hours to row the same distance upstream. How many hours will it take him to row three-fifth of the same distance in still water?",
       "options": {
         "a": "9.5",
         "b": "7.2",
@@ -1005,7 +991,7 @@
       "correct_answer": "b",
       "explanation": "​ −5 −5 x + ​ = ( x 1) 5 ​2 (a + ​) = a 1 2 a + 2 ​ + a21 2 x + ​ = ( x 1) 5 ​2 x + ​ = ( x 1) 2 (5 ​) 2 2 x + 2 ​ + x21 2 = 50 (x + ​) = 2 x21 2 482 (x + ​ + 2) = 4 x41 2304 (x + ​) = 4 x41 2302 (x + ​) 4 x41 Given: A man rows a boat a certain distance downstream in 9 hours, while it takes 18 hours to row the same distance upstream. Concept used: 1. Distance = Speed × Time 2. While rowing upstream, the upstream speed is the difference between the speed of the boat in still water and the speed o",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "A man rows a boat a certain distance downstream in 9 hours, while it takes 18 hours to row the same distance upstream. How many hours will it take him to row three-fifth of the same distance in still water? ​ k +k−5 2 k +4k−2 2 x + ​ = ( x 1) 5 ​2"
+      "text_html": "A man rows a boat a certain distance downstream in 9 hours, while it takes 18 hours to row the same distance upstream. How many hours will it take him to row three-fifth of the same distance in still water?"
     },
     {
       "id": 54,
@@ -1023,7 +1009,8 @@
       "correct_answer": "d",
       "explanation": "Calculation: Percentage of Kerala in total production = = 20% We know that 100% of the pie chart represents 360°. Now, the 20% pie chart represents = = 72° ∴ The central angle corresponding to the production of steel by Kerala is 72°.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "Study the given chart and answer the following question. What is the central angle corresponding to the production steel by Kerala?"
+      "text_html": "Study the given chart and answer the following question. What is the central angle corresponding to the production steel by Kerala?",
+      "question_image": "img/papers/2022_2022-12-01_shift-2_english/q54_question.png"
     },
     {
       "id": 55,
@@ -1046,12 +1033,12 @@
     {
       "id": 56,
       "section": "quant",
-      "text": "What will be the value of ?",
+      "text": "What will be the value of ? a. d. ​ cos 30 cos 40 cos 50 cos 60 ∘ ∘ ∘ ∘ sin 30 sin 40 sin 50 sin 60 ∘ ∘ ∘ ∘ ​ ​2 1 ​ ​3 1",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "√2",
-        "c": "1",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2022_2022-12-01_shift-2_english/q56_opt_a.png",
+        "b": "img/papers/2022_2022-12-01_shift-2_english/q56_opt_b.png",
+        "c": "img/papers/2022_2022-12-01_shift-2_english/q56_opt_c.png",
+        "d": "img/papers/2022_2022-12-01_shift-2_english/q56_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1059,7 +1046,13 @@
       "correct_answer": "c",
       "explanation": "Given: Concept used: Sin α = Cos (90° - α) Calculation: ⇒ 10 + 20 − ​ 100 10×20 ​ × CP 1.7CP−CP 100% ​ cos 30 cos 40 cos 50 cos 60 ∘ ∘ ∘ ∘ sin 30 sin 40 sin 50 sin 60 ∘ ∘ ∘ ∘ ​ cos 30 cos 40 cos 50 cos 60 ∘ ∘ ∘ ∘ sin 30 sin 40 sin 50 sin 60 ∘ ∘ ∘ ∘ ​ cos 30 cos 40 cos 50 cos 60 ∘ ∘ ∘ ∘ cos(90−30) cos(90−40) cos(90−50) cos(90−60) ∘ ∘ ∘ ∘ ⇒ ⇒ 1 ∴ The required value is 1.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "What will be the value of ?"
+      "text_html": "What will be the value of ? a. d. ​ cos 30 cos 40 cos 50 cos 60 ∘ ∘ ∘ ∘ sin 30 sin 40 sin 50 sin 60 ∘ ∘ ∘ ∘ ​ ​2 1 ​ ​3 1",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-01_shift-2_english/q56_opt_a.png",
+        "b": "img/papers/2022_2022-12-01_shift-2_english/q56_opt_b.png",
+        "c": "img/papers/2022_2022-12-01_shift-2_english/q56_opt_c.png",
+        "d": "img/papers/2022_2022-12-01_shift-2_english/q56_opt_d.png"
+      }
     },
     {
       "id": 57,
@@ -1082,11 +1075,11 @@
     {
       "id": 58,
       "section": "quant",
-      "text": "The price of a scooter increases successively by 10%, 5% and 15%. What is the total percentage increase in price of scooter? ​ cos 30 cos 40 cos 50 cos 60 ∘ ∘ ∘ ∘ sin 30 sin 40 sin 50 sin 60 ∘ ∘ ∘ ∘ ​ ​2 1 ​ ​3 1 32 ​% 40 33 34 ​% 40 21 30 ​% 40 11",
+      "text": "The price of a scooter increases successively by 10%, 5% and 15%. What is the total percentage increase in price of scooter? a. b. c. 32 ​% 40 33 34 ​% 40 21 30 ​% 40 11 d. 36 ​% 40 31",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2022_2022-12-01_shift-2_english/q58_opt_a.png",
+        "b": "img/papers/2022_2022-12-01_shift-2_english/q58_opt_b.png",
+        "c": "img/papers/2022_2022-12-01_shift-2_english/q58_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -1095,17 +1088,22 @@
       "correct_answer": "a",
       "explanation": "Given: The price of a scooter increases successively by 10%, 5% and 15%. ​ cos 30 cos 40 cos 50 cos 60 ∘ ∘ ∘ ∘ cos 60 cos 50 cos 40 cos 30 ∘ ∘ ∘ ∘ Concept used: Final percentage change after two successive increments of A% and B% = Calculation: Resultant increment% = 10 + 5 + (10 × 5)/100 = 15.5% Final increment% = 15.5 + 15 + (15.5 × 15)/100 = ∴ The total percentage increase in the price of the scooter is .",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "The price of a scooter increases successively by 10%, 5% and 15%. What is the total percentage increase in price of scooter? ​ cos 30 cos 40 cos 50 cos 60 ∘ ∘ ∘ ∘ sin 30 sin 40 sin 50 sin 60 ∘ ∘ ∘ ∘ ​ ​2 1 ​ ​3 1 32 ​% 40 33 34 ​% 40 21 30 ​% 40 11"
+      "text_html": "The price of a scooter increases successively by 10%, 5% and 15%. What is the total percentage increase in price of scooter? a. b. c. 32 ​% 40 33 34 ​% 40 21 30 ​% 40 11 d. 36 ​% 40 31",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-01_shift-2_english/q58_opt_a.png",
+        "b": "img/papers/2022_2022-12-01_shift-2_english/q58_opt_b.png",
+        "c": "img/papers/2022_2022-12-01_shift-2_english/q58_opt_c.png"
+      }
     },
     {
       "id": 59,
       "section": "quant",
       "text": "If areas of similar triangles ΔABC and Δ DEF are x 2 cm 2 and y 2 cm 2 respectively, and EF = a cm, then BC (in cm ) is:",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2022_2022-12-01_shift-2_english/q59_opt_a.png",
+        "b": "img/papers/2022_2022-12-01_shift-2_english/q59_opt_b.png",
+        "c": "img/papers/2022_2022-12-01_shift-2_english/q59_opt_c.png",
+        "d": "img/papers/2022_2022-12-01_shift-2_english/q59_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1113,7 +1111,13 @@
       "correct_answer": "c",
       "explanation": "Given: Areas of similar triangles ΔABC and Δ DEF are x 2 cm 2 and y 2 cm 2 respectively EF = a cm Concept used: If two triangles are similar, then the ratio of the area of both triangles is proportional to the square of the ratio of their corresponding sides. Calculation: As ΔABC ∼ Δ DEF So, (BC/EF) 2= Area of ΔABC/Area of ΔDEF ⇒ BC 2/a 2 = x 2/y 2 ⇒ BC/a = x/y ⇒ BC = ax/y (A + B + ​)% 100 AB 32 ​% 40 33 32 ​% 40 33 ∴ BC (in cm) is .",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "If areas of similar triangles ΔABC and Δ DEF are x 2 cm 2 and y 2 cm 2 respectively, and EF = a cm, then BC (in cm ) is:"
+      "text_html": "If areas of similar triangles ΔABC and Δ DEF are x 2 cm 2 and y 2 cm 2 respectively, and EF = a cm, then BC (in cm ) is:",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-01_shift-2_english/q59_opt_a.png",
+        "b": "img/papers/2022_2022-12-01_shift-2_english/q59_opt_b.png",
+        "c": "img/papers/2022_2022-12-01_shift-2_english/q59_opt_c.png",
+        "d": "img/papers/2022_2022-12-01_shift-2_english/q59_opt_d.png"
+      }
     },
     {
       "id": 60,
@@ -1316,12 +1320,12 @@
     {
       "id": 71,
       "section": "quant",
-      "text": "A, B and C can complete a piece of work separately in 10, 20 and 40 days, respectively. In how many days will the work be completed if A is assisted by both B and C every third day?",
+      "text": "A, B and C can complete a piece of work separately in 10, 20 and 40 days, respectively. In how many days will the work be completed if A is assisted by both B and C every third day? a. c. 8 ​7 2 10 ​3 2",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "9",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "6"
+        "a": "img/papers/2022_2022-12-01_shift-2_english/q71_opt_a.png",
+        "b": "img/papers/2022_2022-12-01_shift-2_english/q71_opt_b.png",
+        "c": "img/papers/2022_2022-12-01_shift-2_english/q71_opt_c.png",
+        "d": "img/papers/2022_2022-12-01_shift-2_english/q71_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1329,17 +1333,23 @@
       "correct_answer": "a",
       "explanation": "Given: A, B and C can complete a piece of work separately in 10, 20 and 40 days, respectively. A is assisted by both B and C every third day to complete the work. Concept used: Total work = Efficiency (Work done per day) × Total time taken Calculation: LCM (10, 20, 40) = 40 Let the total work be 40 units. Efficiency of A = 40/10 = 4 units Efficiency of B = 40/20 = 2 units Efficiency of C = 40/40 = 1 unit In a set of 3 days, total work done = 4 × 2 + (4 + 2 + 1) = 15 units In such two sets of 3 d",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "A, B and C can complete a piece of work separately in 10, 20 and 40 days, respectively. In how many days will the work be completed if A is assisted by both B and C every third day?"
+      "text_html": "A, B and C can complete a piece of work separately in 10, 20 and 40 days, respectively. In how many days will the work be completed if A is assisted by both B and C every third day? a. c. 8 ​7 2 10 ​3 2",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-01_shift-2_english/q71_opt_a.png",
+        "b": "img/papers/2022_2022-12-01_shift-2_english/q71_opt_b.png",
+        "c": "img/papers/2022_2022-12-01_shift-2_english/q71_opt_c.png",
+        "d": "img/papers/2022_2022-12-01_shift-2_english/q71_opt_d.png"
+      }
     },
     {
       "id": 72,
       "section": "quant",
       "text": "What is sin α - sin β?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2022_2022-12-01_shift-2_english/q72_opt_a.png",
+        "b": "img/papers/2022_2022-12-01_shift-2_english/q72_opt_b.png",
+        "c": "img/papers/2022_2022-12-01_shift-2_english/q72_opt_c.png",
+        "d": "img/papers/2022_2022-12-01_shift-2_english/q72_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1347,7 +1357,13 @@
       "correct_answer": "a",
       "explanation": "Calculation: The formula of sin α - sin β is given by ∴ The correct answer is Option 1.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "What is sin α - sin β?"
+      "text_html": "What is sin α - sin β?",
+      "option_images": {
+        "a": "img/papers/2022_2022-12-01_shift-2_english/q72_opt_a.png",
+        "b": "img/papers/2022_2022-12-01_shift-2_english/q72_opt_b.png",
+        "c": "img/papers/2022_2022-12-01_shift-2_english/q72_opt_c.png",
+        "d": "img/papers/2022_2022-12-01_shift-2_english/q72_opt_d.png"
+      }
     },
     {
       "id": 73,
@@ -1388,7 +1404,7 @@
     {
       "id": 75,
       "section": "quant",
-      "text": "O is the centre of this circle. Tangent drawn from a point P, touches the circle at Q. If PQ = 24 cm and OQ = 10 cm, then what is the value of OP?",
+      "text": "O is the centre of this circle. Tangent drawn from a point P, touches the circle at Q. If PQ = 24 cm and OQ = 10 cm, then what is the value of OP? English Language",
       "options": {
         "a": "26  cm",
         "b": "52  cm",
@@ -1401,7 +1417,7 @@
       "correct_answer": "a",
       "explanation": "Given: O is the centre of this circle. Tangent drawn from a point P, touches the circle at Q. PQ = 24 cm and OQ = 10 cm Concept used: 1. If a tangent is drawn on a circle from an external point, then at the point of tangency, it is perpendicular to the radius. 2. In a right-angled triangle, Hypotenuse 2 = Base 2 + Height 2 Calculation: According to the concept, ∠OQP = 90° Hence, OP is the hypotenuse of ΔOQP which is a right-angled triangle. Now, OP = = 26 cm ∴ The value of OP is 26 cm. ​ 24 + 10",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "O is the centre of this circle. Tangent drawn from a point P, touches the circle at Q. If PQ = 24 cm and OQ = 10 cm, then what is the value of OP?"
+      "text_html": "O is the centre of this circle. Tangent drawn from a point P, touches the circle at Q. If PQ = 24 cm and OQ = 10 cm, then what is the value of OP? English Language"
     },
     {
       "id": 76,
@@ -1514,7 +1530,7 @@
     {
       "id": 82,
       "section": "quant",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. of food and shelter. had run away through the window by then. was sleeping, who suddenly woke up and realized that the beast was roaming around his bed. and hid in a closet.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. A panther is reported to have broken into a house yesterday in search of food and shelter.\nB. The villagers heard his cries and ran to the house but the scared animal had run away through the window by then.\nC. It secretly slouched into a room where a young man named Johnny was sleeping, who suddenly woke up and realized that the beast was roaming around his bed.\nD. Just as the panther was about to leap on him, he swiftly shot out of bed and hid in a closet.",
       "options": {
         "a": "ABDC",
         "b": "BDCA",
@@ -1527,7 +1543,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is \"ACDB\" Key Points Let's look at the correct sequence of the passage. Statement A is the opening sentence of the passage which explains that yesterday, a panther reportedly broke inside a residence in search of food and refuge. Statement C is the second sentence of the passage which explains that it crouched stealthily into a room where a young guy named Johnny was fast asleep. Johnny abruptly awoke to see the beast prowling around his bed. Statement D is the third sentence ",
       "lucent_reference": "Data Interpretation — Lucent Maths",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. of food and shelter. had run away through the window by then. was sleeping, who suddenly woke up and realized that the beast was roaming around his bed. and hid in a closet.",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. A panther is reported to have broken into a house yesterday in search of food and shelter.<br>B. The villagers heard his cries and ran to the house but the scared animal had run away through the window by then.<br>C. It secretly slouched into a room where a young man named Johnny was sleeping, who suddenly woke up and realized that the beast was roaming around his bed.<br>D. Just as the panther was about to leap on him, he swiftly shot out of bed and hid in a closet.",
       "question_image": "img/papers/2022_2022-12-01_shift-2_english/q82_question.png"
     },
     {
@@ -1582,7 +1598,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is: Capable Key Points Competentmeans having suitable or sufficient skill, knowledge, experience, etc for some purpose; properly qualified. (किसी उद्देश्य के लिए उपयुक्त या पर्याप्त कौशल, ज्ञान, अनुभव आदि होना; ठीक से योग्य) Example - He is perfectly competent to manage the bank branch. Marked option Capable means having the ability, fitness, or quality necessary to do or achieve a specified thing. (किसी निर्दिष्ट चीज़ को करने या प्राप्त करने के लिए आवश्यक क्षमता, फिटनेस या गु",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Select the most appropriate synonym of the given word. Competent"
+      "text_html": "Select the most appropriate synonym of the given word. <strong><u>Competent</u></strong>"
     },
     {
       "id": 86,
@@ -1618,7 +1634,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is: Advertise Key Points Announce means to make something known or tell people about something officially. (कुछ ज्ञात करने के लिए या लोगों को आधिकारिक रूप से कुछ बताने के लिए) Example - They announced the death of their mother in the local paper. Marked option Advertise means to make something known generally or in public, especially in order to sell it. (आम तौर पर या सार्वजनिक रूप से कुछ ज्ञात करने के लिए, विशेष रूप से इसे बेचने के लिए) Example - He advertises his business on",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Select the most appropriate synonym of the given word. Announce"
+      "text_html": "Select the most appropriate synonym of the given word. <strong><u>Announce</u></strong>"
     },
     {
       "id": 88,
@@ -1695,7 +1711,7 @@
     {
       "id": 92,
       "section": "quant",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. Scythia.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. They also wore felt caps to cover their ears.\nB. They wore trousers tucked into leather boots.\nC. This place was famous for its skillful archers and horsemen.\nD. In the 5 th and 4 th centuries BC, today's south Ukraine was known as Scythia.",
       "options": {
         "a": "BCDA",
         "b": "CBDA",
@@ -1708,7 +1724,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"DCBA\" Key Points Let's look at the correct sequence of the passage. Statement D is the opening sentence of the passage which explains that the south of modern-day Ukraine was known as Scythia in the fifth and fourth centuries BC. Statement C is the second sentence of the passage which explains that it was known for having expert riders and archers. Statement B is the third sentence of the passage which explains that they dressed in leather boots and tucked-in pants. Statem",
       "lucent_reference": "Data Interpretation — Lucent Maths",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. Scythia.",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. They also wore felt caps to cover their ears.<br>B. They wore trousers tucked into leather boots.<br>C. This place was famous for its skillful archers and horsemen.<br>D. In the 5 th and 4 th centuries BC, today&#x27;s south Ukraine was known as Scythia.",
       "question_image": "img/papers/2022_2022-12-01_shift-2_english/q92_question.png"
     },
     {
@@ -1745,7 +1761,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is: Occasional Key Points Sporadic means not happening or appearing in a pattern; not continuous or regular. (एक पैटर्न में नहीं हो रहा है या दिखाई नहीं दे रहा है; निरंतर या नियमित नहीं) Example - She makes sporadic trips to Europe. Marked option Occasional means occurring, appearing, or done infrequently and irregularly. (घटित होना, प्रकट होना, या बार-बार और अनियमित रूप से किया जाना) Example - I play the occasional game of tennis. It is clear that ' Sporadic ' and 'Occasional",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Select the most appropriate synonym of the underlined word in the given sentence. The sporadic instructions of the invigilators distracted the examinee."
+      "text_html": "Select the most appropriate synonym of the underlined word in the given sentence. The sporadic <strong><u>instructions</u></strong> of the invigilators distracted the examinee."
     },
     {
       "id": 95,

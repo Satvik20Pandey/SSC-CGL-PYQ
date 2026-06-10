@@ -395,6 +395,43 @@ body.exam-body {
     color: #000;
 }
 
+.question-text u,
+.question-text strong u {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.question-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0;
+    font-size: 11px;
+}
+
+.question-table th,
+.question-table td {
+    border: 1px solid #999;
+    padding: 4px 8px;
+    text-align: center;
+}
+
+.question-table th {
+    background: #e8eef5;
+    font-weight: 700;
+}
+
+.question-table td:first-child,
+.question-table th:first-child {
+    font-weight: 600;
+    background: #f5f7fa;
+}
+
+.option-figure {
+    max-height: 80px;
+    max-width: 100%;
+    vertical-align: middle;
+}
+
 .question-text br + br {
     display: block;
     content: '';

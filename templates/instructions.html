@@ -33,6 +33,12 @@
                     <strong>Questions:</strong> {{ paper.total_questions }}
                 </div>
 
+                {% if previously_attempted %}
+                <div style="background:#e3f2fd;border:1px solid #90caf9;padding:8px 10px;margin:10px 0;font-size:11px;">
+                    You have attempted this paper before. Starting again will <strong>update your score</strong> in the performance report (re-attempt).
+                </div>
+                {% endif %}
+
                 <ol style="padding-left:20px;line-height:1.7;margin:10px 0;">
                     <li>The test has <strong>100 MCQs</strong> in 4 parts (PART-A to PART-D), 25 questions each.</li>
                     <li>Total duration is <strong>60 minutes</strong>. Timer is shown at top-right.</li>
@@ -56,7 +62,7 @@
                     <a href="/" class="btn-outline">Back</a>
                     <a href="/exam?name={{ name | urlencode }}&paper_id={{ paper.id }}"
                        class="btn-primary" id="proceedBtn" style="pointer-events:none;opacity:0.5;text-decoration:none;">
-                        Proceed to Exam
+                        {% if previously_attempted %}Re-attempt Exam{% else %}Proceed to Exam{% endif %}
                     </a>
                 </div>
             </div>

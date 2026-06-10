@@ -98,12 +98,19 @@ def save_attempt(
     conn = get_connection()
 
     existing = conn.execute(
-        "SELECT id FROM exam_attempts WHERE candidate_id = ? AND paper_id = ?",
+        """SELECT id, score, correct, wrong, unattempted
+           FROM exam_attempts WHERE candidate_id = ? AND paper_id = ?""",
         (cid, paper_id),
     ).fetchone()
 
     now = datetime.utcnow().isoformat()
     today = datetime.utcnow().strftime("%Y-%m-%d")
+    is_reattempt = existing is not None
+    old_score = existing["score"] if existing else 0
+    old_questions = (
+        (existing["correct"] + existing["wrong"] + existing["unattempted"])
+        if existing else 0
+    )
 
     fields = (
         result["score"],
@@ -153,28 +160,42 @@ def save_attempt(
         (cid, today),
     ).fetchone()
 
+    new_questions = result["correct"] + result["wrong"] + result["unattempted"]
+
     if daily:
-        conn.execute(
-            """UPDATE daily_activity SET
-                exams_taken=?, total_score=?, total_questions=?
-            WHERE id=?""",
-            (
-                daily["exams_taken"] + 1,
-                daily["total_score"] + result["score"],
-                daily["total_questions"] + result["correct"] + result["wrong"] + result["unattempted"],
-                daily["id"],
-            ),
-        )
+        if is_reattempt:
+            conn.execute(
+                """UPDATE daily_activity SET
+                    total_score=?, total_questions=?
+                WHERE id=?""",
+                (
+                    daily["total_score"] - old_score + result["score"],
+                    daily["total_questions"] - old_questions + new_questions,
+                    daily["id"],
+                ),
+            )
+        else:
+            conn.execute(
+                """UPDATE daily_activity SET
+                    exams_taken=?, total_score=?, total_questions=?
+                WHERE id=?""",
+                (
+                    daily["exams_taken"] + 1,
+                    daily["total_score"] + result["score"],
+                    daily["total_questions"] + new_questions,
+                    daily["id"],
+                ),
+            )
     else:
         conn.execute(
             """INSERT INTO daily_activity (candidate_id, activity_date, exams_taken, total_score, total_questions)
             VALUES (?, ?, 1, ?, ?)""",
-            (cid, today, result["score"], result["correct"] + result["wrong"] + result["unattempted"]),
+            (cid, today, result["score"], new_questions),
         )
 
     conn.commit()
     conn.close()
-    return {"saved": True, "candidate_id": cid}
+    return {"saved": True, "candidate_id": cid, "reattempt": is_reattempt}
 
 
 def get_performance(name: str) -> dict | None:

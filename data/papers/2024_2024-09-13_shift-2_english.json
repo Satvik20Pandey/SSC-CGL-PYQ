@@ -43,9 +43,9 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Select the option that represents the letters which, when sequentially placed from left to right in the blanks below, will complete the letter series. \"f h _ h _ g f _ h g _ h _ f f _ g _ h _ f\"",
+      "text": "Test will auto submit when the Time is up. The answer will be saved automatically upon clicking on an option amongst the given choices of answer. Select the option that represents the letters which, when sequentially placed from left to right in the blanks below, will complete the letter series. \"f h _ h _ g f _ h g _ h _ f f _ g _ h _ f\" T / B – K * P + O Afghanistan",
       "options": {
-        "a": "g h f h g f f g",
+        "a": "Dzongkha",
         "b": "g h f h g h f g",
         "c": "g h f f g h f g",
         "d": "g h f h g h h g"
@@ -56,15 +56,15 @@
       "correct_answer": "d",
       "explanation": "The pattern repeats as \"f h g h g h h g\" within the blanks. Placing this sequence sequentially in the blanks completes the series, making option 4 the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that represents the letters which, when sequentially placed from left to right in the blanks below, will complete the letter series. &quot;f h _ h _ g f _ h g _ h _ f f _ g _ h _ f&quot;"
+      "text_html": "Test will auto submit when the Time is up. The answer will be saved automatically upon clicking on an option amongst the given choices of answer. Select the option that represents the letters which, when sequentially placed from left to right in the blanks below, will complete the letter series. &quot;f h _ h _ g f _ h g _ h _ f f _ g _ h _ f&quot; T / B – K * P + O Afghanistan"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Which of the following terms will replace the question mark (?) in the given series? \"RLYV, PJWT, NHUR, ?, JDQN\"",
+      "text": "The Test comprises of multiple choice questions (MCQ) with one or more correct answers. To deselect your chosen answer, click on the clear response button. Which of the following terms will replace the question mark (?) in the given series? \"RLYV, PJWT, NHUR, ?, JDQN\" T + K * P + B % O Bhutan",
       "options": {
         "a": "LFTP",
-        "b": "LGTP",
+        "b": "Burmese",
         "c": "LGSP",
         "d": "LFSP"
       },
@@ -74,17 +74,17 @@
       "correct_answer": "d",
       "explanation": "The series decreases by two positions for the first letter, one position for the second, and alternates decreasing one and two positions for the remaining letters. Using this logic, the missing term is \"LFSP\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which of the following terms will replace the question mark (?) in the given series? &quot;RLYV, PJWT, NHUR, ?, JDQN&quot;"
+      "text_html": "The Test comprises of multiple choice questions (MCQ) with one or more correct answers. To deselect your chosen answer, click on the clear response button. Which of the following terms will replace the question mark (?) in the given series? &quot;RLYV, PJWT, NHUR, ?, JDQN&quot; T + K * P + B % O Bhutan"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "P + T * K + B % O",
+      "text": "P + T * K + B % O Select the triad in which the numbers are related to each other in the same way as the numbers in the following triads: \"16-40-96\" Myanmar",
       "options": {
-        "a": "Only i",
-        "b": "Both i and ii",
-        "c": "iii and iv",
-        "d": "Only ii"
+        "a": "1-c, 2-a, 3-b, 4-d",
+        "b": "1-c, 2-a, 3-d, 4-b",
+        "c": "1-c, 2-d, 3-a, 4-b",
+        "d": "1-a, 2-c, 3-d, 4-b"
       },
       "marks": 2,
       "negative": 0.5,
@@ -92,7 +92,7 @@
       "correct_answer": "d",
       "explanation": "In the triad \"16-40-96\", each number is formed using a ratio of 1:2.5:6. Applying this ratio to 24, the second number becomes 24 × 2.5 = 60, and the third becomes 24 × 6 = 144. Hence, the correct answer is option 4.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "P + T * K + B % O"
+      "text_html": "P + T * K + B % O Select the triad in which the numbers are related to each other in the same way as the numbers in the following triads: &quot;16-40-96&quot; Myanmar"
     },
     {
       "id": 5,
@@ -111,9 +111,7 @@
       "explanation": "From the two given positions of the dice, it can be deduced that the symbol opposite to \"@\" is \"?\". The adjacent symbols help confirm this relationship, making option 4 the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Six symbols %, &amp;, ?, +, $ and @ are written on different faces of a dice. Two positions of this dice are shown in the figure below. Find the symbol on the face opposite to the one having @.",
-      "option_images": {
-        "b": "img/papers/2024_2024-09-13_shift-2_english/q5_opt_b.png"
-      }
+      "question_image": "img/papers/2024_2024-09-13_shift-2_english/q5_question.png"
     },
     {
       "id": 6,
@@ -208,7 +206,7 @@
     {
       "id": 11,
       "section": "reasoning",
-      "text": "What should come in place of the question mark (?) in the given series? 9, 17, 33, 65, 129, ?",
+      "text": "What should come in place of the question mark (?) in the given series? 9, 17, 33, 65, 129, ? 12. Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
       "options": {
         "a": "259",
         "b": "254",
@@ -221,7 +219,8 @@
       "correct_answer": "c",
       "explanation": "The pattern involves doubling the previous number and adding an incrementally increasing constant: - 9 × 2 + 8 = 17 - 17 × 2 − 1 = 33 - 33 × 2 − 1 = 65 - 65 × 2 − 1 = 129 - 129 × 2 − 1 = 257. Hence, the correct answer is 257.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "What should come in place of the question mark (?) in the given series? 9, 17, 33, 65, 129, ?"
+      "text_html": "What should come in place of the question mark (?) in the given series? 9, 17, 33, 65, 129, ? 12. Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
+      "question_image": "img/papers/2024_2024-09-13_shift-2_english/q11_question.png"
     },
     {
       "id": 12,
@@ -244,12 +243,12 @@
     {
       "id": 13,
       "section": "reasoning",
-      "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "text": "A paper is folded and cut as shown below. How will it appear when unfolded? a. b. c. d.",
       "options": {
         "a": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_a.png",
         "b": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_b.png",
         "c": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -257,12 +256,13 @@
       "correct_answer": "a",
       "explanation": "By observing the symmetry of the folds and cuts, Figure 1 is the correct representation of how the paper would look when unfolded.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded? a. b. c. d.",
       "question_image": "img/papers/2024_2024-09-13_shift-2_english/q13_question.png",
       "option_images": {
         "a": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_a.png",
         "b": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_b.png",
-        "c": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_c.png"
+        "c": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_c.png",
+        "d": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_d.png"
       }
     },
     {
@@ -376,7 +376,7 @@
     {
       "id": 20,
       "section": "reasoning",
-      "text": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and the fourth term is related to the third term. READER : ERZWRE :: SERIAL : ESIRLA :: JINGLE : ?",
+      "text": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and the fourth term is related to the third term. READER : ERZWRE :: SERIAL : ESIRLA :: JINGLE : ? d. 23. Select the option that is related to the third figure in the same way as the second figure is related to the first figure. Follow the analogy: Figure 1 : Figure 2 :: Figure 3 : ? a. b. c. d.",
       "options": {
         "a": "IJGNEL",
         "b": "JIMTEL",
@@ -389,7 +389,8 @@
       "correct_answer": "d",
       "explanation": "The pattern involves rearranging the letters: - For READER: Reverse and replace vowels with the next consonant, resulting in ERZWRE. - For SERIAL: Reverse and replace vowels with the next consonant, resulting in ESIRLA. - For JINGLE: Following the same rule, reverse it to ELGNIJ and adjust vowels, resulting in IJMTEL.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and the fourth term is related to the third term. READER : ERZWRE :: SERIAL : ESIRLA :: JINGLE : ?"
+      "text_html": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and the fourth term is related to the third term. READER : ERZWRE :: SERIAL : ESIRLA :: JINGLE : ? d. 23. Select the option that is related to the third figure in the same way as the second figure is related to the first figure. Follow the analogy: Figure 1 : Figure 2 :: Figure 3 : ? a. b. c. d.",
+      "question_image": "img/papers/2024_2024-09-13_shift-2_english/q20_question.png"
     },
     {
       "id": 21,
@@ -466,7 +467,7 @@
     {
       "id": 25,
       "section": "reasoning",
-      "text": "16 is related to 30 following a certain logic. Following the same logic, 81 is related to 110. To which of the following is 49 related, following the same logic? (Note: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.)",
+      "text": "16 is related to 30 following a certain logic. Following the same logic, 81 is related to 110. To which of the following is 49 related, following the same logic? (Note: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.) General Awareness",
       "options": {
         "a": "64",
         "b": "60",
@@ -479,7 +480,7 @@
       "correct_answer": "c",
       "explanation": "The logic involves multiplying the number by 2 and adding 2. For example: - 16 × 2 + 2 = 30 - 81 × 2 + 2 = 110 - 49 × 2 + 2 = 72. Thus, the correct answer is 72.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "16 is related to 30 following a certain logic. Following the same logic, 81 is related to 110. To which of the following is 49 related, following the same logic? (Note: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.)"
+      "text_html": "16 is related to 30 following a certain logic. Following the same logic, 81 is related to 110. To which of the following is 49 related, following the same logic? (Note: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.) General Awareness"
     },
     {
       "id": 26,
@@ -898,7 +899,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "Identify the structural formula for magnesium hydroxide.",
+      "text": "Identify the structural formula for magnesium hydroxide. Quantitative Aptitude",
       "options": {
         "a": "MgOH",
         "b": "MgO2",
@@ -911,7 +912,7 @@
       "correct_answer": "d",
       "explanation": "The structural formula for magnesium hydroxide is Mg(OH)2, where one magnesium ion is bonded with two hydroxide ions. It is commonly known as milk of magnesia, used as an antacid and laxative.",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Identify the structural formula for magnesium hydroxide."
+      "text_html": "Identify the structural formula for magnesium hydroxide. Quantitative Aptitude"
     },
     {
       "id": 51,
@@ -934,12 +935,12 @@
     {
       "id": 52,
       "section": "quant",
-      "text": "A chord of the larger among two concentric circles is of length 20 cm and it is tangent to the smaller circle. What is the area (in cm²) of the annular portion between the two circles?",
+      "text": "A chord of the larger among two concentric circles is of length 20 cm and it is tangent to the smaller circle. What is the area (in cm²) of the annular portion between the two circles? If the batsman has scored a total of 440 runs, how many runs did he score by hitting fours?",
       "options": {
-        "a": "100π",
-        "b": "164π",
-        "c": "122π",
-        "d": "175π"
+        "a": "88",
+        "b": "172",
+        "c": "224",
+        "d": "132"
       },
       "marks": 2,
       "negative": 0.5,
@@ -947,7 +948,7 @@
       "correct_answer": "a",
       "explanation": "Radius of the smaller circle (r₁) = 10 cm. Radius of the larger circle (r₂) = 10√2 cm. Area of the annular region = π(r₂² − r₁²) = π(200 − 100) = 100π cm². Hence, the correct answer is 100π (option 1).",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "A chord of the larger among two concentric circles is of length 20 cm and it is tangent to the smaller circle. What is the area (in cm²) of the annular portion between the two circles?"
+      "text_html": "A chord of the larger among two concentric circles is of length 20 cm and it is tangent to the smaller circle. What is the area (in cm²) of the annular portion between the two circles? If the batsman has scored a total of 440 runs, how many runs did he score by hitting fours?"
     },
     {
       "id": 53,
@@ -1348,7 +1349,7 @@
     {
       "id": 75,
       "section": "quant",
-      "text": "For which of the following values of a and b do the given equations have NO solution? x − ay = 2 − a (1 − a)x + 6y = a + b",
+      "text": "For which of the following values of a and b do the given equations have NO solution?",
       "options": {
         "a": "a = −3, b ≠ 1",
         "b": "a = 3, b ≠ −1",
@@ -1361,7 +1362,7 @@
       "correct_answer": "b",
       "explanation": "The system has no solution if the coefficients of x and y are proportional but the constants are not. For a = 3 and b ≠ −1, the constants are not proportional. Hence, the correct answer is a = 3, b ≠ −1.",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "For which of the following values of a and b do the given equations have NO solution? x − ay = 2 − a (1 − a)x + 6y = a + b"
+      "text_html": "For which of the following values of a and b do the given equations have NO solution?"
     },
     {
       "id": 76,
@@ -1469,7 +1470,7 @@
       "correct_answer": "b",
       "explanation": "The synonym of \"Celebrate\" is \"Rejoice\", which means to feel or show great happiness.",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. &quot;Celebrate&quot;"
+      "text_html": "Select the most appropriate synonym of the given word. <strong><u>Celebrate</u></strong>"
     },
     {
       "id": 82,
@@ -1631,7 +1632,7 @@
       "correct_answer": "d",
       "explanation": "The synonym of \"leisure\" in this context is \"recreation\", referring to activities done for enjoyment during free time.",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the most appropriate synonym for the underlined word in the given sentence. &quot;One of Ram’s leisure activities is tennis.&quot;"
+      "text_html": "Select the most appropriate synonym for the underlined word in the given sentence. \"One of Ram’s leisure <strong><u>activities</u></strong> is tennis.\""
     },
     {
       "id": 91,
@@ -1649,7 +1650,7 @@
       "correct_answer": "b",
       "explanation": "The correct substitution is \"put off\", which means to postpone. The sentence should read: \"The wedding was put off until January.\"",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the most appropriate option to substitute the underlined word segment in the given sentence. &quot;The wedding was put on until January.&quot;"
+      "text_html": "Select the most appropriate option to substitute the underlined word segment in the given sentence. \"The <strong><u>wedding</u></strong> was put on until January.\""
     },
     {
       "id": 92,
@@ -1672,7 +1673,7 @@
     {
       "id": 93,
       "section": "english",
-      "text": "Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence.",
+      "text": "Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence.\nA. The upper part of the river\nB. Continuous rain on\nC. Week, there had been\nD. During the previous",
       "options": {
         "a": "DBAC",
         "b": "DCBA",
@@ -1685,7 +1686,7 @@
       "correct_answer": "b",
       "explanation": "The correct order is \"DCBA\": \"During the previous week, there had been continuous rain on the upper part of the river.\"",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence."
+      "text_html": "Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence.<br>A. The upper part of the river<br>B. Continuous rain on<br>C. Week, there had been<br>D. During the previous"
     },
     {
       "id": 94,
@@ -1708,7 +1709,7 @@
     {
       "id": 95,
       "section": "english",
-      "text": "Given below are four jumbled sentences. Select the option that gives their correct logical sequence.",
+      "text": "Given below are four jumbled sentences. Select the option that gives their correct logical sequence. A. When we connect this design with a wire, electricity flows. B. These metal strips were put in a sulphuric acid solution. C. He made two strips of different metals. D. Alessandro Volta discovered electric battery.",
       "options": {
         "a": "CBDA",
         "b": "DCBA",
@@ -1721,7 +1722,7 @@
       "correct_answer": "b",
       "explanation": "The correct sequence is \"DCBA\": D. Alessandro Volta discovered electric battery. C. He made two strips of different metals. B. These metal strips were put in a sulphuric acid solution. A. When we connect this design with a wire, electricity flows.",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Given below are four jumbled sentences. Select the option that gives their correct logical sequence."
+      "text_html": "Given below are four jumbled sentences. Select the option that gives their correct logical sequence. A. When we connect this design with a wire, electricity flows. B. These metal strips were put in a sulphuric acid solution. C. He made two strips of different metals. D. Alessandro Volta discovered electric battery."
     },
     {
       "id": 96,
@@ -1798,7 +1799,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The (5)_________ of an earthquake relies on how much and how far rock cracks and shifts.\n\nSelect the most appropriate option to fill in blank number 5. Answers",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The Answers",
       "options": {
         "a": "depth",
         "b": "corpse",
@@ -1811,7 +1812,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"magnitude\", which refers to the size or extent of something. The magnitude of an earthquake is determined by the degree of rock displacement.",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "<strong>Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth&#x27;s outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The (5)_________ of an earthquake relies on how much and how far rock cracks and shifts.</strong><br><br><br>Select the most appropriate option to fill in blank number 5. Answers"
+      "text_html": "<strong>Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth&#x27;s outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The Answers</strong>"
     }
   ],
   "pdf_path": "question_papers/2024/2024-09-13_shift-2_english.pdf"

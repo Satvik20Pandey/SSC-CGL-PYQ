@@ -48,7 +48,7 @@
         "a": "img/papers/2023_2023-07-26_shift-4_english/q1_opt_a.png",
         "b": "img/papers/2023_2023-07-26_shift-4_english/q1_opt_b.png",
         "c": "img/papers/2023_2023-07-26_shift-4_english/q1_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-26_shift-4_english/q1_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -61,13 +61,14 @@
       "option_images": {
         "a": "img/papers/2023_2023-07-26_shift-4_english/q1_opt_a.png",
         "b": "img/papers/2023_2023-07-26_shift-4_english/q1_opt_b.png",
-        "c": "img/papers/2023_2023-07-26_shift-4_english/q1_opt_c.png"
+        "c": "img/papers/2023_2023-07-26_shift-4_english/q1_opt_c.png",
+        "d": "img/papers/2023_2023-07-26_shift-4_english/q1_opt_d.png"
       }
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Which of the following letter-clusters will replace the question mark (?) in the given series? WTDH, URGK, SPJN, ?, OLPT",
+      "text": "Which of the following letter-clusters will replace the question mark (?) in the given series? WTDH, URGK, SPJN, ?, OLPT Defiance",
       "options": {
         "a": "QNMQ",
         "b": "QNLP",
@@ -80,12 +81,12 @@
       "correct_answer": "a",
       "explanation": "The logic followed here is :- Hence, the correct answer is \"QNMQ\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which of the following letter-clusters will replace the question mark (?) in the given series? WTDH, URGK, SPJN, ?, OLPT"
+      "text_html": "Which of the following letter-clusters will replace the question mark (?) in the given series? WTDH, URGK, SPJN, ?, OLPT Defiance"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are NOT related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding/substracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (5, 13, 16) (4, 11, 14)",
+      "text": "Select the set in which the numbers are NOT related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding/substracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (5, 13, 16) (4, 11, 14) Dramatic",
       "options": {
         "a": "(8, 13, 10)",
         "b": "(12, 21, 18)",
@@ -98,12 +99,12 @@
       "correct_answer": "d",
       "explanation": "The logic followed here is :- (Second number - First number) × 2 = Third number (5, 13, 16) → (13 - 5) × 2 = 8 × 2 = 16 and (4, 11, 14) → (11 - 4) × 2 = 7 × 2 = 14 Similarly, 1) (8, 13, 10) → (13 - 8) × 2 = 5 × 2 = 10 2) (12, 21, 18) → (21 - 12) × 2 = 9 × 2 = 18 3) (7, 17, 20) → (17 - 7) × 2 = 10 × 2 = 20 4) (9, 21, 26) → (21 - 9) × 2 = 12 × 2 = 24 Hence, the correct answer is \"(9, 21, 26)\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are NOT related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding/substracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (5, 13, 16) (4, 11, 14)"
+      "text_html": "Select the set in which the numbers are NOT related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding/substracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (5, 13, 16) (4, 11, 14) Dramatic"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "If '+' means 'subtraction', '-' means 'multiplication', '÷' means 'addition' and '×' means 'division', then what is the value of the following expression? 26 - 13 + 144 × 18 ÷ 81",
+      "text": "If '+' means 'subtraction', '-' means 'multiplication', '÷' means 'addition' and '×' means 'division', then what is the value of the following expression? 26 - 13 + 144 × 18 ÷ 81 Dedicated",
       "options": {
         "a": "292",
         "b": "411",
@@ -116,12 +117,12 @@
       "correct_answer": "b",
       "explanation": "The logic followed here is :- By using BODMAS RULE : Symbols + - ÷ × Means - × + ÷ Given expression is : 26 - 13 + 144 × 18 ÷ 81 After replacing operators in place of alphabets the expression is as follows : 26 × 13 - 144 ÷ 18 + 81 = 26 × 13 - 144 ÷ 18 + 81 = 26 × 13 - 8 + 81 = 338 - 8 + 81 = 419 - 8 = 411 Hence, the correct answer is \"411\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "If &#x27;+&#x27; means &#x27;subtraction&#x27;, &#x27;-&#x27; means &#x27;multiplication&#x27;, &#x27;÷&#x27; means &#x27;addition&#x27; and &#x27;×&#x27; means &#x27;division&#x27;, then what is the value of the following expression? 26 - 13 + 144 × 18 ÷ 81"
+      "text_html": "If &#x27;+&#x27; means &#x27;subtraction&#x27;, &#x27;-&#x27; means &#x27;multiplication&#x27;, &#x27;÷&#x27; means &#x27;addition&#x27; and &#x27;×&#x27; means &#x27;division&#x27;, then what is the value of the following expression? 26 - 13 + 144 × 18 ÷ 81 Dedicated"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (60, 15, 40) (100, 50, 20)",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (60, 15, 40) (100, 50, 20) Differentiate",
       "options": {
         "a": "(200, 40, 50)",
         "b": "(12, 45, 89)",
@@ -134,14 +135,14 @@
       "correct_answer": "a",
       "explanation": "The logic followed here is :- (Second number × Third number) ÷ 10 (60, 15, 40) → (15 × 40) ÷ 10 = 600 ÷ 10 = 60 and (100, 50, 20) → (50 × 20) ÷ 10 = 1000 ÷ 10 = 100 Similarly, (200, 40, 50) → (40 × 50) ÷ 10 = 2000 ÷ 10 = 200 Hence, the correct answer is \"(200, 40, 50)\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (60, 15, 40) (100, 50, 20)"
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (60, 15, 40) (100, 50, 20) Differentiate"
     },
     {
       "id": 6,
       "section": "reasoning",
       "text": "Select the option figure in which the given figure is embedded (rotation is NOT allowed).",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-26_shift-4_english/q6_opt_a.png",
         "b": "img/papers/2023_2023-07-26_shift-4_english/q6_opt_b.png",
         "c": "img/papers/2023_2023-07-26_shift-4_english/q6_opt_c.png",
         "d": "img/papers/2023_2023-07-26_shift-4_english/q6_opt_d.png"
@@ -157,7 +158,8 @@
       "option_images": {
         "b": "img/papers/2023_2023-07-26_shift-4_english/q6_opt_b.png",
         "c": "img/papers/2023_2023-07-26_shift-4_english/q6_opt_c.png",
-        "d": "img/papers/2023_2023-07-26_shift-4_english/q6_opt_d.png"
+        "d": "img/papers/2023_2023-07-26_shift-4_english/q6_opt_d.png",
+        "a": "img/papers/2023_2023-07-26_shift-4_english/q6_opt_a.png"
       }
     },
     {
@@ -195,9 +197,7 @@
       "explanation": "The logic followed here is :- Hence, the correct answer is \"93\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
       "text_html": "Select the number from among the given options that can replace the question mark (?) in the following series. 2, 6, 9, 27, 30, 90, ?",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-26_shift-4_english/q8_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-26_shift-4_english/q8_question.png"
     },
     {
       "id": 9,
@@ -220,12 +220,12 @@
     {
       "id": 10,
       "section": "reasoning",
-      "text": "Select the figure from the options that can replace the question mark (?) and complete the given pattern.",
+      "text": "Select the figure from the options that can replace the question mark (?) and complete the given pattern. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-26_shift-4_english/q10_opt_a.png",
         "b": "img/papers/2023_2023-07-26_shift-4_english/q10_opt_b.png",
         "c": "img/papers/2023_2023-07-26_shift-4_english/q10_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-26_shift-4_english/q10_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -233,12 +233,13 @@
       "correct_answer": "d",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For 1st box → From the given word \"SLATED\" : First and third letter interchanged positions. Fourth and sixth letter interchanged positions. 2) For 2nd box → First and sixth letter interchanged positions. Second, third, fourth and fifth letters shifted one step in the forward direction. 3) For 3rd box → Same as in 1st box. 4) For 4th box → Same as in 2nd box. Final series is Hence, ‘option - (4)’ ",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure from the options that can replace the question mark (?) and complete the given pattern.",
+      "text_html": "Select the figure from the options that can replace the question mark (?) and complete the given pattern. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-26_shift-4_english/q10_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-26_shift-4_english/q10_opt_a.png",
         "b": "img/papers/2023_2023-07-26_shift-4_english/q10_opt_b.png",
-        "c": "img/papers/2023_2023-07-26_shift-4_english/q10_opt_c.png"
+        "c": "img/papers/2023_2023-07-26_shift-4_english/q10_opt_c.png",
+        "d": "img/papers/2023_2023-07-26_shift-4_english/q10_opt_d.png"
       }
     },
     {
@@ -316,7 +317,7 @@
     {
       "id": 15,
       "section": "reasoning",
-      "text": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown below. Choose the figure that would most closely resemble the unfolded form of the paper.",
+      "text": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown below. Choose the figure that would most closely resemble the unfolded form of the paper. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-26_shift-4_english/q15_opt_a.png",
         "b": "img/papers/2023_2023-07-26_shift-4_english/q15_opt_b.png",
@@ -329,14 +330,8 @@
       "correct_answer": "d",
       "explanation": "After unfolding the given paper the figure formed is as shown below : Hence, the correct answer is \"Option 4\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown below. Choose the figure that would most closely resemble the unfolded form of the paper.",
-      "question_image": "img/papers/2023_2023-07-26_shift-4_english/q15_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-26_shift-4_english/q15_opt_a.png",
-        "b": "img/papers/2023_2023-07-26_shift-4_english/q15_opt_b.png",
-        "c": "img/papers/2023_2023-07-26_shift-4_english/q15_opt_c.png",
-        "d": "img/papers/2023_2023-07-26_shift-4_english/q15_opt_d.png"
-      }
+      "text_html": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown below. Choose the figure that would most closely resemble the unfolded form of the paper. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-26_shift-4_english/q15_question.png"
     },
     {
       "id": 16,
@@ -346,7 +341,7 @@
         "a": "img/papers/2023_2023-07-26_shift-4_english/q16_opt_a.png",
         "b": "img/papers/2023_2023-07-26_shift-4_english/q16_opt_b.png",
         "c": "img/papers/2023_2023-07-26_shift-4_english/q16_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-26_shift-4_english/q16_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -359,15 +354,16 @@
       "option_images": {
         "a": "img/papers/2023_2023-07-26_shift-4_english/q16_opt_a.png",
         "b": "img/papers/2023_2023-07-26_shift-4_english/q16_opt_b.png",
-        "c": "img/papers/2023_2023-07-26_shift-4_english/q16_opt_c.png"
+        "c": "img/papers/2023_2023-07-26_shift-4_english/q16_opt_c.png",
+        "d": "img/papers/2023_2023-07-26_shift-4_english/q16_opt_d.png"
       }
     },
     {
       "id": 17,
       "section": "reasoning",
-      "text": "Select the Venn diagram that best represents the relationship between the following classes. Fairies, Mythical creatures, Unicorns",
+      "text": "Select the Venn diagram that best represents the relationship between the following classes. Fairies, Mythical creatures, Unicorns a. b. c. d.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-26_shift-4_english/q17_opt_a.png",
         "b": "img/papers/2023_2023-07-26_shift-4_english/q17_opt_b.png",
         "c": "img/papers/2023_2023-07-26_shift-4_english/q17_opt_c.png",
         "d": "img/papers/2023_2023-07-26_shift-4_english/q17_opt_d.png"
@@ -378,23 +374,24 @@
       "correct_answer": "a",
       "explanation": "The least possible Venn diagram for the given relations is as shown below : All Fairies are Mythical creatures. All Unicorns are Mythical creatures. Hence, the correct answer is \"Option 1\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the Venn diagram that best represents the relationship between the following classes. Fairies, Mythical creatures, Unicorns",
+      "text_html": "Select the Venn diagram that best represents the relationship between the following classes. Fairies, Mythical creatures, Unicorns a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-26_shift-4_english/q17_question.png",
       "option_images": {
         "b": "img/papers/2023_2023-07-26_shift-4_english/q17_opt_b.png",
         "c": "img/papers/2023_2023-07-26_shift-4_english/q17_opt_c.png",
-        "d": "img/papers/2023_2023-07-26_shift-4_english/q17_opt_d.png"
+        "d": "img/papers/2023_2023-07-26_shift-4_english/q17_opt_d.png",
+        "a": "img/papers/2023_2023-07-26_shift-4_english/q17_opt_a.png"
       }
     },
     {
       "id": 19,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given figure when the mirror is placed at the right side of the figure.",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at the right side of the figure. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-26_shift-4_english/q19_opt_a.png",
         "b": "img/papers/2023_2023-07-26_shift-4_english/q19_opt_b.png",
         "c": "img/papers/2023_2023-07-26_shift-4_english/q19_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-26_shift-4_english/q19_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -402,12 +399,13 @@
       "correct_answer": "d",
       "explanation": "The correct mirror image from the following options, when the mirror MN is placed on the right side of the given figure : Hence, the correct answer is \"Option 4\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at the right side of the figure.",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at the right side of the figure. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-26_shift-4_english/q19_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-26_shift-4_english/q19_opt_a.png",
         "b": "img/papers/2023_2023-07-26_shift-4_english/q19_opt_b.png",
-        "c": "img/papers/2023_2023-07-26_shift-4_english/q19_opt_c.png"
+        "c": "img/papers/2023_2023-07-26_shift-4_english/q19_opt_c.png",
+        "d": "img/papers/2023_2023-07-26_shift-4_english/q19_opt_d.png"
       }
     },
     {
@@ -485,10 +483,10 @@
     {
       "id": 24,
       "section": "reasoning",
-      "text": "Select the figure from among the given options that can replace the question",
+      "text": "Select the figure from among the given options that can replace the question a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-26_shift-4_english/q24_opt_a.png",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "b": "img/papers/2023_2023-07-26_shift-4_english/q24_opt_b.png",
         "c": "img/papers/2023_2023-07-26_shift-4_english/q24_opt_c.png",
         "d": "img/papers/2023_2023-07-26_shift-4_english/q24_opt_d.png"
       },
@@ -498,18 +496,19 @@
       "correct_answer": "d",
       "explanation": "The figure from among the given options that can replace the question is as shown below : Here one horizontal line is added at bottom from figure to figure. Hence, the correct answer is \"Option 4\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure from among the given options that can replace the question",
+      "text_html": "Select the figure from among the given options that can replace the question a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-26_shift-4_english/q24_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-26_shift-4_english/q24_opt_a.png",
         "c": "img/papers/2023_2023-07-26_shift-4_english/q24_opt_c.png",
-        "d": "img/papers/2023_2023-07-26_shift-4_english/q24_opt_d.png"
+        "d": "img/papers/2023_2023-07-26_shift-4_english/q24_opt_d.png",
+        "b": "img/papers/2023_2023-07-26_shift-4_english/q24_opt_b.png"
       }
     },
     {
       "id": 25,
       "section": "reasoning",
-      "text": "Select the option that represents the letters that, when placed from left to right in the blanks below, will complete the letter series. L _ N N N _ _ M N N N N _ M N N N _",
+      "text": "Select the option that represents the letters that, when placed from left to right in the blanks below, will complete the letter series. L _ N N N _ _ M N N N N _ M N N N _ General Awareness",
       "options": {
         "a": "L M M N L",
         "b": "M N N L M",
@@ -522,7 +521,7 @@
       "correct_answer": "c",
       "explanation": "Given :- L _ N N N _ _ M N N N N _ M N N N _ By checking options and substituting accordingly. 1) L M M N L → L L N N N M - M M N N N N - N M N N N L 2) M N N L M → L M N N N N - N M N N N N - L M N N N M 3) M N L L N → L M N N N N - L M N N N N - L M N N N N Here, 'LMNNNN' is repeated. 4) L M N N L → L L N N N M - N M N N N N - N M N N N L Option (3) gives the pattern of :- L M N N N N - L M N N N N - L M N N N N Hence, the correct answer is \"M N L L N\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that represents the letters that, when placed from left to right in the blanks below, will complete the letter series. L _ N N N _ _ M N N N N _ M N N N _"
+      "text_html": "Select the option that represents the letters that, when placed from left to right in the blanks below, will complete the letter series. L _ N N N _ _ M N N N N _ M N N N _ General Awareness"
     },
     {
       "id": 26,
@@ -576,7 +575,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is FASTER. Key Points The Supreme Court of India introduced an electronic system in November 2021 to communicate its crucial decisions electronically to prison authorities and investigating agencies. The system is named FASTER, which stands for \"Fast and Secure Transmission of Electronic Records.\" This system is expected to expedite the process of delivering the court's orders to prison authorities and investigating agencies, reducing the time taken for manual processing and p",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Following an order of 16 July 2021 , the Supreme Court of India introduced an electronic system named ________, in November 2021, through which its crucial decisions can be communicated electronically to prison authorities and investigating agencies."
+      "text_html": "Following an order of 16 July<table class=\"question-table\"><thead><tr><th>Year</th><th>Col 2</th></tr></thead><tbody><tr><td>2021</td><td>,</td></tr><tr><td>2021</td><td>,</td></tr></tbody></table><br>through which its crucial decisions can be communicated electronically to prison authorities and investigating agencies."
     },
     {
       "id": 29,
@@ -870,7 +869,7 @@
     {
       "id": 45,
       "section": "gk",
-      "text": "Match the columns. Column-A (Disorder) Column-B (Enzyme) i. Gaucher disease Phenylalanine hydroxylase ii Hunter syndrome Hexosaminidase A iii. Tay-Sachs disease Iduronate-2-sulfatase iv. Phenylketonuria Glucocerebrosidase",
+      "text": "Match the columns. Column-A (Disorder) Column-B (Enzyme) i. Gaucher disease a. Phenylalanine hydroxylase ii Hunter syndrome b. Hexosaminidase A iii. Tay-Sachs disease c. Iduronate-2-sulfatase iv. Phenylketonuria d. Glucocerebrosidase",
       "options": {
         "a": "i - a, ii - b, iii - c, iv - d",
         "b": "i - b, ii - c, iii - a, iv - d",
@@ -883,7 +882,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is i - d, ii - c, iii - b, iv - a. Key Points Gaucher disease is caused by the deficiency of glucocerebrosidase enzyme, which leads to the accumulation of glucocerebroside in the lysosomes of cells. Hunter syndrome is caused by the deficiency of the enzyme Iduronate-2- sulfatase , which leads to the accumulation of glycosaminoglycans in the lysosomes of cells. Tay-Sachs disease is caused by the deficiency of the enzyme hexosaminidase A, which leads to the accumulation of gangl",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Match the columns. Column-A (Disorder) Column-B (Enzyme) i. Gaucher disease Phenylalanine hydroxylase ii Hunter syndrome Hexosaminidase A iii. Tay-Sachs disease Iduronate-2-sulfatase iv. Phenylketonuria Glucocerebrosidase"
+      "text_html": "Match the columns. Column-A (Disorder) Column-B (Enzyme) i. Gaucher disease a. Phenylalanine hydroxylase ii Hunter syndrome b. Hexosaminidase A iii. Tay-Sachs disease c. Iduronate-2-sulfatase iv. Phenylketonuria d. Glucocerebrosidase"
     },
     {
       "id": 46,
@@ -960,7 +959,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "Which physical unit is defined as the field intensity that produces one newton (N) of force per ampere (A) per meter of conductor?",
+      "text": "Which physical unit is defined as the field intensity that produces one newton (N) of force per ampere (A) per meter of conductor? Quantitative Aptitude",
       "options": {
         "a": "Candela",
         "b": "Coulomb",
@@ -973,7 +972,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is Tesla. Key Points The physical unit defined as producing one Newton (N) of force per meter per ampere (A) of current flowing through it is known as Tesla. The derived SI unit of magnetic flux density, or the strength of a magnetic field, is the tesla (T). One Weber per square meter is represented by one Tesla. The gauss is the analogous and obsolete cgs unit. There are precisely 10,000 gauss in one Tesla. Additional Information Kelvin is the unit of temperature. Coulomb is ",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Which physical unit is defined as the field intensity that produces one newton (N) of force per ampere (A) per meter of conductor?"
+      "text_html": "Which physical unit is defined as the field intensity that produces one newton (N) of force per ampere (A) per meter of conductor? Quantitative Aptitude"
     },
     {
       "id": 51,
@@ -1045,7 +1044,8 @@
       "correct_answer": "a",
       "explanation": "Given:- The initial value is the imports in 1975, which is 5200, and The final value is the imports in 1976, which is 2700. Formula used:- Percentage decrease = ((Initial Value - Final Value)/Initial Value) × 100 Calculation:- Percentage decrease = ((5200 - 2700)/5200) × 100 Percentage decrease = (2500/5200) × 100} Percentage decrease = 48.07% ∴ The decrease in imports was approximately 48.07%.",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "Study the graph carefully. The decrease in imports in 1976 was what percent of the imports in 1975?"
+      "text_html": "Study the graph carefully. The decrease in imports in 1976 was what percent of the imports in 1975?",
+      "question_image": "img/papers/2023_2023-07-26_shift-4_english/q54_question.png"
     },
     {
       "id": 55,
@@ -1252,10 +1252,10 @@
       "section": "quant",
       "text": "What is ?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-26_shift-4_english/q66_opt_a.png",
+        "b": "img/papers/2023_2023-07-26_shift-4_english/q66_opt_b.png",
+        "c": "img/papers/2023_2023-07-26_shift-4_english/q66_opt_c.png",
+        "d": "img/papers/2023_2023-07-26_shift-4_english/q66_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1263,7 +1263,13 @@
       "correct_answer": "a",
       "explanation": "Formula used:- sin 2θ = 2sinθ cosθ tanθ = sinθ/cosθ cos2θ = 2cos2θ - 1 Calculation:- tan(θ/2) = sin(θ/2)/cos(θ/2) ⇒ {(2sin(θ/2)cos(θ/2)) /2cos(θ/2) × cos(θ/2) ⇒sinθ/(1 + cosθ ) ∴ The required answer is sinθ/(1 + cosθ ).",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "What is ?"
+      "text_html": "What is ?",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-26_shift-4_english/q66_opt_a.png",
+        "b": "img/papers/2023_2023-07-26_shift-4_english/q66_opt_b.png",
+        "c": "img/papers/2023_2023-07-26_shift-4_english/q66_opt_c.png",
+        "d": "img/papers/2023_2023-07-26_shift-4_english/q66_opt_d.png"
+      }
     },
     {
       "id": 67,
@@ -1286,12 +1292,12 @@
     {
       "id": 68,
       "section": "quant",
-      "text": "sin 600° cos 750° + sin 150° cos 240° = ?",
+      "text": "sin 600° cos 750° + sin 150° cos 240° = ? b. c. ​2 1 ​3 2",
       "options": {
-        "a": "1",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "-1"
+        "a": "img/papers/2023_2023-07-26_shift-4_english/q68_opt_a.png",
+        "b": "img/papers/2023_2023-07-26_shift-4_english/q68_opt_b.png",
+        "c": "img/papers/2023_2023-07-26_shift-4_english/q68_opt_c.png",
+        "d": "img/papers/2023_2023-07-26_shift-4_english/q68_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1299,7 +1305,13 @@
       "correct_answer": "d",
       "explanation": "Given:- sin 600° cos 750° + sin 150° cos 240° Formula used:- sin(2π -θ) = -sinθ sin(π -θ) = sinθ sin(3π + θ) = -sin θ cos(π + θ) = -cosθ cos(2π + θ) = cosθ sin( A + B)= sinA cosB + cosA sinB Calculation:- sin 600° cos 750° + sin 150° cos 240° ⇒sin (540 + 60)° cos (720 +30)° + sin(180 -30)° cos (180 + 60)° ⇒ [(-sin60)° × (cos30) + sin30 × (-cos 60)] ⇒ -[ sin60 cos30 + sin30 cos 60] ⇒ - sin(60 + 30) ⇒ - sin90 = -1 ∴ The required result will be -1.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "sin 600° cos 750° + sin 150° cos 240° = ?"
+      "text_html": "sin 600° cos 750° + sin 150° cos 240° = ? b. c. ​2 1 ​3 2",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-26_shift-4_english/q68_opt_a.png",
+        "b": "img/papers/2023_2023-07-26_shift-4_english/q68_opt_b.png",
+        "c": "img/papers/2023_2023-07-26_shift-4_english/q68_opt_c.png",
+        "d": "img/papers/2023_2023-07-26_shift-4_english/q68_opt_d.png"
+      }
     },
     {
       "id": 69,
@@ -1322,11 +1334,11 @@
     {
       "id": 70,
       "section": "quant",
-      "text": "15 men complete a work in 10 days. 15 women complete the same work in 12 days. If all these men and women work together, then the number of days required to complete that work is: ​2 1 ​3 2 6 ​ 11 4 4 ​ 11 3 7 ​ 11 2",
+      "text": "15 men complete a work in 10 days. 15 women complete the same work in 12 days. If all these men and women work together, then the number of days required to complete that work is: a. b. c. 6 ​ 11 4 4 ​ 11 3 7 ​ 11 2 d. 5 ​ 11 5",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-26_shift-4_english/q70_opt_a.png",
+        "b": "img/papers/2023_2023-07-26_shift-4_english/q70_opt_b.png",
+        "c": "img/papers/2023_2023-07-26_shift-4_english/q70_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -1335,7 +1347,12 @@
       "correct_answer": "d",
       "explanation": "Given:- 15 men can complete a piece of work in 10 days 15 women can complete the same work in 12 days Calculation:- LCM of 10 and 12 = 60 Let the total work = 60units Efficiency of 15 men = 60/10 = 6 units/day The efficiency of 15 women = 60/12 = 5 units/day Efficiency when they both work together = 5 + 6 = 11 units/day Time taken to complete the work when they all work together = 60/11 = ∴ The required time is taken by them to complete the work days.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "15 men complete a work in 10 days. 15 women complete the same work in 12 days. If all these men and women work together, then the number of days required to complete that work is: ​2 1 ​3 2 6 ​ 11 4 4 ​ 11 3 7 ​ 11 2"
+      "text_html": "15 men complete a work in 10 days. 15 women complete the same work in 12 days. If all these men and women work together, then the number of days required to complete that work is: a. b. c. 6 ​ 11 4 4 ​ 11 3 7 ​ 11 2 d. 5 ​ 11 5",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-26_shift-4_english/q70_opt_a.png",
+        "b": "img/papers/2023_2023-07-26_shift-4_english/q70_opt_b.png",
+        "c": "img/papers/2023_2023-07-26_shift-4_english/q70_opt_c.png"
+      }
     },
     {
       "id": 71,
@@ -1376,10 +1393,10 @@
     {
       "id": 73,
       "section": "quant",
-      "text": "Simplify the following expression. 120 ÷ 15 of 4 + [11 × 4 ÷ 4 of {4 × 2 - (8 - 11)}] 5 ​ 11 5 ​ 61 120 ​ 120 61",
+      "text": "Simplify the following expression. 120 ÷ 15 of 4 + [11 × 4 ÷ 4 of {4 × 2 - (8 - 11)}] a.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-26_shift-4_english/q73_opt_a.png",
+        "b": "img/papers/2023_2023-07-26_shift-4_english/q73_opt_b.png",
         "c": "3",
         "d": "-3"
       },
@@ -1389,10 +1406,13 @@
       "correct_answer": "c",
       "explanation": "Given:- 120 ÷ 15 of 4 + [11 × 4 ÷ 4 of {4 × 2 - (8 - 11)}] Concept used:- Calculation:- 120 ÷ 15 of 4 + [11 × 4 ÷ 4 of {4 × 2 - (8 - 11)}] ⇒ 120 ÷ 15 of 4 + [11 × 4 ÷ 4 of {4 × 2 - (- 3)}] ⇒ 120 ÷ 15 of 4 + [11 × 4 ÷ 4 of {8 + 3}] ⇒ 120 ÷ 60 + [11 × 4 ÷ 4 of 11] ⇒ 2 + [11 × 4 ÷ 44] ⇒ 2 + 1 = 3 ∴ The required answer is 3.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Simplify the following expression. 120 ÷ 15 of 4 + [11 × 4 ÷ 4 of {4 × 2 - (8 - 11)}] 5 ​ 11 5 ​ 61 120 ​ 120 61",
+      "text_html": "Simplify the following expression. 120 ÷ 15 of 4 + [11 × 4 ÷ 4 of {4 × 2 - (8 - 11)}] a.",
       "option_images": {
-        "c": "img/papers/2023_2023-07-26_shift-4_english/q73_opt_c.png"
-      }
+        "c": "img/papers/2023_2023-07-26_shift-4_english/q73_opt_c.png",
+        "a": "img/papers/2023_2023-07-26_shift-4_english/q73_opt_a.png",
+        "b": "img/papers/2023_2023-07-26_shift-4_english/q73_opt_b.png"
+      },
+      "question_image": "img/papers/2023_2023-07-26_shift-4_english/q73_question.png"
     },
     {
       "id": 74,
@@ -1590,7 +1610,7 @@
       "correct_answer": "c",
       "explanation": "The correct antonym is: Careless. Key Points \"Selective\" means carefully choosing the best or most suitable, so the antonym would be not careful in choosing, which \"Careless\" represents. (चयनात्मक) \"Careless\" implies a lack of concern or attention, which would be the opposite of the careful selection implied by \"Selective.\" (लापरवाह) For example: She was careless with her belongings and often misplaced her keys. Therefore, the correct antonym is: Careless. Additional Information \"Stimulating\" me",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate ANTONYM of the given word. Selective"
+      "text_html": "Select the most appropriate ANTONYM of the given word. <strong><u>Selective</u></strong>"
     },
     {
       "id": 85,
@@ -1626,7 +1646,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is: cadaverous. Key Points \"Cadaverous\" means resembling a corpse in being very pale, thin, or bony. (शव सदृश) For example, \"After months of severe illness, his once robust frame had become cadaverous.\" Therefore, the correct answer is: Cadaverous. Additional Information \"Tombic\" is not a recognized word in English. \"Zonic\" is not a standard English word and does not relate to the context. \"Wasted\" can describe someone who has become very thin and weak, often due to illness, a",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the most appropriate option that can substitute the underlined words in the given sentence. The heavy medications and strong drugs at the sanatorium will surely turn a patient completely lifeless and unresponsive."
+      "text_html": "Select the most appropriate option that can substitute the underlined words in the given sentence. The heavy medications and strong drugs at the sanatorium will surely turn a patient completely lifeless and <strong><u>unresponsive</u></strong>."
     },
     {
       "id": 87,
@@ -1667,7 +1687,7 @@
     {
       "id": 89,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. counteracting the negative impact of difficult situations. pain relief. social emotion.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. Nostalgia helps us maintain a positive psychological status when counteracting the negative impact of difficult situations.\nB. Nostalgia is a sentimental longing for one's past.\nC. The adaptive functions of nostalgia are many, with one effect being pain relief.\nD. It is a self-conscious, perhaps bittersweet but predominantly positive social emotion.",
       "options": {
         "a": "CDBA",
         "b": "BDAC",
@@ -1680,11 +1700,8 @@
       "correct_answer": "b",
       "explanation": "The correct order is: BDAC. Key Points The paragraph should logically progress from defining a concept to explaining its characteristics and then discussing its implications or applications. B provides a clear definition of 'nostalgia,' making it a strong opening sentence D builds upon the definition by adding descriptive qualities to 'nostalgia,' thus following B. A introduces a result or effect of nostalgia, which is a 'positive psychological status,' and it connects well with the description ",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. counteracting the negative impact of difficult situations. pain relief. social emotion.",
-      "question_image": "img/papers/2023_2023-07-26_shift-4_english/q89_question.png",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-26_shift-4_english/q89_opt_d.png"
-      }
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. Nostalgia helps us maintain a positive psychological status when counteracting the negative impact of difficult situations.<br>B. Nostalgia is a sentimental longing for one&#x27;s past.<br>C. The adaptive functions of nostalgia are many, with one effect being pain relief.<br>D. It is a self-conscious, perhaps bittersweet but predominantly positive social emotion.",
+      "question_image": "img/papers/2023_2023-07-26_shift-4_english/q89_question.png"
     },
     {
       "id": 90,
@@ -1756,7 +1773,7 @@
       "correct_answer": "a",
       "explanation": "The correct synonym is: Delicate. Key Points \"Fragile\" means easily broken or damaged.(नाजुक) \"Delicate\" has a similar meaning, indicating that something is fine in texture or structure and easily broken or damaged. (नाजुक) For example, \"The artisan crafted a series of delicate, fragile glass sculptures that required careful handling.\" \"Firm,\" \"Composed,\" and \"Fanatic\" do not share the same meaning as \"fragile.\" Therefore, the correct answer is: Delicate. Additional Information \"Firm\" is an anto",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. Fragile"
+      "text_html": "Select the most appropriate synonym of the given word. <strong><u>Fragile</u></strong>"
     },
     {
       "id": 94,
@@ -1869,7 +1886,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Can we see (1)_______ the earth is a globe? Yes, we can, when we watch a ship that sails out to sea, if we watch closely, we see that the ship begins to (2)_______. The bottom of the ship disappears first, and then the ship seems to sink lower and lower, (3)_______ we can only see the top of the ship, and then we see nothing at all. What is hiding the ship from us? It is the earth. Stick a pin most of the way into an orange, and (4)____ turn the orange away from you. You will see the pin disappear, (5)_____ a ship does on the earth. Select the most appropriate option to fill in blank no. 5. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Can we see (1)_______ the earth is a globe? Yes, we can, when we watch a ship that sails out to sea, if we watch closely, we see that the ship begins to (2)_______. The bottom of the ship disappears first, and then the ship seems to sink lower and lower, (3)_______ we can only see the top of the ship, and then we see nothing at all. What is hiding the ship from us? It is the earth. Stick a pin most of the way into an orange, and (4)____ turn the orange away from you. You will see the pin disappear, (5)_____ a ship does on the earth. Select the most appropriate option to fill in blank no. 5. Answers Answer: d",
       "options": {
         "a": "alike",
         "b": "unlike",
@@ -1882,7 +1899,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is: just as. Key Points The phrase \"just as\" is used to draw parallels between two similar actions or events. In this context, it compares the disappearing of the pin when turned away with the disappearing of the ship due to the curvature of the Earth. The sentence structure suggests a simile is being used, which is a figure of speech involving the comparison of one thing with another thing of a different kind, typically to make a description more emphatic or vivid. Therefore,",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Can we see (1)_______ the earth is a globe? Yes, we can, when we watch a ship that sails out to sea, if we watch closely, we see that the ship begins to (2)_______. The bottom of the ship disappears first, and then the ship seems to sink lower and lower, (3)_______ we can only see the top of the ship, and then we see nothing at all. What is hiding the ship from us? It is the earth. Stick a pin most of the way into an orange, and (4)____ turn the orange away from you. You will see the pin disappear, (5)_____ a ship does on the earth. Select the most appropriate option to fill in blank no. 5. Answers"
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Can we see (1)_______ the earth is a globe? Yes, we can, when we watch a ship that sails out to sea, if we watch closely, we see that the ship begins to (2)_______. The bottom of the ship disappears first, and then the ship seems to sink lower and lower, (3)_______ we can only see the top of the ship, and then we see nothing at all. What is hiding the ship from us? It is the earth. Stick a pin most of the way into an orange, and (4)____ turn the orange away from you. You will see the pin disappear, (5)_____ a ship does on the earth. Select the most appropriate option to fill in blank no. 5. Answers Answer: d"
     }
   ],
   "pdf_path": "question_papers/2023/2023-07-26_shift-4_english.pdf"

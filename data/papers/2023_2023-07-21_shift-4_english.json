@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. XPF : DLV :: VAN : FAN :: ERY : ?",
+      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. XPF : DLV :: VAN : FAN :: ERY : ? Deficient",
       "options": {
         "a": "VIC",
         "b": "WJC",
@@ -56,12 +56,12 @@
       "correct_answer": "b",
       "explanation": "The logic followed here is: Similarly, Hence, 'WJC' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. XPF : DLV :: VAN : FAN :: ERY : ?"
+      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. XPF : DLV :: VAN : FAN :: ERY : ? Deficient"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. GOOD : IMQB :: CARE : EYTC :: SAVE : ?",
+      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. GOOD : IMQB :: CARE : EYTC :: SAVE : ? Derived",
       "options": {
         "a": "QCTG",
         "b": "UXXC",
@@ -74,12 +74,12 @@
       "correct_answer": "c",
       "explanation": "The logic followed here is: Similarly, Hence, 'UYXC' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. GOOD : IMQB :: CARE : EYTC :: SAVE : ?"
+      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. GOOD : IMQB :: CARE : EYTC :: SAVE : ? Derived"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Six letters M, N, O, P, Q and R are written on different faces of a dice. Two positions of this dice are shown in the figure. Find the letter on the face opposite to a vowel.",
+      "text": "Six letters M, N, O, P, Q and R are written on different faces of a dice. Two positions of this dice are shown in the figure. Find the letter on the face opposite to a vowel. Designed",
       "options": {
         "a": "M",
         "b": "N",
@@ -92,11 +92,8 @@
       "correct_answer": "d",
       "explanation": "As Q is the common face on both the dice, keeping it constant and then rotating in clockwise direction, we get the faces opposite to each other: Q R M Q O N Clearly, R is the letter on the face opposite to the vowel O. Hence, 'R' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Six letters M, N, O, P, Q and R are written on different faces of a dice. Two positions of this dice are shown in the figure. Find the letter on the face opposite to a vowel.",
-      "question_image": "img/papers/2023_2023-07-21_shift-4_english/q3_question.png",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-21_shift-4_english/q3_opt_d.png"
-      }
+      "text_html": "Six letters M, N, O, P, Q and R are written on different faces of a dice. Two positions of this dice are shown in the figure. Find the letter on the face opposite to a vowel. Designed",
+      "question_image": "img/papers/2023_2023-07-21_shift-4_english/q3_question.png"
     },
     {
       "id": 4,
@@ -106,7 +103,7 @@
         "a": "img/papers/2023_2023-07-21_shift-4_english/q4_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-4_english/q4_opt_b.png",
         "c": "img/papers/2023_2023-07-21_shift-4_english/q4_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q4_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -119,18 +116,19 @@
       "option_images": {
         "a": "img/papers/2023_2023-07-21_shift-4_english/q4_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-4_english/q4_opt_b.png",
-        "c": "img/papers/2023_2023-07-21_shift-4_english/q4_opt_c.png"
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q4_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q4_opt_d.png"
       }
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "In a certain code language, \"FABRIC\" is written as \"GZCQJB\" and \" BITTER\" is written as \"CHUSFQ\". How will \"ANIMAL\" be written in that language?",
+      "text": "In a certain code language, \"FABRIC\" is written as \"GZCQJB\" and \" BITTER\" is written as \"CHUSFQ\". How will \"ANIMAL\" be written in that language? Destination",
       "options": {
-        "a": "CNJMCL",
-        "b": "CMIMBJ",
-        "c": "ANINCL",
-        "d": "BMJLBK"
+        "a": "1,2,3,5,4",
+        "b": "1,2,4,3,5",
+        "c": "1,2,5,3,4",
+        "d": "1,3,2,5,4"
       },
       "marks": 2,
       "negative": 0.5,
@@ -138,16 +136,16 @@
       "correct_answer": "d",
       "explanation": "The logic followed here is: Similarly, Hence, 'BMJLBK' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "In a certain code language, &quot;FABRIC&quot; is written as &quot;GZCQJB&quot; and &quot; BITTER&quot; is written as &quot;CHUSFQ&quot;. How will &quot;ANIMAL&quot; be written in that language?"
+      "text_html": "In a certain code language, &quot;FABRIC&quot; is written as &quot;GZCQJB&quot; and &quot; BITTER&quot; is written as &quot;CHUSFQ&quot;. How will &quot;ANIMAL&quot; be written in that language? Destination"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "text": "A paper is folded and cut as shown below. How will it appear when unfolded? a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-21_shift-4_english/q6_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-4_english/q6_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q6_opt_c.png",
         "d": "img/papers/2023_2023-07-21_shift-4_english/q6_opt_d.png"
       },
       "marks": 2,
@@ -156,12 +154,13 @@
       "correct_answer": "c",
       "explanation": "The paper when unfolded will appear as shown below: Hence, 'option 3' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded? a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-21_shift-4_english/q6_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-21_shift-4_english/q6_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-4_english/q6_opt_b.png",
-        "d": "img/papers/2023_2023-07-21_shift-4_english/q6_opt_d.png"
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q6_opt_d.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q6_opt_c.png"
       }
     },
     {
@@ -221,12 +220,12 @@
     {
       "id": 11,
       "section": "reasoning",
-      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Laptops, Electronics, Microwave ovens",
+      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Laptops, Electronics, Microwave ovens a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-21_shift-4_english/q11_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-4_english/q11_opt_b.png",
         "c": "img/papers/2023_2023-07-21_shift-4_english/q11_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q11_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -234,12 +233,13 @@
       "correct_answer": "d",
       "explanation": "The Venn diagram that best illustrates the relationship between Laptops, Electronics, Microwave ovens is shown below: Both Laptop and Microwave ovens are electronic device. Hence, 'option 4' is the correct answer.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Laptops, Electronics, Microwave ovens",
+      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Laptops, Electronics, Microwave ovens a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-21_shift-4_english/q11_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-21_shift-4_english/q11_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-4_english/q11_opt_b.png",
-        "c": "img/papers/2023_2023-07-21_shift-4_english/q11_opt_c.png"
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q11_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q11_opt_d.png"
       }
     },
     {
@@ -312,7 +312,8 @@
       "correct_answer": "c",
       "explanation": "The logic followed here is: Hence, '362' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which number should replace the question mark (?) in the following number series? 32, 54, 98, 186, ?, 714"
+      "text_html": "Which number should replace the question mark (?) in the following number series? 32, 54, 98, 186, ?, 714",
+      "question_image": "img/papers/2023_2023-07-21_shift-4_english/q15_question.png"
     },
     {
       "id": 16,
@@ -335,7 +336,7 @@
     {
       "id": 17,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given figure when the mirror is placed at AB.",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at AB. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-21_shift-4_english/q17_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-4_english/q17_opt_b.png",
@@ -348,21 +349,15 @@
       "correct_answer": "d",
       "explanation": "The correct mirror image of the given figure when the mirror is placed at AB is shown below: Hence, 'option 4' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at AB.",
-      "question_image": "img/papers/2023_2023-07-21_shift-4_english/q17_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-21_shift-4_english/q17_opt_a.png",
-        "b": "img/papers/2023_2023-07-21_shift-4_english/q17_opt_b.png",
-        "c": "img/papers/2023_2023-07-21_shift-4_english/q17_opt_c.png",
-        "d": "img/papers/2023_2023-07-21_shift-4_english/q17_opt_d.png"
-      }
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at AB. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-21_shift-4_english/q17_question.png"
     },
     {
       "id": 18,
       "section": "reasoning",
       "text": "Select the figure that will replace the question mark (?) in the following figure series.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q18_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-4_english/q18_opt_b.png",
         "c": "img/papers/2023_2023-07-21_shift-4_english/q18_opt_c.png",
         "d": "img/papers/2023_2023-07-21_shift-4_english/q18_opt_d.png"
@@ -378,17 +373,18 @@
       "option_images": {
         "b": "img/papers/2023_2023-07-21_shift-4_english/q18_opt_b.png",
         "c": "img/papers/2023_2023-07-21_shift-4_english/q18_opt_c.png",
-        "d": "img/papers/2023_2023-07-21_shift-4_english/q18_opt_d.png"
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q18_opt_d.png",
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q18_opt_a.png"
       }
     },
     {
       "id": 19,
       "section": "reasoning",
-      "text": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
+      "text": "Select the option figure which is embedded in the given figure (rotation is NOT allowed). a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-21_shift-4_english/q19_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-4_english/q19_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q19_opt_c.png",
         "d": "img/papers/2023_2023-07-21_shift-4_english/q19_opt_d.png"
       },
       "marks": 2,
@@ -397,12 +393,13 @@
       "correct_answer": "c",
       "explanation": "The image embedded in given figure is as shown below: Hence, 'option 3' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
+      "text_html": "Select the option figure which is embedded in the given figure (rotation is NOT allowed). a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-21_shift-4_english/q19_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-21_shift-4_english/q19_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-4_english/q19_opt_b.png",
-        "d": "img/papers/2023_2023-07-21_shift-4_english/q19_opt_d.png"
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q19_opt_d.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q19_opt_c.png"
       }
     },
     {
@@ -444,7 +441,7 @@
     {
       "id": 22,
       "section": "reasoning",
-      "text": "Select the correct combination of mathematical signs to sequentially fill in the diamond-shapes and to balance the given equation.",
+      "text": "Select the correct combination of mathematical signs to sequentially fill in the diamond-shapes and to balance the given equation. Answer: a",
       "options": {
         "a": "÷, ×, +, =, -",
         "b": "÷, ×, =, +, -",
@@ -457,14 +454,14 @@
       "correct_answer": "a",
       "explanation": "Here, we use the BODMAS table given below: Given: ⇒ (1) ÷, ×, +, =, - After Putting the signs: ⇒ 42 ÷ 7 × 5 + 5 = 40 - 5 Apply BODMAS rule: ⇒ 6 × 5 + 5 = 40 - 5 ⇒ 30 + 5 = 35 ⇒ 35 = 35 Here, the equation is satisfied. (2) ÷, ×, =, +, - After Putting the signs: ⇒ 42 ÷ 7 × 5 = 5 + 40 - 5 Apply BODMAS rule: ⇒ 6 × 5 = 45 - 5 ⇒ 30 = 40 Here, the equation is not satisfied. (3) ÷, ×, -, =, + After Putting the signs: ⇒ 42 ÷ 7 × 5 - 5 = 40 + 5 Apply BODMAS rule: ⇒ 6 × 5 - 5 = 45 ⇒ 30 - 5 = 45 ⇒ 25 = 45 H",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the correct combination of mathematical signs to sequentially fill in the diamond-shapes and to balance the given equation."
+      "text_html": "Select the correct combination of mathematical signs to sequentially fill in the diamond-shapes and to balance the given equation. Answer: a"
     },
     {
       "id": 23,
       "section": "reasoning",
-      "text": "Which of the given figures when placed in the 5th position would continue the series that is established by the first four figures?",
+      "text": "Which of the given figures when placed in the 5th position would continue the series that is established by the first four figures? a. b. c. d.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q23_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-4_english/q23_opt_b.png",
         "c": "img/papers/2023_2023-07-21_shift-4_english/q23_opt_c.png",
         "d": "img/papers/2023_2023-07-21_shift-4_english/q23_opt_d.png"
@@ -475,12 +472,13 @@
       "correct_answer": "b",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols (+) and (-) interchange their positions and one shape is added to the existing shape. From Figure (2) to (3): The symbols (+) and (-) interchange their positions and one shape is added to the existing shape. From Figure (3) to (4): The symbols (+) and (-) interchange their positions and one shape is added to the existing shape. From Figure (4) to Answer Figure (5): The symbols (+) and (-) interchange their posi",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Which of the given figures when placed in the 5th position would continue the series that is established by the first four figures?",
+      "text_html": "Which of the given figures when placed in the 5th position would continue the series that is established by the first four figures? a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-21_shift-4_english/q23_question.png",
       "option_images": {
         "b": "img/papers/2023_2023-07-21_shift-4_english/q23_opt_b.png",
         "c": "img/papers/2023_2023-07-21_shift-4_english/q23_opt_c.png",
-        "d": "img/papers/2023_2023-07-21_shift-4_english/q23_opt_d.png"
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q23_opt_d.png",
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q23_opt_a.png"
       }
     },
     {
@@ -504,7 +502,7 @@
     {
       "id": 25,
       "section": "reasoning",
-      "text": "Which of the following terms will replace the question mark (?) in the given series? XLO, VOM, TRK, RUI, ?",
+      "text": "Which of the following terms will replace the question mark (?) in the given series? XLO, VOM, TRK, RUI, ? General Awareness",
       "options": {
         "a": "PXH",
         "b": "SXH",
@@ -517,7 +515,7 @@
       "correct_answer": "c",
       "explanation": "The logic followed here is: Hence, 'PXG' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which of the following terms will replace the question mark (?) in the given series? XLO, VOM, TRK, RUI, ?"
+      "text_html": "Which of the following terms will replace the question mark (?) in the given series? XLO, VOM, TRK, RUI, ? General Awareness"
     },
     {
       "id": 26,
@@ -954,7 +952,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "Which of the following lines is NOT related to kabaddi?",
+      "text": "Which of the following lines is NOT related to kabaddi? Quantitative Aptitude",
       "options": {
         "a": "Baulk line",
         "b": "Attack line",
@@ -967,17 +965,17 @@
       "correct_answer": "b",
       "explanation": ".The correct answer is Attack line The attack line is not a designated line or marking on the kabaddi court. Key Points Baulk line: The baulk line is a transverse line drawn in the middle of the kabaddi court, dividing it into two halves. Players from one team cannot cross the baulk line into the opponent's territory without first touching their own team's bonus line. Attack line: The attack line is an imaginary line that is approximately 3 meters away from the baulk line, on the opponent's side",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Which of the following lines is NOT related to kabaddi?"
+      "text_html": "Which of the following lines is NOT related to kabaddi? Quantitative Aptitude"
     },
     {
       "id": 51,
       "section": "quant",
       "text": "If 8 cot A = 7, find sin A.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q51_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q51_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q51_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q51_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -985,7 +983,13 @@
       "correct_answer": "b",
       "explanation": "Calculation: 8 cot A = 7 CotA = 7/8 Sin A = 8 /√(72 + 82) ⇒ 8/√113 ∴ The correct option is 2",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If 8 cot A = 7, find sin A."
+      "text_html": "If 8 cot A = 7, find sin A.",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q51_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q51_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q51_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q51_opt_d.png"
+      }
     },
     {
       "id": 52,
@@ -1008,12 +1012,12 @@
     {
       "id": 53,
       "section": "quant",
-      "text": "A is 40% more efficient than B. How much time will they take to work together to complete a job, which A alone could have done in 31 days? days days days days ​ 15 7 ​ ​ 113 8 ​8 7 ​7 8 ​ 12 217 ​ 32 515 ​ 12 215 ​ 32 517",
+      "text": "A is 40% more efficient than B. How much time will they take to work together to complete a job, which A alone could have done in 31 days? a. days b. days c. days d. days ​ 12 217 ​ 32 515 ​ 12 215 ​ 32 517",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q53_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q53_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q53_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q53_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1021,7 +1025,13 @@
       "correct_answer": "a",
       "explanation": "Calculation: The efficiency ratio of A : B = 7 : 5 Total work will be 31 × 7 = 217 units The number of days required by together will be, ⇒ 217 / (7+5) = 217 /12 days ∴ The correct option is 1",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "A is 40% more efficient than B. How much time will they take to work together to complete a job, which A alone could have done in 31 days? days days days days ​ 15 7 ​ ​ 113 8 ​8 7 ​7 8 ​ 12 217 ​ 32 515 ​ 12 215 ​ 32 517"
+      "text_html": "A is 40% more efficient than B. How much time will they take to work together to complete a job, which A alone could have done in 31 days? a. days b. days c. days d. days ​ 12 217 ​ 32 515 ​ 12 215 ​ 32 517",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q53_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q53_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q53_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q53_opt_d.png"
+      }
     },
     {
       "id": 54,
@@ -1062,7 +1072,7 @@
     {
       "id": 56,
       "section": "quant",
-      "text": "A can do a piece of work in 8 days, while B can do it in 18 days. In how many days will the work be completed if they both work on alternate days starting with B?",
+      "text": "A can do a piece of work in 8 days, while B can do it in 18 days. In how many days will the work be completed if they both work on alternate days starting with B? ​3 1 ​3 1 ​3 1",
       "options": {
         "a": "11",
         "b": "12",
@@ -1075,12 +1085,12 @@
       "correct_answer": "a",
       "explanation": "Given: A can do a piece of work in 8 days, while B can do it in 18 days. Concept used: Efficiency = (Total work / Total time taken) Efficiency = work done in a single day Calculation: Let the total work is the 72 units (LCM of 8 and 18) The efficiency of A is 72 / 8 = 9 units The efficiency of Bi is 72 / 18 = 4 units In 2 days they do 9 + 4 = 13 units They do 65 units of work in 5× 2 = 10 days Then B does 4 units in 1 day Then A does 3 units in 1/3 day Total number of days will be 10 + 1 + 1/3 =",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "A can do a piece of work in 8 days, while B can do it in 18 days. In how many days will the work be completed if they both work on alternate days starting with B?"
+      "text_html": "A can do a piece of work in 8 days, while B can do it in 18 days. In how many days will the work be completed if they both work on alternate days starting with B? ​3 1 ​3 1 ​3 1"
     },
     {
       "id": 57,
       "section": "quant",
-      "text": "Simplify ​3 1 ​3 1 ​3 1 ​ − 4−4sint 1+sint ​ 4+4sint 1−sint",
+      "text": "Simplify ​ − 4−4sint 1+sint ​ 4+4sint 1−sint",
       "options": {
         "a": "4tan t . sin t",
         "b": "tan t . sec t",
@@ -1093,7 +1103,7 @@
       "correct_answer": "b",
       "explanation": "Calculation: By putting the value t= 30° we get, - 3/4 - 1/12 = 2/3 By putting the value in option 2, t= 30° we get, ⇒ 1/√3 × 2/√3 = 2/3",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "Simplify ​3 1 ​3 1 ​3 1 ​ − 4−4sint 1+sint ​ 4+4sint 1−sint"
+      "text_html": "Simplify ​ − 4−4sint 1+sint ​ 4+4sint 1−sint"
     },
     {
       "id": 58,
@@ -1111,7 +1121,8 @@
       "correct_answer": "c",
       "explanation": "Calculation: Value of 360° = 3000 So value of 75° is (3000/360)× 75 = 625 ∴ The correct option is 3",
       "lucent_reference": "Data Interpretation — Lucent Maths",
-      "text_html": "The given pie-chart shows the marks scored by a student in different skills in an examination: mathematical ability. verbal ability, reasoning, coding and puzzle solving. The values are given in degrees. Answer the following question. If total marks were 3000, then what would be the marks in reasoning?"
+      "text_html": "The given pie-chart shows the marks scored by a student in different skills in an examination: mathematical ability. verbal ability, reasoning, coding and puzzle solving. The values are given in degrees. Answer the following question. If total marks were 3000, then what would be the marks in reasoning?",
+      "question_image": "img/papers/2023_2023-07-21_shift-4_english/q58_question.png"
     },
     {
       "id": 59,
@@ -1166,7 +1177,8 @@
       "correct_answer": "a",
       "explanation": "Calculation: The decreased amount is 3465 - 1600 = 1865 The percentage will be, ⇒(1865/ 3465) × 100 = 54% ∴ The correct option is 1",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "Study the given graph carefully and answer the question that follows. The decrease in imports in 1971 was what percentage of the imports in 1970 (rounded off to the nearest integer)?"
+      "text_html": "Study the given graph carefully and answer the question that follows. The decrease in imports in 1971 was what percentage of the imports in 1970 (rounded off to the nearest integer)?",
+      "question_image": "img/papers/2023_2023-07-21_shift-4_english/q61_question.png"
     },
     {
       "id": 62,
@@ -1261,7 +1273,7 @@
     {
       "id": 67,
       "section": "quant",
-      "text": "If the inner radius of a hemispherical bowl is 5 cm and its thickness is 0.25 cm, then find the volume of the material required in making the bowl. (use π = ) (Rounded up to two places of decimals).",
+      "text": "If the inner radius of a hemispherical bowl is 5 cm and its thickness is 0.25 cm, then find the volume of the material required in making the bowl. (use π = ) (Rounded up to two places of decimals). ​ 7 22",
       "options": {
         "a": "34 cm3",
         "b": "44 cm3",
@@ -1274,16 +1286,16 @@
       "correct_answer": "d",
       "explanation": "Given: If the inner radius of a hemispherical bowl is 5 cm and its thickness is 0.25 cm, then find the volume of the material required in making the bowl. Concept used: Volume fo hemisphere = 2/3 π(R3 - r3) Calculation: The volume will be, 2/3 π(R3 - r3 ) ⇒ 2/3 × 22/7 (5.253 - 53 ) ⇒ 44/21 × (144.7 - 125) ⇒ 2.09 × 19.7 ⇒ 41.17 ≈ 41.28 ⇒ 41.28 cm3 ∴ The correct option is 4",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "If the inner radius of a hemispherical bowl is 5 cm and its thickness is 0.25 cm, then find the volume of the material required in making the bowl. (use π = ) (Rounded up to two places of decimals)."
+      "text_html": "If the inner radius of a hemispherical bowl is 5 cm and its thickness is 0.25 cm, then find the volume of the material required in making the bowl. (use π = ) (Rounded up to two places of decimals). ​ 7 22"
     },
     {
       "id": 68,
       "section": "quant",
-      "text": "PQR is a triangle right angled at Q and PQ ∶ QR = 3 ∶ 4. What is the value of sin P + sin Q + sin R? ​ 7 22",
+      "text": "PQR is a triangle right angled at Q and PQ ∶ QR = 3 ∶ 4. What is the value of sin P + sin Q + sin R?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q68_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q68_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q68_opt_c.png",
         "d": "img/papers/2023_2023-07-21_shift-4_english/q68_opt_d.png"
       },
       "marks": 2,
@@ -1292,10 +1304,14 @@
       "correct_answer": "b",
       "explanation": "Calculation: As per the question, sin P + sin Q + sin R = 4/5 + 1 + 3/5 = 12/5",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "PQR is a triangle right angled at Q and PQ ∶ QR = 3 ∶ 4. What is the value of sin P + sin Q + sin R? ​ 7 22",
+      "text_html": "PQR is a triangle right angled at Q and PQ ∶ QR = 3 ∶ 4. What is the value of sin P + sin Q + sin R?",
       "option_images": {
-        "d": "img/papers/2023_2023-07-21_shift-4_english/q68_opt_d.png"
-      }
+        "d": "img/papers/2023_2023-07-21_shift-4_english/q68_opt_d.png",
+        "a": "img/papers/2023_2023-07-21_shift-4_english/q68_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-4_english/q68_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-4_english/q68_opt_c.png"
+      },
+      "question_image": "img/papers/2023_2023-07-21_shift-4_english/q68_question.png"
     },
     {
       "id": 69,
@@ -1336,7 +1352,7 @@
     {
       "id": 71,
       "section": "quant",
-      "text": "A shop provides flat 50% discount on one shirt, while another shop provides two successive discounts of 30% and 30%. If the difference in the bill is ₹43, then find the cost of the shirt. ​5 3 ​ 5 12 ​5 4 ​5 2",
+      "text": "A shop provides flat 50% discount on one shirt, while another shop provides two successive discounts of 30% and 30%. If the difference in the bill is ₹43, then find the cost of the shirt.",
       "options": {
         "a": "₹3,580",
         "b": "₹3,850",
@@ -1349,7 +1365,7 @@
       "correct_answer": "d",
       "explanation": "Calculation: Two successive discounts of 30% and 30% is equal to one single discount of 30 + 30 - = 51% Value of 1 % is 43 So the value of 100% = 4300 The cost of the shirt is Rs 4300",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "A shop provides flat 50% discount on one shirt, while another shop provides two successive discounts of 30% and 30%. If the difference in the bill is ₹43, then find the cost of the shirt. ​5 3 ​ 5 12 ​5 4 ​5 2"
+      "text_html": "A shop provides flat 50% discount on one shirt, while another shop provides two successive discounts of 30% and 30%. If the difference in the bill is ₹43, then find the cost of the shirt."
     },
     {
       "id": 72,
@@ -1390,7 +1406,7 @@
     {
       "id": 74,
       "section": "quant",
-      "text": "If (x2 + ) = 18, and x > 0, what is the value of (x3 + )? ​ x2 1 ​ x3 1",
+      "text": "If (x2 + ) = 18, and x > 0, what is the value of (x3 + )? ​ x2 1 ​ x3 1 ​5 ​5 ​5 ​5",
       "options": {
         "a": "36",
         "b": "40",
@@ -1403,12 +1419,12 @@
       "correct_answer": "d",
       "explanation": "Calculation: x2 + 1 / x2 = 18 (X + 1 / X)2 = 18 +2 = 20 x+1/x = 2√5 ​ 500 23040+15840 (x3 + ) = (x+1/x)3 - 3 (x+1/x) ⇒ 40√5 - 6√5 = 34 ∴ The correct option is 4",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "If (x2 + ) = 18, and x &gt; 0, what is the value of (x3 + )? ​ x2 1 ​ x3 1"
+      "text_html": "If (x2 + ) = 18, and x &gt; 0, what is the value of (x3 + )? ​ x2 1 ​ x3 1 ​5 ​5 ​5 ​5"
     },
     {
       "id": 75,
       "section": "quant",
-      "text": "A car travels the first 160 km at a speed of 64 km/h and the next 160 km at a speed of 80 km/hr What is the average speed for the first 320 km of the tour? ​5 ​5 ​5 ​5",
+      "text": "A car travels the first 160 km at a speed of 64 km/h and the next 160 km at a speed of 80 km/hr What is the average speed for the first 320 km of the tour?",
       "options": {
         "a": "70km/h",
         "b": "71.11 km/h",
@@ -1421,7 +1437,7 @@
       "correct_answer": "b",
       "explanation": "Given: Speed for the first 160 km = 64 km/h Speed for the second 160 km = 80 km/h Formula used: Average speed = total distance/total time taken Time taken to cover a certain distance = distance/speed Calculation: Total distance = 160 + 160 = 320 km Time taken to cover the 160 km distance at 64 km/h = 160/64 ⇒ 10/4 hours = 2.5 hours Time taken to cover the 160 km distance at 80 km/h = 160/80 ⇒ 2 hours Total time taken to cover the distance of 320 km = 2 + 2.5 = 4.5 hours Average speed = 320/4.5 ​",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "A car travels the first 160 km at a speed of 64 km/h and the next 160 km at a speed of 80 km/hr What is the average speed for the first 320 km of the tour? ​5 ​5 ​5 ​5"
+      "text_html": "A car travels the first 160 km at a speed of 64 km/h and the next 160 km at a speed of 80 km/hr What is the average speed for the first 320 km of the tour?"
     },
     {
       "id": 76,
@@ -1439,7 +1455,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is 'cheap'. Key Points The most appropriate antonym of the given word 'expensive' is 'cheap'. Expensive: costing a lot of money. (ख़र्चीला, बहुत महँगा, क़ीमती) Example: Keeping a horse is expensive. Cheap: low in price, costing little money. (सस्‍ता, कम क़ीमत का) Example: Oranges are cheap at the moment. Correct Answer:cheap. Additional Information Let's look at the meaning of other words: costly: costing a lot of money; expensive. (बड़ी लागत वाला; महँगा, क़ीमती) premium: an a",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Fill in the blank with the most appropriate ANTONYM of the word given in the brackets. She was wearing a ______ new outfit. (expensive)"
+      "text_html": "Fill in the blank with the most appropriate ANTONYM of the word given in the brackets. She was wearing a ______ new outfit. (<strong><u>expensive</u></strong>)"
     },
     {
       "id": 77,
@@ -1583,7 +1599,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is 'Encouraged'. Key Points The most appropriate synonym of the underlined word 'cheered' is 'encouraged'. Cheered: to shout to show that you like something or to encourage somebody who is taking part in competition, sport, etc. (किसी को स्‍पर्धा, खेल आदि में प्रोत्‍साहित करने के लिए चिल्‍लाना आदि) Example: Everyone cheered the winner as he crossed the finishing line. Encouraged: to give hope, support or confidence to somebody. [(किसी को) प्रोत्‍साहित करना; (किसी की) हिम्‍मत ब",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym to substitute the underlined word. The crowd cheered the cricketer."
+      "text_html": "Select the most appropriate synonym to substitute the underlined word. The crowd <strong><u>cheered</u></strong> the cricketer."
     },
     {
       "id": 85,
@@ -1655,7 +1671,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is 'pedagogy'. Key Points The most appropriate synonym of the given word 'education' is 'pedagogy'. \"Pedagogy [शिक्षण विधि (Shikshan Vidhi)]\" specifically refers to the method and practice of teaching or education. In the context provided, the phrase \"a very strict and traditional education\" aligns well with the concept of teaching methods and practices, which \"pedagogy\" signifies. Example: The new curriculum emphasizes modern pedagogy, aiming to engage students more effective",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym to substitute the underlined word. My mother said to me that she had gone through a very strict and traditional education."
+      "text_html": "Select the most appropriate synonym to substitute the underlined word. My mother said to me that she had gone through a very strict and traditional <strong><u>education</u></strong>."
     },
     {
       "id": 89,
@@ -1745,7 +1761,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is 'Celebrate'. Key Points The most appropriate antonym of \"lament\" among the given options is 'celebrate'. \"Lament\" refers to expressing grief, sorrow, or regret for something. \"Celebrate [जश्न मनाना (Jashn Manana)],\" on the other hand, means to observe or mark an event or occasion with joy, festivity, or positive emotions. In contrast to lamenting, celebrating involves expressing happiness, pleasure, or delight over an event or achievement. Example: The team gathered to cele",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate ANTONYM of the given word. Lament"
+      "text_html": "Select the most appropriate ANTONYM of the given word. <strong><u>Lament</u></strong>"
     },
     {
       "id": 94,
@@ -1781,7 +1797,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is 'Antisocial'. Key Points The most appropriate synonym of \"misanthropic\" among the given options is 'Antisocial'. \"Misanthropic\" describes a person who dislikes humankind and avoids human society. Among the options provided, \"antisocial [असामाजिक (Asamajik)]\" closely aligns with this meaning, denoting a reluctance or unwillingness to engage or associate with others in a friendly or normal manner. Both terms imply a certain level of aversion or lack of interest in social inte",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. Misanthropic"
+      "text_html": "Select the most appropriate synonym of the given word. <strong><u>Misanthropic</u></strong>"
     },
     {
       "id": 96,
@@ -1858,7 +1874,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A 'data terminal' is all an ATM is. A point where data can be entered or retrieved via a link to the 'Boss-in-Charge', a large computer known as a host processor, is referred to as a 'data terminal'. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a 'leased line connection' with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in- charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Select the most appropriate option to fill in blank no. 5. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A 'data terminal' is all an ATM is. A point where data can be entered or retrieved via a link to the 'Boss-in-Charge', a large computer known as a host processor, is referred to as a 'data terminal'. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a 'leased line connection' with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in- charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Answers",
       "options": {
         "a": "depending",
         "b": "drooping",
@@ -1871,7 +1887,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is 'depending'. Key Points The most appropriate option to fill in blank no. 5 is 'depending'. The sentence discusses how the host processor connects to ATMs and mentions that the connection method, either dial-up or leased line, depends on factors such as the bank's preferences and the number of customers it serves. The word \"depending\" indicates a conditional relationship, suggesting that the choice of connection method is contingent upon or influenced by these factors. There",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A &#x27;data terminal&#x27; is all an ATM is. A point where data can be entered or retrieved via a link to the &#x27;Boss-in-Charge&#x27;, a large computer known as a host processor, is referred to as a &#x27;data terminal&#x27;. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a &#x27;leased line connection&#x27; with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in- charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Select the most appropriate option to fill in blank no. 5. Answers"
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Money does not come from trees, as my grandmother used to say; But seeing it (1) ______ from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically (2) ______ around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first (3) ______ in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A &#x27;data terminal&#x27; is all an ATM is. A point where data can be entered or retrieved via a link to the &#x27;Boss-in-Charge&#x27;, a large computer known as a host processor, is referred to as a &#x27;data terminal&#x27;. Many of these terminals are connected to this host processor, which is spread out (4) _______ the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a &#x27;leased line connection&#x27; with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in- charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, (5) ______ on the bank and the number of customers it serves. Answers"
     }
   ],
   "pdf_path": "question_papers/2023/2023-07-21_shift-4_english.pdf"

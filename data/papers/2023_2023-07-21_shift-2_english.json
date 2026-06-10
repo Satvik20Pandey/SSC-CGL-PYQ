@@ -48,7 +48,7 @@
         "a": "img/papers/2023_2023-07-21_shift-2_english/q1_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-2_english/q1_opt_b.png",
         "c": "img/papers/2023_2023-07-21_shift-2_english/q1_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-21_shift-2_english/q1_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -61,13 +61,14 @@
       "option_images": {
         "a": "img/papers/2023_2023-07-21_shift-2_english/q1_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-2_english/q1_opt_b.png",
-        "c": "img/papers/2023_2023-07-21_shift-2_english/q1_opt_c.png"
+        "c": "img/papers/2023_2023-07-21_shift-2_english/q1_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-2_english/q1_opt_d.png"
       }
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "If, 'B % D' means 'B is brother of D', 'B & D' means 'B is the mother of D', 'B × D' means 'B is the husband of D', 'B # D' means 'B is sister of D', 'B $ D' means 'B is the son of D', 'B @ D' means 'B is the father of D', So how is A related to E in the given expression? A % D $ F # B % E × S",
+      "text": "If, 'B % D' means 'B is brother of D', 'B & D' means 'B is the mother of D', 'B × D' means 'B is the husband of D', 'B # D' means 'B is sister of D', 'B $ D' means 'B is the son of D', 'B @ D' means 'B is the father of D', So how is A related to E in the given expression? A % D $ F # B % E × S Photograph",
       "options": {
         "a": "Husband",
         "b": "Nephew",
@@ -80,7 +81,8 @@
       "correct_answer": "b",
       "explanation": "Preparing the family tree diagram by using the following symbol: As per the given data: A is Symbol % & × # $ @ Means Brother Mother Husband Sister Son Father of B Given expression: 'A % D $ F # B % E × S' A is the brother of D, D is the son of F, F is the sister of B, B is the brother of E and E is the husband of S. Here, A is the nephew of E. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "If, &#x27;B % D&#x27; means &#x27;B is brother of D&#x27;, &#x27;B &amp; D&#x27; means &#x27;B is the mother of D&#x27;, &#x27;B × D&#x27; means &#x27;B is the husband of D&#x27;, &#x27;B # D&#x27; means &#x27;B is sister of D&#x27;, &#x27;B $ D&#x27; means &#x27;B is the son of D&#x27;, &#x27;B @ D&#x27; means &#x27;B is the father of D&#x27;, So how is A related to E in the given expression? A % D $ F # B % E × S"
+      "text_html": "If, &#x27;B % D&#x27; means &#x27;B is brother of D&#x27;, &#x27;B &amp; D&#x27; means &#x27;B is the mother of D&#x27;, &#x27;B × D&#x27; means &#x27;B is the husband of D&#x27;, &#x27;B # D&#x27; means &#x27;B is sister of D&#x27;, &#x27;B $ D&#x27; means &#x27;B is the son of D&#x27;, &#x27;B @ D&#x27; means &#x27;B is the father of D&#x27;, So how is A related to E in the given expression? A % D $ F # B % E × S Photograph",
+      "question_image": "img/papers/2023_2023-07-21_shift-2_english/q2_question.png"
     },
     {
       "id": 3,
@@ -89,7 +91,7 @@
       "options": {
         "a": "img/papers/2023_2023-07-21_shift-2_english/q3_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-2_english/q3_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2023_2023-07-21_shift-2_english/q3_opt_c.png",
         "d": "img/papers/2023_2023-07-21_shift-2_english/q3_opt_d.png"
       },
       "marks": 2,
@@ -103,13 +105,14 @@
       "option_images": {
         "a": "img/papers/2023_2023-07-21_shift-2_english/q3_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-2_english/q3_opt_b.png",
-        "d": "img/papers/2023_2023-07-21_shift-2_english/q3_opt_d.png"
+        "d": "img/papers/2023_2023-07-21_shift-2_english/q3_opt_d.png",
+        "c": "img/papers/2023_2023-07-21_shift-2_english/q3_opt_c.png"
       }
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "The second number in the given number-pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) is/are followed in all the number-pairs, except one. Find that odd number-pair.",
+      "text": "The second number in the given number-pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) is/are followed in all the number-pairs, except one. Find that odd number-pair. Physical",
       "options": {
         "a": "(7, 89)",
         "b": "(8, 102)",
@@ -122,12 +125,12 @@
       "correct_answer": "c",
       "explanation": "Logic: Second no. = [(First no. × 13) - 2] Checking all the given options: 1. (7, 89) ⇒ [(7 × 13) - 2] ⇒ (91 - 2) = 89 2. (8, 102) ⇒ [(8 × 13) - 2] ⇒ (104 - 2) = 102 3. (5, 60) ⇒ [(5 × 13) - 5] ⇒ (65 - 5) = 60 4. (6, 76) ⇒ [(6 × 13) - 2] ⇒ (78 - 2) = 76 Here, in (5, 60) different logic is followed. Hence, the correct answer is \"Option (3)\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "The second number in the given number-pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) is/are followed in all the number-pairs, except one. Find that odd number-pair."
+      "text_html": "The second number in the given number-pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) is/are followed in all the number-pairs, except one. Find that odd number-pair. Physical"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. MOTHER : SGKXTS :: SIMPLE : FNSQNY :: DELIGHT : ?",
+      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. MOTHER : SGKXTS :: SIMPLE : FNSQNY :: DELIGHT : ? Pharynx",
       "options": {
         "a": "UJJMQJJ",
         "b": "VJJMQKK",
@@ -140,12 +143,12 @@
       "correct_answer": "c",
       "explanation": "Here, we use the table given below: Given: MOTHER : SGKXTS :: SIMPLE : FNSQNY :: DELIGHT : ? The logic followed in the given pairs: MOTHER : SGKXTS → SIMPLE : FNSQNY → Similarly, for 'DELIGHT : ?' → Here, 'DELIGHT : UJJMQKK' is the correct pair. Hence, the correct answer is \"Option (3)\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. MOTHER : SGKXTS :: SIMPLE : FNSQNY :: DELIGHT : ?"
+      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. MOTHER : SGKXTS :: SIMPLE : FNSQNY :: DELIGHT : ? Pharynx"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "Physics",
+      "text": "Select the option that represents the correct order of the given words as they would appear In an English dictionary. Physics",
       "options": {
         "a": "5, 1, 3, 2, 4, 6",
         "b": "1, 5, 3, 2, 6, 4",
@@ -158,14 +161,14 @@
       "correct_answer": "c",
       "explanation": "The correct order of words as they would appear in the English dictionary is: 1. Phantom 5. Pharynx 3. Philosophy 2. Photograph 4. Physical 6. Physics The correct order is '1, 5, 3, 2, 4, 6'. Hence, the correct answer is \"Option (3)\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Physics"
+      "text_html": "Select the option that represents the correct order of the given words as they would appear In an English dictionary. Physics"
     },
     {
       "id": 7,
       "section": "reasoning",
-      "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "text": "A paper is folded and cut as shown below. How will it appear when unfolded? a. b. c. d.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-21_shift-2_english/q7_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-2_english/q7_opt_b.png",
         "c": "img/papers/2023_2023-07-21_shift-2_english/q7_opt_c.png",
         "d": "img/papers/2023_2023-07-21_shift-2_english/q7_opt_d.png"
@@ -176,12 +179,13 @@
       "correct_answer": "a",
       "explanation": "Here, we unfold the paper step by step: Step 1: Step 2: Hence, the correct answer is \"Option (1)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded? a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-21_shift-2_english/q7_question.png",
       "option_images": {
         "b": "img/papers/2023_2023-07-21_shift-2_english/q7_opt_b.png",
         "c": "img/papers/2023_2023-07-21_shift-2_english/q7_opt_c.png",
-        "d": "img/papers/2023_2023-07-21_shift-2_english/q7_opt_d.png"
+        "d": "img/papers/2023_2023-07-21_shift-2_english/q7_opt_d.png",
+        "a": "img/papers/2023_2023-07-21_shift-2_english/q7_opt_a.png"
       }
     },
     {
@@ -255,14 +259,12 @@
       "explanation": "Statements: Some mirrors are glass. All glass are taps. Some taps are pens. The Venn diagram as per the given statements: Conclusions: I. Some glass are mirrors. → Follow (Some mirrors are glass, which means some glass are mirrors is definitely true) Il. All taps are glass. → not follow (All glass are taps, so All taps are glass can be possible but not definitely true) III. Some pens are taps. → Follow (Some taps are pens, which means some pens are taps is definitely true) Hence, the correct ans",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "In this question, three statements are given, followed by three conclusions numbered I, Il and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follows/follow from the statements.<br><br><br><strong>Statements:</strong><br>Some mirrors are glass.<br>All glass are taps.<br>Some taps are pens.<br><br><br><strong>Conclusions:</strong><br>I. Some glass are mirrors. Il. All taps are glass.<br>III. Some pens are taps.",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-21_shift-2_english/q11_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-21_shift-2_english/q11_question.png"
     },
     {
       "id": 12,
       "section": "reasoning",
-      "text": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown below. Choose the figure that would most closely resemble the unfolded form of the paper.",
+      "text": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown below. Choose the figure that would most closely resemble the unfolded form of the paper. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-21_shift-2_english/q12_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-2_english/q12_opt_b.png",
@@ -275,14 +277,8 @@
       "correct_answer": "d",
       "explanation": "Here, we unfold the paper step by step: Step 1: Step 2: Hence, the correct answer is \"Option (4)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown below. Choose the figure that would most closely resemble the unfolded form of the paper.",
-      "question_image": "img/papers/2023_2023-07-21_shift-2_english/q12_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-21_shift-2_english/q12_opt_a.png",
-        "b": "img/papers/2023_2023-07-21_shift-2_english/q12_opt_b.png",
-        "c": "img/papers/2023_2023-07-21_shift-2_english/q12_opt_c.png",
-        "d": "img/papers/2023_2023-07-21_shift-2_english/q12_opt_d.png"
-      }
+      "text_html": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown below. Choose the figure that would most closely resemble the unfolded form of the paper. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-21_shift-2_english/q12_question.png"
     },
     {
       "id": 13,
@@ -377,7 +373,7 @@
     {
       "id": 18,
       "section": "reasoning",
-      "text": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-21_shift-2_english/q18_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-2_english/q18_opt_b.png",
@@ -390,21 +386,15 @@
       "correct_answer": "d",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols move as shown below and the rectangle changes into X. From Figure (2) to (3): The symbols move as shown below and the symbol X changes into 9. From Figure (3) to (4): The symbols move as shown below and the symbol U changes into =. From Figure (4) to Answer Figure (5): The symbols move as shown below and the symbol D changes into L. Hence, the correct answer is \"Option (4)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
-      "question_image": "img/papers/2023_2023-07-21_shift-2_english/q18_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-21_shift-2_english/q18_opt_a.png",
-        "b": "img/papers/2023_2023-07-21_shift-2_english/q18_opt_b.png",
-        "c": "img/papers/2023_2023-07-21_shift-2_english/q18_opt_c.png",
-        "d": "img/papers/2023_2023-07-21_shift-2_english/q18_opt_d.png"
-      }
+      "text_html": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-21_shift-2_english/q18_question.png"
     },
     {
       "id": 19,
       "section": "reasoning",
-      "text": "Select the figure from the options that can replace the question mark (?) and complete the given pattern.",
+      "text": "Select the figure from the options that can replace the question mark (?) and complete the given pattern. a. b. c. d.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-21_shift-2_english/q19_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-2_english/q19_opt_b.png",
         "c": "img/papers/2023_2023-07-21_shift-2_english/q19_opt_c.png",
         "d": "img/papers/2023_2023-07-21_shift-2_english/q19_opt_d.png"
@@ -415,12 +405,13 @@
       "correct_answer": "d",
       "explanation": "The logic followed in the given figure series is: Logic: 1. The symbol C moves diagonally and rotates 90º anticlockwise in the following figure. 2. The symbol P does not move anywhere and rotates 90 º anticlockwise in the following figure. 3. The symbol = appears and disappears in the following figure. From Figure (1) to (2): From Figure (2) to (3): From Figure (3) to (4): From Figure (4) to Answer Figure (5): Hence, the correct answer is \"Option (4)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure from the options that can replace the question mark (?) and complete the given pattern.",
+      "text_html": "Select the figure from the options that can replace the question mark (?) and complete the given pattern. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-21_shift-2_english/q19_question.png",
       "option_images": {
         "b": "img/papers/2023_2023-07-21_shift-2_english/q19_opt_b.png",
         "c": "img/papers/2023_2023-07-21_shift-2_english/q19_opt_c.png",
-        "d": "img/papers/2023_2023-07-21_shift-2_english/q19_opt_d.png"
+        "d": "img/papers/2023_2023-07-21_shift-2_english/q19_opt_d.png",
+        "a": "img/papers/2023_2023-07-21_shift-2_english/q19_opt_a.png"
       }
     },
     {
@@ -516,7 +507,7 @@
     {
       "id": 25,
       "section": "reasoning",
-      "text": "Select the option that is related to the fifth term In the same way as the second term is related to the first term and the fourth term is related to the third term. 121 : 12 :: 225 : 16 :: 441 : ?",
+      "text": "Select the option that is related to the fifth term In the same way as the second term is related to the first term and the fourth term is related to the third term. 121 : 12 :: 225 : 16 :: 441 : ? General Awareness",
       "options": {
         "a": "21",
         "b": "19",
@@ -529,7 +520,7 @@
       "correct_answer": "d",
       "explanation": "Given: 121 : 12 :: 225 : 16 :: 441 : ? Logic: First no. = (Second no. - 1)2 121 : 12 → ⇒ (12 - 1)2 ⇒ (11)2 = 121 225 : 16 → ⇒ (16 - 1)2 ⇒ (15)2 = 225 Similarly, for '441 : ?' → ⇒ 441 = (Y - 1)2 ⇒ (21)2 = (Y - 1)2 ⇒ (Y - 1) = 21 ⇒ Y = 22 Here, '441 : 22' is the correct pair. Hence, the correct answer is \"Option (4)\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the fifth term In the same way as the second term is related to the first term and the fourth term is related to the third term. 121 : 12 :: 225 : 16 :: 441 : ?"
+      "text_html": "Select the option that is related to the fifth term In the same way as the second term is related to the first term and the fourth term is related to the third term. 121 : 12 :: 225 : 16 :: 441 : ? General Awareness"
     },
     {
       "id": 26,
@@ -768,7 +759,7 @@
     {
       "id": 39,
       "section": "gk",
-      "text": "Match the columns. Column-A (Enzyme/Protein) Column-B (Role in DNA replication) i. Helicase Joins the 3' end of the new DNA fragment to the 5' end of the previous one ii. RNA primase Nucleotide polymerisation iii. DNA polymerase RNA primer synthesis iv. DNA ligase Opens up the DNA double helix",
+      "text": "Match the columns. Column-A (Enzyme/Protein) Column-B (Role in DNA replication) i. Helicase a. Joins the 3' end of the new DNA fragment to the 5' end of the previous one ii. RNA primase b. Nucleotide polymerisation iii. DNA polymerase c. RNA primer synthesis iv. DNA ligase d. Opens up the DNA double helix",
       "options": {
         "a": "i - a, ii - b, iii - c, iv - d",
         "b": "i - b, ii - a, iii - d, iv - c",
@@ -781,7 +772,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer isi - d, ii - c, iii - b, iv - a. Key Points The correct answer is option 3, i - d, ii - c, iii - b, iv - a. DNA ligase joins the 3' end of the new DNA fragment to the 5' end of the previous one, thus it plays a role in the joining of Okazaki fragments. RNA primase synthesizes a short RNA primer that provides a 3'-OH group for DNA polymerase to extend the new strand. DNA polymerase is responsible for nucleotide polymerization, which means it adds nucleotides to the 3'-OH end o",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Match the columns. Column-A (Enzyme/Protein) Column-B (Role in DNA replication) i. Helicase Joins the 3&#x27; end of the new DNA fragment to the 5&#x27; end of the previous one ii. RNA primase Nucleotide polymerisation iii. DNA polymerase RNA primer synthesis iv. DNA ligase Opens up the DNA double helix"
+      "text_html": "Match the columns. Column-A (Enzyme/Protein) Column-B (Role in DNA replication) i. Helicase a. Joins the 3&#x27; end of the new DNA fragment to the 5&#x27; end of the previous one ii. RNA primase b. Nucleotide polymerisation iii. DNA polymerase c. RNA primer synthesis iv. DNA ligase d. Opens up the DNA double helix"
     },
     {
       "id": 40,
@@ -966,7 +957,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "Identify the correct statement about Newlands’ law of octaves. (hydrogen) and ended at thorium which was the 56th element. (hydrogen) and ended at sodium. (hydrogen) and ended at aluminium. (hydrogen) and ended at thorium which was the 56th element.",
+      "text": "Identify the correct statement about Newlands’ law of octaves. (hydrogen) and ended at thorium which was the 56th element. (hydrogen) and ended at sodium. (hydrogen) and ended at aluminium. (hydrogen) and ended at thorium which was the 56th element. Quantitative Aptitude",
       "options": {
         "a": "He started with the element having the highest atomic mass",
         "b": "He started with the element having the lowest atomic mass",
@@ -979,7 +970,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is He started with the element having the lowest atomic mass (hydrogen) and ended with thorium which was the 56th element. Key Points Newlands' law of octaves is a periodic table arrangement where every eighth element has similar properties. Newlands started with the element having the lowest atomic mass (hydrogen) and ended with thorium which was the 56th element. Option 1 is incorrect as Newlands did not start with the highest atomic mass element. Option 2 is incorrect as Ne",
       "lucent_reference": "General Science — Lucent GK Chapter 1-3",
-      "text_html": "Identify the correct statement about Newlands’ law of octaves. (hydrogen) and ended at thorium which was the 56th element. (hydrogen) and ended at sodium. (hydrogen) and ended at aluminium. (hydrogen) and ended at thorium which was the 56th element."
+      "text_html": "Identify the correct statement about Newlands’ law of octaves. (hydrogen) and ended at thorium which was the 56th element. (hydrogen) and ended at sodium. (hydrogen) and ended at aluminium. (hydrogen) and ended at thorium which was the 56th element. Quantitative Aptitude"
     },
     {
       "id": 51,
@@ -1002,7 +993,7 @@
     {
       "id": 52,
       "section": "quant",
-      "text": "Simplify",
+      "text": "Simplify 264 −[142 −{75 + (38 − ​ + ​ )}] ( 4 5 4 11)",
       "options": {
         "a": "231",
         "b": "230",
@@ -1015,12 +1006,12 @@
       "correct_answer": "a",
       "explanation": "Calculation: ⇒ 264 - [ 142 - { 75 + (38 - 4)}] ⇒ 264 - [ 142 - { 75 + 34}] ⇒ 264 - [ 142 - 109] ⇒ 264 - 33 = 231 ∴ The correct option is1",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Simplify"
+      "text_html": "Simplify 264 −[142 −{75 + (38 − ​ + ​ )}] ( 4 5 4 11)"
     },
     {
       "id": 53,
       "section": "quant",
-      "text": "The chart shows the population of seven districts of National Capital Territory of Delhi. 264 −[142 −{75 + (38 − ​ + ​ )}] ( 4 5 4 11) If the total population of the seven districts is 150 crore, find the total population of A and D.",
+      "text": "The chart shows the population of seven districts of National Capital Territory of Delhi. If the total population of the seven districts is 150 crore, find the total population of A and D.",
       "options": {
         "a": "45 Crore",
         "b": "46 Crore",
@@ -1033,12 +1024,13 @@
       "correct_answer": "a",
       "explanation": "Calculation: A + D = 30% As per the question, 100 % = 150 So value of 30% = (150/100) × 30 = 45 crore ∴ The correct option is 1 264 −[142 −{75 + (38 − ​ + ​ )}] ( 4 5 4 11)",
       "lucent_reference": "Data Interpretation — Lucent Maths",
-      "text_html": "The chart shows the population of seven districts of National Capital Territory of Delhi. 264 −[142 −{75 + (38 − ​ + ​ )}] ( 4 5 4 11) If the total population of the seven districts is 150 crore, find the total population of A and D."
+      "text_html": "The chart shows the population of seven districts of National Capital Territory of Delhi. If the total population of the seven districts is 150 crore, find the total population of A and D.",
+      "question_image": "img/papers/2023_2023-07-21_shift-2_english/q53_question.png"
     },
     {
       "id": 54,
       "section": "quant",
-      "text": "Rice worth Rs. 126 per kg and Rs. 135 per kg are mixed with a third variety in the ratio of 1 ∶ 1 ∶ 2, If the mixture is worth Rs. 153 per kg, then the price of the third variety per kg (in Rs.) is:",
+      "text": "Rice worth Rs. 126 per kg and Rs. 135 per kg are mixed with a third variety in the ratio of 1 ∶ 1 ∶ 2, If the mixture is worth Rs. 153 per kg, then the price of the third variety per kg (in Rs.) is: Therefore, the correct answer is option 4. Additional Information Helium (He) is a noble gas and is the second most abundant element in the universe after hydrogen. It is used in cryogenics, welding, and as a coolant in nuclear reactors. Yttrium (Y) is a rare earth metal and is used in various applications such as lasers, superconductors, and as a component in alloys. rubidium (Rb) is a soft, silvery-white metal and is highly reactive. It is used in the production of photocells, as a catalyst in chemical reactions, and in atomic clocks. Xenon (Xe) is a noble gas and is used in various applications such as lighting, anesthesia, and in ion propulsion systems for spacecraft. It is also used in research as a contrast agent for medical imaging.",
       "options": {
         "a": "182.5",
         "b": "195.5",
@@ -1051,7 +1043,7 @@
       "correct_answer": "d",
       "explanation": "Given: Rice worth Rs. 126 per kg and Rs. 135 per kg are mixed with a third variety in the ratio of 1 ∶ 1 ∶ 2, If the mixture is worth Rs. 153 per kg Calculation: Let the price of the 3rd variety is x As per the question, ⇒ 126 + 135 + 2x = 153 × 4 ⇒ 261 + 2x = 612 ⇒ x = 175.5 ∴ The correct option is 4",
       "lucent_reference": "Ratio & Proportion — Lucent Maths",
-      "text_html": "Rice worth Rs. 126 per kg and Rs. 135 per kg are mixed with a third variety in the ratio of 1 ∶ 1 ∶ 2, If the mixture is worth Rs. 153 per kg, then the price of the third variety per kg (in Rs.) is:"
+      "text_html": "Rice worth Rs. 126 per kg and Rs. 135 per kg are mixed with a third variety in the ratio of 1 ∶ 1 ∶ 2, If the mixture is worth Rs. 153 per kg, then the price of the third variety per kg (in Rs.) is: Therefore, the correct answer is option 4. Additional Information Helium (He) is a noble gas and is the second most abundant element in the universe after hydrogen. It is used in cryogenics, welding, and as a coolant in nuclear reactors. Yttrium (Y) is a rare earth metal and is used in various applications such as lasers, superconductors, and as a component in alloys. rubidium (Rb) is a soft, silvery-white metal and is highly reactive. It is used in the production of photocells, as a catalyst in chemical reactions, and in atomic clocks. Xenon (Xe) is a noble gas and is used in various applications such as lighting, anesthesia, and in ion propulsion systems for spacecraft. It is also used in research as a contrast agent for medical imaging."
     },
     {
       "id": 55,
@@ -1074,7 +1066,7 @@
     {
       "id": 56,
       "section": "quant",
-      "text": "A person borrowed some money on simple interest. After 4 years. he returned of the money to the lender. What was the rate of interest?",
+      "text": "A person borrowed some money on simple interest. After 4 years. he returned of the money to the lender. What was the rate of interest? ​5 9",
       "options": {
         "a": "25% p.a.",
         "b": "10% p.a.",
@@ -1087,12 +1079,12 @@
       "correct_answer": "d",
       "explanation": "Given: A person borrowed some money on simple interest. After 4 years. he returned of the money to the lender. Formula used: Simple interest = P × R × T / 100 [ P = principal, R = rate of interest, T = time] Calculation: Let,R = rate of interest Principa is = P The simple interest got by the person is ⇒ 9P/5 - P = 4P/5 As per the formula, ⇒ 4P/5 = P × 4 × R / 100 ⇒ R = 20% ∴ The correct option is4",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "A person borrowed some money on simple interest. After 4 years. he returned of the money to the lender. What was the rate of interest?"
+      "text_html": "A person borrowed some money on simple interest. After 4 years. he returned of the money to the lender. What was the rate of interest? ​5 9"
     },
     {
       "id": 57,
       "section": "quant",
-      "text": "A policeman chasing a thief is 0.5 km behind the thief. The speed of thief is 80% of the speed of the policeman and policeman catches him in 12 minutes. What is the speed of the thief (in km/h)? ​5 9",
+      "text": "A policeman chasing a thief is 0.5 km behind the thief. The speed of thief is 80% of the speed of the policeman and policeman catches him in 12 minutes. What is the speed of the thief (in km/h)?",
       "options": {
         "a": "10",
         "b": "12.5",
@@ -1105,17 +1097,17 @@
       "correct_answer": "a",
       "explanation": "​5 9 Given: A policeman chasing a thief is 0.5 km behind the thief. The speed of thief is 80% of the speed of the policeman and policeman catches him in 12 minutes. Concept used: Distance = speed × time Calculation: Let the speed of policeman be x and thief is .8x Relative speed is ⇒(x -.8x) ×= .2x Distance covered in that time by the police is, ⇒ .2x × 12/60 = 0.5 ⇒ x = 12.5 So speed of thief is 12.5 × 0.8 = 10km/h ∴ The correct option is 1",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "A policeman chasing a thief is 0.5 km behind the thief. The speed of thief is 80% of the speed of the policeman and policeman catches him in 12 minutes. What is the speed of the thief (in km/h)? ​5 9"
+      "text_html": "A policeman chasing a thief is 0.5 km behind the thief. The speed of thief is 80% of the speed of the policeman and policeman catches him in 12 minutes. What is the speed of the thief (in km/h)?"
     },
     {
       "id": 58,
       "section": "quant",
-      "text": "An inlet pipe can fill an empty tank in hours while an outlet pipe drains a completely filled tank in hours. The tank is initially empty. and the two pipes are alternately opened for an hour each, till the tank is completely filled, starting with the inlet pipe. In how many hours will the tank be completely filled?",
+      "text": "An inlet pipe can fill an empty tank in hours while an outlet pipe drains a completely filled tank in hours. The tank is initially empty. and the two pipes are alternately opened for an hour each, till the tank is completely filled, starting with the inlet pipe. In how many hours will the tank be completely filled? b. c. d. 4 ​2 1 7 ​5 1 20 ​4 1 20 ​4 3 22 ​8 3",
       "options": {
-        "a": "24",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-21_shift-2_english/q58_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-2_english/q58_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-2_english/q58_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-2_english/q58_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1123,7 +1115,13 @@
       "correct_answer": "c",
       "explanation": "Given: An inlet pipe can fill an empty tank in hours while an outlet pipe drains a completely filled tank in hours. Concept used: 4 ​2 1 7 ​5 1 Efficiency = (Total work / Total time taken) Efficiency = work done in a single day Calculation:Time taken by A = 9/2 hours Time taken by B = 36/5 Capacity of tank = LCM(9/2, 36/5) = 36 units Efficiency of A = 36/(9/2) = 8 units Efficiency of B = 36/(36/5) = - 5 units tank filled in 2 hours = 8 - 5 = 3 units tank filled in 20 hours = 30 units and Please ",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "An inlet pipe can fill an empty tank in hours while an outlet pipe drains a completely filled tank in hours. The tank is initially empty. and the two pipes are alternately opened for an hour each, till the tank is completely filled, starting with the inlet pipe. In how many hours will the tank be completely filled?"
+      "text_html": "An inlet pipe can fill an empty tank in hours while an outlet pipe drains a completely filled tank in hours. The tank is initially empty. and the two pipes are alternately opened for an hour each, till the tank is completely filled, starting with the inlet pipe. In how many hours will the tank be completely filled? b. c. d. 4 ​2 1 7 ​5 1 20 ​4 1 20 ​4 3 22 ​8 3",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-21_shift-2_english/q58_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-2_english/q58_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-2_english/q58_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-2_english/q58_opt_d.png"
+      }
     },
     {
       "id": 59,
@@ -1166,10 +1164,10 @@
       "section": "quant",
       "text": "A works 5.4 times as fast as B, and A takes 22 days less than B to complete the job when each works alone. Calculate the number of days taken to complete the same job if A and B work together.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-21_shift-2_english/q61_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-2_english/q61_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-2_english/q61_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-2_english/q61_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1177,7 +1175,13 @@
       "correct_answer": "c",
       "explanation": "Given: A works 5.4 times as fast as B, and A takes 22 days less than B to complete the job when each works alone. Concept used: Efficiency = (Total work / Total time taken) Efficiency = work done in a single day Calculation: Time ratio of A : B = 1 : 5.4 Time ratio of A : B = 5 : 27 So A takes 5x days B takes 27x days As per the question, 27x - 5x = 22 ⇒ x = 1 So A takes 5 days and B takes 27 days So they together take, ⇒ (27 × 5) / 32 = days ∴ The correct option is3",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "A works 5.4 times as fast as B, and A takes 22 days less than B to complete the job when each works alone. Calculate the number of days taken to complete the same job if A and B work together."
+      "text_html": "A works 5.4 times as fast as B, and A takes 22 days less than B to complete the job when each works alone. Calculate the number of days taken to complete the same job if A and B work together.",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-21_shift-2_english/q61_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-2_english/q61_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-2_english/q61_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-2_english/q61_opt_d.png"
+      }
     },
     {
       "id": 62,
@@ -1200,7 +1204,7 @@
     {
       "id": 63,
       "section": "quant",
-      "text": "Amit can complete a piece of work in 5 hours; Jeevan and Paul together can complete It In 4 hours, while Amit and Paul together can complete It 4 ​4 1 4 ​ 16 3 4 ​ 32 7 4 ​ 32 5 In 3 hours. Approximately, how many hours will Jeevan alone take to complete the work (rounded off to the nearest integer)?",
+      "text": "Amit can complete a piece of work in 5 hours; Jeevan and Paul together can complete It In 4 hours, while Amit and Paul together can complete It In 3 hours. Approximately, how many hours will Jeevan alone take to complete the work (rounded off to the nearest integer)?",
       "options": {
         "a": "5",
         "b": "6",
@@ -1213,17 +1217,17 @@
       "correct_answer": "c",
       "explanation": "Given: Amit can complete a piece of work in 5 hours; Jeevan and Paul together can complete It In 4 hours, while Amit and Paul together can complete It In 3 hours. Concept used: Efficiency = (Total work / Total time taken) Efficiency = work done in a single day Calculation: Let total work is 60 units ( LCM of 3,4 and 5 and 18) The efficiency of Amit is 60 /5 = 12 units The efficiency of Jeevan and Paul together is 60 / 4 = 15 units The efficiency of Amit and Paul together is 60/3 = 20 units The e",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Amit can complete a piece of work in 5 hours; Jeevan and Paul together can complete It In 4 hours, while Amit and Paul together can complete It 4 ​4 1 4 ​ 16 3 4 ​ 32 7 4 ​ 32 5 In 3 hours. Approximately, how many hours will Jeevan alone take to complete the work (rounded off to the nearest integer)?"
+      "text_html": "Amit can complete a piece of work in 5 hours; Jeevan and Paul together can complete It In 4 hours, while Amit and Paul together can complete It In 3 hours. Approximately, how many hours will Jeevan alone take to complete the work (rounded off to the nearest integer)?"
     },
     {
       "id": 64,
       "section": "quant",
       "text": "What is the value of if, ?",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-21_shift-2_english/q64_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-2_english/q64_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-2_english/q64_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-2_english/q64_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1231,12 +1235,18 @@
       "correct_answer": "c",
       "explanation": "Calculation: ⇒ 2 - 5/a - 4 + 5/b + 6 + 5/c = 0 ⇒ 5/a - 5/b - 5/c = 4 ​ − ​ + ​ = 0 a 2a−5 b 4b−5 c 6c+5 ⇒ = 4/5",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "What is the value of if, ?"
+      "text_html": "What is the value of if, ?",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-21_shift-2_english/q64_opt_a.png",
+        "b": "img/papers/2023_2023-07-21_shift-2_english/q64_opt_b.png",
+        "c": "img/papers/2023_2023-07-21_shift-2_english/q64_opt_c.png",
+        "d": "img/papers/2023_2023-07-21_shift-2_english/q64_opt_d.png"
+      }
     },
     {
       "id": 65,
       "section": "quant",
-      "text": "The following bar diagram shows the number of students who opted for the different subjects in the year 2020 and 2021. ​ − ​ − ​ ( a 1 b 1 c 1) ​ − ​ + ​ = 0 a 2a−5 b 4b−5 c 6c+5 − ​5 8 ​5 2 ​5 4 − ​ 5 12 Out of all 5 subjects, what percentage (rounded up to two decimals) of students opted for Biology in 2021?",
+      "text": "The following bar diagram shows the number of students who opted for the different subjects in the year 2020 and 2021. Out of all 5 subjects, what percentage (rounded up to two decimals) of students opted for Biology in 2021?",
       "options": {
         "a": "23.14%",
         "b": "22.34%",
@@ -1249,7 +1259,7 @@
       "correct_answer": "c",
       "explanation": "Calculation: Total student is 2021 is 85 + 90 + 65 + 110 + 75 = 425 Biology opted by 90 students So required percentage, ⇒ (90/425) × 100 = 21.18% ∴ The correct option is 3",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "The following bar diagram shows the number of students who opted for the different subjects in the year 2020 and 2021. ​ − ​ − ​ ( a 1 b 1 c 1) ​ − ​ + ​ = 0 a 2a−5 b 4b−5 c 6c+5 − ​5 8 ​5 2 ​5 4 − ​ 5 12 Out of all 5 subjects, what percentage (rounded up to two decimals) of students opted for Biology in 2021?"
+      "text_html": "The following bar diagram shows the number of students who opted for the different subjects in the year 2020 and 2021. Out of all 5 subjects, what percentage (rounded up to two decimals) of students opted for Biology in 2021?"
     },
     {
       "id": 66,
@@ -1272,7 +1282,7 @@
     {
       "id": 67,
       "section": "quant",
-      "text": "If , what is the value of ?",
+      "text": "If , what is the value of ? x − ​ = 2 ​ ( x 1) 2 x + ​ ( 6 x61 )",
       "options": {
         "a": "1030",
         "b": "960",
@@ -1285,7 +1295,7 @@
       "correct_answer": "d",
       "explanation": "Calculation: As per the question, x - 1/x = 2√2 ⇒ (x - 1/x)2 = 8 ⇒ (x2 + 1/x2) = 10 Again, (x2 + 1/x2 )3= - 3(x2 + 1/x2 ) ⇒ 1000 - 30 = 970 ​ 8 59 x + ​ ( 6 x6 1 ) ∴ The correct option is4",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "If , what is the value of ?"
+      "text_html": "If , what is the value of ? x − ​ = 2 ​ ( x 1) 2 x + ​ ( 6 x61 )"
     },
     {
       "id": 68,
@@ -1308,7 +1318,7 @@
     {
       "id": 69,
       "section": "quant",
-      "text": "The perimeter of an Isosceles triangle Is 100 cm. If the base Is 36 cm, then find Its semi perimeter (in centimetres). x − ​ = 2 ​ ( x 1) 2 x + ​ ( 6 x61 )",
+      "text": "The perimeter of an Isosceles triangle Is 100 cm. If the base Is 36 cm, then find Its semi perimeter (in centimetres).",
       "options": {
         "a": "64",
         "b": "60",
@@ -1321,7 +1331,7 @@
       "correct_answer": "d",
       "explanation": "Given: The perimeter of an Isosceles triangle Is 100 cm. If the base Is 36 cm, Concept used: Semi perimeter = Perimeter / 2 Calculation: So the semi perimeter is 100 / 2 = 50 cm ∴ The correct option is 4",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "The perimeter of an Isosceles triangle Is 100 cm. If the base Is 36 cm, then find Its semi perimeter (in centimetres). x − ​ = 2 ​ ( x 1) 2 x + ​ ( 6 x61 )"
+      "text_html": "The perimeter of an Isosceles triangle Is 100 cm. If the base Is 36 cm, then find Its semi perimeter (in centimetres)."
     },
     {
       "id": 70,
@@ -1465,7 +1475,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is \"owns an expensive cell phone\". Key Points In the given sentence, the word \"owing\" is used incorrect. The word \"owing\" means not yet paid which does not match the context of the passage. The verb \"own\" needs to agree with the subject \"my friend\", which is third person singular. Therefore, the correct form of the verb is \"owns\". The word \"own\" means something belongs to a particular person. The use of \"is owing\" is incorrect and awkward in this context. Thus, the correct phr",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the most appropriate option that can substitute the underlined segment In the given sentence. If there is no need to substitute it, select ‘No substitution’. My friend is owing an expensive cell phone."
+      "text_html": "Select the most appropriate option that can substitute the underlined segment In the given sentence. If there is no need to substitute it, select ‘No substitution’. My friend is <strong><u>owing</u></strong> an expensive cell phone."
     },
     {
       "id": 78,
@@ -1537,12 +1547,12 @@
       "correct_answer": "b",
       "explanation": "The correct answer is \"Cheerful\". Key Points Let us understand the meaning of the given and the marked words: \"Genial\" means friendly and cheerful. Example: She had a genial personality and made everyone feel welcome. \"Cheerful\" means feeling happy; showing that you are happy. Example: You are looking very cheerful today. The synonym for \"genial\" is \"cheerful\". Hence, the correct answer is option 2. Additional Information Option 1, \"Optimistic\", means having a positive outlook on life. Option 3,",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate SYNONYM of the given word. Genial"
+      "text_html": "Select <strong><u>the</u></strong> most appropriate SYNONYM of the given word. Genial"
     },
     {
       "id": 82,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. became Sir Alexander Fleming. “Wherever I go, people thank me for saving their lives. I didn’t do anything; I Just found a remedy that was there.” most distinguished scientists of his time. had led to the great discovery, were honoured with a joint Nobel Prize.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. In 1944, he was honoured by King George VI with a Knighthood and became Sir Alexander Fleming.\nB. On receiving this great honour, Fleming said in his usual modest way, “Wherever I go, people thank me for saving their lives. I didn’t do anything; I Just found a remedy that was there.”\nC. Fleming became famous overnight and was regarded as one of the most distinguished scientists of his time.\nD. The next year, he and his fellow bacteriologists, whose combined efforts had led to the great discovery, were honoured with a joint Nobel Prize.",
       "options": {
         "a": "DBCA",
         "b": "ADBC",
@@ -1555,7 +1565,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is \"CADB.\" Key Points To connect the given sentence in a chronological order. We must find out the central theme of the passage. The central theme or the subject of the passage is \" the scientist named Fleming.\" Sentence C talks about Fleming becoming famous overnight and being regarded as one of the most distinguished scientists of his time. Later on, the sentence A mentions Fleming being honoured with a Knighthood by King George VI in 1944. Further, sentence D talks about Fl",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. became Sir Alexander Fleming. “Wherever I go, people thank me for saving their lives. I didn’t do anything; I Just found a remedy that was there.” most distinguished scientists of his time. had led to the great discovery, were honoured with a joint Nobel Prize.",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. In 1944, he was honoured by King George VI with a Knighthood and became Sir Alexander Fleming.<br>B. On receiving this great honour, Fleming said in his usual modest way, “Wherever I go, people thank me for saving their lives. I didn’t do anything; I Just found a remedy that was there.”<br>C. Fleming became famous overnight and was regarded as one of the most distinguished scientists of his time.<br>D. The next year, he and his fellow bacteriologists, whose combined efforts had led to the great discovery, were honoured with a joint Nobel Prize.",
       "question_image": "img/papers/2023_2023-07-21_shift-2_english/q82_question.png"
     },
     {
@@ -1574,7 +1584,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is \"Soaked.\" Key Points Let us understand the meaning of the given and the marked words: The word 'absorbed' means fully engrossed or deeply involved in something. Example: She was so absorbed in her book that she didn't notice the time passing. The word 'soaked' also means fully immersed or absorbed in something. Example: He was soaked in rain when he came home. Thus, it is clear that the word \"soaked\" is synonym of the word \"absorbed.\" Hence, the correct answer is option 2. ",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the given word. Absorbed"
+      "text_html": "Select the most appropriate synonym of the given word. <strong><u>Absorbed</u></strong>"
     },
     {
       "id": 84,
@@ -1651,7 +1661,7 @@
     {
       "id": 88,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. King was sitting alone in his beautiful chamber. almost by chance as, bare-limbed and pipe in hand, he was following the flock of the poor goat herd who had brought him up, and whose son he had always fancied himself to be. sorry at their departure, and had flung himself back with a deep sigh of relief on the soft cushions of his embroidered couch, lying there, wild- eyed and open-mouthed, like a brown woodland Faun, or some young animal of the forest newly snared by the hunters. ground, according to the ceremonious usage of the day, and had retired to the Great Hall of the Palace, to receive a few last lessons from the Professor of Etiquette; there being some of them who had still quite natural manners, which in a courtier is, I need hardly say, a very grave offence.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. It was the night before the day fixed for his coronation, and the young King was sitting alone in his beautiful chamber.\nB. And, indeed, it was the hunters who had found him, coming upon him almost by chance as, bare-limbed and pipe in hand, he was following the flock of the poor goat herd who had brought him up, and whose son he had always fancied himself to be.\nC. The lad - for he was only a lad, being but sixteen years of age - was not sorry at their departure, and had flung himself back with a deep sigh of relief on the soft cushions of his embroidered couch, lying there, wild- eyed and open-mouthed, like a brown woodland Faun, or some young animal of the forest newly snared by the hunters.\nD. His courtiers had all taken their leave of him, bowing their heads to the ground, according to the ceremonious usage of the day, and had retired to the Great Hall of the Palace, to receive a few last lessons from the Professor of Etiquette; there being some of them who had still quite natural manners, which in a courtier is, I need hardly say, a very grave offence.",
       "options": {
         "a": "ADCB",
         "b": "CBDA",
@@ -1664,10 +1674,8 @@
       "correct_answer": "a",
       "explanation": "The correct answer is \"ADCB.\" Key Points In the given jumbled sentence, the correct order will be \"ADCB.\" Sentence A sets the scene and introduces the young King in his chamber. Sentence D provides context about the courtiers leaving and their manners. Sentence C describes the young King's relief and his appearance on the couch. Sentence B provides background information about the young King's upbringing and how he was found. Hence, the correct answer is option 1.",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. King was sitting alone in his beautiful chamber. almost by chance as, bare-limbed and pipe in hand, he was following the flock of the poor goat herd who had brought him up, and whose son he had always fancied himself to be. sorry at their departure, and had flung himself back with a deep sigh of relief on the soft cushions of his embroidered couch, lying there, wild- eyed and open-mouthed, like a brown woodland Faun, or some young animal of the forest newly snared by the hunters. ground, according to the ceremonious usage of the day, and had retired to the Great Hall of the Palace, to receive a few last lessons from the Professor of Etiquette; there being some of them who had still quite natural manners, which in a courtier is, I need hardly say, a very grave offence.",
-      "option_images": {
-        "d": "img/papers/2023_2023-07-21_shift-2_english/q88_opt_d.png"
-      }
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. It was the night before the day fixed for his coronation, and the young King was sitting alone in his beautiful chamber.<br>B. And, indeed, it was the hunters who had found him, coming upon him almost by chance as, bare-limbed and pipe in hand, he was following the flock of the poor goat herd who had brought him up, and whose son he had always fancied himself to be.<br>C. The lad - for he was only a lad, being but sixteen years of age - was not sorry at their departure, and had flung himself back with a deep sigh of relief on the soft cushions of his embroidered couch, lying there, wild- eyed and open-mouthed, like a brown woodland Faun, or some young animal of the forest newly snared by the hunters.<br>D. His courtiers had all taken their leave of him, bowing their heads to the ground, according to the ceremonious usage of the day, and had retired to the Great Hall of the Palace, to receive a few last lessons from the Professor of Etiquette; there being some of them who had still quite natural manners, which in a courtier is, I need hardly say, a very grave offence.",
+      "question_image": "img/papers/2023_2023-07-21_shift-2_english/q88_question.png"
     },
     {
       "id": 89,
@@ -1721,7 +1729,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"Organised.\" Key Points Let us understand the meaning of the given and the marked words; The given word 'messy' means untidy or disorganized. Example: Her apartment was very messy. The antonym of 'messy' would be a word that means tidy or organized. \"Organized\" means something arranged in a systematic manner. Example: She oranizes her table very nicely. Thus, option 4 Organised is the most appropriate antonym as it means everything is in order and well arranged. Hence, the ",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate ANTONYM of the underlined word. Her room looks very messy"
+      "text_html": "Select the most appropriate ANTONYM of the underlined word. Her room looks very <strong><u>messy</u></strong>"
     },
     {
       "id": 92,
@@ -1775,7 +1783,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is \"extensive.\" Key Points Let us understand the meaning of the given and the marked words: \"Vast\" means something of a very great extent or quantity. Example: She has a vast knowledge of law. Synonym of \"vast\" is \"extensive\". \"Extensive\" means covering a large area. Example: The construction project required extensive planning and resources. From the above explanation, it is clear that the word \" extensive\" is the synonym of the word \"vast.\" Hence, the correct answer is optio",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate synonym of the underlined word. After my first visit to Boston, I spent almost every winter in the North. Once l went on a visit to a New England village with its frozen lakes and vast snow fields."
+      "text_html": "Select <strong><u>the</u></strong> most appropriate synonym of the underlined word. After my first visit to Boston, I spent almost every winter in the North. Once l went on a visit to a New England village with its frozen lakes and vast snow fields."
     },
     {
       "id": 95,

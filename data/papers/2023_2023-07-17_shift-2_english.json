@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "'A + B' means 'A is the sister of B'. 'A - B' means 'A is the brother of B'. 'A × B' means 'A is the father of B'. 'A ÷ B' means 'A is the wife of B'. If A + B - C ÷ D × E - F, then which of the following statements is NOT correct?",
+      "text": "'A + B' means 'A is the sister of B'. 'A - B' means 'A is the brother of B'. 'A × B' means 'A is the father of B'. 'A ÷ B' means 'A is the wife of B'. If A + B - C ÷ D × E - F, then which of the following statements is NOT correct? Salesman",
       "options": {
         "a": "C is the mother of F.",
         "b": "E is the brother of B.",
@@ -56,12 +56,12 @@
       "correct_answer": "b",
       "explanation": "A is Symbol + - × ÷ Meaning Sister Brother Father Wife to B A + B - C ÷ D × E - F → A is sister of B, B is brother of C, C is wife of D, D is father of E, E is brother of F. By using the symbols in the table given below, we can draw the following family tree: 1. C is the mother of F → True 2. E is the brother of B → False (E is son of D) 3. A is the sister of the wife of D → True 4. A is the sister of C → True Hence, ‘E is the brother of B’ is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "&#x27;A + B&#x27; means &#x27;A is the sister of B&#x27;. &#x27;A - B&#x27; means &#x27;A is the brother of B&#x27;. &#x27;A × B&#x27; means &#x27;A is the father of B&#x27;. &#x27;A ÷ B&#x27; means &#x27;A is the wife of B&#x27;. If A + B - C ÷ D × E - F, then which of the following statements is NOT correct?"
+      "text_html": "&#x27;A + B&#x27; means &#x27;A is the sister of B&#x27;. &#x27;A - B&#x27; means &#x27;A is the brother of B&#x27;. &#x27;A × B&#x27; means &#x27;A is the father of B&#x27;. &#x27;A ÷ B&#x27; means &#x27;A is the wife of B&#x27;. If A + B - C ÷ D × E - F, then which of the following statements is NOT correct? Salesman"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (85, 24, 133) (97, 36, 145)",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (85, 24, 133) (97, 36, 145) Salvage E is the brother of B → False (E is son of D)",
       "options": {
         "a": "(79, 18, 127)",
         "b": "(71, 15, 124)",
@@ -74,12 +74,12 @@
       "correct_answer": "a",
       "explanation": "The logic followed here is: Logic: First number - 61 = Second number and Second number + 109 = Third number (85, 24, 133) → 85 - 61 = 24 and 24 + 109 = 133 (97, 36, 145) → 97 - 61 = 36 and 36 + 109 = 145 Similarly, (79, 18, 127) → 79 - 61 = 18 and 18 + 109 = 127 Hence, '(79, 18, 127) ' is the correct answer.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (85, 24, 133) (97, 36, 145)"
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (85, 24, 133) (97, 36, 145) Salvage E is the brother of B → False (E is son of D)"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "In a certain code language, if 'PDU' is written as '40' and 'HXO' is written as '34', how will 'BMW' be written in the same code language?",
+      "text": "In a certain code language, if 'PDU' is written as '40' and 'HXO' is written as '34', how will 'BMW' be written in the same code language? Salinity A is the sister of the wife of D → True",
       "options": {
         "a": "28",
         "b": "36",
@@ -92,12 +92,12 @@
       "correct_answer": "c",
       "explanation": "The logic followed here is: Similarly, Hence, '43' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "In a certain code language, if &#x27;PDU&#x27; is written as &#x27;40&#x27; and &#x27;HXO&#x27; is written as &#x27;34&#x27;, how will &#x27;BMW&#x27; be written in the same code language?"
+      "text_html": "In a certain code language, if &#x27;PDU&#x27; is written as &#x27;40&#x27; and &#x27;HXO&#x27; is written as &#x27;34&#x27;, how will &#x27;BMW&#x27; be written in the same code language? Salinity A is the sister of the wife of D → True"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Which two signs should be interchanged to make the given equation correct? 625 ÷ 25 + 7 × 318 - 112 = 381",
+      "text": "Which two signs should be interchanged to make the given equation correct? 625 ÷ 25 + 7 × 318 - 112 = 381 Salary A is the sister of C → True Hence, ‘E is the brother of B’ is the correct answer.",
       "options": {
         "a": "-and +",
         "b": "÷ and +",
@@ -110,12 +110,12 @@
       "correct_answer": "d",
       "explanation": "1. - and + 625 ÷ 25 - 7 × 318 + 112 = 381 ⇒ 25 - 7 × 318 + 112 = 381 ⇒ 25 - 2226 + 112 = 381 ⇒ 137 - 2226 = 381 ⇒ -2089 ≠ 381 2. ÷ and + 625 + 25 ÷ 7 × 318 - 112 = 381 ⇒ 625 + 3.57 × 318 - 112 = 381 ⇒ 625 + 1135.26 - 112 = 381 ⇒ 1760.26 - 112 = 381 ⇒ 1648.26 ≠ 381 3. ÷ and - 625 - 25 + 7 × 318 ÷ 112 = 381 ⇒ 625 - 25 + 7 × 2.83 = 381 ⇒ 625 - 25 + 19.81 = 381 ⇒ 644.81 - 25 = 381 ⇒ 619.81 ≠ 381 4. + and × 625 ÷ 25 × 7 + 318 - 112 = 381 ⇒ 25 × 7 + 318 - 112 = 381 ⇒ 175 + 318 - 112 = 381 ⇒ 493 - 112 ",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which two signs should be interchanged to make the given equation correct? 625 ÷ 25 + 7 × 318 - 112 = 381"
+      "text_html": "Which two signs should be interchanged to make the given equation correct? 625 ÷ 25 + 7 × 318 - 112 = 381 Salary A is the sister of C → True Hence, ‘E is the brother of B’ is the correct answer."
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Which number should replace the question mark (?) in the following number series? 512, 508, 500, 496, ?, 484",
+      "text": "Which number should replace the question mark (?) in the following number series? 512, 508, 500, 496, ?, 484 Salmon",
       "options": {
         "a": "480",
         "b": "484",
@@ -128,7 +128,8 @@
       "correct_answer": "c",
       "explanation": "The logic followed here is: Hence, '488' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which number should replace the question mark (?) in the following number series? 512, 508, 500, 496, ?, 484"
+      "text_html": "Which number should replace the question mark (?) in the following number series? 512, 508, 500, 496, ?, 484 Salmon",
+      "question_image": "img/papers/2023_2023-07-17_shift-2_english/q5_question.png"
     },
     {
       "id": 6,
@@ -138,7 +139,7 @@
         "a": "img/papers/2023_2023-07-17_shift-2_english/q6_opt_a.png",
         "b": "img/papers/2023_2023-07-17_shift-2_english/q6_opt_b.png",
         "c": "img/papers/2023_2023-07-17_shift-2_english/q6_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-17_shift-2_english/q6_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -151,7 +152,8 @@
       "option_images": {
         "a": "img/papers/2023_2023-07-17_shift-2_english/q6_opt_a.png",
         "b": "img/papers/2023_2023-07-17_shift-2_english/q6_opt_b.png",
-        "c": "img/papers/2023_2023-07-17_shift-2_english/q6_opt_c.png"
+        "c": "img/papers/2023_2023-07-17_shift-2_english/q6_opt_c.png",
+        "d": "img/papers/2023_2023-07-17_shift-2_english/q6_opt_d.png"
       }
     },
     {
@@ -224,7 +226,8 @@
       "correct_answer": "b",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For ' ' element → Element is alternately darkened and shifting clockwise direction. 2) For ' ' element → Decreasing in each box starting with 4 to none subsequently 3) 2) For ' ' element → No change Final series is Hence, ‘option - (2)’ is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will come in place of the question mark (?) in the following figure series."
+      "text_html": "Select the figure that will come in place of the question mark (?) in the following figure series.",
+      "question_image": "img/papers/2023_2023-07-17_shift-2_english/q10_question.png"
     },
     {
       "id": 11,
@@ -265,7 +268,7 @@
     {
       "id": 13,
       "section": "reasoning",
-      "text": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure:",
+      "text": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure: d.",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
         "b": "[Image/Figure option — refer to original paper PDF]",
@@ -278,7 +281,7 @@
       "correct_answer": "c",
       "explanation": "The correct mirror image of the given figure when mirror is placed at MN is as shown below: Hence, the correct answer is \"Option - (3)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure:",
+      "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure: d.",
       "question_image": "img/papers/2023_2023-07-17_shift-2_english/q13_question.png",
       "option_images": {
         "d": "img/papers/2023_2023-07-17_shift-2_english/q13_opt_d.png"
@@ -305,10 +308,10 @@
     {
       "id": 16,
       "section": "reasoning",
-      "text": "Select the option figure in which the given figure is embedded. (Rotation is NOT allowed.)",
+      "text": "Select the option figure in which the given figure is embedded. (Rotation is NOT allowed.) a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-17_shift-2_english/q16_opt_a.png",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "b": "img/papers/2023_2023-07-17_shift-2_english/q16_opt_b.png",
         "c": "img/papers/2023_2023-07-17_shift-2_english/q16_opt_c.png",
         "d": "img/papers/2023_2023-07-17_shift-2_english/q16_opt_d.png"
       },
@@ -318,12 +321,13 @@
       "correct_answer": "d",
       "explanation": "Given: The image must not to be rotated Hence, the correct answer is \"Option - (4)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option figure in which the given figure is embedded. (Rotation is NOT allowed.)",
+      "text_html": "Select the option figure in which the given figure is embedded. (Rotation is NOT allowed.) a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-17_shift-2_english/q16_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-17_shift-2_english/q16_opt_a.png",
         "c": "img/papers/2023_2023-07-17_shift-2_english/q16_opt_c.png",
-        "d": "img/papers/2023_2023-07-17_shift-2_english/q16_opt_d.png"
+        "d": "img/papers/2023_2023-07-17_shift-2_english/q16_opt_d.png",
+        "b": "img/papers/2023_2023-07-17_shift-2_english/q16_opt_b.png"
       }
     },
     {
@@ -347,12 +351,12 @@
     {
       "id": 18,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given figure when the mirror is placed at PQ as shown below.",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at PQ as shown below. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-17_shift-2_english/q18_opt_a.png",
         "b": "img/papers/2023_2023-07-17_shift-2_english/q18_opt_b.png",
         "c": "img/papers/2023_2023-07-17_shift-2_english/q18_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-17_shift-2_english/q18_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -360,23 +364,24 @@
       "correct_answer": "b",
       "explanation": "The correct mirror image of the given combination when mirror is placed at PQ is as shown below: Detailed Explanation: The line PQ is the mirror The word \"RUVSYN\" the mirror image should be flipped horizontally instead of vertically ⇒ Option 1 is eliminated. The word \"RUVSYN\" the third letter is \"V\". So, the mirror image should be \" \" ⇒ Option 3 is eliminated.. The word \"RUVSYN\" the fifth letter is \"Y\". So, the mirror image should be \" \" ⇒ Option 4 is eliminated. Hence, the correct answer is \"Op",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at PQ as shown below.",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at PQ as shown below. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-17_shift-2_english/q18_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-17_shift-2_english/q18_opt_a.png",
         "b": "img/papers/2023_2023-07-17_shift-2_english/q18_opt_b.png",
-        "c": "img/papers/2023_2023-07-17_shift-2_english/q18_opt_c.png"
+        "c": "img/papers/2023_2023-07-17_shift-2_english/q18_opt_c.png",
+        "d": "img/papers/2023_2023-07-17_shift-2_english/q18_opt_d.png"
       }
     },
     {
       "id": 19,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given figure when the mirror is placed at AB.",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at AB. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-17_shift-2_english/q19_opt_a.png",
         "b": "img/papers/2023_2023-07-17_shift-2_english/q19_opt_b.png",
         "c": "img/papers/2023_2023-07-17_shift-2_english/q19_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-17_shift-2_english/q19_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -384,12 +389,13 @@
       "correct_answer": "b",
       "explanation": "The correct mirror image of the given figure when mirror is placed at AB is as shown below: Hence, the correct answer is \"Option - (2)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at AB.",
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at AB. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-17_shift-2_english/q19_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-17_shift-2_english/q19_opt_a.png",
         "b": "img/papers/2023_2023-07-17_shift-2_english/q19_opt_b.png",
-        "c": "img/papers/2023_2023-07-17_shift-2_english/q19_opt_c.png"
+        "c": "img/papers/2023_2023-07-17_shift-2_english/q19_opt_c.png",
+        "d": "img/papers/2023_2023-07-17_shift-2_english/q19_opt_d.png"
       }
     },
     {
@@ -485,7 +491,7 @@
     {
       "id": 25,
       "section": "reasoning",
-      "text": "Which of the following terms will replace the question mark (?) in the given series? MPKL, NRLN, OTMP, PVNR, ?",
+      "text": "Which of the following terms will replace the question mark (?) in the given series? MPKL, NRLN, OTMP, PVNR, ? General Awareness",
       "options": {
         "a": "QXOT",
         "b": "QXPT",
@@ -498,7 +504,7 @@
       "correct_answer": "a",
       "explanation": "Logic : (1) and (2) are alternately added to the position value according to English alphabetic series. So, Hence, \"QXOT \" is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which of the following terms will replace the question mark (?) in the given series? MPKL, NRLN, OTMP, PVNR, ?"
+      "text_html": "Which of the following terms will replace the question mark (?) in the given series? MPKL, NRLN, OTMP, PVNR, ? General Awareness"
     },
     {
       "id": 26,
@@ -575,7 +581,7 @@
     {
       "id": 30,
       "section": "gk",
-      "text": "An annual statement of the estimated receipts and expenditure of the government over the fiscal year is known as ____________.",
+      "text": "An annual statement of the estimated receipts and expenditure of the government over the fiscal year is known as ____________. Kalesar National Park Haryana 2003 Leopard, Goral, Chital, Sambar",
       "options": {
         "a": "Income sheet",
         "b": "Plan",
@@ -588,7 +594,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is Budget. Key Points Budget: An annual statement of the estimated receipts and expenditure of the government over the fiscal year (April - March in India). It outlines the intended revenue collection and spending. Plan Expenditure: Money the government spends on developmental activities. Non-Plan Expenditure: Money the government spends on obligatory services like defense, salaries, etc. Budget Surplus: It exists when the government's revenue exceeds its expenditures. This is",
       "lucent_reference": "Economics — Lucent GK Chapter 17-18",
-      "text_html": "An annual statement of the estimated receipts and expenditure of the government over the fiscal year is known as ____________."
+      "text_html": "An annual statement of the estimated receipts and expenditure of the government over the fiscal year is known as ____________. Kalesar National Park Haryana 2003 Leopard, Goral, Chital, Sambar"
     },
     {
       "id": 31,
@@ -845,7 +851,7 @@
     {
       "id": 45,
       "section": "gk",
-      "text": "Seismograph is used to measure:",
+      "text": "Seismograph is used to measure: 2017 agriculture, education, health, infrastructure, and governance",
       "options": {
         "a": "rain precipitation",
         "b": "underground water level",
@@ -858,7 +864,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is Earthquakes. Key Points Plate Tectonics: Seismographs can provide indirect evidence supporting the theory of plate tectonics. By recording earthquake patterns and magnitudes around the world, they help illustrate the world’s tectonic plate boundaries where earthquakes are common. Epicenter and Focus of Earthquakes: Seismographs play a crucial role in locating the epicenter (geographical location directly above the focus on the surface) and the focus (actual location within ",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Seismograph is used to measure:"
+      "text_html": "Seismograph is used to measure: 2017 agriculture, education, health, infrastructure, and governance"
     },
     {
       "id": 46,
@@ -935,7 +941,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "What was the function of an officer called Samaharta?",
+      "text": "What was the function of an officer called Samaharta? Quantitative Aptitude",
       "options": {
         "a": "Reserve the state treasury",
         "b": "Tax assessment",
@@ -948,7 +954,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is Tax assessment.The Samaharta: Key Points The Samaharta was one of the most important executive officials in the Mauryan administration. His primary responsibility was to oversee the collection of taxes from all types of sources. Most of the superintendents, or adhayakshas, who were responsible for running various economic departments, functioned under his orders. He played a crucial role in the revenue system of the Mauryan empire. Additional Information Aspect Details Role",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "What was the function of an officer called Samaharta?"
+      "text_html": "What was the function of an officer called Samaharta? Quantitative Aptitude"
     },
     {
       "id": 51,
@@ -1002,12 +1008,13 @@
       "correct_answer": "c",
       "explanation": "Calculation: ⇒ 100% = 2500 ⇒ 1% = 25 Laptops sold by company A = 40% = 40 × 25 = 1000 Laptops sold by company C = 8% = 8 × 25 = 200 Difference between the sale of laptops of company A and C = 1000 - 200 = 800 ∴ The correct answer is 800.",
       "lucent_reference": "Data Interpretation — Lucent Maths",
-      "text_html": "The following pie chart shows the monthly sale of laptops of five companies A, B, C, D and E in a store. If 2,500 laptops were sold by the store in a month, then what is the difference between the number of laptops sold of Company A and that of Company C?"
+      "text_html": "The following pie chart shows the monthly sale of laptops of five companies A, B, C, D and E in a store. If 2,500 laptops were sold by the store in a month, then what is the difference between the number of laptops sold of Company A and that of Company C?",
+      "question_image": "img/papers/2023_2023-07-17_shift-2_english/q53_question.png"
     },
     {
       "id": 54,
       "section": "quant",
-      "text": "If , then is equal to:",
+      "text": "If , then is equal to: a + ​ = a 1 7 a + 5 ​ a51",
       "options": {
         "a": "15127",
         "b": "13127",
@@ -1020,17 +1027,17 @@
       "correct_answer": "a",
       "explanation": "Given: Formula used: (a + 1/a) = P ; then (a2 + 1/a2) = P2 - 2 (a3 + 1/a3 ) = P3 - 3P = (a2 + 1/a2) × (a3 + 1/a3) - (a + 1/a) a + ​ = a 1 7 a + 5 ​ a5 1 Calculation: a + (1/a) = 7 ⇒ (a2 + 1/a2 ) = (7)2 - 2 = 49 - 2 = 47 ⇒ (a3 + 1/a3 ) = (7)3 - (3 × 7) = 343 - 21 = 322 a5 + (1/a5) = (a2 + 1/a2 ) × (a3 + 1/a3 ) - (a + 1/a) ⇒ 47 × 322 - 7 ⇒ 15134 - 7 = 15127 ∴ The correct answer is 15127.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "If , then is equal to:"
+      "text_html": "If , then is equal to: a + ​ = a 1 7 a + 5 ​ a51"
     },
     {
       "id": 55,
       "section": "quant",
-      "text": "Find the value of cos 47° sec 133° + sin 44° cosec 136°.",
+      "text": "Find the value of cos 47° sec 133° + sin 44° cosec 136°. a. ​2 1",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "1",
-        "c": "0",
-        "d": "1"
+        "a": "img/papers/2023_2023-07-17_shift-2_english/q55_opt_a.png",
+        "b": "img/papers/2023_2023-07-17_shift-2_english/q55_opt_b.png",
+        "c": "img/papers/2023_2023-07-17_shift-2_english/q55_opt_c.png",
+        "d": "img/papers/2023_2023-07-17_shift-2_english/q55_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1038,12 +1045,18 @@
       "correct_answer": "c",
       "explanation": "Formula used: sec (180° - θ) = - sec θ cosec (180° - θ) = cosec θ cos θ × sec θ = 1 ; sin θ × cosec θ = 1 Calculation: cos 47° sec 133° + sin 44° cosec 136° ⇒ cos 47° × sec (180° - 47) + sin 44° cosec (180 ° - 44°) ⇒ cos 47° × (- sec 47°) + sin 44° × (cosec 44°) ⇒ -1 + 1 = 0 ∴ The correct answer is 0.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "Find the value of cos 47° sec 133° + sin 44° cosec 136°."
+      "text_html": "Find the value of cos 47° sec 133° + sin 44° cosec 136°. a. ​2 1",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-17_shift-2_english/q55_opt_a.png",
+        "b": "img/papers/2023_2023-07-17_shift-2_english/q55_opt_b.png",
+        "c": "img/papers/2023_2023-07-17_shift-2_english/q55_opt_c.png",
+        "d": "img/papers/2023_2023-07-17_shift-2_english/q55_opt_d.png"
+      }
     },
     {
       "id": 56,
       "section": "quant",
-      "text": "A, B and C run simultaneously, starting from a point, around a circular track of length 1200 m, at respective speeds of 2 m/s, 4 m/s and 6 m/s. A and B run in the same direction, while C runs in the opposite direction to the other two. After how much time will they meet for the first time? a + ​ = a 1 7 a + 5 ​ a51 ​2 1",
+      "text": "A, B and C run simultaneously, starting from a point, around a circular track of length 1200 m, at respective speeds of 2 m/s, 4 m/s and 6 m/s. A and B run in the same direction, while C runs in the opposite direction to the other two. After how much time will they meet for the first time?",
       "options": {
         "a": "10 minutes",
         "b": "9 minutes",
@@ -1056,7 +1069,7 @@
       "correct_answer": "a",
       "explanation": "Given: Total track length = 1200 m Speed of A = 2 m/s ; speed of B = 4 m/s Speed of C = 6 m/s Formula used: Distance = relative speed × time Calculation: Relative speed of A and B = (4 - 2) = 2 m/s Relative speed of B and C = (6 + 4) = 10 m/s Relative speed of A and C = (6 + 2) = 8 m/s Time taken by A and B = 1200/2 = 600 sec Time taken by B and C = 1200/10 = 120 sec Time taken by A and C = 1200/8 = 150 sec A, B and C will meet at = L.C.M {600,120, 150} = 600 sec = 600/60 = 10 minutes ∴ The corr",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "A, B and C run simultaneously, starting from a point, around a circular track of length 1200 m, at respective speeds of 2 m/s, 4 m/s and 6 m/s. A and B run in the same direction, while C runs in the opposite direction to the other two. After how much time will they meet for the first time? a + ​ = a 1 7 a + 5 ​ a51 ​2 1"
+      "text_html": "A, B and C run simultaneously, starting from a point, around a circular track of length 1200 m, at respective speeds of 2 m/s, 4 m/s and 6 m/s. A and B run in the same direction, while C runs in the opposite direction to the other two. After how much time will they meet for the first time?"
     },
     {
       "id": 57,
@@ -1115,12 +1128,12 @@
     {
       "id": 60,
       "section": "quant",
-      "text": "A,B and C can do a piece of work in 30 days, 40 days and 50 days, respectively. Beginning with A, if A, B and C do the work alternatively then in how many days will the work be finished?",
+      "text": "A,B and C can do a piece of work in 30 days, 40 days and 50 days, respectively. Beginning with A, if A, B and C do the work alternatively then in how many days will the work be finished? a. b. d. 38 ​ 12 1 36 ​ 12 1 39 ​ 12 1",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "36",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-17_shift-2_english/q60_opt_a.png",
+        "b": "img/papers/2023_2023-07-17_shift-2_english/q60_opt_b.png",
+        "c": "img/papers/2023_2023-07-17_shift-2_english/q60_opt_c.png",
+        "d": "img/papers/2023_2023-07-17_shift-2_english/q60_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1128,7 +1141,13 @@
       "correct_answer": "a",
       "explanation": "Given: A can do a piece of work = 30 days B can do a piece of work = 40 days C can do a piece of work = 50 days Formula used: Total work = efficiency × time Calculation: Efficiency Person Time Total work 20 A 30 600 15 B 40 12 C 50 According to the question: ⇒ (20 + 15 + 12) = 47 units = 3 days ⇒ 47 × 12 = 564 units = 3 × 12 = 36 days ⇒ (564 + 20 + 15) = 599 units = 38 days Total work = 600 units = 38 + (1/12) = 38 days. ∴ The correct answer is 38 days.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "A,B and C can do a piece of work in 30 days, 40 days and 50 days, respectively. Beginning with A, if A, B and C do the work alternatively then in how many days will the work be finished?"
+      "text_html": "A,B and C can do a piece of work in 30 days, 40 days and 50 days, respectively. Beginning with A, if A, B and C do the work alternatively then in how many days will the work be finished? a. b. d. 38 ​ 12 1 36 ​ 12 1 39 ​ 12 1",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-17_shift-2_english/q60_opt_a.png",
+        "b": "img/papers/2023_2023-07-17_shift-2_english/q60_opt_b.png",
+        "c": "img/papers/2023_2023-07-17_shift-2_english/q60_opt_c.png",
+        "d": "img/papers/2023_2023-07-17_shift-2_english/q60_opt_d.png"
+      }
     },
     {
       "id": 61,
@@ -1151,7 +1170,7 @@
     {
       "id": 62,
       "section": "quant",
-      "text": "In a bag containing red, green and blue pens, the ratio of red, blue and green pens, in the given order, was 7 ∶ 4 ∶ 9. If the total number of pens in the bag was 320, how many of them were red? 38 ​ 12 1 36 ​ 12 1 39 ​ 12 1",
+      "text": "In a bag containing red, green and blue pens, the ratio of red, blue and green pens, in the given order, was 7 ∶ 4 ∶ 9. If the total number of pens in the bag was 320, how many of them were red?",
       "options": {
         "a": "112",
         "b": "105",
@@ -1164,7 +1183,7 @@
       "correct_answer": "a",
       "explanation": "Given: Red pens : blue pens : green pens = 7 : 4 : 9 Total number of pens = 320 Calculation: Red pens : blue pens : green pens = 7 : 4 : 9 ⇒ 20 units = 320 pens ⇒ 1 unit = 16 pen Red pen = 7 units = 16 × 7 = 112 pens ∴ The correct answer is 112 pens.",
       "lucent_reference": "Ratio & Proportion — Lucent Maths",
-      "text_html": "In a bag containing red, green and blue pens, the ratio of red, blue and green pens, in the given order, was 7 ∶ 4 ∶ 9. If the total number of pens in the bag was 320, how many of them were red? 38 ​ 12 1 36 ​ 12 1 39 ​ 12 1"
+      "text_html": "In a bag containing red, green and blue pens, the ratio of red, blue and green pens, in the given order, was 7 ∶ 4 ∶ 9. If the total number of pens in the bag was 320, how many of them were red?"
     },
     {
       "id": 63,
@@ -1187,7 +1206,7 @@
     {
       "id": 64,
       "section": "quant",
-      "text": "An arc of length 23.1 cm subtends an 18° angle at the centre. What is the area of the circle? [Use ]",
+      "text": "An arc of length 23.1 cm subtends an 18° angle at the centre. What is the area of the circle? [Use ] π = ​ 7 22",
       "options": {
         "a": "16978.50 cm2",
         "b": "16988.50 cm2",
@@ -1200,12 +1219,12 @@
       "correct_answer": "a",
       "explanation": "Given: Length of an arc = 23.1 cm Angle subtended on center by arc = 18° Formula used: Length of an arc = (2 × π × R × θ)/360 Area of circle = π × R2 Where, R = radius Calculation: Length of an arc = (2 × π × R × θ)/360 ⇒ 23.1 = (2 × 22 × R × 18)/(360 × 7) ⇒ 23.1 = (22 × R )/(10 × 7) ⇒ R = (2.1 × 70)/2 = 73.5 cm Area of circle = π × R2 ⇒ (22/7) × 73.5 × 73.5 ⇒ 22 × 10.5 × 73.5 ⇒ 16978.50 cm2 ∴ The correct answer is 16978.50 cm2.",
       "lucent_reference": "Mensuration & Geometry — Lucent Maths Ch. 15-18",
-      "text_html": "An arc of length 23.1 cm subtends an 18° angle at the centre. What is the area of the circle? [Use ]"
+      "text_html": "An arc of length 23.1 cm subtends an 18° angle at the centre. What is the area of the circle? [Use ] π = ​ 7 22"
     },
     {
       "id": 65,
       "section": "quant",
-      "text": "Study the given table and answer the question that follows. The table shows the number of candidates who appeared (App), qualified (Qual) and selected (Sel) in a competitive examination from four states Delhi, Goa, Karnataka, and Maharashtra over the years 2012 to 2016. -0.5) π = ​ 7 22 Years Delhi Goa Karnataka Maharashtra App Qual Sel App Qual Sel App Qual Sel App Qual Sel 2012 8000 850 94 7800 810 82 7500 720 78 8200 680 85 2013 4800 500 48 7500 800 65 5600 620 85 6800 600 70 2014 9500 850 90 8800 920 86 7000 650 70 7800 720 84 2015 9000 800 70 7200 850 75 8500 950 80 5700 485 60 2016 7500 640 82 7400 560 70 4800 400 48 6500 525 65 The number of candidates selected from Maharashtra during the period under review is approximately what percentage of the number selected from Delhi during this period?",
+      "text": "Study the given table and answer the question that follows. The table shows the number of candidates who appeared (App), qualified (Qual) and selected (Sel) in a competitive examination from four states Delhi, Goa, Karnataka, and Maharashtra over the years 2012 to 2016. -0.5) Years Delhi Goa Karnataka Maharashtra App Qual Sel App Qual Sel App Qual Sel App Qual Sel 2012 8000 850 94 7800 810 82 7500 720 78 8200 680 85 2013 4800 500 48 7500 800 65 5600 620 85 6800 600 70 2014 9500 850 90 8800 920 86 7000 650 70 7800 720 84 2015 9000 800 70 7200 850 75 8500 950 80 5700 485 60 2016 7500 640 82 7400 560 70 4800 400 48 6500 525 65 The number of candidates selected from Maharashtra during the period under review is approximately what percentage of the number selected from Delhi during this period?",
       "options": {
         "a": "96.79%",
         "b": "92.79%",
@@ -1218,16 +1237,16 @@
       "correct_answer": "d",
       "explanation": "Calculation: Total selected from Delhi = 94 + 48 + 90 + 70 + 82 = 384 Total selected from Maharastra = 85 + 70 + 84 + 60 + 65 = 364 Required percentage = (364 × 100)/384 = 94.79% ∴ The correct answer is 94.79%.",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "Study the given table and answer the question that follows. The table shows the number of candidates who appeared (App), qualified (Qual) and selected (Sel) in a competitive examination from four states Delhi, Goa, Karnataka, and Maharashtra over the years 2012 to 2016. -0.5) π = ​ 7 22 Years Delhi Goa Karnataka Maharashtra App Qual Sel App Qual Sel App Qual Sel App Qual Sel 2012 8000 850 94 7800 810 82 7500 720 78 8200 680 85 2013 4800 500 48 7500 800 65 5600 620 85 6800 600 70 2014 9500 850 90 8800 920 86 7000 650 70 7800 720 84 2015 9000 800 70 7200 850 75 8500 950 80 5700 485 60 2016 7500 640 82 7400 560 70 4800 400 48 6500 525 65 The number of candidates selected from Maharashtra during the period under review is approximately what percentage of the number selected from Delhi during this period?"
+      "text_html": "Study the given table and answer the question that follows. The table shows the number of candidates who appeared (App), qualified (Qual) and selected (Sel) in a competitive examination from four states Delhi, Goa, Karnataka, and Maharashtra over the years<table class=\"question-table\"><thead><tr><th>Col 1</th><th>Col 2</th><th>Col 3</th><th>Col 4</th><th>Col 5</th><th>Col 6</th><th>Col 7</th><th>Col 8</th><th>Col 9</th><th>Col 10</th><th>Col 11</th><th>Col 12</th><th>Col 13</th></tr></thead><tbody><tr><td>2012</td><td>8000</td><td>850</td><td>94</td><td>7800</td><td>810</td><td>82</td><td>7500</td><td>720</td><td>78</td><td>8200</td><td>680</td><td>85</td></tr><tr><td>2013</td><td>4800</td><td>500</td><td>48</td><td>7500</td><td>800</td><td>65</td><td>5600</td><td>620</td><td>85</td><td>6800</td><td>600</td><td>70</td></tr><tr><td>2014</td><td>9500</td><td>850</td><td>90</td><td>8800</td><td>920</td><td>86</td><td>7000</td><td>650</td><td>70</td><td>7800</td><td>720</td><td>84</td></tr><tr><td>2015</td><td>9000</td><td>800</td><td>70</td><td>7200</td><td>850</td><td>75</td><td>8500</td><td>950</td><td>80</td><td>5700</td><td>485</td><td>60</td></tr><tr><td>2016</td><td>7500</td><td>640</td><td>82</td><td>7400</td><td>560</td><td>70</td><td>4800</td><td>400</td><td>48</td><td>6500</td><td>525</td><td>65</td></tr></tbody></table><br>The number of candidates selected from Maharashtra during the period under review is approximately what percentage of the number selected from Delhi during this period?"
     },
     {
       "id": 66,
       "section": "quant",
-      "text": "If tan + sec = x, then find x. 6 π ​6 π ​ √3 1 ​ √3 −1",
+      "text": "If tan + sec = x, then find x. b. c. 6 π ​6 π ​ √3 1 ​ √3 −1 d. ​ √3 2",
       "options": {
-        "a": "√3",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-17_shift-2_english/q66_opt_a.png",
+        "b": "img/papers/2023_2023-07-17_shift-2_english/q66_opt_b.png",
+        "c": "img/papers/2023_2023-07-17_shift-2_english/q66_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -1236,7 +1255,12 @@
       "correct_answer": "a",
       "explanation": "Given: tan + sec = x Formula used: Tan 30° = 1/√3 Sec 30° = 2/√3 Calculation: tan π/6 + sec π/6 = x ​6 π ​6 π ⇒ tan 30° + sec 30° = x ⇒ 1/√3 + 2/√3 = x ⇒ x = 3/√3 = √3 ∴ The correct answer is √3.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If tan + sec = x, then find x. 6 π ​6 π ​ √3 1 ​ √3 −1"
+      "text_html": "If tan + sec = x, then find x. b. c. 6 π ​6 π ​ √3 1 ​ √3 −1 d. ​ √3 2",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-17_shift-2_english/q66_opt_a.png",
+        "b": "img/papers/2023_2023-07-17_shift-2_english/q66_opt_b.png",
+        "c": "img/papers/2023_2023-07-17_shift-2_english/q66_opt_c.png"
+      }
     },
     {
       "id": 67,
@@ -1259,12 +1283,12 @@
     {
       "id": 68,
       "section": "quant",
-      "text": "15 men can complete a work in 25 days, and 25 women can complete the same work in 40 days. If all 15 men and 25 women work together, in how many days will the work get completed? days days days days",
+      "text": "15 men can complete a work in 25 days, and 25 women can complete the same work in 40 days. If all 15 men and 25 women work together, in how many days will the work get completed? a. days b. days c. days d. days 15 ​ 13 5 10 ​ 13 5 15 ​ 12 5 15 ​ 13 4",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-17_shift-2_english/q68_opt_a.png",
+        "b": "img/papers/2023_2023-07-17_shift-2_english/q68_opt_b.png",
+        "c": "img/papers/2023_2023-07-17_shift-2_english/q68_opt_c.png",
+        "d": "img/papers/2023_2023-07-17_shift-2_english/q68_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1272,12 +1296,18 @@
       "correct_answer": "a",
       "explanation": "Given: 15 men can complete a work = 25 days 25 women can complete the same work = 40 days Formula used: Total work = efficiency × time Calculation: Let the efficiency of a man = M The efficiency of a woman = W According to the question: ⇒ 15 × M × 25 = 25 × W × 40 ⇒ M/W = 40/15 = 8/3 Total work = efficiency × time ⇒ 25 × 3 × 40 = 3000 Time taken to complete the work if 15 men and 25 women work together ⇒ 3000/{(15 × 8) + (25 × 3)} = 3000/(120 + 75) ⇒ 3000/195 = days ∴ The correct answer is days.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "15 men can complete a work in 25 days, and 25 women can complete the same work in 40 days. If all 15 men and 25 women work together, in how many days will the work get completed? days days days days"
+      "text_html": "15 men can complete a work in 25 days, and 25 women can complete the same work in 40 days. If all 15 men and 25 women work together, in how many days will the work get completed? a. days b. days c. days d. days 15 ​ 13 5 10 ​ 13 5 15 ​ 12 5 15 ​ 13 4",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-17_shift-2_english/q68_opt_a.png",
+        "b": "img/papers/2023_2023-07-17_shift-2_english/q68_opt_b.png",
+        "c": "img/papers/2023_2023-07-17_shift-2_english/q68_opt_c.png",
+        "d": "img/papers/2023_2023-07-17_shift-2_english/q68_opt_d.png"
+      }
     },
     {
       "id": 69,
       "section": "quant",
-      "text": "Suhani pays tax at the rate of 30% on her entire income of Rs. 90,000 and Ritika pays tax at the rate of 40% on her entire income of Rs. y. If the overall tax rate on their combined income comes to 37%, then what is the value of y? ​ √3 2 15 ​ 13 5 10 ​ 13 5 15 ​ 12 5 15 ​ 13 4",
+      "text": "Suhani pays tax at the rate of 30% on her entire income of Rs. 90,000 and Ritika pays tax at the rate of 40% on her entire income of Rs. y. If the overall tax rate on their combined income comes to 37%, then what is the value of y?",
       "options": {
         "a": "Rs. 2,04,000",
         "b": "Rs 2,16,000",
@@ -1290,7 +1320,7 @@
       "correct_answer": "d",
       "explanation": "Given: 15 ​ 13 5 15 ​ 13 5 Suhani tax rate = 30% Suhani income = Rs.90000 Ritika tax rate = 40% Calculation: According to the question: ⇒ (90000 × 30%) + (y × 40%) = (90000 + y) × 37% ⇒ 27000 + y × 40% = 33,300 + y × 37% ⇒ y × 3% = (33300 - 27000) ⇒ y = (6300 × 100)/3 ⇒ y = 210000 ∴ The correct answer is 210000.",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "Suhani pays tax at the rate of 30% on her entire income of Rs. 90,000 and Ritika pays tax at the rate of 40% on her entire income of Rs. y. If the overall tax rate on their combined income comes to 37%, then what is the value of y? ​ √3 2 15 ​ 13 5 10 ​ 13 5 15 ​ 12 5 15 ​ 13 4"
+      "text_html": "Suhani pays tax at the rate of 30% on her entire income of Rs. 90,000 and Ritika pays tax at the rate of 40% on her entire income of Rs. y. If the overall tax rate on their combined income comes to 37%, then what is the value of y?"
     },
     {
       "id": 70,
@@ -1313,7 +1343,7 @@
     {
       "id": 71,
       "section": "quant",
-      "text": "Simplify,",
+      "text": "Simplify, ​ x −2x+1 2 x −2x +1 4 2",
       "options": {
         "a": "x2 - 2x + 1",
         "b": "x2 + 2x + 2",
@@ -1326,12 +1356,12 @@
       "correct_answer": "c",
       "explanation": "Formula used: (a + b)2 = a2 + b2 + 2ab (a2 - b2) = (a + b) × (a - b) Calculation: ⇒ {(x2)2 + 1 - 2 × (x2) × 1}/(x - 1)2 ⇒ (x2 - 1)2/(x - 1)2 ⇒ {(x + 1)2(x - 1)2}/(x - 1)2 ⇒ (x + 1)2 = x2 + 2x + 1 ∴ The correct option is 3.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Simplify,"
+      "text_html": "Simplify, ​ x −2x+1 2 x −2x +1 4 2"
     },
     {
       "id": 72,
       "section": "quant",
-      "text": "If = √6, and x > 1, what is the value of ?",
+      "text": "If = √6, and x > 1, what is the value of ? (x − ​) x 1 (x − 8 ​) x8 1",
       "options": {
         "a": "1024√15",
         "b": "992√15",
@@ -1344,7 +1374,7 @@
       "correct_answer": "b",
       "explanation": "Given: ​ x −2x+1 2 x −2x +1 4 2 x - (1/x) = √6 Formula used: x8 - (1/x8) = {x4 + (1/x4)} × {x2 + (1/x2)} × {x + (1/x)} × {x - (1/x)} Calculation: x - (1/x) = √6 x2 + (1/x2) = (√6)2 + 2 = 8 x4 + (1/x4) = (8)2 - 2 = 62 x + (1/x) = √{(√6)2 + 4} = √10 x8 - (1/x8) = {x4 + (1/x4)} × {x2 + (1/x2)} × {x + (1/x)} × {x - (1/x)} ⇒ 62 × 8 × √10 × √6 = 496 × 2 × √15 = 992√15 ∴ The correct answer is 992 √15.",
       "lucent_reference": "Algebra — Lucent Maths",
-      "text_html": "If = √6, and x &gt; 1, what is the value of ?"
+      "text_html": "If = √6, and x &gt; 1, what is the value of ? (x − ​) x 1 (x − 8 ​) x8 1"
     },
     {
       "id": 73,
@@ -1369,10 +1399,10 @@
       "section": "quant",
       "text": "If Sin θ = , find the value of tan θ - Cot θ.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-17_shift-2_english/q74_opt_a.png",
+        "b": "img/papers/2023_2023-07-17_shift-2_english/q74_opt_b.png",
+        "c": "img/papers/2023_2023-07-17_shift-2_english/q74_opt_c.png",
+        "d": "img/papers/2023_2023-07-17_shift-2_english/q74_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1380,12 +1410,19 @@
       "correct_answer": "c",
       "explanation": "Given: Sin θ = 4/5 Formula used: tan θ = P/B ; cot θ = B/P By Pythagorean theorem: ⇒ H2 = P2 + B2 Where, P = perpendicular ; B = base ; H = hypotenuse Calculation: Sin θ = 4/5 = P/H By Pythagorean theorem: ⇒ H2 = P2 + B2 ⇒ 52 = 42 + B2 ⇒ B2 = 52 - 42 ⇒ B = √(25 - 16) = √9 ⇒ B = 3 tan θ - Cot θ ⇒ (P/B) - (B/P) ⇒ (4/3) - (3/4) = (16 - 9)/12 ⇒ 7/12 ∴ The correct answer is 7/12.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If Sin θ = , find the value of tan θ - Cot θ."
+      "text_html": "If Sin θ = , find the value of tan θ - Cot θ.",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-17_shift-2_english/q74_opt_a.png",
+        "b": "img/papers/2023_2023-07-17_shift-2_english/q74_opt_b.png",
+        "c": "img/papers/2023_2023-07-17_shift-2_english/q74_opt_c.png",
+        "d": "img/papers/2023_2023-07-17_shift-2_english/q74_opt_d.png"
+      },
+      "question_image": "img/papers/2023_2023-07-17_shift-2_english/q74_question.png"
     },
     {
       "id": 75,
       "section": "quant",
-      "text": "Ram sells a suitcase to Mohan at a 20% profit. Mohan sells it to Shyam at a 40% profit. If Shyam pays Rs. 1,430 for it, then the price at which Ram bought it is: ​5 4 ​ 12 5 ​9 7 ​ 12 7 ​8 7",
+      "text": "Ram sells a suitcase to Mohan at a 20% profit. Mohan sells it to Shyam at a 40% profit. If Shyam pays Rs. 1,430 for it, then the price at which Ram bought it is:",
       "options": {
         "a": "Rs. 875",
         "b": "Rs. 870",
@@ -1398,7 +1435,7 @@
       "correct_answer": "d",
       "explanation": "Given: Ram sells a suitcase to Mohan at a profit = 20% Mohan sells a suitcase to Shivam at a profit = 40% Shivam pays to Mohan = Rs.1430 Concept used: P% profit = C.P : S.P = 100 : (100 + P) Where, C.P = cost price ; S.P = selling price Calculation: Let Ram buy the suitcase = 100x Ram sells a suitcase to Mohan = 100x × (100 + 20)% = 120x Mohan sells it to Shivam = 120x × (100 + 40)% = 168x According to the question: ⇒ 168x = Rs.1430 ⇒ x = 1430/168 = 715/84 ⇒ 100x = (715 × 100)/84 = Rs.851.19 ∴ T",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "Ram sells a suitcase to Mohan at a 20% profit. Mohan sells it to Shyam at a 40% profit. If Shyam pays Rs. 1,430 for it, then the price at which Ram bought it is: ​5 4 ​ 12 5 ​9 7 ​ 12 7 ​8 7"
+      "text_html": "Ram sells a suitcase to Mohan at a 20% profit. Mohan sells it to Shyam at a 40% profit. If Shyam pays Rs. 1,430 for it, then the price at which Ram bought it is:"
     },
     {
       "id": 76,
@@ -1470,7 +1507,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is: Active Key Points Indolent means lazy or inactive. (आलसी या निष्क्रिय) For example- He was indolent and spent the entire day lounging on the couch. Marked option Active means energetic or engaged in action. (ऊर्जावान या कार्य में संलग्न) For example- Shima was active all day and completed all her tasks. So, it is clear that 'Active' is the most appropriate antonym for 'Indolent.' Therefore, option 3 is the correct answer. Additional Information Lazy means moving slowly or ",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate antonym of the given word. Indolent"
+      "text_html": "Select the most appropriate antonym of the given word. <strong><u>Indolent</u></strong>"
     },
     {
       "id": 80,
@@ -1488,7 +1525,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is: concepts of liberty Key Points The sentence talks about how the Indian independence movement aimed to establish specific goals for an independent India. The goals were \"conceptions of freedom and social welfare\". These goals resulted in the creation of Fundamental Rights and Directive Principles. The word \"conceptions\" can be replaced with \"concepts\" without changing the meaning of the sentence. \"Liberty\" is a synonym for \"freedom\", so \"concepts of liberty\" is an appropria",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the most appropriate option that can substitute the underlined segment in the given sentence. The Indian independence movement sought to establish the conceptions of freedom and social welfare as the goals of an independent Indian state, resulting in Fundamental Rights and Directive Principles."
+      "text_html": "Select <strong><u>the</u></strong> most appropriate option that can substitute the underlined segment in the given sentence. The Indian independence movement sought to establish the conceptions of freedom and social welfare as the goals of an independent Indian state, resulting in Fundamental Rights and Directive Principles."
     },
     {
       "id": 81,
@@ -1686,7 +1723,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is: Loyal Key Points Traitor means a person who is not loyal to his/her country, friends, etc. (देश, मित्र आदि से ग़द्दारी करने वाला; देशद्रोही, मित्रद्रोही, ग़द्दार) For example-Griffin called Bonner a traitor, a snitch and a spy. Marked option Loyal means a firm resistance to any temptation to desert or betray. (त्यागने या विश्वासघात करने के किसी भी प्रलोभन का दृढ़ प्रतिरोध) For example-His loyal wife stood by him throughout his trial and imprisonment. So, it is clear that t",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the most appropriate ANTONYM of the given word in the following sentence. Traitor"
+      "text_html": "Select the most appropriate ANTONYM of the given word <strong><u>in</u></strong> the following sentence. Traitor"
     },
     {
       "id": 92,
@@ -1740,12 +1777,12 @@
       "correct_answer": "b",
       "explanation": "The correct answer is: Privileged Key Points Disadvantage means a condition or situation that causes problems, especially one that causes something or someone to be less successful than other things or people. (प्रतिकूल बात, घाटे की बात, सफलता या उन्‍नति में बाधक) For example- Your lack of a degree was a disadvantage to you. Marked option Privileged means having special rights or advantages. (विशेष अधिकार या लाभ होना) For example- I feel very privileged and honoured to have received this award. ",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Select the most appropriate ANTONYM of the underlined words in the given sentence. Developed countries are at a disadvantage to have access to modern science and technologies."
+      "text_html": "Select the most appropriate ANTONYM of the underlined words in the given sentence. Developed countries are at a <strong><u>disadvantage</u></strong> to have access to modern science and technologies."
     },
     {
       "id": 95,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. inseparable companion Patroclus. Agamemnon in the Trojan War. and the Nereid Thetis.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. According to Homer, Achilles was brought up by his mother at Phthia with his inseparable companion Patroclus.\nB. Achilles was the bravest, handsomest and greatest warrior of the army of Agamemnon in the Trojan War.\nC. Later non - Homeric tales suggest that Patroclus was Achilles' kinsman or lover.\nD. Achilles, in Greek mythology, is the son of the mortal Peleus, king of the Myrmidons, and the Nereid Thetis.",
       "options": {
         "a": "ABCD",
         "b": "DBAC",
@@ -1758,7 +1795,7 @@
       "correct_answer": "b",
       "explanation": "The correct sequence is: DBAC Key Points The paragraph is about Achilles in Greek mythology and his background. Let's arrange the sentences in the correct order: Sentence D introduces the character of Achilles and his parentage. So, it should be the starting sentence. Sentence B highlights Achilles' characteristics and his role in the Trojan War. Sentence A gives background information on Achilles' upbringing. Sentence C mentions a non-Homeric tale about Achilles and Patroclus' relationship. Thi",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. inseparable companion Patroclus. Agamemnon in the Trojan War. and the Nereid Thetis.",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. According to Homer, Achilles was brought up by his mother at Phthia with his inseparable companion Patroclus.<br>B. Achilles was the bravest, handsomest and greatest warrior of the army of Agamemnon in the Trojan War.<br>C. Later non - Homeric tales suggest that Patroclus was Achilles&#x27; kinsman or lover.<br>D. Achilles, in Greek mythology, is the son of the mortal Peleus, king of the Myrmidons, and the Nereid Thetis.",
       "question_image": "img/papers/2023_2023-07-17_shift-2_english/q95_question.png"
     },
     {
@@ -1836,7 +1873,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Ambition is a vital ingredient for success. Without ambition to push us, we will not be (1) _______ of great achievements. We all need that special something (2) _______ ourselves to give us the willpower to reach a higher goal (3) _______ we imagine ourselves capable (4) _______. Yet, ambition, (5) _______ money and fire, is a good servant, but a bad master.\n\nSelect the most appropriate option to fill in blank number 5. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Ambition is a vital ingredient for success. Without ambition to push us, we will not be (1) _______ of great achievements. We all need that special something (2) _______ ourselves to give us the willpower to reach a higher goal (3) _______ we imagine ourselves capable (4) _______. Yet, ambition, (5) _______ money and fire, is a good servant, but a bad master.\n\nSelect the most appropriate option to fill in blank number 5. Answers Answer: b",
       "options": {
         "a": "as",
         "b": "like",
@@ -1849,7 +1886,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is \"like.\" Key Points \"Like\" is the appropriate word to use in this context to show a comparison between two things. \"As\" is used to show a cause-and-effect relationship or to introduce a clause with a verb. \"Such\" is used to introduce a clause that describes a specific characteristic or quality. \"Similarly\" is used to show a comparison between two things, but it is often used to connect entire sentences rather than just one word. Therefore, the correct answer is \"Option 2\". A",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Ambition is a vital ingredient for success. Without ambition to push us, we will not be (1) _______ of great achievements. We all need that special something (2) _______ ourselves to give us the willpower to reach a higher goal (3) _______ we imagine ourselves capable (4) _______. Yet, ambition, (5) _______ money and fire, is a good servant, but a bad master.<br><br><br>Select the most appropriate option to fill in blank number 5. Answers"
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Ambition is a vital ingredient for success. Without ambition to push us, we will not be (1) _______ of great achievements. We all need that special something (2) _______ ourselves to give us the willpower to reach a higher goal (3) _______ we imagine ourselves capable (4) _______. Yet, ambition, (5) _______ money and fire, is a good servant, but a bad master.<br><br><br>Select the most appropriate option to fill in blank number 5. Answers Answer: b"
     }
   ],
   "pdf_path": "question_papers/2023/2023-07-17_shift-2_english.pdf"

@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Weight : Pounds :: Height : ?",
+      "text": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Weight : Pounds :: Height : ? Believe Decline",
       "options": {
         "a": "Dozen",
         "b": "Metres",
@@ -56,12 +56,12 @@
       "correct_answer": "b",
       "explanation": "Given: Weight : Pounds → Pounds is a measurement unit of weight. Similarly, Height : Metres→ Metres is a measurement unit of height. Here, 'Height : Metres' is the correct pair. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Weight : Pounds :: Height : ?"
+      "text_html": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Weight : Pounds :: Height : ? Believe Decline"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Select the correct combination of mathematical signs that can sequentially replace the * signs and balance the given equation. 55 * 63 * 9 * 8 * 3 = 38",
+      "text": "Select the correct combination of mathematical signs that can sequentially replace the * signs and balance the given equation. 55 * 63 * 9 * 8 * 3 = 38 Breathe Decouple",
       "options": {
         "a": "÷, ×, -, +",
         "b": "×, ÷, +, -",
@@ -74,12 +74,12 @@
       "correct_answer": "d",
       "explanation": "Here, we use the BODMAS table given below: Given: ⇒ 55 * 63 * 9 * 8 * 3 = 38 (1) ÷, ×, -, + ⇒ 55 * 63 * 9 * 8 * 3 = 38 After putting the signs: ⇒ 55 ÷ 63 × 9 - 8 + 3 = 38 Apply BODMAS rule: ⇒ 0.873 × 9 - 8 + 3 ⇒ 7.857 - 8 + 3 ⇒ 10.857 - 8 = 2.857 Here, the equation is not satisfied. (2) ×, ÷, +, - ⇒ 55 * 63 * 9 * 8 * 3 = 38 After putting the signs: ⇒ 55 × 63 ÷ 9 + 8 - 3 = 38 Apply BODMAS rule: ⇒ 55 × 7 + 8 - 3 ⇒ 385 + 8 - 3 ⇒ 393 - 3 = 390 Here, the equation is not satisfied. (3) +, -, ×, ÷ ⇒ 55",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the correct combination of mathematical signs that can sequentially replace the * signs and balance the given equation. 55 * 63 * 9 * 8 * 3 = 38"
+      "text_html": "Select the correct combination of mathematical signs that can sequentially replace the * signs and balance the given equation. 55 * 63 * 9 * 8 * 3 = 38 Breathe Decouple"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs except one. Find that odd number pair.",
+      "text": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs except one. Find that odd number pair. Bereave Decrease",
       "options": {
         "a": "81: 19",
         "b": "121 : 23",
@@ -92,12 +92,12 @@
       "correct_answer": "d",
       "explanation": "Logic: First no. = [(Second no. - 1) ÷ 2]2 Checking all the given options: (1) 81 : 19 → ⇒ [(19 - 1) ÷ 2]2 ⇒ ( 18 ÷ 2)2 ⇒ (9)2 = 81 (2) 121 : 23 → ⇒ [(23 - 1) ÷ 2]2 ⇒ ( 22 ÷ 2)2 ⇒ (11)2 = 121 (3) 1 : 3 → ⇒ [(3 - 1) ÷ 2]2 ⇒ ( 2 ÷ 2)2 ⇒ (1)2 = 1 (4) 64 : 9 → ⇒ (9 - 1)2 ⇒ (8)2 = 64 Here, in '64 : 9' different logic is followed. Hence, the correct answer is \"Option (4)\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs except one. Find that odd number pair."
+      "text_html": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs except one. Find that odd number pair. Bereave Decrease"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "F is C’s son. C is the only daughter of B. D is A’s only son-in-law. B is C’s father. A is B's wife. How is D related to F?",
+      "text": "F is C’s son. C is the only daughter of B. D is A’s only son-in-law. B is C’s father. A is B's wife. How is D related to F? Blight Decorate",
       "options": {
         "a": "Brother-in-law",
         "b": "Father",
@@ -110,7 +110,7 @@
       "correct_answer": "b",
       "explanation": "Preparing the family tree diagram by using the following symbol: As per the given information: 1. F is C’s son and C is the only daughter of B. 2. B is C’s father and A is B's wife. 3. D is A’s only son-in-law. Here, D is the father of F. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "F is C’s son. C is the only daughter of B. D is A’s only son-in-law. B is C’s father. A is B&#x27;s wife. How is D related to F?"
+      "text_html": "F is C’s son. C is the only daughter of B. D is A’s only son-in-law. B is C’s father. A is B&#x27;s wife. How is D related to F? Blight Decorate"
     },
     {
       "id": 5,
@@ -129,23 +129,17 @@
       "explanation": "The mirror image of the given figure is: Hence, the correct answer is \"Option (1)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure:",
-      "question_image": "img/papers/2023_2023-07-18_shift-2_english/q5_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-18_shift-2_english/q5_opt_a.png",
-        "b": "img/papers/2023_2023-07-18_shift-2_english/q5_opt_b.png",
-        "c": "img/papers/2023_2023-07-18_shift-2_english/q5_opt_c.png",
-        "d": "img/papers/2023_2023-07-18_shift-2_english/q5_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-18_shift-2_english/q5_question.png"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "Three statements are given followed by three conclusions numbered I, Il and lII. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.\n\nStatements:\nAll fruits are wines.\nSome wines are juices.\nAll juices are alcohols.\n\nConclusions:\nI. Some alcohols are juices. Il. Some wines are alcohols.\nIII. Some wines are fruits.",
+      "text": "Three statements are given followed by three conclusions numbered I, Il and lII. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.\n\nStatements:\nAll fruits are wines.\nSome wines are juices.\nAll juices are alcohols.\n\nConclusions:\nI. Some alcohols are juices. Il. Some wines are alcohols.\nIII. Some wines are fruits. Banter Decode",
       "options": {
-        "a": "Only conclusions I and Il follow",
-        "b": "All conclusions follow",
-        "c": "Only conclusions I and Ill follow",
-        "d": "Only conclusions Il and Ill follow"
+        "a": "1, 6, 4, 5, 2, 3",
+        "b": "1, 4, 6, 2, 5, 3",
+        "c": "1, 6, 4, 2, 5, 3",
+        "d": "1, 6, 5, 4, 2, 3"
       },
       "marks": 2,
       "negative": 0.5,
@@ -153,7 +147,7 @@
       "correct_answer": "b",
       "explanation": "Statements: All fruits are wines. Some wines are juices. All juices are alcohols. The Venn diagram as per the given statements: Conclusions: I. Some alcohols are juices. → Follow (All juices are alcohols, which means some alcohols are juices is definitely true) Il. Some wines are alcohols. → Follow (Some wines are juices, and All juices are alcohols, which means some wines are alcohols is definitely true) III. Some wines are fruits. → Follow (All fruits are wines, which means some wines are frui",
       "lucent_reference": "Syllogism — Lucent: Reasoning",
-      "text_html": "Three statements are given followed by three conclusions numbered I, Il and lII. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>All fruits are wines.<br>Some wines are juices.<br>All juices are alcohols.<br><br><br><strong>Conclusions:</strong><br>I. Some alcohols are juices. Il. Some wines are alcohols.<br>III. Some wines are fruits."
+      "text_html": "Three statements are given followed by three conclusions numbered I, Il and lII. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>All fruits are wines.<br>Some wines are juices.<br>All juices are alcohols.<br><br><br><strong>Conclusions:</strong><br>I. Some alcohols are juices. Il. Some wines are alcohols.<br>III. Some wines are fruits. Banter Decode"
     },
     {
       "id": 7,
@@ -176,11 +170,11 @@
     {
       "id": 8,
       "section": "reasoning",
-      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "text": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-18_shift-2_english/q8_opt_a.png",
         "b": "img/papers/2023_2023-07-18_shift-2_english/q8_opt_b.png",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "c": "img/papers/2023_2023-07-18_shift-2_english/q8_opt_c.png",
         "d": "img/papers/2023_2023-07-18_shift-2_english/q8_opt_d.png"
       },
       "marks": 2,
@@ -189,12 +183,13 @@
       "correct_answer": "b",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): One triangle increases. From Figure (2) to (3): One triangle increases. From Figure (3) to (4): One triangle increases. From Figure (4) to Answer Figure (5): One triangle increases. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+      "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-18_shift-2_english/q8_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-18_shift-2_english/q8_opt_a.png",
         "b": "img/papers/2023_2023-07-18_shift-2_english/q8_opt_b.png",
-        "d": "img/papers/2023_2023-07-18_shift-2_english/q8_opt_d.png"
+        "d": "img/papers/2023_2023-07-18_shift-2_english/q8_opt_d.png",
+        "c": "img/papers/2023_2023-07-18_shift-2_english/q8_opt_c.png"
       }
     },
     {
@@ -254,10 +249,10 @@
     {
       "id": 13,
       "section": "reasoning",
-      "text": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-18_shift-2_english/q13_opt_a.png",
-        "b": "[Image/Figure option — refer to original paper PDF]",
+        "b": "img/papers/2023_2023-07-18_shift-2_english/q13_opt_b.png",
         "c": "img/papers/2023_2023-07-18_shift-2_english/q13_opt_c.png",
         "d": "img/papers/2023_2023-07-18_shift-2_english/q13_opt_d.png"
       },
@@ -267,12 +262,13 @@
       "correct_answer": "b",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols move as shown below. From Figure (2) to (3): The symbols move as shown below. . From Figure (3) to (4): The symbols move as shown below. From Figure (4) to Answer Figure (5): The symbols move as shown below. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text_html": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-18_shift-2_english/q13_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-18_shift-2_english/q13_opt_a.png",
         "c": "img/papers/2023_2023-07-18_shift-2_english/q13_opt_c.png",
-        "d": "img/papers/2023_2023-07-18_shift-2_english/q13_opt_d.png"
+        "d": "img/papers/2023_2023-07-18_shift-2_english/q13_opt_d.png",
+        "b": "img/papers/2023_2023-07-18_shift-2_english/q13_opt_b.png"
       }
     },
     {
@@ -291,7 +287,8 @@
       "correct_answer": "c",
       "explanation": "Given: 49, 54, 44, 59, ?, 64, 34 The logic followed in the given series is: Logic: 'Doble series' Here, '39' is the missing term. Hence, the correct answer is \"Option (3)\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which number should replace the question mark (?) in the following number series? 49, 54, 44, 59, ?, 64, 34"
+      "text_html": "Which number should replace the question mark (?) in the following number series? 49, 54, 44, 59, ?, 64, 34",
+      "question_image": "img/papers/2023_2023-07-18_shift-2_english/q14_question.png"
     },
     {
       "id": 15,
@@ -327,7 +324,8 @@
       "correct_answer": "a",
       "explanation": "The mirror image of the given figure is: Hence, the correct answer is \"Option (1)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure:"
+      "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure:",
+      "question_image": "img/papers/2023_2023-07-18_shift-2_english/q17_question.png"
     },
     {
       "id": 18,
@@ -368,12 +366,12 @@
     {
       "id": 20,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given figure when the mirror is placed at AB.",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at AB. d.",
       "options": {
         "a": "[Image/Figure option — refer to original paper PDF]",
         "b": "[Image/Figure option — refer to original paper PDF]",
         "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-18_shift-2_english/q20_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -381,8 +379,11 @@
       "correct_answer": "a",
       "explanation": "The mirror image of the given figure is: Hence, the correct answer is \"Option (1)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at AB.",
-      "question_image": "img/papers/2023_2023-07-18_shift-2_english/q20_question.png"
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at AB. d.",
+      "question_image": "img/papers/2023_2023-07-18_shift-2_english/q20_question.png",
+      "option_images": {
+        "d": "img/papers/2023_2023-07-18_shift-2_english/q20_opt_d.png"
+      }
     },
     {
       "id": 21,
@@ -405,12 +406,12 @@
     {
       "id": 22,
       "section": "reasoning",
-      "text": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
+      "text": "Select the option figure which is embedded in the given figure (rotation is NOT allowed). a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-18_shift-2_english/q22_opt_a.png",
         "b": "img/papers/2023_2023-07-18_shift-2_english/q22_opt_b.png",
         "c": "img/papers/2023_2023-07-18_shift-2_english/q22_opt_c.png",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "d": "img/papers/2023_2023-07-18_shift-2_english/q22_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -418,12 +419,13 @@
       "correct_answer": "b",
       "explanation": "The embedded part of this image is: S.N. Option Question Answer 1. Not Embedded 2. Embedded 3. Not Embedded 4. Not Embedded Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
+      "text_html": "Select the option figure which is embedded in the given figure (rotation is NOT allowed). a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-18_shift-2_english/q22_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-18_shift-2_english/q22_opt_a.png",
         "b": "img/papers/2023_2023-07-18_shift-2_english/q22_opt_b.png",
-        "c": "img/papers/2023_2023-07-18_shift-2_english/q22_opt_c.png"
+        "c": "img/papers/2023_2023-07-18_shift-2_english/q22_opt_c.png",
+        "d": "img/papers/2023_2023-07-18_shift-2_english/q22_opt_d.png"
       }
     },
     {
@@ -465,7 +467,7 @@
     {
       "id": 25,
       "section": "reasoning",
-      "text": "Select the option that Is related to the fifth letter-cluster In the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. FUELED : DXBOAG :: GELATO : EHIDPR :: HEARTY : ?",
+      "text": "Select the option that Is related to the fifth letter-cluster In the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. FUELED : DXBOAG :: GELATO : EHIDPR :: HEARTY : ? General Awareness",
       "options": {
         "a": "OPBSUJ",
         "b": "MQADFH",
@@ -478,7 +480,7 @@
       "correct_answer": "c",
       "explanation": "Here, we use the table given below: The logic followed in the given pairs: FUELED : DXBOAG → GELATO : EHIDPR → Similarly, for 'HEARTY : ?' → Here, 'HEARTY : FHXUPB' is the correct pair. Hence, the correct answer is \"Option (3)\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that Is related to the fifth letter-cluster In the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. FUELED : DXBOAG :: GELATO : EHIDPR :: HEARTY : ?"
+      "text_html": "Select the option that Is related to the fifth letter-cluster In the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. FUELED : DXBOAG :: GELATO : EHIDPR :: HEARTY : ? General Awareness"
     },
     {
       "id": 26,
@@ -753,7 +755,7 @@
     {
       "id": 41,
       "section": "gk",
-      "text": "Which of the following is an institutional source of credit in India?",
+      "text": "Which of the following is an institutional source of credit in India? Answer: d Traders play a significant role in economics and financial markets by facilitating the exchange of assets, contributing to market liquidity, and influencing price movements.",
       "options": {
         "a": "Money lenders",
         "b": "Commission agents",
@@ -766,7 +768,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is Commercial bank. Key Points Commercial bank:- It is an institution that accepts deposit, makes business loans and offer related services to various like accepting deposits and lending loans and advances to general customers and business man. These institutions run to make profit. Commercial banks is an institutional source of credit in India. They cater to the financial requirements of industries and various sectors like agriculture, rural development, etc. it is a profit m",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Which of the following is an institutional source of credit in India?"
+      "text_html": "Which of the following is an institutional source of credit in India? Answer: d Traders play a significant role in economics and financial markets by facilitating the exchange of assets, contributing to market liquidity, and influencing price movements."
     },
     {
       "id": 42,
@@ -915,7 +917,7 @@
     {
       "id": 50,
       "section": "gk",
-      "text": "Which of the following are metalloids?",
+      "text": "Which of the following are metalloids? Quantitative Aptitude",
       "options": {
         "a": "Boron, oxygen, aluminium",
         "b": "Boron, mercury, iron",
@@ -928,7 +930,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is Boron, silicon, antimony. Key Points Metalloids:- These are elements that have properties similar to both metals and non- metals. In some of their properties, they show similarity with metals and in others with non-metals. They are hence placed in between metals and non-metals. Metalloids can also be called semimetals. They are found in groups 13, 14, 15, 16 and 17 of the p-block. Metalloids include Boron, Silicon, Germanium, Arsenic, Antimony, Tellurium and Polonium. Total",
       "lucent_reference": "General Awareness — Lucent GK (full revision)",
-      "text_html": "Which of the following are metalloids?"
+      "text_html": "Which of the following are metalloids? Quantitative Aptitude"
     },
     {
       "id": 51,
@@ -953,10 +955,10 @@
       "section": "quant",
       "text": "If sec θ + tan θ = 5, then find the value of tan θ.",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-18_shift-2_english/q52_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-2_english/q52_opt_b.png",
+        "c": "img/papers/2023_2023-07-18_shift-2_english/q52_opt_c.png",
+        "d": "img/papers/2023_2023-07-18_shift-2_english/q52_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -964,12 +966,18 @@
       "correct_answer": "d",
       "explanation": "Given: sec θ + tan θ = 5 Concept used: If sec θ + tan θ = y then sec θ - tan θ = 1/y Calculation: sec θ + tan θ = 5 ----- (1) then, sec θ - tan θ = 1/5 ------- (2) Subtracting the eq. (1) and (2) ⇒ (sec θ + tan θ) - (sec θ - tan θ) = (5 - 1/5) ⇒ sec θ + tan θ - sec θ + tan θ = 24/5 ⇒ 2 × tan θ = 24/5 ⇒ tan θ = 12/5 ∴ The correct answer is 12/5.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If sec θ + tan θ = 5, then find the value of tan θ."
+      "text_html": "If sec θ + tan θ = 5, then find the value of tan θ.",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-18_shift-2_english/q52_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-2_english/q52_opt_b.png",
+        "c": "img/papers/2023_2023-07-18_shift-2_english/q52_opt_c.png",
+        "d": "img/papers/2023_2023-07-18_shift-2_english/q52_opt_d.png"
+      }
     },
     {
       "id": 53,
       "section": "quant",
-      "text": "The ratio of the length of each equal side and the third side of an isosceles triangle is 3 ∶ 5. If the area of the triangle is cm2 then the length of the third side (in cm) is: ​ 12 5 ​ 5 13 ​ 3 13 ​ 5 12 30 ​ 11",
+      "text": "The ratio of the length of each equal side and the third side of an isosceles triangle is 3 ∶ 5. If the area of the triangle is cm2 then the length of the third side (in cm) is: 30 ​ 11",
       "options": {
         "a": "10√6",
         "b": "5√6",
@@ -982,7 +990,7 @@
       "correct_answer": "a",
       "explanation": "Given: Length of each equal side of an isosceles triangle (b) = 3x Length of an unequal side of an isosceles triangle (a) = 5x Area of triangle = 30√11 cm2 Formula used: Area of isosceles triangle = (a/4) × √{(4 × b2) - a2} Calculation: Area of isosceles triangle = (a/4) × √{(4 × b2 ) - a2 } ⇒ 30 × √11 = (5x/4) × √{(4 × (3x)2) - (5x)2} ⇒ 30 × √11 = (5x/4) × √{(4 × 9x2 ) - 25x2 } ⇒ 30 × √11 = (5x/4) × √{36x2 - 25x2 } ⇒ 30 × √11 = (5x2/4) × √11 ⇒ x2 /4 = 6 ⇒ x = √24 = 2√6 Length of an unequal side",
       "lucent_reference": "Ratio & Proportion — Lucent Maths",
-      "text_html": "The ratio of the length of each equal side and the third side of an isosceles triangle is 3 ∶ 5. If the area of the triangle is cm2 then the length of the third side (in cm) is: ​ 12 5 ​ 5 13 ​ 3 13 ​ 5 12 30 ​ 11"
+      "text_html": "The ratio of the length of each equal side and the third side of an isosceles triangle is 3 ∶ 5. If the area of the triangle is cm2 then the length of the third side (in cm) is: 30 ​ 11"
     },
     {
       "id": 54,
@@ -1131,12 +1139,12 @@
     {
       "id": 62,
       "section": "quant",
-      "text": "Amar can complete a work in 15 days, and Prem, in 12 days. Starting with Amar, they work on alternate days. In how many days will the work be completed?",
+      "text": "Amar can complete a work in 15 days, and Prem, in 12 days. Starting with Amar, they work on alternate days. In how many days will the work be completed? a. b. c. 13 ​5 2 12 ​6 1 13 ​2 1",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "13"
+        "a": "img/papers/2023_2023-07-18_shift-2_english/q62_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-2_english/q62_opt_b.png",
+        "c": "img/papers/2023_2023-07-18_shift-2_english/q62_opt_c.png",
+        "d": "img/papers/2023_2023-07-18_shift-2_english/q62_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1144,17 +1152,23 @@
       "correct_answer": "a",
       "explanation": "Given: Amar can complete a work = 15 days Prem can complete a work = 12 days Formula used: Total work = efficiency × time Calculation: Efficiency Person Time Total work 4 Amar 15 60 5 Prem 12 Now, (Amar + Prem) = 4 + 5 = 9 units = 2 days ⇒ (9 × 6) = 54 units = (2 × 6) = 12 days ⇒ 58 units = 13 days ⇒ 60 units = 13 + (2/5) = 13 days ∴ The correct answer is 13 days.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "Amar can complete a work in 15 days, and Prem, in 12 days. Starting with Amar, they work on alternate days. In how many days will the work be completed?"
+      "text_html": "Amar can complete a work in 15 days, and Prem, in 12 days. Starting with Amar, they work on alternate days. In how many days will the work be completed? a. b. c. 13 ​5 2 12 ​6 1 13 ​2 1",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-18_shift-2_english/q62_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-2_english/q62_opt_b.png",
+        "c": "img/papers/2023_2023-07-18_shift-2_english/q62_opt_c.png",
+        "d": "img/papers/2023_2023-07-18_shift-2_english/q62_opt_d.png"
+      }
     },
     {
       "id": 63,
       "section": "quant",
-      "text": "A and B alone can do a piece of work in 4 and 9 days, respectively. In how many days will the work be completed, if they both work on alternate days, starting with B?",
+      "text": "A and B alone can do a piece of work in 4 and 9 days, respectively. In how many days will the work be completed, if they both work on alternate days, starting with B? a. b. d. 5 ​3 1 5 ​3 2 5 ​4 1",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "5",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-18_shift-2_english/q63_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-2_english/q63_opt_b.png",
+        "c": "img/papers/2023_2023-07-18_shift-2_english/q63_opt_c.png",
+        "d": "img/papers/2023_2023-07-18_shift-2_english/q63_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1162,12 +1176,18 @@
       "correct_answer": "b",
       "explanation": "Given: A can do a piece of work = 4 days B can do a piece of work = 9 days Formula used: Total work = efficiency × time ​5 2 ​5 2 Calculation: Efficiency Person Time Total work 9 A 4 36 4 B 9 Now, (B + A) = 4 + 9 = 13 units = 2 days ⇒ (13 × 2) = 26 units = (2 × 2) = 4 days ⇒ 30 units = 5 days ⇒ 36 units = 5 + (6/9) = 5 days ∴ The correct answer is 5 days.",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "A and B alone can do a piece of work in 4 and 9 days, respectively. In how many days will the work be completed, if they both work on alternate days, starting with B?"
+      "text_html": "A and B alone can do a piece of work in 4 and 9 days, respectively. In how many days will the work be completed, if they both work on alternate days, starting with B? a. b. d. 5 ​3 1 5 ​3 2 5 ​4 1",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-18_shift-2_english/q63_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-2_english/q63_opt_b.png",
+        "c": "img/papers/2023_2023-07-18_shift-2_english/q63_opt_c.png",
+        "d": "img/papers/2023_2023-07-18_shift-2_english/q63_opt_d.png"
+      }
     },
     {
       "id": 64,
       "section": "quant",
-      "text": "If two qualities of pulses ‘X’ and ‘Y’ of prices Rs. 100 and Rs. 150 per kg are mixed in the ratio 7 ∶ 20, then what is the price (in Rs.) of this mixture of pulses (correct to the nearest Rupee)? 13 ​5 2 12 ​6 1 13 ​2 1 5 ​3 1 5 ​3 2 5 ​4 1",
+      "text": "If two qualities of pulses ‘X’ and ‘Y’ of prices Rs. 100 and Rs. 150 per kg are mixed in the ratio 7 ∶ 20, then what is the price (in Rs.) of this mixture of pulses (correct to the nearest Rupee)?",
       "options": {
         "a": "137",
         "b": "135",
@@ -1180,12 +1200,12 @@
       "correct_answer": "a",
       "explanation": "Given: Price of X qualities of pulses = Rs.100/kg Price of Y qualities of pulses = Rs.150/kg Qunatity of X type of pulses : Qunatity of Y type of pulses = 7 : 20 Formula used: Average price = (Total price of mixture of two quality of grain)/Total quantity Calculation: Let quantity of X type of pulses = 7x ​3 2 ​3 2 Quantity of X type of pulses = 20x Average price = (Total price of mixture of two quality of grain)/Total quantity ⇒ {(100 × 7x) + (150 × 20x)}/27x ⇒ (700x + 3000x)/27x ⇒ 3700x/27x = ",
       "lucent_reference": "Ratio & Proportion — Lucent Maths",
-      "text_html": "If two qualities of pulses ‘X’ and ‘Y’ of prices Rs. 100 and Rs. 150 per kg are mixed in the ratio 7 ∶ 20, then what is the price (in Rs.) of this mixture of pulses (correct to the nearest Rupee)? 13 ​5 2 12 ​6 1 13 ​2 1 5 ​3 1 5 ​3 2 5 ​4 1"
+      "text_html": "If two qualities of pulses ‘X’ and ‘Y’ of prices Rs. 100 and Rs. 150 per kg are mixed in the ratio 7 ∶ 20, then what is the price (in Rs.) of this mixture of pulses (correct to the nearest Rupee)?"
     },
     {
       "id": 65,
       "section": "quant",
-      "text": "If , what will be the value of ?",
+      "text": "If , what will be the value of ? x − ​ = −6 x 1 x − ​ 5 x51",
       "options": {
         "a": "-8898",
         "b": "-8896",
@@ -1198,12 +1218,12 @@
       "correct_answer": "c",
       "explanation": "Given: ​ = m−100 150−m ​ 20 7 x - (1/x) = (- 6) Formula used: If x - (1/x) = P, then x + (1/x) = √(P2 + 4) If x + (1/x) = P, then x3 + (1/x3 ) = (P3 - 3P) x5 - (1/x5) = {x3 + (1/x3)} × {x2 - 1/x2} + {x - (1/x)} Calculation: x - (1/x) = (- 6) x + (1/x) = √{(- 6)2 + 4} = √40 = 2√10 x3 + (1/x3 ) = (√40)3 - 3√40 ⇒ 40√40 - 3√40 = 37 × 2√10 = 74√10 Now, x5 - (1/x5 ) = {x3 + (1/x3 )} × {x2 - 1/x2 } + {x - (1/x)} ⇒ {74√10 × x + (1/x) × x - (1/x)} + (- 6) ⇒ {74√10 × 2√10 × (-6)} - 6 ⇒ 74√10 × { (- 12√10)",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "If , what will be the value of ?"
+      "text_html": "If , what will be the value of ? x − ​ = −6 x 1 x − ​ 5 x51"
     },
     {
       "id": 66,
       "section": "quant",
-      "text": "Study the following bar chart and answer the question Sales of XYZ Phones over the years Find the percentage increase of sales of XYZ phones from 2019 to 2020? (Rounded up to 2 decimal places) x − ​ = −6 x 1 x − ​ 5 x51",
+      "text": "Study the following bar chart and answer the question Sales of XYZ Phones over the years Find the percentage increase of sales of XYZ phones from 2019 to 2020? (Rounded up to 2 decimal places)",
       "options": {
         "a": "122.22 Percent",
         "b": "110.11 Percent",
@@ -1216,7 +1236,8 @@
       "correct_answer": "a",
       "explanation": "Calculation: Sale of XYZ mobile in 2019 = 18 Sale of XYZ mobile in 2020 = 40 Percentage increase = (22 × 100)/18 = 1100/9 = 122.22% ∴ The correct answer is 122.22%.",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "Study the following bar chart and answer the question Sales of XYZ Phones over the years Find the percentage increase of sales of XYZ phones from 2019 to 2020? (Rounded up to 2 decimal places) x − ​ = −6 x 1 x − ​ 5 x51"
+      "text_html": "Study the following bar chart and answer the question Sales of XYZ Phones over the years Find the percentage increase of sales of XYZ phones from 2019 to 2020? (Rounded up to 2 decimal places)",
+      "question_image": "img/papers/2023_2023-07-18_shift-2_english/q66_question.png"
     },
     {
       "id": 67,
@@ -1295,10 +1316,10 @@
       "section": "quant",
       "text": "If , A lies in III quadrant, the value of sec A is:",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
-        "d": "[Image/Figure option — refer to original paper PDF]"
+        "a": "img/papers/2023_2023-07-18_shift-2_english/q71_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-2_english/q71_opt_b.png",
+        "c": "img/papers/2023_2023-07-18_shift-2_english/q71_opt_c.png",
+        "d": "img/papers/2023_2023-07-18_shift-2_english/q71_opt_d.png"
       },
       "marks": 2,
       "negative": 0.5,
@@ -1306,16 +1327,22 @@
       "correct_answer": "b",
       "explanation": "Given: Sin A = (- 3/5) A lies in the 3rd quadrant. Formula used: Sin θ = P/H Sec θ = H/B Where, H = hypotenuse ; P = perpendicular ; B = base Calculation: Sin A = - (3/5) = P/H By Pythagorean theorem: ⇒ H2 = P2 + B2 ⇒ 52 = 32 + B2 ⇒ B2 = 25 - 9 ⇒ B = √16 = 4 Now, sec A = - (H/B) = - (5/4) ∴ The correct answer is - (5/4).",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "If , A lies in III quadrant, the value of sec A is:"
+      "text_html": "If , A lies in III quadrant, the value of sec A is:",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-18_shift-2_english/q71_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-2_english/q71_opt_b.png",
+        "c": "img/papers/2023_2023-07-18_shift-2_english/q71_opt_c.png",
+        "d": "img/papers/2023_2023-07-18_shift-2_english/q71_opt_d.png"
+      }
     },
     {
       "id": 72,
       "section": "quant",
-      "text": "A and B can do a piece of work in 5 days and 10 days, respectively. They began the work together but A left after some days and B finished the remaining work in 8 days. After how many days did A leave? sinA = − ​5 3 − ​5 4 − ​4 5 − ​4 3 ​4 3 3 ​8 1 5 ​8 1 6 ​8 1",
+      "text": "A and B can do a piece of work in 5 days and 10 days, respectively. They began the work together but A left after some days and B finished the remaining work in 8 days. After how many days did A leave? a. b. c. 3 ​8 1 5 ​8 1 6 ​8 1 d. 3 2",
       "options": {
-        "a": "[Image/Figure option — refer to original paper PDF]",
-        "b": "[Image/Figure option — refer to original paper PDF]",
-        "c": "[Image/Figure option — refer to original paper PDF]",
+        "a": "img/papers/2023_2023-07-18_shift-2_english/q72_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-2_english/q72_opt_b.png",
+        "c": "img/papers/2023_2023-07-18_shift-2_english/q72_opt_c.png",
         "d": "[Image/Figure option — refer to original paper PDF]"
       },
       "marks": 2,
@@ -1324,7 +1351,12 @@
       "correct_answer": "d",
       "explanation": "Given: A can do a piece of work = 5 days B can do a piece of work = 10 days. Formula used: Total work = efficiency × time Calculation: Let the number of days work together by (A + B) = D Efficiency Person Time Total work 2 A 5 10 1 B 10 According to the question: ⇒ (A + B) × D + B × 8 = 10 ⇒ (2 + 1) × D + 1 × 8 = 10 ⇒ 3 × D = (10 - 8) ⇒ D = 2/3 days ∴ The correct answer is 2/3 days.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "A and B can do a piece of work in 5 days and 10 days, respectively. They began the work together but A left after some days and B finished the remaining work in 8 days. After how many days did A leave? sinA = − ​5 3 − ​5 4 − ​4 5 − ​4 3 ​4 3 3 ​8 1 5 ​8 1 6 ​8 1"
+      "text_html": "A and B can do a piece of work in 5 days and 10 days, respectively. They began the work together but A left after some days and B finished the remaining work in 8 days. After how many days did A leave? a. b. c. 3 ​8 1 5 ​8 1 6 ​8 1 d. 3 2",
+      "option_images": {
+        "a": "img/papers/2023_2023-07-18_shift-2_english/q72_opt_a.png",
+        "b": "img/papers/2023_2023-07-18_shift-2_english/q72_opt_b.png",
+        "c": "img/papers/2023_2023-07-18_shift-2_english/q72_opt_c.png"
+      }
     },
     {
       "id": 73,
@@ -1365,7 +1397,7 @@
     {
       "id": 75,
       "section": "quant",
-      "text": "The cost of 32 pens and 12 pencils is Rs. 790. What is the total cost (in Rs.) of 8 pens and 3 pencils together? 3 2",
+      "text": "The cost of 32 pens and 12 pencils is Rs. 790. What is the total cost (in Rs.) of 8 pens and 3 pencils together?",
       "options": {
         "a": "200.5",
         "b": "197.5",
@@ -1378,7 +1410,7 @@
       "correct_answer": "b",
       "explanation": "Given: The cost of 32 pens and 12 pencils = Rs.790 Calculation: The cost of 32 pens and 12 pencils = Rs. 790 Divide both sides by 4 The cost of 8 pens and 3 pencils = 790/4 = Rs.197.5 ∴ The correct answer is Rs.197.5.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "The cost of 32 pens and 12 pencils is Rs. 790. What is the total cost (in Rs.) of 8 pens and 3 pencils together? 3 2"
+      "text_html": "The cost of 32 pens and 12 pencils is Rs. 790. What is the total cost (in Rs.) of 8 pens and 3 pencils together?"
     },
     {
       "id": 76,
@@ -1396,7 +1428,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is: Extravagant Key Points The sentence talks about people paying high prices for houses because they need accommodation. The word 'frugal' means being economical or thrifty. (किफायती या मितव्यी होना) For example: He lived a frugal lifestyle, always saving money and avoiding unnecessary expenses. The antonym of 'frugal' is 'extravagant', which means spending money without restraint or being wasteful. (बिना रोक-टोक के पैसा खर्च करना या फिजूलखर्ची करना) For example: They had an ",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Identify the word in the given sentence that is the ANTONYM of the word ‘frugal’. At present, people are paying extravagant prices for houses because they have to have accommodation."
+      "text_html": "Identify the word in the given sentence that is the ANTONYM of the word ‘<strong><u>frugal</u></strong>’. At present, people are paying extravagant prices for houses because they have to have accommodation."
     },
     {
       "id": 77,
@@ -1545,7 +1577,7 @@
     {
       "id": 85,
       "section": "english",
-      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. Pakistan. the Lahore Declaration, which was predicated on peace. since they had to fight on rough rocky terrain.",
+      "text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA. After a few months, the two countries engaged in the Kargil war.\nB. Furthermore, a number of violent wars were fought between India and Pakistan.\nC. In February 1999, during the winter invasion, India and Pakistan signed the Lahore Declaration, which was predicated on peace.\nD. The engagements were extremely challenging for the Indian army since they had to fight on rough rocky terrain.",
       "options": {
         "a": "DCAB",
         "b": "CABD",
@@ -1558,7 +1590,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is: CABD Key Points The paragraph talks about the history of India-Pakistan relations and their engagements in wars. The correct order of sentences is: Sentence C talks about a peace agreement. Sentence A mentions a specific war. Sentence B talks about violent wars in general. Sentence D describes the challenges faced by the Indian army. The paragraph follows a chronological order of events. Therefore, the correct answer is option 2. Additional Information (DCAB) starts with a",
       "lucent_reference": "English Grammar — Lucent English / SP Bakshi",
-      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. Pakistan. the Lahore Declaration, which was predicated on peace. since they had to fight on rough rocky terrain.",
+      "text_html": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.<br><br><br>A. After a few months, the two countries engaged in the Kargil war.<br>B. Furthermore, a number of violent wars were fought between India and Pakistan.<br>C. In February 1999, during the winter invasion, India and Pakistan signed the Lahore Declaration, which was predicated on peace.<br>D. The engagements were extremely challenging for the Indian army since they had to fight on rough rocky terrain.",
       "question_image": "img/papers/2023_2023-07-18_shift-2_english/q85_question.png"
     },
     {
@@ -1703,7 +1735,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is: Honour Key Points The given word 'disgrace' means a loss of reputation or respect. (प्रतिष्ठा या सम्मान की हानि) For example: His behaviour at the event brought disgrace to his family's reputation. The antonym of 'disgrace' would be a word that means respect or honour. So, Honour is the correct antonym as it means high respect or esteem. (उच्च आदर) For example: She was awarded a medal in honour of her outstanding achievements. Therefore, the correct answer is option 4. Add",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate ANTONYM of the underlined word. He brought disgrace to his family by being involved in illegal activities."
+      "text_html": "Select the most appropriate ANTONYM of the underlined word. He brought <strong><u>disgrace</u></strong> to his family by being involved in illegal activities."
     },
     {
       "id": 94,
@@ -1721,7 +1753,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is: Convergence Key Points Divergence means the act of moving away from each other or becoming different. (एक दूसरे से दूर जाने या अलग होने की क्रिया) For example: The divergence of opinions among the team members led to lengthy discussions. Convergence is the opposite of divergence, and it means the act of coming together or becoming similar. (एक साथ आने या एक जैसा बनने की क्रिया या भाव) For example: The convergence of various cultures in the city creates a rich and diverse c",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "Select the most appropriate antonym of the given word. Divergence"
+      "text_html": "Select the most appropriate antonym of the given word. <strong><u>Divergence</u></strong>"
     },
     {
       "id": 95,
