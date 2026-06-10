@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "‘A @ B’ means ‘A is the husband of B’. ‘A & B’ means ‘A is the mother of B’. ‘A # B’ means ‘B is the daughter of A’. If G # H & I @ J & K, then how is H related to J? Inundate",
+      "text": "‘A @ B’ means ‘A is the husband of B’. ‘A & B’ means ‘A is the mother of B’. ‘A # B’ means ‘B is the daughter of A’. If G # H & I @ J & K, then how is H related to J?",
       "options": {
         "a": "Mother",
         "b": "Brother",
@@ -56,12 +56,12 @@
       "correct_answer": "d",
       "explanation": "By using the symbols in the table given below, we can draw the following family tree: Given: ‘A @ B’ means ‘A is the husband of B’. ‘A & B’ means ‘A is the mother of B’. ‘A # B’ means ‘B is the daughter of A’. Symbol Symbol denoted Relation @ Husband & Mother # Daughter Given: G # H & I @ J & K Clearly, Here H is the mother-in-law of J. Hence, the correct answer is \"Mother-in-law\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "‘A @ B’ means ‘A is the husband of B’. ‘A &amp; B’ means ‘A is the mother of B’. ‘A # B’ means ‘B is the daughter of A’. If G # H &amp; I @ J &amp; K, then how is H related to J? Inundate"
+      "text_html": "‘A @ B’ means ‘A is the husband of B’. ‘A &amp; B’ means ‘A is the mother of B’. ‘A # B’ means ‘B is the daughter of A’. If G # H &amp; I @ J &amp; K, then how is H related to J?"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given combination when the mirror is placed at line 'MN' as shown.",
+      "text": "Select the correct mirror image of the given combination when the mirror is placed at line 'MN' as shown. a. b. c. d.",
       "options": {
         "a": "img/papers/2022_2022-12-01_shift-4_english/q2_opt_a.png",
         "b": "img/papers/2022_2022-12-01_shift-4_english/q2_opt_b.png",
@@ -74,13 +74,13 @@
       "correct_answer": "b",
       "explanation": "The correct mirror image of the given figure when the mirror is held on the right side. Detailed Explanation: The correct mirror image of the given figure is \" \" the fifth number of the given image is ' ' and the correct mirror image of this number is ' ' but it is not wrongly given in Option 1 and Option 3 so it is eliminated. The correct mirror image of the given figure is \" \" the first letter of the given image is ' ' and the correct mirror image of this alphabet is ' ' but it is wrongly give",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given combination when the mirror is placed at line &#x27;MN&#x27; as shown.",
+      "text_html": "Select the correct mirror image of the given combination when the mirror is placed at line &#x27;MN&#x27; as shown. a. b. c. d.",
       "question_image": "img/papers/2022_2022-12-01_shift-4_english/q2_question.png"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (40, 120, 400) (18, 20, 78) Individual",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (40, 120, 400) (18, 20, 78)",
       "options": {
         "a": "(29, 23, 98)",
         "b": "(56, 14, 108)",
@@ -93,12 +93,12 @@
       "correct_answer": "a",
       "explanation": "The pattern followed here is: Logic: (First number × 1) + (Second number × 3) = Third number. 1) (40, 120, 400) ⇒ (40 × 1) + (120 × 3) ⇒ 40 + 360 = 400 And, 2) (18, 20, 78) ⇒ (18 × 1) + (20 × 3) ⇒ 18 + 60 = 78 Similarly, 3) (29, 23, 98) ⇒ (29 × 1) + (23 × 3) ⇒ 29 + 69 = 98 Hence, the correct answer is \"(29, 23, 98)\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (40, 120, 400) (18, 20, 78) Individual"
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (40, 120, 400) (18, 20, 78)"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Select the figure that will come next in the following figure series.",
+      "text": "Select the figure that will come next in the following figure series. a. b. c. d.",
       "options": {
         "a": "img/papers/2022_2022-12-01_shift-4_english/q4_opt_a.png",
         "b": "img/papers/2022_2022-12-01_shift-4_english/q4_opt_b.png",
@@ -111,19 +111,13 @@
       "correct_answer": "b",
       "explanation": "The pattern followed here is: 1) Given figure is rotated 45º degree anticlockwise direction. Hence, the correct answer is \"Option 2\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will come next in the following figure series.",
-      "question_image": "img/papers/2022_2022-12-01_shift-4_english/q4_question.png",
-      "option_images": {
-        "a": "img/papers/2022_2022-12-01_shift-4_english/q4_opt_a.png",
-        "c": "img/papers/2022_2022-12-01_shift-4_english/q4_opt_c.png",
-        "d": "img/papers/2022_2022-12-01_shift-4_english/q4_opt_d.png",
-        "b": "img/papers/2022_2022-12-01_shift-4_english/q4_opt_b.png"
-      }
+      "text_html": "Select the figure that will come next in the following figure series. a. b. c. d.",
+      "question_image": "img/papers/2022_2022-12-01_shift-4_english/q4_question.png"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Select the number from among the given options that can replace the question mark (?) in the following series. 5, 10, 17, 26, 37, 50, ? Invective",
+      "text": "Select the number from among the given options that can replace the question mark (?) in the following series. 5, 10, 17, 26, 37, 50, ?",
       "options": {
         "a": "58",
         "b": "65",
@@ -136,13 +130,13 @@
       "correct_answer": "b",
       "explanation": "The correct pattern followed here is: Logic: Addition of odd number that starts with 5, 7, 9, and so on. Hence, the correct answer is \"65\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the number from among the given options that can replace the question mark (?) in the following series. 5, 10, 17, 26, 37, 50, ? Invective",
+      "text_html": "Select the number from among the given options that can replace the question mark (?) in the following series. 5, 10, 17, 26, 37, 50, ?",
       "question_image": "img/papers/2022_2022-12-01_shift-4_english/q5_question.png"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements.\n\nStatements:\nI.\nSome white are car. II.\nNo truck is car. Conclusion: I.\nAll truck are white. II.\nSome car are white. Invincible",
+      "text": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements.\n\nStatements:\nI.\nSome white are car. II.\nNo truck is car. Conclusion: I.\nAll truck are white. II.\nSome car are white.",
       "options": {
         "a": "Only conclusion II follows",
         "b": "Neither conclusion follows",
@@ -155,17 +149,17 @@
       "correct_answer": "a",
       "explanation": "The pattern followed here is: The least possible Venn diagram is shown below according to the given information. Statements: I. Some white are car. II. No truck is car. Conclusion: I. All truck are white → Does not follow → As some white are car and no truck is car. So all trucks are white is not possible because some part of white is car. So it is incorrect. II. Some car are white → Follow → As some white are car. So some car are white is followed. So, Only conclusion II follows. Hence, the cor",
       "lucent_reference": "Syllogism — Lucent: Reasoning",
-      "text_html": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements.<br><br><br><strong>Statements:</strong><br>I.<br>Some white are car. II.<br>No truck is car. Conclusion: I.<br>All truck are white. II.<br>Some car are white. Invincible"
+      "text_html": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements.<br><br><br><strong>Statements:</strong><br>I.<br>Some white are car. II.<br>No truck is car. Conclusion: I.<br>All truck are white. II.<br>Some car are white."
     },
     {
       "id": 7,
       "section": "reasoning",
-      "text": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 24 : 840 :: 27 : ? :: 33 : 1452 Inviolable",
+      "text": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 24 : 840 :: 27 : ? :: 33 : 1452",
       "options": {
-        "a": "1, 5, 4, 2, 3, 6, 7",
-        "b": "1, 5, 3, 4, 2, 6, 7",
-        "c": "3, 1, 5, 4, 2, 6, 7",
-        "d": "3, 1, 5, 4, 6, 2, 7"
+        "a": "756",
+        "b": "297",
+        "c": "1026",
+        "d": "729"
       },
       "marks": 2,
       "negative": 0.5,
@@ -173,7 +167,7 @@
       "correct_answer": "c",
       "explanation": "The pattern followed here is: Logic: First number × (First number + 11) = Second number 1) 24 : 840 ⇒ 24 × (24 + 11) ⇒ 24 × 35 = 840 And, 2) 33 : 1452 ⇒ 33 × (33 + 11) ⇒ 33 × 44 = 1452 Similarly, 3) 27 : ? ⇒ 27 × (27 + 11) ⇒ 27 × 38 = 1026 Hence, the correct answer is \"1026\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 24 : 840 :: 27 : ? :: 33 : 1452 Inviolable"
+      "text_html": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 24 : 840 :: 27 : ? :: 33 : 1452"
     },
     {
       "id": 8,
@@ -301,13 +295,7 @@
       "explanation": "The logic followed here is Two type of movements are followed. Step (1): The elements which are sitting in the corner, moving clockwise direction . The elements are sitting on the side, moving anticlockwise direction. This movement happens at every alternative time. Step (2): Left side elements are moving anti-clockwise direction. The right side elements are moving clockwise direction. The elements which are placed in the middle interchange their position. This movement happens at every alternat",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Which figure should replace the question mark (?) if the series were to be continued? a. b. c. d.",
-      "question_image": "img/papers/2022_2022-12-01_shift-4_english/q15_question.png",
-      "option_images": {
-        "a": "img/papers/2022_2022-12-01_shift-4_english/q15_opt_a.png",
-        "c": "img/papers/2022_2022-12-01_shift-4_english/q15_opt_c.png",
-        "d": "img/papers/2022_2022-12-01_shift-4_english/q15_opt_d.png",
-        "b": "img/papers/2022_2022-12-01_shift-4_english/q15_opt_b.png"
-      }
+      "question_image": "img/papers/2022_2022-12-01_shift-4_english/q15_question.png"
     },
     {
       "id": 16,
@@ -344,13 +332,7 @@
       "explanation": "The pattern followed here is: The unfolding pattern of the paper is shown below step by step. Hence, the correct answer is \"Option 4\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded? a. b. c. d.",
-      "question_image": "img/papers/2022_2022-12-01_shift-4_english/q17_question.png",
-      "option_images": {
-        "b": "img/papers/2022_2022-12-01_shift-4_english/q17_opt_b.png",
-        "c": "img/papers/2022_2022-12-01_shift-4_english/q17_opt_c.png",
-        "d": "img/papers/2022_2022-12-01_shift-4_english/q17_opt_d.png",
-        "a": "img/papers/2022_2022-12-01_shift-4_english/q17_opt_a.png"
-      }
+      "question_image": "img/papers/2022_2022-12-01_shift-4_english/q17_question.png"
     },
     {
       "id": 18,
@@ -1205,12 +1187,6 @@
       "explanation": "Given: Cos A = 9/41 Formula used: cot A = cos A/sin A Cos 2 A + sin 2 A = 1 Calculation: Cos 2 A + sin 2 A = 1 ⇒ ( 9/41) 2 + sin 2 A = 1 ⇒ sin 2 A = 1 - 81/1681 ⇒ sin 2 A = 1600/1681 ⇒ sinA = 40/41 ⇒ cot A = cos A/sin A ⇒ cot A = 9/40 ∴ Option 1 is the correct answer.",
       "lucent_reference": "Trigonometry — Lucent Maths",
       "text_html": "If Cos A = , find cot A.",
-      "option_images": {
-        "a": "img/papers/2022_2022-12-01_shift-4_english/q65_opt_a.png",
-        "b": "img/papers/2022_2022-12-01_shift-4_english/q65_opt_b.png",
-        "c": "img/papers/2022_2022-12-01_shift-4_english/q65_opt_c.png",
-        "d": "img/papers/2022_2022-12-01_shift-4_english/q65_opt_d.png"
-      },
       "question_image": "img/papers/2022_2022-12-01_shift-4_english/q65_question.png"
     },
     {

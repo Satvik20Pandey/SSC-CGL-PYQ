@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. 8 6 76 12 10 ? 7 13 113 Disaster",
+      "text": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. 8 6 76 12 10 ? 7 13 113",
       "options": {
         "a": "117",
         "b": "128",
@@ -56,12 +56,12 @@
       "correct_answer": "c",
       "explanation": "The logic followed here is: Logic: In a Row = (First number + Second number) × 5 + second number = Third number. 1) In first row ⇒ 8 + 6 = 14 × 5 = 70 ⇒ 70 + 6 = 76 And, 2) In third row ⇒ 7 + 13 = 20 × 5 = 100 ⇒ 100 + 13 = 113 Similarly, 3) In second row ⇒ 12 + 10 = 22 × 5 = 110 ⇒ 110 + 10 = 120 Hence, the correct answer is \"120\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. 8 6 76 12 10 ? 7 13 113 Disaster"
+      "text_html": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. 8 6 76 12 10 ? 7 13 113"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Pointing towards a boy, Shalini said, “He is my daughter’s father’s wife’s father’s wife’s only son”. How is Shalini related to the boy? Disappointment",
+      "text": "Pointing towards a boy, Shalini said, “He is my daughter’s father’s wife’s father’s wife’s only son”. How is Shalini related to the boy?",
       "options": {
         "a": "Sister-in-law",
         "b": "Daughter",
@@ -74,12 +74,12 @@
       "correct_answer": "d",
       "explanation": "Family chart: Pointing towards a boy, Shalini said, “He is my daughter’s father’s wife’s father’s wife’s only son” Clearly, shalini is the sister of that boy. Hence, the correct answer is \"Sister\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Pointing towards a boy, Shalini said, “He is my daughter’s father’s wife’s father’s wife’s only son”. How is Shalini related to the boy? Disappointment"
+      "text_html": "Pointing towards a boy, Shalini said, “He is my daughter’s father’s wife’s father’s wife’s only son”. How is Shalini related to the boy?"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\n\nStatements:\nSome girls are engineers.\nAll engineers are soldiers.\nNo doctor is a girl.\n\nConclusions:\nI. No soldier is a girl.\nII. No girl is an engineer.\nIII. Some soldiers are engineers. Discharge",
+      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\n\nStatements:\nSome girls are engineers.\nAll engineers are soldiers.\nNo doctor is a girl.\n\nConclusions:\nI. No soldier is a girl.\nII. No girl is an engineer.\nIII. Some soldiers are engineers.",
       "options": {
         "a": "All the conclusions follow.",
         "b": "Only conclusion III follows.",
@@ -92,12 +92,12 @@
       "correct_answer": "b",
       "explanation": "The least possible Venn diagram is given below: Conclusions: I. No soldier is a girl → False → (As some girl are engineers and all engineers are soldiers. So, no soldier is a girl is definite not true) II. No girl is an engineer → False → (As some girls are engineers. So no girl is an engineer is definite false) III. Some soldiers are engineers → True → (As all engineers are soldiers. So some soldiers are engineers is definite true) Hence, the correct answer is \"Only conclusion III follows\".",
       "lucent_reference": "Syllogism — Lucent: Reasoning",
-      "text_html": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>Some girls are engineers.<br>All engineers are soldiers.<br>No doctor is a girl.<br><br><br><strong>Conclusions:</strong><br>I. No soldier is a girl.<br>II. No girl is an engineer.<br>III. Some soldiers are engineers. Discharge"
+      "text_html": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>Some girls are engineers.<br>All engineers are soldiers.<br>No doctor is a girl.<br><br><br><strong>Conclusions:</strong><br>I. No soldier is a girl.<br>II. No girl is an engineer.<br>III. Some soldiers are engineers."
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. TMDS, PHXL, LCRE, HXLX, ?, ZNZJ Disappear",
+      "text": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. TMDS, PHXL, LCRE, HXLX, ?, ZNZJ",
       "options": {
         "a": "DSFQ",
         "b": "DSFR",
@@ -110,13 +110,13 @@
       "correct_answer": "a",
       "explanation": "The position of letters according to the English alphabet series: Hence, the correct answer is \"DSFQ\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. TMDS, PHXL, LCRE, HXLX, ?, ZNZJ Disappear",
+      "text_html": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. TMDS, PHXL, LCRE, HXLX, ?, ZNZJ",
       "question_image": "img/papers/2021_2022-04-20_shift-2_english/q4_question.png"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "In a coaching institute, the number of students in class 10 is 1/3 more than the number of students in class 12. If the total number of students of class 10 and class 12 in the institute is 112, find the number of students in class 10 in that institute. Disadvantage",
+      "text": "In a coaching institute, the number of students in class 10 is 1/3 more than the number of students in class 12. If the total number of students of class 10 and class 12 in the institute is 112, find the number of students in class 10 in that institute.",
       "options": {
         "a": "48",
         "b": "70",
@@ -129,17 +129,17 @@
       "correct_answer": "c",
       "explanation": "Given: 1. T he number of students in class 10 is 1/3 more than the number of students in class 12. 2. Total number of students of class 10 and class 12 in the institute is 112. Calculation: Let, Number of students in class 12 is 3x So, number of student in class 10 is 4x [As number of students in class 10 is 1/3 more than the number of students in class 12] According to problem, 3x + 4x = 112 ⇒ 7x = 112 ⇒ x = 16 Therefore, Number of students in class 10 is 4x i.e.16 × 4 = 64 Hence, the correct a",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "In a coaching institute, the number of students in class 10 is 1/3 more than the number of students in class 12. If the total number of students of class 10 and class 12 in the institute is 112, find the number of students in class 10 in that institute. Disadvantage"
+      "text_html": "In a coaching institute, the number of students in class 10 is 1/3 more than the number of students in class 12. If the total number of students of class 10 and class 12 in the institute is 112, find the number of students in class 10 in that institute."
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "390625 is at which position in the series 5, 25, 125, 625, ______? Disarticulate",
+      "text": "390625 is at which position in the series 5, 25, 125, 625, ______?",
       "options": {
-        "a": "5, 4, 2, 1, 6, 3",
-        "b": "5, 2, 4, 6, 1, 3",
-        "c": "5, 2, 4, 1, 6, 3",
-        "d": "5, 4, 2, 6, 1, 3"
+        "a": "8th",
+        "b": "7th",
+        "c": "9th",
+        "d": "10th"
       },
       "marks": 2,
       "negative": 0.5,
@@ -147,7 +147,7 @@
       "correct_answer": "a",
       "explanation": "The pattern followed here is. Hence, the correct answer is \"8th\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "390625 is at which position in the series 5, 25, 125, 625, ______? Disarticulate"
+      "text_html": "390625 is at which position in the series 5, 25, 125, 625, ______?"
     },
     {
       "id": 7,
@@ -245,13 +245,7 @@
       "explanation": "The image obtained when the paper is unfolded is, Hence, the correct answer is \"Option 2\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded? a. b. c. d.",
-      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q11_question.png",
-      "option_images": {
-        "a": "img/papers/2021_2022-04-20_shift-2_english/q11_opt_a.png",
-        "c": "img/papers/2021_2022-04-20_shift-2_english/q11_opt_c.png",
-        "d": "img/papers/2021_2022-04-20_shift-2_english/q11_opt_d.png",
-        "b": "img/papers/2021_2022-04-20_shift-2_english/q11_opt_b.png"
-      }
+      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q11_question.png"
     },
     {
       "id": 12,
@@ -343,13 +337,7 @@
       "explanation": "The pattern followed here is: 1) shifted right bottom corner in second figure then rotate 180º clockwise. Then shifted right bottom corner in third figure then rotate 180º clockwise. At last shifted left bottom corner and rotate 180º clockwise. 2) shifted right left corner in second figure and reverse their position. Then shifted left bottom corner in third figure and reverse their position. At last shifted left upper corner and reverse their position. 3) shifted left bottom corner in second fig",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
-      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q16_question.png",
-      "option_images": {
-        "b": "img/papers/2021_2022-04-20_shift-2_english/q16_opt_b.png",
-        "c": "img/papers/2021_2022-04-20_shift-2_english/q16_opt_c.png",
-        "d": "img/papers/2021_2022-04-20_shift-2_english/q16_opt_d.png",
-        "a": "img/papers/2021_2022-04-20_shift-2_english/q16_opt_a.png"
-      }
+      "question_image": "img/papers/2021_2022-04-20_shift-2_english/q16_question.png"
     },
     {
       "id": 17,
@@ -992,12 +980,6 @@
       "explanation": "Given: tan B = Concept used: tanθ = P/B Sinθ = P/H Cosθ = B/H Cosecθ = 1/Sinθ Secθ = 1/Cosθ Here, P = Perpendicular B = Base H = Hypotenuse 6 ​6 5 6 ​6 5 ​3 5 Pythagoras theorem = H 2 = P 2 + B 2 Calculation: tanB = ⇒ = Now, H 2= 5 2+ 3 2 ⇒ H 2 = 25 + 9 ⇒ H 2 = 34 ⇒ H = √34 Now, = ⇒ ⇒ ⇒ ⇒ ⇒ ​3 5 ​ B P ​3 5 ​ cosB−secB cosecB+sinB ​ ​− ​ ​ 34 3 3 ​ 34 ​+ ​ 5 ​ 34 ​ 34 5 ​ ​ 3 ​ 34 9− ​ 342 ​ 5 ​ 34 ​ +25 342 ​ ​ 3 ​ 34 9−34 ​ 5 ​ 34 34+25 ​ ​ 3 ​ 34 −25 ​ 5 ​ 34 59 ​ × 5 ​ 34 59 ​ −25 3 ​ 34 − ​ ",
       "lucent_reference": "Trigonometry — Lucent Maths",
       "text_html": "If tan B = , what is the value of ?",
-      "option_images": {
-        "a": "img/papers/2021_2022-04-20_shift-2_english/q52_opt_a.png",
-        "b": "img/papers/2021_2022-04-20_shift-2_english/q52_opt_b.png",
-        "c": "img/papers/2021_2022-04-20_shift-2_english/q52_opt_c.png",
-        "d": "img/papers/2021_2022-04-20_shift-2_english/q52_opt_d.png"
-      },
       "question_image": "img/papers/2021_2022-04-20_shift-2_english/q52_question.png"
     },
     {
@@ -1288,7 +1270,7 @@
     {
       "id": 68,
       "section": "quant",
-      "text": "If p 3 + q 3 = ( p + q)(Sp 2 + Mq 2 - Npq), then the positive value of is: 6 ​6 2 ​2 ​6 ​2 ​ S + M + 2N 2 2 2 Answer: a",
+      "text": "If p 3 + q 3 = ( p + q)(Sp 2 + Mq 2 - Npq), then the positive value of is: 6 ​6 2 ​2 ​6 ​2 ​ S + M + 2N 2 2 2",
       "options": {
         "a": "8",
         "b": "10",
@@ -1301,7 +1283,7 @@
       "correct_answer": "",
       "explanation": "",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "If p 3 + q 3 = ( p + q)(Sp 2 + Mq 2 - Npq), then the positive value of is: 6 ​6 2 ​2 ​6 ​2 ​ S + M + 2N 2 2 2 Answer: a"
+      "text_html": "If p 3 + q 3 = ( p + q)(Sp 2 + Mq 2 - Npq), then the positive value of is: 6 ​6 2 ​2 ​6 ​2 ​ S + M + 2N 2 2 2"
     },
     {
       "id": 69,
@@ -1410,7 +1392,7 @@
     {
       "id": 74,
       "section": "quant",
-      "text": "The value of is: 25 ÷ 10 −( ​ × ​) of ​ + ​ × ​ + ( ​ ÷ ​) 4 7 3 1 5 6 3 14 10 9 5 1 25 1 Answer: d",
+      "text": "The value of is: 25 ÷ 10 −( ​ × ​) of ​ + ​ × ​ + ( ​ ÷ ​) 4 7 3 1 5 6 3 14 10 9 5 1 25 1",
       "options": {
         "a": "7",
         "b": "15",
@@ -1423,7 +1405,7 @@
       "correct_answer": "d",
       "explanation": "Given: Concept used: Calculation: ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ ⇒ 11 ∴ Required value is 11. 25 ÷ 10 −( ​ × ​) of ​ + ​ × ​ + ( ​ ÷ ​) 4 7 3 1 5 6 3 14 10 9 5 1 25 1 25 ÷ 10 −( ​ × ​) of ​ + ​ × ​ + ( ​ ÷ ​) 4 7 3 1 5 6 3 14 10 9 5 1 25 1 25 ÷ 10 −( ​) of ​ + ​ × ​ + ( ​ × ​) 12 7 5 6 3 14 10 9 5 1 1 25 25 ÷ 10 − ​ of ​ + ​ × ​ + 5 12 7 5 6 3 14 10 9 25 ÷ 10 − ​ + ​ × ​ + 5 10 7 3 14 10 9 ​ − ​ + ​ × ​ + 5 2 5 10 7 3 14 10 9 ​ − ​ + ​ + 5 2 5 10 7 5 21 ​ 10 25−7+42+50 ​ 10 110",
       "lucent_reference": "Quantitative Aptitude — Lucent Maths (weak chapters)",
-      "text_html": "The value of is: 25 ÷ 10 −( ​ × ​) of ​ + ​ × ​ + ( ​ ÷ ​) 4 7 3 1 5 6 3 14 10 9 5 1 25 1 Answer: d"
+      "text_html": "The value of is: 25 ÷ 10 −( ​ × ​) of ​ + ​ × ​ + ( ​ ÷ ​) 4 7 3 1 5 6 3 14 10 9 5 1 25 1"
     },
     {
       "id": 75,
@@ -1878,7 +1860,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. One day, a few hunters came into the forest and took the lion with them. They tied him up (1) ______ a tree. The lion was (2) ______ to get away and started to whimper. (3) ______, a mouse walked past and noticed the lion in trouble. He quickly ran and (4) ______ on the ropes to set the lion free. Both of them then (5) ______ into the jungle.\n\nSelect the most appropriate option to fill in blank number 5. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. One day, a few hunters came into the forest and took the lion with them. They tied him up (1) ______ a tree. The lion was (2) ______ to get away and started to whimper. (3) ______, a mouse walked past and noticed the lion in trouble. He quickly ran and (4) ______ on the ropes to set the lion free. Both of them then (5) ______ into the jungle.\n\nSelect the most appropriate option to fill in blank number 5.",
       "options": {
         "a": "speed away",
         "b": "sped off",
@@ -1891,7 +1873,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is 'sped off'. Key Points The given passage is a story of a lion. The most appropriate phrasal verb for the given blank is 'sped off'. It means 'To leave or depart very quickly or hastily, especially by driving (बहुत जल्दी या जल्दबाजी में छोड़ना या प्रस्थान करना, विशेषकर गाड़ी चलाकर)'. Example: The criminals sped off just before the police arrived. Thus, the correct answer is Option 2. Correct Passage:One day, a few hunters came into the forest and took the lion with them. The",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. One day, a few hunters came into the forest and took the lion with them. They tied him up (1) ______ a tree. The lion was (2) ______ to get away and started to whimper. (3) ______, a mouse walked past and noticed the lion in trouble. He quickly ran and (4) ______ on the ropes to set the lion free. Both of them then (5) ______ into the jungle.<br><br><br>Select the most appropriate option to fill in blank number 5. Answers"
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. One day, a few hunters came into the forest and took the lion with them. They tied him up (1) ______ a tree. The lion was (2) ______ to get away and started to whimper. (3) ______, a mouse walked past and noticed the lion in trouble. He quickly ran and (4) ______ on the ropes to set the lion free. Both of them then (5) ______ into the jungle.<br><br><br>Select the most appropriate option to fill in blank number 5."
     }
   ],
   "pdf_path": "question_papers/2021/2022-04-20_shift-2_english.pdf"

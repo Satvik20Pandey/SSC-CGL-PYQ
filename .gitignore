@@ -4,6 +4,9 @@ __pycache__/
 .venv/
 venv/
 data/performance.db
+# performance_records/*.json are committed — survive Render redeploys when pushed to GitHub
+!data/performance_records/
+!data/performance_records/.gitkeep
 *.log
 .cursor/
 agent-tools/

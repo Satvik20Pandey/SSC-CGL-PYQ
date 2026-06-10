@@ -79,12 +79,12 @@
     {
       "id": 4,
       "section": "reasoning",
-      "text": "P + T * K + B % O Select the triad in which the numbers are related to each other in the same way as the numbers in the following triads: \"16-40-96\" Myanmar",
+      "text": "P + T * K + B % O Select the triad in which the numbers are related to each other in the same way as the numbers in the following triads: \"16-40-96\"",
       "options": {
-        "a": "1-c, 2-a, 3-b, 4-d",
-        "b": "1-c, 2-a, 3-d, 4-b",
-        "c": "1-c, 2-d, 3-a, 4-b",
-        "d": "1-a, 2-c, 3-d, 4-b"
+        "a": "12-30-120",
+        "b": "18-50-110",
+        "c": "22-74-185",
+        "d": "24-60-144"
       },
       "marks": 2,
       "negative": 0.5,
@@ -92,7 +92,7 @@
       "correct_answer": "d",
       "explanation": "In the triad \"16-40-96\", each number is formed using a ratio of 1:2.5:6. Applying this ratio to 24, the second number becomes 24 × 2.5 = 60, and the third becomes 24 × 6 = 144. Hence, the correct answer is option 4.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "P + T * K + B % O Select the triad in which the numbers are related to each other in the same way as the numbers in the following triads: &quot;16-40-96&quot; Myanmar"
+      "text_html": "P + T * K + B % O Select the triad in which the numbers are related to each other in the same way as the numbers in the following triads: &quot;16-40-96&quot;"
     },
     {
       "id": 5,
@@ -257,13 +257,7 @@
       "explanation": "By observing the symmetry of the folds and cuts, Figure 1 is the correct representation of how the paper would look when unfolded.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded? a. b. c. d.",
-      "question_image": "img/papers/2024_2024-09-13_shift-2_english/q13_question.png",
-      "option_images": {
-        "a": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_a.png",
-        "b": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_b.png",
-        "c": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_c.png",
-        "d": "img/papers/2024_2024-09-13_shift-2_english/q13_opt_d.png"
-      }
+      "question_image": "img/papers/2024_2024-09-13_shift-2_english/q13_question.png"
     },
     {
       "id": 14,
@@ -1799,7 +1793,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The Answers",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The = 144. Hence, the correct answer is option 4. 5.",
       "options": {
         "a": "depth",
         "b": "corpse",
@@ -1812,7 +1806,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"magnitude\", which refers to the size or extent of something. The magnitude of an earthquake is determined by the degree of rock displacement.",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "<strong>Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth&#x27;s outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The Answers</strong>"
+      "text_html": "<strong>Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Earthquake is the (1)_________ breaking and displacement of substantial portions of the earth&#x27;s outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides (2)__________ by earthquakes can cause significant destruction and loss of life. Tsunamis are a (3)_________ of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many (4)__________ and injuries are caused by falling debris and the fall of structures. The = 144. Hence, the correct answer is option 4. 5.</strong>"
     }
   ],
   "pdf_path": "question_papers/2024/2024-09-13_shift-2_english.pdf"

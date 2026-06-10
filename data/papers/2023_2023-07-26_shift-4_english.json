@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Reptiles, Alligators, Animals",
+      "text": "Select the Venn diagram that best illustrates the relationship between the following classes. Reptiles, Alligators, Animals a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-26_shift-4_english/q1_opt_a.png",
         "b": "img/papers/2023_2023-07-26_shift-4_english/q1_opt_b.png",
@@ -56,7 +56,7 @@
       "correct_answer": "c",
       "explanation": "The least possible Venn diagram for the given relations is as shown below : All Alligators are Reptiles. All Reptiles are Animals. Hence, the correct answer is \"Option 3\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Reptiles, Alligators, Animals",
+      "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes. Reptiles, Alligators, Animals a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-26_shift-4_english/q1_question.png",
       "option_images": {
         "a": "img/papers/2023_2023-07-26_shift-4_english/q1_opt_a.png",
@@ -68,7 +68,7 @@
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Which of the following letter-clusters will replace the question mark (?) in the given series? WTDH, URGK, SPJN, ?, OLPT Defiance",
+      "text": "Which of the following letter-clusters will replace the question mark (?) in the given series? WTDH, URGK, SPJN, ?, OLPT",
       "options": {
         "a": "QNMQ",
         "b": "QNLP",
@@ -81,12 +81,12 @@
       "correct_answer": "a",
       "explanation": "The logic followed here is :- Hence, the correct answer is \"QNMQ\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which of the following letter-clusters will replace the question mark (?) in the given series? WTDH, URGK, SPJN, ?, OLPT Defiance"
+      "text_html": "Which of the following letter-clusters will replace the question mark (?) in the given series? WTDH, URGK, SPJN, ?, OLPT"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are NOT related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding/substracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (5, 13, 16) (4, 11, 14) Dramatic",
+      "text": "Select the set in which the numbers are NOT related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding/substracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (5, 13, 16) (4, 11, 14)",
       "options": {
         "a": "(8, 13, 10)",
         "b": "(12, 21, 18)",
@@ -99,12 +99,12 @@
       "correct_answer": "d",
       "explanation": "The logic followed here is :- (Second number - First number) × 2 = Third number (5, 13, 16) → (13 - 5) × 2 = 8 × 2 = 16 and (4, 11, 14) → (11 - 4) × 2 = 7 × 2 = 14 Similarly, 1) (8, 13, 10) → (13 - 8) × 2 = 5 × 2 = 10 2) (12, 21, 18) → (21 - 12) × 2 = 9 × 2 = 18 3) (7, 17, 20) → (17 - 7) × 2 = 10 × 2 = 20 4) (9, 21, 26) → (21 - 9) × 2 = 12 × 2 = 24 Hence, the correct answer is \"(9, 21, 26)\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are NOT related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding/substracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (5, 13, 16) (4, 11, 14) Dramatic"
+      "text_html": "Select the set in which the numbers are NOT related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding/substracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (5, 13, 16) (4, 11, 14)"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "If '+' means 'subtraction', '-' means 'multiplication', '÷' means 'addition' and '×' means 'division', then what is the value of the following expression? 26 - 13 + 144 × 18 ÷ 81 Dedicated",
+      "text": "If '+' means 'subtraction', '-' means 'multiplication', '÷' means 'addition' and '×' means 'division', then what is the value of the following expression? 26 - 13 + 144 × 18 ÷ 81",
       "options": {
         "a": "292",
         "b": "411",
@@ -117,12 +117,12 @@
       "correct_answer": "b",
       "explanation": "The logic followed here is :- By using BODMAS RULE : Symbols + - ÷ × Means - × + ÷ Given expression is : 26 - 13 + 144 × 18 ÷ 81 After replacing operators in place of alphabets the expression is as follows : 26 × 13 - 144 ÷ 18 + 81 = 26 × 13 - 144 ÷ 18 + 81 = 26 × 13 - 8 + 81 = 338 - 8 + 81 = 419 - 8 = 411 Hence, the correct answer is \"411\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "If &#x27;+&#x27; means &#x27;subtraction&#x27;, &#x27;-&#x27; means &#x27;multiplication&#x27;, &#x27;÷&#x27; means &#x27;addition&#x27; and &#x27;×&#x27; means &#x27;division&#x27;, then what is the value of the following expression? 26 - 13 + 144 × 18 ÷ 81 Dedicated"
+      "text_html": "If &#x27;+&#x27; means &#x27;subtraction&#x27;, &#x27;-&#x27; means &#x27;multiplication&#x27;, &#x27;÷&#x27; means &#x27;addition&#x27; and &#x27;×&#x27; means &#x27;division&#x27;, then what is the value of the following expression? 26 - 13 + 144 × 18 ÷ 81"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (60, 15, 40) (100, 50, 20) Differentiate",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (60, 15, 40) (100, 50, 20)",
       "options": {
         "a": "(200, 40, 50)",
         "b": "(12, 45, 89)",
@@ -135,12 +135,12 @@
       "correct_answer": "a",
       "explanation": "The logic followed here is :- (Second number × Third number) ÷ 10 (60, 15, 40) → (15 × 40) ÷ 10 = 600 ÷ 10 = 60 and (100, 50, 20) → (50 × 20) ÷ 10 = 1000 ÷ 10 = 100 Similarly, (200, 40, 50) → (40 × 50) ÷ 10 = 2000 ÷ 10 = 200 Hence, the correct answer is \"(200, 40, 50)\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (60, 15, 40) (100, 50, 20) Differentiate"
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (60, 15, 40) (100, 50, 20)"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "Select the option figure in which the given figure is embedded (rotation is NOT allowed).",
+      "text": "Select the option figure in which the given figure is embedded (rotation is NOT allowed). a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-26_shift-4_english/q6_opt_a.png",
         "b": "img/papers/2023_2023-07-26_shift-4_english/q6_opt_b.png",
@@ -153,14 +153,8 @@
       "correct_answer": "c",
       "explanation": "Hence, the correct answer is \"Option 3\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option figure in which the given figure is embedded (rotation is NOT allowed).",
-      "question_image": "img/papers/2023_2023-07-26_shift-4_english/q6_question.png",
-      "option_images": {
-        "b": "img/papers/2023_2023-07-26_shift-4_english/q6_opt_b.png",
-        "c": "img/papers/2023_2023-07-26_shift-4_english/q6_opt_c.png",
-        "d": "img/papers/2023_2023-07-26_shift-4_english/q6_opt_d.png",
-        "a": "img/papers/2023_2023-07-26_shift-4_english/q6_opt_a.png"
-      }
+      "text_html": "Select the option figure in which the given figure is embedded (rotation is NOT allowed). a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-26_shift-4_english/q6_question.png"
     },
     {
       "id": 7,
@@ -234,13 +228,7 @@
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For 1st box → From the given word \"SLATED\" : First and third letter interchanged positions. Fourth and sixth letter interchanged positions. 2) For 2nd box → First and sixth letter interchanged positions. Second, third, fourth and fifth letters shifted one step in the forward direction. 3) For 3rd box → Same as in 1st box. 4) For 4th box → Same as in 2nd box. Final series is Hence, ‘option - (4)’ ",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the figure from the options that can replace the question mark (?) and complete the given pattern. a. b. c. d.",
-      "question_image": "img/papers/2023_2023-07-26_shift-4_english/q10_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-26_shift-4_english/q10_opt_a.png",
-        "b": "img/papers/2023_2023-07-26_shift-4_english/q10_opt_b.png",
-        "c": "img/papers/2023_2023-07-26_shift-4_english/q10_opt_c.png",
-        "d": "img/papers/2023_2023-07-26_shift-4_english/q10_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-26_shift-4_english/q10_question.png"
     },
     {
       "id": 11,
@@ -336,7 +324,7 @@
     {
       "id": 16,
       "section": "reasoning",
-      "text": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
+      "text": "Select the option figure which is embedded in the given figure (rotation is NOT allowed). a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-26_shift-4_english/q16_opt_a.png",
         "b": "img/papers/2023_2023-07-26_shift-4_english/q16_opt_b.png",
@@ -349,14 +337,8 @@
       "correct_answer": "d",
       "explanation": "No. Question Options Answer 1. Not embedded 2. Not embedded 3. Not embedded 4. Embedded Hence, the correct answer is \"Option 4\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).",
-      "question_image": "img/papers/2023_2023-07-26_shift-4_english/q16_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-26_shift-4_english/q16_opt_a.png",
-        "b": "img/papers/2023_2023-07-26_shift-4_english/q16_opt_b.png",
-        "c": "img/papers/2023_2023-07-26_shift-4_english/q16_opt_c.png",
-        "d": "img/papers/2023_2023-07-26_shift-4_english/q16_opt_d.png"
-      }
+      "text_html": "Select the option figure which is embedded in the given figure (rotation is NOT allowed). a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-26_shift-4_english/q16_question.png"
     },
     {
       "id": 17,
@@ -400,13 +382,7 @@
       "explanation": "The correct mirror image from the following options, when the mirror MN is placed on the right side of the given figure : Hence, the correct answer is \"Option 4\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the correct mirror image of the given figure when the mirror is placed at the right side of the figure. a. b. c. d.",
-      "question_image": "img/papers/2023_2023-07-26_shift-4_english/q19_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-26_shift-4_english/q19_opt_a.png",
-        "b": "img/papers/2023_2023-07-26_shift-4_english/q19_opt_b.png",
-        "c": "img/papers/2023_2023-07-26_shift-4_english/q19_opt_c.png",
-        "d": "img/papers/2023_2023-07-26_shift-4_english/q19_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-26_shift-4_english/q19_question.png"
     },
     {
       "id": 20,
@@ -497,13 +473,7 @@
       "explanation": "The figure from among the given options that can replace the question is as shown below : Here one horizontal line is added at bottom from figure to figure. Hence, the correct answer is \"Option 4\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the figure from among the given options that can replace the question a. b. c. d.",
-      "question_image": "img/papers/2023_2023-07-26_shift-4_english/q24_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-26_shift-4_english/q24_opt_a.png",
-        "c": "img/papers/2023_2023-07-26_shift-4_english/q24_opt_c.png",
-        "d": "img/papers/2023_2023-07-26_shift-4_english/q24_opt_d.png",
-        "b": "img/papers/2023_2023-07-26_shift-4_english/q24_opt_b.png"
-      }
+      "question_image": "img/papers/2023_2023-07-26_shift-4_english/q24_question.png"
     },
     {
       "id": 25,
@@ -1886,7 +1856,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Can we see (1)_______ the earth is a globe? Yes, we can, when we watch a ship that sails out to sea, if we watch closely, we see that the ship begins to (2)_______. The bottom of the ship disappears first, and then the ship seems to sink lower and lower, (3)_______ we can only see the top of the ship, and then we see nothing at all. What is hiding the ship from us? It is the earth. Stick a pin most of the way into an orange, and (4)____ turn the orange away from you. You will see the pin disappear, (5)_____ a ship does on the earth. Select the most appropriate option to fill in blank no. 5. Answers Answer: d",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Can we see (1)_______ the earth is a globe? Yes, we can, when we watch a ship that sails out to sea, if we watch closely, we see that the ship begins to (2)_______. The bottom of the ship disappears first, and then the ship seems to sink lower and lower, (3)_______ we can only see the top of the ship, and then we see nothing at all. What is hiding the ship from us? It is the earth. Stick a pin most of the way into an orange, and (4)____ turn the orange away from you. You will see the pin disappear, (5)_____ a ship does on the earth. Select the most appropriate option to fill in blank no. 5.",
       "options": {
         "a": "alike",
         "b": "unlike",
@@ -1899,7 +1869,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is: just as. Key Points The phrase \"just as\" is used to draw parallels between two similar actions or events. In this context, it compares the disappearing of the pin when turned away with the disappearing of the ship due to the curvature of the Earth. The sentence structure suggests a simile is being used, which is a figure of speech involving the comparison of one thing with another thing of a different kind, typically to make a description more emphatic or vivid. Therefore,",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Can we see (1)_______ the earth is a globe? Yes, we can, when we watch a ship that sails out to sea, if we watch closely, we see that the ship begins to (2)_______. The bottom of the ship disappears first, and then the ship seems to sink lower and lower, (3)_______ we can only see the top of the ship, and then we see nothing at all. What is hiding the ship from us? It is the earth. Stick a pin most of the way into an orange, and (4)____ turn the orange away from you. You will see the pin disappear, (5)_____ a ship does on the earth. Select the most appropriate option to fill in blank no. 5. Answers Answer: d"
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Can we see (1)_______ the earth is a globe? Yes, we can, when we watch a ship that sails out to sea, if we watch closely, we see that the ship begins to (2)_______. The bottom of the ship disappears first, and then the ship seems to sink lower and lower, (3)_______ we can only see the top of the ship, and then we see nothing at all. What is hiding the ship from us? It is the earth. Stick a pin most of the way into an orange, and (4)____ turn the orange away from you. You will see the pin disappear, (5)_____ a ship does on the earth. Select the most appropriate option to fill in blank no. 5."
     }
   ],
   "pdf_path": "question_papers/2023/2023-07-26_shift-4_english.pdf"

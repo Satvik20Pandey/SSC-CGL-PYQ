@@ -127,6 +127,7 @@
     </footer>
 
     <script>const ALL_PAPERS = {{ papers | tojson }};</script>
+    <script src="{{ url_for('static', filename='js/performance-render.js') }}"></script>
     <script src="{{ url_for('static', filename='js/home.js') }}"></script>
 </body>
 </html>

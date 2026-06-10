@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13- Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (9, 3, 30) (10, 3, 33) Pancakes",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13- Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (9, 3, 30) (10, 3, 33)",
       "options": {
         "a": "(12, 3, 39)",
         "b": "(9, 7, 98)",
@@ -56,12 +56,12 @@
       "correct_answer": "a",
       "explanation": "The logic followed here is: Logic: (First number number + 1) × Second number = Third number (9, 3, 30) → (9 + 1) × 3 = 10 × 3 = 30 (10, 3, 33) → (10 + 1) × 3 = 11 × 3 = 33 Similarly, (12, 3, 39) → (12 + 1) × 3 = 13 × 3 = 39 Hence, '(12, 3, 39)' is the correct answer.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13- Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (9, 3, 30) (10, 3, 33) Pancakes"
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13- Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (9, 3, 30) (10, 3, 33)"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-14_shift-3_english/q2_opt_a.png",
         "b": "img/papers/2023_2023-07-14_shift-3_english/q2_opt_b.png",
@@ -74,19 +74,13 @@
       "correct_answer": "d",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: Hence, ‘option 4’ is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
-      "question_image": "img/papers/2023_2023-07-14_shift-3_english/q2_question.png",
-      "option_images": {
-        "b": "img/papers/2023_2023-07-14_shift-3_english/q2_opt_b.png",
-        "c": "img/papers/2023_2023-07-14_shift-3_english/q2_opt_c.png",
-        "d": "img/papers/2023_2023-07-14_shift-3_english/q2_opt_d.png",
-        "a": "img/papers/2023_2023-07-14_shift-3_english/q2_opt_a.png"
-      }
+      "text_html": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-14_shift-3_english/q2_question.png"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Which of the following terms will replace the question mark (?) in the given series? PGLT, RHNU, TIPV, VJRW, ? Panicked",
+      "text": "Which of the following terms will replace the question mark (?) in the given series? PGLT, RHNU, TIPV, VJRW, ?",
       "options": {
         "a": "WKUX",
         "b": "XLTX",
@@ -99,12 +93,12 @@
       "correct_answer": "d",
       "explanation": "The logic followed here is: Hence, 'XKTX' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which of the following terms will replace the question mark (?) in the given series? PGLT, RHNU, TIPV, VJRW, ? Panicked"
+      "text_html": "Which of the following terms will replace the question mark (?) in the given series? PGLT, RHNU, TIPV, VJRW, ?"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. R _ _ ODRMN _ _ _ MN _ DR _ NO _ Pancreas",
+      "text": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. R _ _ ODRMN _ _ _ MN _ DR _ NO _",
       "options": {
         "a": "MNODROMD",
         "b": "MNODRODM",
@@ -117,12 +111,12 @@
       "correct_answer": "a",
       "explanation": "1. MNODROMD → R M N OD / RMN O D / R MN O D / R M NO D 2. MNODRODM → R M N OD / RMN O D / R MN O D / R D NO M 3. NMODROMD → R N M OD / RMN O D / R MN O D / R M NO D 4. MNDOROMD → R M N OD / RMN D O / R MN O D / R M NO D In option 1, RMNOD is repeated. Hence, ‘MNODROMD’ is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. R _ _ ODRMN _ _ _ MN _ DR _ NO _ Pancreas"
+      "text_html": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. R _ _ ODRMN _ _ _ MN _ DR _ NO _"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-14_shift-3_english/q5_opt_a.png",
         "b": "img/papers/2023_2023-07-14_shift-3_english/q5_opt_b.png",
@@ -135,18 +129,18 @@
       "correct_answer": "a",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is: In the below given figure, the arrangement changes its position by rotating 90° clockwise. In the below given figure, the arrangement changes its position by rotating 90 ° anti- cloc kwise. Hence, ‘option 1’ is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text_html": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-14_shift-3_english/q5_question.png"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (12, 8, 80) (16, 10, 131) Panther",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (12, 8, 80) (16, 10, 131)",
       "options": {
-        "a": "1, 4, 2, 3, 5, 6",
-        "b": "4, 1, 2, 3, 5, 6",
-        "c": "1, 4, 2, 3, 6, 5",
-        "d": "2, 1, 4, 3, 6, 5"
+        "a": "(14, 12, 126)",
+        "b": "(13, 4, 160)",
+        "c": "(9, 6, 54)",
+        "d": "(11, 5, 55)"
       },
       "marks": 2,
       "negative": 0.5,
@@ -154,7 +148,7 @@
       "correct_answer": "c",
       "explanation": "The logic followed here is: Logic: (First number)2 - (Second number ÷ 2)3 = Third number (12, 8, 80) → 122 - (8 ÷ 2)3 = 144 - 43 = 144 - 64 = 80 (16, 10, 131) → 162 - (10 ÷ 2)3 = 256 - 53 = 256 - 125 = 131 Similarly, (9, 6, 54) → 92 - (6 ÷ 2)3 = 81 - 33 = 81 - 27 = 54 Hence, '(9, 6, 54)' is the correct answer.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (12, 8, 80) (16, 10, 131) Panther"
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (12, 8, 80) (16, 10, 131)"
     },
     {
       "id": 8,
@@ -195,7 +189,7 @@
     {
       "id": 10,
       "section": "reasoning",
-      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. MOC : MKW :: SEL : GUN :: DKR : ? Answer: c Hence, 'VOH' is the correct answer.",
+      "text": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. MOC : MKW :: SEL : GUN :: DKR : ?",
       "options": {
         "a": "VNH",
         "b": "VOG",
@@ -208,7 +202,7 @@
       "correct_answer": "c",
       "explanation": "The logic followed here is: Similarly, Hence, 'VOH' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. MOC : MKW :: SEL : GUN :: DKR : ? Answer: c Hence, &#x27;VOH&#x27; is the correct answer."
+      "text_html": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. MOC : MKW :: SEL : GUN :: DKR : ?"
     },
     {
       "id": 11,
@@ -358,7 +352,7 @@
     {
       "id": 19,
       "section": "reasoning",
-      "text": "If, 'C @ S' means 'C is the father of S', 'C * S' means 'C is the brother of S', 'C # S' means 'C is the sister of S', 'C $ S' means 'C is the daughter of S', 'C = S' means 'C is the mother of S', then how is Z related to Q in the following expression? Q $ R @ S * T $ Z Answer: b Clearly, Z is mother of Q. Hence, ‘Mother’ is the correct answer.",
+      "text": "If, 'C @ S' means 'C is the father of S', 'C * S' means 'C is the brother of S', 'C # S' means 'C is the sister of S', 'C $ S' means 'C is the daughter of S', 'C = S' means 'C is the mother of S', then how is Z related to Q in the following expression? Q $ R @ S * T $ Z",
       "options": {
         "a": "Brother's wife",
         "b": "Mother",
@@ -371,7 +365,7 @@
       "correct_answer": "b",
       "explanation": "C is Symbol @ * # $ = Meaning Father Brother Sister Daughter Mother to S Q Z → Q is daughter of R, R is father of S, S is brother of T, T is daughter of Z By using the symbols in the table given below, we can draw the following family tree: R@S ∗T Clearly, Z is mother of Q. Hence, ‘Mother’ is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "If, &#x27;C @ S&#x27; means &#x27;C is the father of S&#x27;, &#x27;C * S&#x27; means &#x27;C is the brother of S&#x27;, &#x27;C # S&#x27; means &#x27;C is the sister of S&#x27;, &#x27;C $ S&#x27; means &#x27;C is the daughter of S&#x27;, &#x27;C = S&#x27; means &#x27;C is the mother of S&#x27;, then how is Z related to Q in the following expression? Q $ R @ S * T $ Z Answer: b Clearly, Z is mother of Q. Hence, ‘Mother’ is the correct answer."
+      "text_html": "If, &#x27;C @ S&#x27; means &#x27;C is the father of S&#x27;, &#x27;C * S&#x27; means &#x27;C is the brother of S&#x27;, &#x27;C # S&#x27; means &#x27;C is the sister of S&#x27;, &#x27;C $ S&#x27; means &#x27;C is the daughter of S&#x27;, &#x27;C = S&#x27; means &#x27;C is the mother of S&#x27;, then how is Z related to Q in the following expression? Q $ R @ S * T $ Z"
     },
     {
       "id": 20,
@@ -426,13 +420,7 @@
       "explanation": "The correct mirror image of the given figure when the mirror is placed at AB is shown below: Hence, 'option 3' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the correct mirror image of the given figure when the mirror is placed at AB. a. b. c. d.",
-      "question_image": "img/papers/2023_2023-07-14_shift-3_english/q22_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-14_shift-3_english/q22_opt_a.png",
-        "b": "img/papers/2023_2023-07-14_shift-3_english/q22_opt_b.png",
-        "c": "img/papers/2023_2023-07-14_shift-3_english/q22_opt_c.png",
-        "d": "img/papers/2023_2023-07-14_shift-3_english/q22_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-14_shift-3_english/q22_question.png"
     },
     {
       "id": 23,
@@ -469,13 +457,7 @@
       "explanation": "The answer figures which is the exact mirror image of the given problem figure when the mirror is held at the right side is: Hence, 'option 1' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure: a. b. c. d.",
-      "question_image": "img/papers/2023_2023-07-14_shift-3_english/q24_question.png",
-      "option_images": {
-        "b": "img/papers/2023_2023-07-14_shift-3_english/q24_opt_b.png",
-        "c": "img/papers/2023_2023-07-14_shift-3_english/q24_opt_c.png",
-        "d": "img/papers/2023_2023-07-14_shift-3_english/q24_opt_d.png",
-        "a": "img/papers/2023_2023-07-14_shift-3_english/q24_opt_a.png"
-      }
+      "question_image": "img/papers/2023_2023-07-14_shift-3_english/q24_question.png"
     },
     {
       "id": 25,
@@ -1005,12 +987,6 @@
       "explanation": "Given: sin 23° = a/b Concepts used: In a right-angled triangle, applying Pythagoras Theorem, H2 = P2 + B2 ⇒ P2 = H2 – B2 P → Perpendicular, B → base, H → Hypotenuse of right-angled triangle sinθ = P/H cosθ = B/H tanθ = P/B Calculation: sin23° = P/H = a/b On comparing, ⇒ P = a units and H = b units Using Pythagoras' Theorem, ⇒ B2 = H2 – P2 ⇒ B2 = b2 – a2 ⇒ B = √b2 – a2 ⇒ sec23° = H/B = b/√b2 – a2 ⇒ Cos23° = sin67° = √b2 – a2 /b sec 23° - sin 67° ⇒ b / √b2 – a2 - √b2 – a2 /b sec 23° - sin 67° ⇒ Th",
       "lucent_reference": "Trigonometry — Lucent Maths",
       "text_html": "If sin 23° = , then the value of sec 23° - sin 67° is __________.",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-14_shift-3_english/q53_opt_a.png",
-        "b": "img/papers/2023_2023-07-14_shift-3_english/q53_opt_b.png",
-        "c": "img/papers/2023_2023-07-14_shift-3_english/q53_opt_c.png",
-        "d": "img/papers/2023_2023-07-14_shift-3_english/q53_opt_d.png"
-      },
       "question_image": "img/papers/2023_2023-07-14_shift-3_english/q53_question.png"
     },
     {
@@ -1297,13 +1273,7 @@
       "correct_answer": "d",
       "explanation": "Given: sec2 θ + tan2 θ = 25/18 Formula used: sec2 θ - tan2 θ = 1 ​ 2 ​3 5+ ​3 ​ 2 ​3 5+ ​3 (sec2 θ + tan2 θ)(sec2 θ - tan2 θ) = sec4 θ - tan4 θ Calculation ⇒ (sec2 θ + tan2 θ)( sec2 θ - tan2 θ) = sec4 θ - tan4 θ ⇒ 25/18 × 1 = sec4 θ - tan4 θ ⇒ sec4 θ - tan4 θ = 25/18 The value is 25/18.",
       "lucent_reference": "Trigonometry — Lucent Maths",
-      "text_html": "If sec2 θ + tan2 θ = , then the value of sec4 θ - tan4 θ is: ​ sec α cos β ​ sec α sin β ​ 256 481 − ​ 256 481 − ​ 481 256 ​ 481 256 ​ 2 ​3 5+ ​3 ​ 2 ​3 5− ​3 ​ ​3 5+ ​3 ​ ​3 5− ​3 ​ 18 25",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-14_shift-3_english/q68_opt_a.png",
-        "b": "img/papers/2023_2023-07-14_shift-3_english/q68_opt_b.png",
-        "c": "img/papers/2023_2023-07-14_shift-3_english/q68_opt_c.png",
-        "d": "img/papers/2023_2023-07-14_shift-3_english/q68_opt_d.png"
-      }
+      "text_html": "If sec2 θ + tan2 θ = , then the value of sec4 θ - tan4 θ is: ​ sec α cos β ​ sec α sin β ​ 256 481 − ​ 256 481 − ​ 481 256 ​ 481 256 ​ 2 ​3 5+ ​3 ​ 2 ​3 5− ​3 ​ ​3 5+ ​3 ​ ​3 5− ​3 ​ 18 25"
     },
     {
       "id": 69,
@@ -1874,7 +1844,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Global warming is one of the biggest environmental (1)_______. facing the world today. The primary cause of global warming is the (2)_______, of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The (3)_______. effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented (4)______to reduce greenhouse gas emissions. However, individuals can also play a role in (5)______ warming by making small changes to their daily habits, such as reducing their energy consumption and driving less. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Global warming is one of the biggest environmental (1)_______. facing the world today. The primary cause of global warming is the (2)_______, of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The (3)_______. effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented (4)______to reduce greenhouse gas emissions. However, individuals can also play a role in (5)______ warming by making small changes to their daily habits, such as reducing their energy consumption and driving less.",
       "options": {
         "a": "exacerbating",
         "b": "mitigating",
@@ -1887,7 +1857,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is \"mitigating\". Key Points 'Mitigating' means reducing the severity or intensity of something. The sentence suggests that something is being done to reduce the negative impact of a certain situation. Grammatically, the word 'mitigating' fits in the blank as it agrees with the verb 'fill' (present participle form). Therefore, the correct answer is \"Option 2\". Additional Information Exacerbating means making the situation worse, which is opposite to what is required in the sent",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Global warming is one of the biggest environmental (1)_______. facing the world today. The primary cause of global warming is the (2)_______, of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth&#x27;s temperature to rise. The (3)_______. effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented (4)______to reduce greenhouse gas emissions. However, individuals can also play a role in (5)______ warming by making small changes to their daily habits, such as reducing their energy consumption and driving less. Answers"
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Global warming is one of the biggest environmental (1)_______. facing the world today. The primary cause of global warming is the (2)_______, of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth&#x27;s temperature to rise. The (3)_______. effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented (4)______to reduce greenhouse gas emissions. However, individuals can also play a role in (5)______ warming by making small changes to their daily habits, such as reducing their energy consumption and driving less."
     }
   ],
   "pdf_path": "question_papers/2023/2023-07-14_shift-3_english.pdf"

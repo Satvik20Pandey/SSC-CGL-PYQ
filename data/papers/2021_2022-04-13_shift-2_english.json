@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Sahasra started running from her house towards the north. After 40 meters she turned left and ran for 75 meters. She then turned right and ran for 30 meters, and again turned right to run 75 meters. In which direction was she running finally? Treatment",
+      "text": "Sahasra started running from her house towards the north. After 40 meters she turned left and ran for 75 meters. She then turned right and ran for 30 meters, and again turned right to run 75 meters. In which direction was she running finally?",
       "options": {
         "a": "West",
         "b": "South",
@@ -56,12 +56,12 @@
       "correct_answer": "d",
       "explanation": "Sahasra started running from her house towards the north. After 40 meters she turned left and ran for 75 meters. She then turned right and ran for 30 meters, and again turned right to run 75 meters. ∴ Here, Sahasra is facing towards 'East'. Hence, the correct answer is \"East\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Sahasra started running from her house towards the north. After 40 meters she turned left and ran for 75 meters. She then turned right and ran for 30 meters, and again turned right to run 75 meters. In which direction was she running finally? Treatment"
+      "text_html": "Sahasra started running from her house towards the north. After 40 meters she turned left and ran for 75 meters. She then turned right and ran for 30 meters, and again turned right to run 75 meters. In which direction was she running finally?"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements : Some pencils are pens. All pens are papers. All pencils are colours. Conclusions : I. All colours are pens. II. Some colours are pencils. III. Some papers are pens. Recovery",
+      "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements : Some pencils are pens. All pens are papers. All pencils are colours. Conclusions : I. All colours are pens. II. Some colours are pencils. III. Some papers are pens.",
       "options": {
         "a": "Only conclusions II follows.",
         "b": "All conclusion I, II and III follow.",
@@ -74,12 +74,12 @@
       "correct_answer": "c",
       "explanation": "The least possible Venn diagram for the given statements is as shown below : Conclusions : I. All colours are pens → False (As All pencils are colours and Some pencils are pens so, All colours are pens is false ) II. Some colours are pencils → True (As All pencils are colours so, Some colours are pencils is true ) III. Some papers are pens → True (As All pens are papers so, Some papers are pens is true ) ∴ Here, Only conclusion II and III are true. Hence, the correct answer is \"Only conclusions ",
       "lucent_reference": "Syllogism — Lucent: Reasoning",
-      "text_html": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements : Some pencils are pens. All pens are papers. All pencils are colours. Conclusions : I. All colours are pens. II. Some colours are pencils. III. Some papers are pens. Recovery"
+      "text_html": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements : Some pencils are pens. All pens are papers. All pencils are colours. Conclusions : I. All colours are pens. II. Some colours are pencils. III. Some papers are pens."
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. 15 9 144 18 12 ? 22 17 195 Virus",
+      "text": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. 15 9 144 18 12 ? 22 17 195",
       "options": {
         "a": "188",
         "b": "255",
@@ -92,12 +92,12 @@
       "correct_answer": "c",
       "explanation": "The logic followed here is :- (First number + Second number) × ( First number - Second number ) = Third number Row 1) : 15 9 144 = (15 + 9) × (15 - 9) = 24 × 6 = 144 Row 3) : 22 17 195 = (22 + 17) × (22 - 17) = 39 × 5 = 195 Similarly, Row 2) : 18 12 ? = (18 + 12) × (18 - 12) = 30 × 6 = 180 Hence, the correct answer is \"180\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. 15 9 144 18 12 ? 22 17 195 Virus"
+      "text_html": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. 15 9 144 18 12 ? 22 17 195"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Which two numbers need to be interchanged to make the following equation correct? 7 + 56 ÷ 8 × 2 – 13 = 11 Symptoms",
+      "text": "Which two numbers need to be interchanged to make the following equation correct? 7 + 56 ÷ 8 × 2 – 13 = 11",
       "options": {
         "a": "7 and 2",
         "b": "8 and 2",
@@ -110,17 +110,17 @@
       "correct_answer": "d",
       "explanation": "The logic followed here is :- By using BODMAS RULE : Option 1) : 7 and 2 Given equation : 7 + 56 ÷ 8 × 2 – 13 = 11 After interchanging the numbers in given equation the equation formed is as follows : 2 + 56 ÷ 8 × 7 - 13 = 11 ⇒ 2 +56 ÷ 8 × 7 - 13 = 11 ⇒ 2 +7 × 7- 13 = 11 ⇒ 2 + 49- 13 = 11 ⇒ 51 - 13= 11 ⇒ 38 ≠ 11 LHS ≠ RHS Option 2) : 8 and 2 Given equation : 7 + 56 ÷ 8 × 2 – 13 = 11 After interchanging the numbers in given equation the equation formed is as follows : 7 + 56 ÷ 2 × 8 - 13 = 11 ⇒ 7",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which two numbers need to be interchanged to make the following equation correct? 7 + 56 ÷ 8 × 2 – 13 = 11 Symptoms"
+      "text_html": "Which two numbers need to be interchanged to make the following equation correct? 7 + 56 ÷ 8 × 2 – 13 = 11"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series. r _ k n _c _ _ h _ _ b c b t _ k _ b c b Infection",
+      "text": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series. r _ k n _c _ _ h _ _ b c b t _ k _ b c b",
       "options": {
-        "a": "3, 5, 4, 2, 1",
-        "b": "3, 5, 4, 1, 2",
-        "c": "4, 5, 3, 1, 2",
-        "d": "2, 5, 1, 4, 5"
+        "a": "h b c q k n h n",
+        "b": "h b b s k n h c",
+        "c": "h c b s k n b n",
+        "d": "h b b s k n h n"
       },
       "marks": 2,
       "negative": 0.5,
@@ -128,7 +128,7 @@
       "correct_answer": "d",
       "explanation": "Given :- r _ k n _c _ _ h _ _ b c b t _ k _ b c b By checking options and substituting accordingly. 1) h b c q k n h n → r h k n b c c - q h k n b c b - t h k n b c b 2) h b b s k n h c → r h k n b c b - s h k n b c b - t h k c b c b 3) h c b s k n b n → r h k n c c b - s h k n b c b - t b k n b c b 4) h b b s k n h n → r h k n b c b - s h k n b c b - t h k n b c b Option (4) give the pattern of :- r h k n b c b - s h k n b c b - t h k n b c b Hence, the correct answer is \"h b b s k n h n\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series. r _ k n _c _ _ h _ _ b c b t _ k _ b c b Infection"
+      "text_html": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series. r _ k n _c _ _ h _ _ b c b t _ k _ b c b"
     },
     {
       "id": 6,
@@ -274,13 +274,7 @@
       "explanation": "After unfolding the given paper the figure formed is as shown below : Hence, the correct answer is \"Option 1\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "The sequence of folding a piece of paper (figures i and ii) and the manner in which the folded paper has been cut (figure iii) is shown in the following figures. Select the option that would most closely resemble the unfolded form of figure (iii). a. b. c. d.",
-      "question_image": "img/papers/2021_2022-04-13_shift-2_english/q13_question.png",
-      "option_images": {
-        "a": "img/papers/2021_2022-04-13_shift-2_english/q13_opt_a.png",
-        "b": "img/papers/2021_2022-04-13_shift-2_english/q13_opt_b.png",
-        "c": "img/papers/2021_2022-04-13_shift-2_english/q13_opt_c.png",
-        "d": "img/papers/2021_2022-04-13_shift-2_english/q13_opt_d.png"
-      }
+      "question_image": "img/papers/2021_2022-04-13_shift-2_english/q13_question.png"
     },
     {
       "id": 14,
@@ -299,13 +293,7 @@
       "explanation": "The image not embedded in given figure is as shown below : Hence, the correct answer is \"Option 4\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the option that is NOT embedded in the given figure (X) (rotation is NOT allowed). a. b. c. d.",
-      "question_image": "img/papers/2021_2022-04-13_shift-2_english/q14_question.png",
-      "option_images": {
-        "b": "img/papers/2021_2022-04-13_shift-2_english/q14_opt_b.png",
-        "c": "img/papers/2021_2022-04-13_shift-2_english/q14_opt_c.png",
-        "d": "img/papers/2021_2022-04-13_shift-2_english/q14_opt_d.png",
-        "a": "img/papers/2021_2022-04-13_shift-2_english/q14_opt_a.png"
-      }
+      "question_image": "img/papers/2021_2022-04-13_shift-2_english/q14_question.png"
     },
     {
       "id": 15,
@@ -342,13 +330,7 @@
       "explanation": "The figure that replace the ? by following a certain pattern is as shown below : The Ballon shaped image present in middle is rotated 45 0 clockwise from figure to figure. Hence, the correct answer is \"Option 1\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
-      "question_image": "img/papers/2021_2022-04-13_shift-2_english/q16_question.png",
-      "option_images": {
-        "b": "img/papers/2021_2022-04-13_shift-2_english/q16_opt_b.png",
-        "c": "img/papers/2021_2022-04-13_shift-2_english/q16_opt_c.png",
-        "d": "img/papers/2021_2022-04-13_shift-2_english/q16_opt_d.png",
-        "a": "img/papers/2021_2022-04-13_shift-2_english/q16_opt_a.png"
-      }
+      "question_image": "img/papers/2021_2022-04-13_shift-2_english/q16_question.png"
     },
     {
       "id": 17,
@@ -410,13 +392,7 @@
       "explanation": "The mirror image of the given figure is as shown below : Hence, the correct answer is \"Option 1\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the correct mirror image of the given figure when the mirror is placed at &#x27;AB&#x27; as shown. a. b. c. d.",
-      "question_image": "img/papers/2021_2022-04-13_shift-2_english/q19_question.png",
-      "option_images": {
-        "b": "img/papers/2021_2022-04-13_shift-2_english/q19_opt_b.png",
-        "c": "img/papers/2021_2022-04-13_shift-2_english/q19_opt_c.png",
-        "d": "img/papers/2021_2022-04-13_shift-2_english/q19_opt_d.png",
-        "a": "img/papers/2021_2022-04-13_shift-2_english/q19_opt_a.png"
-      }
+      "question_image": "img/papers/2021_2022-04-13_shift-2_english/q19_question.png"
     },
     {
       "id": 20,
@@ -1867,7 +1843,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The greedy man rushed home to tell his wife and daughter about his wish, all the (1) _____ touching the objects in his path and watching (2) _____ convert into gold. Once he got home, his daughter (3) ______ to greet him. As soon as he bent (4) ______ to scoop her up in his arms, Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The greedy man rushed home to tell his wife and daughter about his wish, all the (1) _____ touching the objects in his path and watching (2) _____ convert into gold. Once he got home, his daughter (3) ______ to greet him. As soon as he bent (4) ______ to scoop her up in his arms,",
       "options": {
         "a": "demolished",
         "b": "destroyed",
@@ -1880,7 +1856,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is ' devastated '. Key Points The title of the given passage is 'Greedy Man'. The most appropriate word for the given blank is ' them '. ‘ Devastated ’ means extremely shocked and upset. Example: They were devastated when their baby died. Thus, the correct answer is Option 3. Correct Passage:T he greedy man rushed home to tell his wife and daughter about his wish, all the while touching the objects in his path and watching them convert into gold. Once he got home, his daughter",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The greedy man rushed home to tell his wife and daughter about his wish, all the (1) _____ touching the objects in his path and watching (2) _____ convert into gold. Once he got home, his daughter (3) ______ to greet him. As soon as he bent (4) ______ to scoop her up in his arms, Answers"
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The greedy man rushed home to tell his wife and daughter about his wish, all the (1) _____ touching the objects in his path and watching (2) _____ convert into gold. Once he got home, his daughter (3) ______ to greet him. As soon as he bent (4) ______ to scoop her up in his arms,"
     }
   ],
   "pdf_path": "question_papers/2021/2022-04-13_shift-2_english.pdf"

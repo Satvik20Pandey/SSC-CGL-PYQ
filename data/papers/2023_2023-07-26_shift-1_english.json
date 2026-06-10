@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Select the figure from the options that can replace the question mark (?) and complete the given pattern.",
+      "text": "Select the figure from the options that can replace the question mark (?) and complete the given pattern. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-26_shift-1_english/q1_opt_a.png",
         "b": "img/papers/2023_2023-07-26_shift-1_english/q1_opt_b.png",
@@ -56,19 +56,13 @@
       "correct_answer": "d",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For ' ' element → Shifting forward and backward direction. 2) For 'T' element → Shifting in backward direction. 3) For ' ' element → Shifting in backward direction. 4) For '2 ' element → Shifting in backward and forward direction. 5) For 'B ' element → Shifting in backward direction. Final series is Hence, ‘option - (4)’ is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure from the options that can replace the question mark (?) and complete the given pattern.",
-      "question_image": "img/papers/2023_2023-07-26_shift-1_english/q1_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-26_shift-1_english/q1_opt_a.png",
-        "c": "img/papers/2023_2023-07-26_shift-1_english/q1_opt_c.png",
-        "d": "img/papers/2023_2023-07-26_shift-1_english/q1_opt_d.png",
-        "b": "img/papers/2023_2023-07-26_shift-1_english/q1_opt_b.png"
-      }
+      "text_html": "Select the figure from the options that can replace the question mark (?) and complete the given pattern. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-26_shift-1_english/q1_question.png"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Which of the following numbers will replace the question mark (?) in the given series? 8, 14, ?, 44, 68, 98, 134 Circuit",
+      "text": "Which of the following numbers will replace the question mark (?) in the given series? 8, 14, ?, 44, 68, 98, 134",
       "options": {
         "a": "20",
         "b": "28",
@@ -81,12 +75,12 @@
       "correct_answer": "d",
       "explanation": "Logic : Consecutive multiple of (6) are added subsequently. So, the series here is : 8 + 6 = 14 14 +12 = 26 26 + 18 = 44 44 + 24 = 68 68 + 30 = 98 98 + 36 = 134 Hence, \"26\" is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which of the following numbers will replace the question mark (?) in the given series? 8, 14, ?, 44, 68, 98, 134 Circuit"
+      "text_html": "Which of the following numbers will replace the question mark (?) in the given series? 8, 14, ?, 44, 68, 98, 134"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Which two signs should be interchanged to make the given equation correct? 13 × 6 + 24 ÷ 6 - 17 = 91 Citrus",
+      "text": "Which two signs should be interchanged to make the given equation correct? 13 × 6 + 24 ÷ 6 - 17 = 91",
       "options": {
         "a": "÷ and +",
         "b": "+ and ×",
@@ -99,12 +93,12 @@
       "correct_answer": "d",
       "explanation": "Given equation : 13 × 6 + 24 ÷ 6 - 17 = 91 Now, by interchanging the signs Option - (1) : ÷ and + 13 × 6 + 24 ÷ 6 - 17 = 91 ⇒ 13 × 6 ÷ 24 + 6 - 17 = 91 13 × 0.25 + 6 - 17 = 91 3.25 + 6 - 17 = 91 9.25 - 17 = 91 7.75 ≠ 91 (LHS ≠ RHS) Option - (2) : + and × 13 × 6 + 24 ÷ 6 - 17 = 91 ⇒ 13 + 6 × 24 ÷ 6 - 17 = 91 13 + 6 ×3 - 17 = 91 13 + 18 - 17 = 91 31 - 17 = 91 14 ≠ 91 (LHS ≠ RHS) Option - (3) : ÷ and × 13 × 6 + 24 ÷ 6 - 17 = 91 ⇒ 13 ÷ 6 + 24 × 6 - 17 = 91 2.16 + 24 × 6 - 17 = 91 2.16 + 144 - 17 = 9",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which two signs should be interchanged to make the given equation correct? 13 × 6 + 24 ÷ 6 - 17 = 91 Citrus"
+      "text_html": "Which two signs should be interchanged to make the given equation correct? 13 × 6 + 24 ÷ 6 - 17 = 91"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 5 : 127 :: 9 : ? :: 7 : 247 Cinnamon",
+      "text": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 5 : 127 :: 9 : ? :: 7 : 247",
       "options": {
         "a": "417",
         "b": "470",
@@ -117,12 +111,12 @@
       "correct_answer": "c",
       "explanation": "Logic : (Square of 1st number × 5) = (2nd number - 2) So, 5 : 127 × 5 = 127 - 2 (5)2 25 × 5 = 125 125 = 125 (LHS = RHS) And, 7 : 247 × 5 = 247 - 2 49 × 5 = 245 245 = 245 (LHS = RHS) Similarly. 9 : ? × 5 = ? - 2 81 × 5 = ? - 2 405 + 2 = ? 407 = ? Hence, \"407\" is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 5 : 127 :: 9 : ? :: 7 : 247 Cinnamon"
+      "text_html": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 5 : 127 :: 9 : ? :: 7 : 247"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-26_shift-1_english/q5_opt_a.png",
         "b": "img/papers/2023_2023-07-26_shift-1_english/q5_opt_b.png",
@@ -135,18 +129,18 @@
       "correct_answer": "d",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For 'V' element → Shifting forward and backward alternately. Rotation of 90º anti-clockwise alternately. 2) For ' (7)2 (9)2 ' element → Shifting backward and forward alternately. Rotation of 90º anti-clockwise alternately. 3) For ' ' element → Shifting in clockwise direction alternately. Rotation of 90º clockwise alternately. 4) For ' ' element → Shifting clockwise direction alternately. Flipping",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text_html": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "question_image": "img/papers/2023_2023-07-26_shift-1_english/q5_question.png"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "Which two numbers and two signs should be interchanged in the following equation to make it correct? 4 + 2 ÷ 7 + 8 × 9 = 25 Citizen",
+      "text": "Which two numbers and two signs should be interchanged in the following equation to make it correct? 4 + 2 ÷ 7 + 8 × 9 = 25",
       "options": {
-        "a": "2, 1, 5, 4, 3, 6",
-        "b": "4, 2, 1, 5, 6, 3",
-        "c": "4, 5, 2, 1, 6, 3",
-        "d": "4, 2, 5, 1, 6, 3"
+        "a": "4 and 9, + and ×",
+        "b": "4 and 7, ÷ and ×",
+        "c": "4 and 9, ÷ and ×",
+        "d": "4 and 7, + and ×"
       },
       "marks": 2,
       "negative": 0.5,
@@ -154,7 +148,7 @@
       "correct_answer": "c",
       "explanation": "Given equation : 4 + 2 ÷ 7 + 8 × 9 = 25 Now, by interchanging the signs and numbers: Option - (1) : 4 and 9, + and × 4 + 2 ÷ 7 + 8 × 9 = 25 ⇒ 9 ×2 ÷ 7× 8 + 4 = 25 9 ×0.28 × 8 + 4 = 25 20.16 + 4 = 25 24.16 ≠ 25 (LHS ≠ RHS) Option - (2) : 4 and 7, ÷ and × 4 + 2 ÷ 7 + 8 × 9 = 25 ⇒ 7 + 2 × 4 + 8 ÷ 9 = 25 7 + 2 × 4 + 0.88 = 25 7 + 8 + 0.88 = 25 15.88 ≠ 25 (LHS ≠ RHS) Option - (3) : 4 and 9, ÷ and × 4 + 2 ÷ 7 + 8 × 9 = 25 ⇒ 9 + 2 × 7 + 8 ÷ 4 = 25 9 + 2 × 7 + 2 = 25 9 + 14 + 2 = 25 25 = 25 (LHS = RHS) ",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which two numbers and two signs should be interchanged in the following equation to make it correct? 4 + 2 ÷ 7 + 8 × 9 = 25 Citizen"
+      "text_html": "Which two numbers and two signs should be interchanged in the following equation to make it correct? 4 + 2 ÷ 7 + 8 × 9 = 25"
     },
     {
       "id": 7,
@@ -1856,7 +1850,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. We know infinitely (1)________ about the wealthy people of Egypt than we do about the ordinary people, as most monuments were made for the rich. Houses in which ordinary Egyptian lived have not been preserved, and when most people died they were (2)_______ in simple graves. Most of our traditional sources of information (3)_______ the Old Kingdom are monuments of the rich (4)_______ pyramids and tombs. Even papyri come mainly from pyramid temples. (5) ________ this does not mean that death was the Egyptians’ only preoccupation. Select the most appropriate option to fill in blank no. 5. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. We know infinitely (1)________ about the wealthy people of Egypt than we do about the ordinary people, as most monuments were made for the rich. Houses in which ordinary Egyptian lived have not been preserved, and when most people died they were (2)_______ in simple graves. Most of our traditional sources of information (3)_______ the Old Kingdom are monuments of the rich (4)_______ pyramids and tombs. Even papyri come mainly from pyramid temples. (5) ________ this does not mean that death was the Egyptians’ only preoccupation. Select the most appropriate option to fill in blank no. 5.",
       "options": {
         "a": "But",
         "b": "Moreover",
@@ -1869,7 +1863,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is: But. Key Points \"But\" is used as a conjunction to introduce a contrast or an exception to the information that has been previously mentioned. The sentence structure indicates a contrast is being made, which \"but\" introduces appropriately. Therefore, the sentence correctly reads: \"But this does not mean that death was the Egyptians’ only preoccupation.\" Additional Information \"Moreover,\" \"then,\" and \"yet\" do not provide the necessary contrast required in the sentence.",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. We know infinitely (1)________ about the wealthy people of Egypt than we do about the ordinary people, as most monuments were made for the rich. Houses in which ordinary Egyptian lived have not been preserved, and when most people died they were (2)_______ in simple graves. Most of our traditional sources of information (3)_______ the Old Kingdom are monuments of the rich (4)_______ pyramids and tombs. Even papyri come mainly from pyramid temples. (5) ________ this does not mean that death was the Egyptians’ only preoccupation. Select the most appropriate option to fill in blank no. 5. Answers"
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. We know infinitely (1)________ about the wealthy people of Egypt than we do about the ordinary people, as most monuments were made for the rich. Houses in which ordinary Egyptian lived have not been preserved, and when most people died they were (2)_______ in simple graves. Most of our traditional sources of information (3)_______ the Old Kingdom are monuments of the rich (4)_______ pyramids and tombs. Even papyri come mainly from pyramid temples. (5) ________ this does not mean that death was the Egyptians’ only preoccupation. Select the most appropriate option to fill in blank no. 5."
     }
   ],
   "pdf_path": "question_papers/2023/2023-07-26_shift-1_english.pdf"

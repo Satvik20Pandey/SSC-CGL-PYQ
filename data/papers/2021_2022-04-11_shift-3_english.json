@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "A cube is made by folding the given sheet. In the cube so formed, which number will be on the face opposite to the face having the number '1'? Junketeered",
+      "text": "A cube is made by folding the given sheet. In the cube so formed, which number will be on the face opposite to the face having the number '1'?",
       "options": {
         "a": "2",
         "b": "6",
@@ -56,12 +56,12 @@
       "correct_answer": "a",
       "explanation": "The logic followed here is: The opposite surface of the open dice can be found by the below method:- Alternate surfaces are opposite to each other. No two opposite surfaces are touched by side or by corners So, by using the above rule we can find the opposite surface of open dice. In the given figure, Opposite faces are : Numbers Opposite numbers 1 2 3 5 4 6 ∴ Here, the opposite side of face '1' is '2'. Hence, the correct answer is \"2\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "A cube is made by folding the given sheet. In the cube so formed, which number will be on the face opposite to the face having the number &#x27;1&#x27;? Junketeered"
+      "text_html": "A cube is made by folding the given sheet. In the cube so formed, which number will be on the face opposite to the face having the number &#x27;1&#x27;?"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Reeta is standing facing south-east. First, she turns 135° clockwise. After that, she turns 90 ° anticlockwise. Then she turns 45 ° clockwise, followed by a 135 ° anticlockwise turn. In which direction is she facing now? Junction",
+      "text": "Reeta is standing facing south-east. First, she turns 135° clockwise. After that, she turns 90 ° anticlockwise. Then she turns 45 ° clockwise, followed by a 135 ° anticlockwise turn. In which direction is she facing now?",
       "options": {
         "a": "South",
         "b": "South-east",
@@ -74,12 +74,12 @@
       "correct_answer": "c",
       "explanation": "The logic followed here is :- 1) Reeta is standing facing south-east. First, she turns 135° clockwise. After that, she turns 90 ° anticlockwise. 2) Then she turns 45 ° clockwise, followed by a 135 ° anticlockwise turn. ∴ Here, At last Reeta is facing towards 'East'. Hence, the correct answer is \"East\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Reeta is standing facing south-east. First, she turns 135° clockwise. After that, she turns 90 ° anticlockwise. Then she turns 45 ° clockwise, followed by a 135 ° anticlockwise turn. In which direction is she facing now? Junction"
+      "text_html": "Reeta is standing facing south-east. First, she turns 135° clockwise. After that, she turns 90 ° anticlockwise. Then she turns 45 ° clockwise, followed by a 135 ° anticlockwise turn. In which direction is she facing now?"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded?",
+      "text": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded? a. b. c. d.",
       "options": {
         "a": "img/papers/2021_2022-04-11_shift-3_english/q3_opt_a.png",
         "b": "img/papers/2021_2022-04-11_shift-3_english/q3_opt_b.png",
@@ -92,14 +92,8 @@
       "correct_answer": "b",
       "explanation": "After unfolding the given paper the figure thus formed is as shown below :- Hence, the correct answer is \"Option 2\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded?",
-      "question_image": "img/papers/2021_2022-04-11_shift-3_english/q3_question.png",
-      "option_images": {
-        "a": "img/papers/2021_2022-04-11_shift-3_english/q3_opt_a.png",
-        "b": "img/papers/2021_2022-04-11_shift-3_english/q3_opt_b.png",
-        "c": "img/papers/2021_2022-04-11_shift-3_english/q3_opt_c.png",
-        "d": "img/papers/2021_2022-04-11_shift-3_english/q3_opt_d.png"
-      }
+      "text_html": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded? a. b. c. d.",
+      "question_image": "img/papers/2021_2022-04-11_shift-3_english/q3_question.png"
     },
     {
       "id": 4,
@@ -122,12 +116,12 @@
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Which two signs should be interchanged to make the given equation correct? 32 + 24 × 4 ÷ 16 – 64 = 90 Junctures",
+      "text": "Which two signs should be interchanged to make the given equation correct? 32 + 24 × 4 ÷ 16 – 64 = 90",
       "options": {
-        "a": "2, 5, 1, 4, 3",
-        "b": "2, 5, 3, 1, 4",
-        "c": "1, 4, 2, 3, 5",
-        "d": "2, 5, 4, 3, 1"
+        "a": "+ and ×",
+        "b": "÷ and +",
+        "c": "÷ and ×",
+        "d": "+ and –"
       },
       "marks": 2,
       "negative": 0.5,
@@ -135,7 +129,7 @@
       "correct_answer": "d",
       "explanation": "The logic followed here is :- By using BODMAS RULE : Option 1) : + and × Given equation : 32 + 24 × 4 ÷ 16 – 64 = 90 After interchanging the symbols in given equation the equation is as follows : 32 × 24 + 4 ÷ 16 - 64 = 90 ⇒ 32 × 24 +4 ÷ 16- 64 = 90 ⇒ 32 × 24+ 0.25 - 64 = 90 ⇒ 768 + 0.25- 64 = 90 ⇒ 768.25 - 64= 90 ⇒ 704.25 ≠ 90 LHS ≠ RHS Option 2) : ÷ and + Given equation : 32 + 24 × 4 ÷ 16 – 64 = 90 After interchanging the symbols in given equation the equation is as follows : 32 ÷ 24 × 4 + 16 ",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which two signs should be interchanged to make the given equation correct? 32 + 24 × 4 ÷ 16 – 64 = 90 Junctures"
+      "text_html": "Which two signs should be interchanged to make the given equation correct? 32 + 24 × 4 ÷ 16 – 64 = 90"
     },
     {
       "id": 6,
@@ -208,13 +202,7 @@
       "explanation": "The image that replace the ? in the given series is as shown below :- The darken square moves left to right one step from figure 1 to figure 2, two steps from figure 2 to figure 3, three steps from figure 3 to figure 4 and four step left to right from figure 4 to figure 5. Darken triangle moves right to left two steps from figure to figure. × symbol moves 6 steps upwards in open boxes from figure to figure in clockwise. Hence, the correct answer is \"Option 2\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
-      "question_image": "img/papers/2021_2022-04-11_shift-3_english/q9_question.png",
-      "option_images": {
-        "a": "img/papers/2021_2022-04-11_shift-3_english/q9_opt_a.png",
-        "b": "img/papers/2021_2022-04-11_shift-3_english/q9_opt_b.png",
-        "c": "img/papers/2021_2022-04-11_shift-3_english/q9_opt_c.png",
-        "d": "img/papers/2021_2022-04-11_shift-3_english/q9_opt_d.png"
-      }
+      "question_image": "img/papers/2021_2022-04-11_shift-3_english/q9_question.png"
     },
     {
       "id": 10,
@@ -270,13 +258,7 @@
       "explanation": "The image embedded in given figure is as shown below : ∴ Here, Option figure 2 is embedded in given figure (X). Hence, the correct answer is \"Option 2\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the option that is embedded in the given figure (X) (rotation is NOT allowed). a. b. c. d.",
-      "question_image": "img/papers/2021_2022-04-11_shift-3_english/q12_question.png",
-      "option_images": {
-        "b": "img/papers/2021_2022-04-11_shift-3_english/q12_opt_b.png",
-        "c": "img/papers/2021_2022-04-11_shift-3_english/q12_opt_c.png",
-        "d": "img/papers/2021_2022-04-11_shift-3_english/q12_opt_d.png",
-        "a": "img/papers/2021_2022-04-11_shift-3_english/q12_opt_a.png"
-      }
+      "question_image": "img/papers/2021_2022-04-11_shift-3_english/q12_question.png"
     },
     {
       "id": 13,
@@ -1865,7 +1847,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. How should one read a story to a child? Usually, a personality or character of the story (1) ______ the child’s interest the most. (2) ______, use different voices (3) ______ each character or act out various (4) ______ from the story, to bring life to those characters. (5) Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. How should one read a story to a child? Usually, a personality or character of the story (1) ______ the child’s interest the most. (2) ______, use different voices (3) ______ each character or act out various (4) ______ from the story, to bring life to those characters. (5)",
       "options": {
         "a": "Asking",
         "b": "Telling",
@@ -1878,7 +1860,7 @@
       "correct_answer": "c",
       "explanation": "The correct answer is ' Acting '. Key Points The most appropriate word for the given blank is ' Acting '. In the given context it means 'to perform in a play or film'. (किसी नाटक या फ़िल्‍म में अभिनय करना) Example: I acted in a play at school. Thus, the correct answer is Option 3. Correct Answer:Correct Passage:How should one read a story to a child? Usually, a personality or character of the story catches the child’s interest the most. So , use different voices for each character or act out var",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. How should one read a story to a child? Usually, a personality or character of the story (1) ______ the child’s interest the most. (2) ______, use different voices (3) ______ each character or act out various (4) ______ from the story, to bring life to those characters. (5) Answers"
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. How should one read a story to a child? Usually, a personality or character of the story (1) ______ the child’s interest the most. (2) ______, use different voices (3) ______ each character or act out various (4) ______ from the story, to bring life to those characters. (5)"
     }
   ],
   "pdf_path": "question_papers/2021/2022-04-11_shift-3_english.pdf"

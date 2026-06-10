@@ -14,3 +14,5 @@ services:
         value: "true"
       - key: KEEPALIVE_INTERVAL_SECONDS
         value: "300"
+      - key: ADMIN_SECRET
+        value: "ssc-pyq-admin-2024"

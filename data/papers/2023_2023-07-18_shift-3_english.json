@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 17 ∶ 189 ∶∶ 13: 69 ∶∶ 18 ∶ ? Significant",
+      "text": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 17 ∶ 189 ∶∶ 13: 69 ∶∶ 18 ∶ ?",
       "options": {
         "a": "224",
         "b": "241",
@@ -56,12 +56,12 @@
       "correct_answer": "a",
       "explanation": "The logic followed here is: Logic: (1st number)2 - 100 = 2nd number. Now, For, 17 ∶ 189 → 172 - 100 → 289 - 100 = 189. For, 13: 169 → 132 - 100 → 169 - 100 = 69. Similarly, for 18 ∶ ? → 182 - 100 → 324 - 100 = 224. Hence, the correct answer is \"Option 1\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 17 ∶ 189 ∶∶ 13: 69 ∶∶ 18 ∶ ? Significant"
+      "text_html": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 17 ∶ 189 ∶∶ 13: 69 ∶∶ 18 ∶ ?"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Three statements are given followed by three conclusions numbered I, II and Ill. Question ID: 264330143712 Status : Answered Chosen Option : 1 Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.\n\nStatements:\nAll males are boys.\nSome teachers are boys.\nAll students are teachers.\n\nConclusions:\nI. Some boys are males.\nII. Some teachers are students. Ill. All males are students. Sinful",
+      "text": "Three statements are given followed by three conclusions numbered I, II and Ill. Question ID: 264330143712 Status : Answered Chosen Option : 1 Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.\n\nStatements:\nAll males are boys.\nSome teachers are boys.\nAll students are teachers.\n\nConclusions:\nI. Some boys are males.\nII. Some teachers are students. Ill. All males are students.",
       "options": {
         "a": "All conclusions follow",
         "b": "Only conclusions II and Ill follow",
@@ -74,12 +74,12 @@
       "correct_answer": "c",
       "explanation": "Statements: All males are boys. Some teachers are boys. All students are teachers. The Venn diagram as per the given statements: Conclusions: I. Some boys are males. → Follow (All males are boys, which means some boys are males also) II. Some teachers are students. → Follow (All students are teachers, which means some teachers are students) Ill. All males are students. → not follow (Because there is no definite relation given between males and students, it is possible but not definitely follow.)",
       "lucent_reference": "Syllogism — Lucent: Reasoning",
-      "text_html": "Three statements are given followed by three conclusions numbered I, II and Ill. Question ID: 264330143712 Status : Answered Chosen Option : 1 Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>All males are boys.<br>Some teachers are boys.<br>All students are teachers.<br><br><br><strong>Conclusions:</strong><br>I. Some boys are males.<br>II. Some teachers are students. Ill. All males are students. Sinful"
+      "text_html": "Three statements are given followed by three conclusions numbered I, II and Ill. Question ID: 264330143712 Status : Answered Chosen Option : 1 Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>All males are boys.<br>Some teachers are boys.<br>All students are teachers.<br><br><br><strong>Conclusions:</strong><br>I. Some boys are males.<br>II. Some teachers are students. Ill. All males are students."
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (12, 40, 14) (15, 33, 9) Signed",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (12, 40, 14) (15, 33, 9)",
       "options": {
         "a": "(11, 105, 42)",
         "b": "(21, 35, 41)",
@@ -92,7 +92,7 @@
       "correct_answer": "d",
       "explanation": "Given: (12, 40, 14) (15, 33, 9) Logic: Second no. = [(Third no. × 2) + First no.] (12, 40, 14) → ⇒ [(14 × 2) + 12] ⇒ (28 + 12) = 40 (15, 33, 9) → ⇒ [(9 × 2) + 15] ⇒ (18 + 15) = 33 Checking all the given options: 1. (11, 105, 42) → ⇒ [(42 × 2) + 11] ⇒ (84 + 11) = 95 2. (21, 35, 41) → ⇒ [(41 × 2) + 21] ⇒ (82 + 21) = 103 3. (21, 95, 35) → ⇒ [(35 × 2) + 21] ⇒ (70 + 21) = 91 4. (21, 91, 35) → ⇒ [(35 × 2) + 21] ⇒ (70 + 21) = 91 Here, (21, 91, 35)shows a similar relation to the given set of numbers. He",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (12, 40, 14) (15, 33, 9) Signed"
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (12, 40, 14) (15, 33, 9)"
     },
     {
       "id": 4,
@@ -115,7 +115,7 @@
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Select the figure from the options that can replace the question mark (?) and complete the given pattern.",
+      "text": "Select the figure from the options that can replace the question mark (?) and complete the given pattern. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-18_shift-3_english/q5_opt_a.png",
         "b": "img/papers/2023_2023-07-18_shift-3_english/q5_opt_b.png",
@@ -128,14 +128,8 @@
       "correct_answer": "b",
       "explanation": "The logic followed in the given figure series is: Logic: 1. (5) moves in the upper row and changes into (2) and then (2) changes into (5) alternatively. 2. The triangle moves in the middle column as shown below. 3. The circle is moving clockwise to the middle and corners of the square perimeter. From Figure (1) to (2): From Figure (2) to (3): From Figure (3) to (4): From Figure (4) to Answer Figure (5): Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure from the options that can replace the question mark (?) and complete the given pattern.",
-      "question_image": "img/papers/2023_2023-07-18_shift-3_english/q5_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-18_shift-3_english/q5_opt_a.png",
-        "b": "img/papers/2023_2023-07-18_shift-3_english/q5_opt_b.png",
-        "c": "img/papers/2023_2023-07-18_shift-3_english/q5_opt_c.png",
-        "d": "img/papers/2023_2023-07-18_shift-3_english/q5_opt_d.png"
-      }
+      "text_html": "Select the figure from the options that can replace the question mark (?) and complete the given pattern. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-18_shift-3_english/q5_question.png"
     },
     {
       "id": 6,
@@ -227,13 +221,7 @@
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols move as shown below. From Figure (2) to (3): The symbols move as shown below. . From Figure (3) to (4): The symbols move as shown below. From Figure (4) to Answer Figure (5): The symbols move as shown below. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
-      "question_image": "img/papers/2023_2023-07-18_shift-3_english/q10_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-18_shift-3_english/q10_opt_a.png",
-        "b": "img/papers/2023_2023-07-18_shift-3_english/q10_opt_b.png",
-        "d": "img/papers/2023_2023-07-18_shift-3_english/q10_opt_d.png",
-        "c": "img/papers/2023_2023-07-18_shift-3_english/q10_opt_c.png"
-      }
+      "question_image": "img/papers/2023_2023-07-18_shift-3_english/q10_question.png"
     },
     {
       "id": 11,
@@ -379,13 +367,7 @@
       "explanation": "The embedded part of this image is: S.N. Option Question Answer 1. Not Embedded 2. Embedded 3. Not Embedded 4. Not Embedded Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the option figure which is embedded in the given figure (rotation is NOT allowed). a. b. c. d.",
-      "question_image": "img/papers/2023_2023-07-18_shift-3_english/q18_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-18_shift-3_english/q18_opt_a.png",
-        "b": "img/papers/2023_2023-07-18_shift-3_english/q18_opt_b.png",
-        "c": "img/papers/2023_2023-07-18_shift-3_english/q18_opt_c.png",
-        "d": "img/papers/2023_2023-07-18_shift-3_english/q18_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-18_shift-3_english/q18_question.png"
     },
     {
       "id": 19,
@@ -477,13 +459,7 @@
       "explanation": "The mirror image of the given figure is: Hence, the correct answer is \"Option (4)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure: a. b. c. d.",
-      "question_image": "img/papers/2023_2023-07-18_shift-3_english/q24_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-18_shift-3_english/q24_opt_a.png",
-        "b": "img/papers/2023_2023-07-18_shift-3_english/q24_opt_b.png",
-        "c": "img/papers/2023_2023-07-18_shift-3_english/q24_opt_c.png",
-        "d": "img/papers/2023_2023-07-18_shift-3_english/q24_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-18_shift-3_english/q24_question.png"
     },
     {
       "id": 25,
@@ -1864,7 +1840,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Socrates is flying. No, he is (1) __________. The wings behind him beat in a calming rhythm (2) __________ the cool air rushes past. His wings are all that matter, (3) __________ at the rushing wind like the sails of some great sea vessel, the feathery appendages all he is and all he will ever want to be. His back muscles flex with the (4) __________ that takes him high above the ground. He feels the effort, of course, but sweeping into the sky does not require much of one. The (5) __________ is pleasurable, even exhilarating. With flight there is freedom beyond description, an ecstasy bordering on emotional. Select the most appropriate option to fill in blank no. 5. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Socrates is flying. No, he is (1) __________. The wings behind him beat in a calming rhythm (2) __________ the cool air rushes past. His wings are all that matter, (3) __________ at the rushing wind like the sails of some great sea vessel, the feathery appendages all he is and all he will ever want to be. His back muscles flex with the (4) __________ that takes him high above the ground. He feels the effort, of course, but sweeping into the sky does not require much of one. The (5) __________ is pleasurable, even exhilarating. With flight there is freedom beyond description, an ecstasy bordering on emotional. Select the most appropriate option to fill in blank no. 5.",
       "options": {
         "a": "sensation",
         "b": "indignation",
@@ -1877,7 +1853,7 @@
       "correct_answer": "a",
       "explanation": "The correct answer is: Sensation Key Points Sensation means the perception or experience of sensory information, like touch, taste, sight, sound, or smell. (स्पर्श, स्वाद, दृष्टि, ध्वनि या गंध जैसी संवेदी जानकारी की धारणा या अनुभव) For example: The ice-cold water gave me a shiver of sensation as I jumped into the lake. In the context of this passage, the word that best fits in the 5th blank must depict the positive emotions and sensations one experiences when flying, as per the description provi",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Socrates is flying. No, he is (1) __________. The wings behind him beat in a calming rhythm (2) __________ the cool air rushes past. His wings are all that matter, (3) __________ at the rushing wind like the sails of some great sea vessel, the feathery appendages all he is and all he will ever want to be. His back muscles flex with the (4) __________ that takes him high above the ground. He feels the effort, of course, but sweeping into the sky does not require much of one. The (5) __________ is pleasurable, even exhilarating. With flight there is freedom beyond description, an ecstasy bordering on emotional. Select the most appropriate option to fill in blank no. 5. Answers"
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Socrates is flying. No, he is (1) __________. The wings behind him beat in a calming rhythm (2) __________ the cool air rushes past. His wings are all that matter, (3) __________ at the rushing wind like the sails of some great sea vessel, the feathery appendages all he is and all he will ever want to be. His back muscles flex with the (4) __________ that takes him high above the ground. He feels the effort, of course, but sweeping into the sky does not require much of one. The (5) __________ is pleasurable, even exhilarating. With flight there is freedom beyond description, an ecstasy bordering on emotional. Select the most appropriate option to fill in blank no. 5."
     }
   ],
   "pdf_path": "question_papers/2023/2023-07-18_shift-3_english.pdf"

@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Which two signs should be interchanged to make the given equation correct? 17 + 10 × 5 ÷ 9 + 18 = 53 Casual Subtract",
+      "text": "Which two signs should be interchanged to make the given equation correct? 17 + 10 × 5 ÷ 9 + 18 = 53",
       "options": {
         "a": "+ and ÷",
         "b": "+ and ×",
@@ -56,12 +56,12 @@
       "correct_answer": "d",
       "explanation": "Here, we use the BODMAS table given below: Given: ⇒ 17 + 10 × 5 ÷ 9 + 18 = 53 (1) + and ÷ ⇒ 17 + 10 × 5 ÷ 9 + 18 = 53 After interchanging the signs: ⇒ 17 ÷ 10 × 5 + 9 ÷ 18 = 53 Apply BODMAS rule: ⇒ 1.7 × 5 + 0.5 ⇒ 8.5 + 0.5 = 9 Here, the equation is not satisfied. (2) + and × ⇒ 17 + 10 × 5 ÷ 9 + 18 = 53 After interchanging the signs: ⇒ 17 × 10 + 5 ÷ 9× 18 = 53 Apply BODMAS rule: ⇒ 17 × 10 + 0.55 × 18 ⇒ 170 + 9.9 = 179.9 Here, the equation is not satisfied. (3) + and­ − ⇒ 17 + 10 × 5 ÷ 9 + 18 = 5",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which two signs should be interchanged to make the given equation correct? 17 + 10 × 5 ÷ 9 + 18 = 53 Casual Subtract"
+      "text_html": "Which two signs should be interchanged to make the given equation correct? 17 + 10 × 5 ÷ 9 + 18 = 53"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_b.png",
@@ -74,19 +74,13 @@
       "correct_answer": "b",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols are moved as shown below. From Figure (2) to (3): The symbols are moved as shown below. From Figure (3) to (4): The symbols are moved as shown below. From Figure (4) to Answer Figure (5): The symbols are moved as shown below. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
-      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q2_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_a.png",
-        "b": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_b.png",
-        "d": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_d.png",
-        "c": "img/papers/2023_2023-07-24_shift-2_english/q2_opt_c.png"
-      }
+      "text_html": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q2_question.png"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+      "text": "A paper is folded and cut as shown below. How will it appear when unfolded? a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_b.png",
@@ -99,19 +93,13 @@
       "correct_answer": "a",
       "explanation": "The paper when unfolded will appear as shown below: Hence, 'option 1' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded?",
-      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q3_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_a.png",
-        "b": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_b.png",
-        "c": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_c.png",
-        "d": "img/papers/2023_2023-07-24_shift-2_english/q3_opt_d.png"
-      }
+      "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded? a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q3_question.png"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side?",
+      "text": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_b.png",
@@ -124,19 +112,13 @@
       "correct_answer": "c",
       "explanation": "The answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side is shown below: Hence, 'option 3' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side?",
-      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q4_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_a.png",
-        "b": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_b.png",
-        "c": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_c.png",
-        "d": "img/papers/2023_2023-07-24_shift-2_english/q4_opt_d.png"
-      }
+      "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q4_question.png"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Select the option figure in which the given figure is embedded. (Rotation is NOT allowed.)",
+      "text": "Select the option figure in which the given figure is embedded. (Rotation is NOT allowed.) a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_a.png",
         "b": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_b.png",
@@ -149,24 +131,18 @@
       "correct_answer": "a",
       "explanation": "The image embedded in given figure is as shown below: Hence, 'option 1' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option figure in which the given figure is embedded. (Rotation is NOT allowed.)",
-      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q5_question.png",
-      "option_images": {
-        "b": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_b.png",
-        "c": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_c.png",
-        "d": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_d.png",
-        "a": "img/papers/2023_2023-07-24_shift-2_english/q5_opt_a.png"
-      }
+      "text_html": "Select the option figure in which the given figure is embedded. (Rotation is NOT allowed.) a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q5_question.png"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (71, 114, 157) (36, 79, 122) Subtle",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (71, 114, 157) (36, 79, 122)",
       "options": {
-        "a": "2, 4, 5, 3, 6, 1",
-        "b": "4, 2, 3, 5, 6, 1",
-        "c": "4, 2, 5, 3, 6, 1",
-        "d": "2, 4, 3, 5, 6, 1"
+        "a": "(52, 95, 137)",
+        "b": "(25, 68, 111)",
+        "c": "(16, 56, 98)",
+        "d": "(5, 45, 88)"
       },
       "marks": 2,
       "negative": 0.5,
@@ -174,7 +150,7 @@
       "correct_answer": "b",
       "explanation": "Given: (71, 114, 157) (36, 79, 122) Logic: Second no. = [(First no. + Third no.) ÷ 2] (71, 114, 157) → ⇒ [(71 + 157) ÷ 2] ⇒ (228 ÷ 2) = 114 (36, 79, 122) → ⇒ [(36 + 122) ÷ 2] ⇒ (158 ÷ 2) = 79 Checking all the given options: 1. (52, 95, 137) ⇒ [(52 + 137) ÷ 2] ⇒ (189 ÷ 2) = 94.5 2. (25, 68, 111) ⇒ [(25 + 111) ÷ 2] ⇒ (136 ÷ 2) = 68 3. (16, 56, 98) ⇒ [(16 + 98) ÷ 2] ⇒ (114 ÷ 2) = 57 4. (5, 45, 88) ⇒ [(5 + 88) ÷ 2] ⇒ (93 ÷ 2) = 46.5 Here, (25, 68, 111) shows a similar relation to the given set of nu",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (71, 114, 157) (36, 79, 122) Subtle"
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (71, 114, 157) (36, 79, 122)"
     },
     {
       "id": 8,
@@ -392,13 +368,7 @@
       "explanation": "From Figure (1) to (4): 90º clockwise rotation. Similarly, From Figure (2) to Answer Figure (5): 90 º clockwise rotation. Hence, the correct answer is \"Option (3)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the figure that will come next in the following figure series. a. b. c. d.",
-      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q20_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_a.png",
-        "b": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_b.png",
-        "c": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_c.png",
-        "d": "img/papers/2023_2023-07-24_shift-2_english/q20_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-24_shift-2_english/q20_question.png"
     },
     {
       "id": 21,
@@ -1156,12 +1126,6 @@
       "explanation": "Given tan x = -12/5 Concept tan x = Perpendicular/base Sin x = Perpendicular/hypotenuse Calculation tan x = -12/5 = Perpendicular/base P = 12 and B = - 5 H2 = P2 + B2 H2 = 144 + 25 H2 = 169 H = 13 ⇒ sin x − cot x ⇒ P/H + B/P ...(since cot is also negative in second quadrant) ⇒ (P2 + BH)PH ⇒ (144 + 65)/156 ⇒ 209/156 The value is 209/156.",
       "lucent_reference": "Algebra — Lucent Maths",
       "text_html": "If tan x = , where x lies in the second quadrant, what is the value of sin x − cot x?",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-24_shift-2_english/q62_opt_a.png",
-        "b": "img/papers/2023_2023-07-24_shift-2_english/q62_opt_b.png",
-        "c": "img/papers/2023_2023-07-24_shift-2_english/q62_opt_c.png",
-        "d": "img/papers/2023_2023-07-24_shift-2_english/q62_opt_d.png"
-      },
       "question_image": "img/papers/2023_2023-07-24_shift-2_english/q62_question.png"
     },
     {
@@ -1347,7 +1311,7 @@
     {
       "id": 73,
       "section": "quant",
-      "text": "In an election between two candidates, 10% of the voters in the voter list did not cast their vote, whereas 10% of the votes cast were found to be invalid. The winning candidate got 56% of the valid votes and won the election by a margin of 1,458 votes. What is the total number of voters enrolled in the voter list? Answer: b ⇒ x = (1458× 10000)/(81 × 12) ⇒ x = 15000 ∴ Total 15000 voters enrolled in the voter list.",
+      "text": "In an election between two candidates, 10% of the voters in the voter list did not cast their vote, whereas 10% of the votes cast were found to be invalid. The winning candidate got 56% of the valid votes and won the election by a margin of 1,458 votes. What is the total number of voters enrolled in the voter list?",
       "options": {
         "a": "14,000",
         "b": "15,000",
@@ -1360,7 +1324,7 @@
       "correct_answer": "b",
       "explanation": "Given: 10% of the voters did not cast their vote and 10% of the polled vote were found invalid. The winning candidate got 56% of the valid votes and won the election by a margin of 1,458 votes. Concept Used: The percentage is calculated based on 100 i.e. 100 is the base 40% means 40 out of 100 Calculation: Let, the total enrolled voters be x 10% did not cast a vote means cast or polled vote = 9x/10 10% vote is invalid That means valid vote = (90/100) × (9x/10) ⇒ 81x/100 The winning candidate got",
       "lucent_reference": "Percentage — RS Aggarwal / Lucent Maths",
-      "text_html": "In an election between two candidates, 10% of the voters in the voter list did not cast their vote, whereas 10% of the votes cast were found to be invalid. The winning candidate got 56% of the valid votes and won the election by a margin of 1,458 votes. What is the total number of voters enrolled in the voter list? Answer: b ⇒ x = (1458× 10000)/(81 × 12) ⇒ x = 15000 ∴ Total 15000 voters enrolled in the voter list."
+      "text_html": "In an election between two candidates, 10% of the voters in the voter list did not cast their vote, whereas 10% of the votes cast were found to be invalid. The winning candidate got 56% of the valid votes and won the election by a margin of 1,458 votes. What is the total number of voters enrolled in the voter list?"
     },
     {
       "id": 74,

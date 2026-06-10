@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Select the option that is related to the third number in the same way as the second number is related to the first number. 3824 : 4935 : : 5716 : ? Recording",
+      "text": "Select the option that is related to the third number in the same way as the second number is related to the first number. 3824 : 4935 : : 5716 : ?",
       "options": {
         "a": "6782",
         "b": "6827",
@@ -56,12 +56,12 @@
       "correct_answer": "b",
       "explanation": "The pattern followed here is: Logic: First number + 1111 = Second number. 3824 : 4935 ⇒3824 + 1111 = 4935 Similarly, 5716 : ? ⇒ 5716 + 1111 = 6827 Hence, the correct answer is \"6827\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that is related to the third number in the same way as the second number is related to the first number. 3824 : 4935 : : 5716 : ? Recording"
+      "text_html": "Select the option that is related to the third number in the same way as the second number is related to the first number. 3824 : 4935 : : 5716 : ?"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "In a certain code language, 'COLOUR' is written as 'FQOQXT' and 'VIOLET' is written as 'YKRNHV'. How will 'PURPLE' be written in that language? Rehearsal",
+      "text": "In a certain code language, 'COLOUR' is written as 'FQOQXT' and 'VIOLET' is written as 'YKRNHV'. How will 'PURPLE' be written in that language?",
       "options": {
         "a": "SXUSOG",
         "b": "RWUSPH",
@@ -74,12 +74,12 @@
       "correct_answer": "c",
       "explanation": "The position of letters according to the English alphabet series: 'COLOUR' is written as 'FQOQXT' And, 'VIOLET' is written as 'YKRNHV' Similarly, 'PURPLE' be written '?' Hence, the correct answer is\"SWUROG\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "In a certain code language, &#x27;COLOUR&#x27; is written as &#x27;FQOQXT&#x27; and &#x27;VIOLET&#x27; is written as &#x27;YKRNHV&#x27;. How will &#x27;PURPLE&#x27; be written in that language? Rehearsal"
+      "text_html": "In a certain code language, &#x27;COLOUR&#x27; is written as &#x27;FQOQXT&#x27; and &#x27;VIOLET&#x27; is written as &#x27;YKRNHV&#x27;. How will &#x27;PURPLE&#x27; be written in that language?"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "If '@' means 'addition', '%' means 'multiplication', '$' means 'division', and '#' means 'subtraction', then find the value of the following expression. 9 @ 114 $ 19 % 5 # 21 Viewers",
+      "text": "If '@' means 'addition', '%' means 'multiplication', '$' means 'division', and '#' means 'subtraction', then find the value of the following expression. 9 @ 114 $ 19 % 5 # 21",
       "options": {
         "a": "32",
         "b": "18",
@@ -92,12 +92,12 @@
       "correct_answer": "b",
       "explanation": "BODMAS Rule: Let us first decode the given sign: Symbol @ % $ # Sign + × ÷ - Given:- 9 @ 114 $ 19 % 5 # 21 After interchanging the symbol with mathematical sign we get: ⇒ 9 +114 ÷ 19 × 5 - 21 ⇒ 9 +6 × 5- 21 ⇒9 + 30- 21 ⇒39 - 21 ⇒ 18 Hence, the correct answer is \"18\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "If &#x27;@&#x27; means &#x27;addition&#x27;, &#x27;%&#x27; means &#x27;multiplication&#x27;, &#x27;$&#x27; means &#x27;division&#x27;, and &#x27;#&#x27; means &#x27;subtraction&#x27;, then find the value of the following expression. 9 @ 114 $ 19 % 5 # 21 Viewers"
+      "text_html": "If &#x27;@&#x27; means &#x27;addition&#x27;, &#x27;%&#x27; means &#x27;multiplication&#x27;, &#x27;$&#x27; means &#x27;division&#x27;, and &#x27;#&#x27; means &#x27;subtraction&#x27;, then find the value of the following expression. 9 @ 114 $ 19 % 5 # 21"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given figure when the mirror is placed at 'AB' as shown.",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at 'AB' as shown. a. b. c. d.",
       "options": {
         "a": "img/papers/2021_2022-04-19_shift-3_english/q4_opt_a.png",
         "b": "img/papers/2021_2022-04-19_shift-3_english/q4_opt_b.png",
@@ -110,19 +110,13 @@
       "correct_answer": "c",
       "explanation": "The correct mirror image is shown below: Hence, the correct answer is \"Option 3\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at &#x27;AB&#x27; as shown.",
-      "question_image": "img/papers/2021_2022-04-19_shift-3_english/q4_question.png",
-      "option_images": {
-        "a": "img/papers/2021_2022-04-19_shift-3_english/q4_opt_a.png",
-        "b": "img/papers/2021_2022-04-19_shift-3_english/q4_opt_b.png",
-        "c": "img/papers/2021_2022-04-19_shift-3_english/q4_opt_c.png",
-        "d": "img/papers/2021_2022-04-19_shift-3_english/q4_opt_d.png"
-      }
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at &#x27;AB&#x27; as shown. a. b. c. d.",
+      "question_image": "img/papers/2021_2022-04-19_shift-3_english/q4_question.png"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Which of the option figures, when rotated 135° clockwise followed by 45° anticlockwise, will result in the given question figure?",
+      "text": "Which of the option figures, when rotated 135° clockwise followed by 45° anticlockwise, will result in the given question figure? a. b. c. d.",
       "options": {
         "a": "4, 5, 2, 1, 3",
         "b": "4, 1, 2, 3, 5",
@@ -135,7 +129,7 @@
       "correct_answer": "c",
       "explanation": "Mistake Points The question asked, Which of the option figures will be the same as the given question figure after Rotation. So, Rotate the options figure not the question figure. The pattern followed here is: First rotate 135° clockwise, then rotate 45° anticlockwise means rotate (135° - 45°) clockwise = rotate 90° clockwise Note: It is asked in the question which option figure rotated to find the given figure. Hence, the correct answer is \"Option 3\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Which of the option figures, when rotated 135° clockwise followed by 45° anticlockwise, will result in the given question figure?",
+      "text_html": "Which of the option figures, when rotated 135° clockwise followed by 45° anticlockwise, will result in the given question figure? a. b. c. d.",
       "question_image": "img/papers/2021_2022-04-19_shift-3_english/q5_question.png"
     },
     {
@@ -174,13 +168,7 @@
       "explanation": "The pattern followed here is: 1) The given leaf is rotate 45º clockwise in next figure. Hence, the correct answer is \"Option 4\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the figure from among the given options that can replace the question mark (?) in the following series. a. b. c. d.",
-      "question_image": "img/papers/2021_2022-04-19_shift-3_english/q7_question.png",
-      "option_images": {
-        "a": "img/papers/2021_2022-04-19_shift-3_english/q7_opt_a.png",
-        "b": "img/papers/2021_2022-04-19_shift-3_english/q7_opt_b.png",
-        "c": "img/papers/2021_2022-04-19_shift-3_english/q7_opt_c.png",
-        "d": "img/papers/2021_2022-04-19_shift-3_english/q7_opt_d.png"
-      }
+      "question_image": "img/papers/2021_2022-04-19_shift-3_english/q7_question.png"
     },
     {
       "id": 8,

@@ -79,7 +79,7 @@
     {
       "id": 3,
       "section": "reasoning",
-      "text": "The clock in the top right corner will display the remaining time available for you to complete the examination. Navigating & Answering a Question The marking scheme will be displayed for each question on the top right corner of the test window. d. What will come in the place of the question mark (?) in the following equation, if ‘+’ and ‘−’ are interchanged and ‘×’ and ‘÷’ are interchanged? 304 × 19 − 101 + 23 ÷ 5 = ?",
+      "text": "The clock in the top right corner will display the remaining time available for you to complete the examination. Navigating & Answering a Question 1. The answer will be saved automatically upon clicking on an option amongst the given choices of answer. 2. To deselect your chosen answer, click on the clear response button. The marking scheme will be displayed for each question on the top right corner of the test window. d. What will come in the place of the question mark (?) in the following equation, if ‘+’ and ‘−’ are interchanged and ‘×’ and ‘÷’ are interchanged? 304 × 19 − 101 + 23 ÷ 5 = ?",
       "options": {
         "a": "21",
         "b": "12",
@@ -92,13 +92,13 @@
       "correct_answer": "c",
       "explanation": "By interchanging the operations as per the given instructions: - Replace ‘+’ with ‘−’, ‘−’ with ‘+’, and ‘×’ with ‘÷’, ‘÷’ with ‘×’. The equation becomes: 304 ÷ 19 + 101 − 23 × 5. Step-by-step calculation: 1. 304 ÷ 19 = 16. 2. 23 × 5 = 115. 3. 16 + 101 = 117. 4. 117 − 115 = 2. Thus, the answer is 2.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "The clock in the top right corner will display the remaining time available for you to complete the examination. Navigating &amp; Answering a Question The marking scheme will be displayed for each question on the top right corner of the test window. d. What will come in the place of the question mark (?) in the following equation, if ‘+’ and ‘−’ are interchanged and ‘×’ and ‘÷’ are interchanged? 304 × 19 − 101 + 23 ÷ 5 = ?",
+      "text_html": "The clock in the top right corner will display the remaining time available for you to complete the examination. Navigating &amp; Answering a Question 1. The answer will be saved automatically upon clicking on an option amongst the given choices of answer. 2. To deselect your chosen answer, click on the clear response button. The marking scheme will be displayed for each question on the top right corner of the test window. d. What will come in the place of the question mark (?) in the following equation, if ‘+’ and ‘−’ are interchanged and ‘×’ and ‘÷’ are interchanged? 304 × 19 − 101 + 23 ÷ 5 = ?",
       "question_image": "img/papers/2024_2024-09-11_shift-3_english/q3_question.png"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "The same operation(s) are followed in all the given number pairs except one. Find that odd number pair. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.) 117 − 115 = 2. Thus, the answer is 2.",
+      "text": "The same operation(s) are followed in all the given number pairs except one. Find that odd number pair. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.)",
       "options": {
         "a": "56 : 9",
         "b": "44 : 7",
@@ -111,7 +111,7 @@
       "correct_answer": "d",
       "explanation": "The pattern involves dividing the first number by a specific divisor to get the second number: 1. In 56 : 9, dividing 56 by 6 gives approximately 9. 2. In 44 : 7, dividing 44 by 6 gives approximately 7. 3. In 68 : 11, dividing 68 by 6 gives approximately 11. 4. In 72 : 12, dividing 72 by 6 gives exactly 12, which is a perfect division. Since all other pairs follow an approximate division, 72 : 12 is the odd pair out.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "The same operation(s) are followed in all the given number pairs except one. Find that odd number pair. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.) 117 − 115 = 2. Thus, the answer is 2."
+      "text_html": "The same operation(s) are followed in all the given number pairs except one. Find that odd number pair. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.)"
     },
     {
       "id": 5,
@@ -257,13 +257,7 @@
       "explanation": "The correct Venn diagram shows overlapping circles for Men, Engineers, and Fathers because these categories can intersect but are not mutually exclusive. Option 2 correctly illustrates this.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
       "text_html": "Select the Venn diagram that best illustrates the relationship between the following classes: d. 14. Identify the figure given in the options which, when put in place of the question mark (?), will logically complete the series. a. b. c. d.",
-      "question_image": "img/papers/2024_2024-09-11_shift-3_english/q12_question.png",
-      "option_images": {
-        "a": "img/papers/2024_2024-09-11_shift-3_english/q12_opt_a.png",
-        "b": "img/papers/2024_2024-09-11_shift-3_english/q12_opt_b.png",
-        "c": "img/papers/2024_2024-09-11_shift-3_english/q12_opt_c.png",
-        "d": "img/papers/2024_2024-09-11_shift-3_english/q12_opt_d.png"
-      }
+      "question_image": "img/papers/2024_2024-09-11_shift-3_english/q12_question.png"
     },
     {
       "id": 13,
@@ -427,13 +421,7 @@
       "explanation": "Analyzing the given figure (X), it is observed that the pattern matches the arrangement in Option 1. No rotation is required, making Option 2 the correct choice. 17 + 2 17 = 289 + 17 = 253 19 + 2 19 = 361 + 19 = 271 21 + 2 21 = 441 + 21 = 289 23 + 2 23 = 529 + 23 = 552 31 + 2 31 = 961 + 31 = 992 32 + 2 32 = 1024 + 32 = 1056",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the option figure in which the given figure (X) is embedded (rotation is NOT allowed). a. b. c. d.",
-      "question_image": "img/papers/2024_2024-09-11_shift-3_english/q21_question.png",
-      "option_images": {
-        "a": "img/papers/2024_2024-09-11_shift-3_english/q21_opt_a.png",
-        "b": "img/papers/2024_2024-09-11_shift-3_english/q21_opt_b.png",
-        "c": "img/papers/2024_2024-09-11_shift-3_english/q21_opt_c.png",
-        "d": "img/papers/2024_2024-09-11_shift-3_english/q21_opt_d.png"
-      }
+      "question_image": "img/papers/2024_2024-09-11_shift-3_english/q21_question.png"
     },
     {
       "id": 22,
@@ -1842,7 +1830,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Now, we have Mr. X as the President of India. It has come as a surprise (1)______ Scheduled Tribes who are (2)______ the most marginalised groups of the country. The Adivasis of India have been (3)______ socially, economically and culturally. Despite various efforts taken by the Government of India, they are still under (4)______ and suffering. Therefore, the (5)______ a leader from a marginalised community or group does not indicate that now the entire community will be uplifted. However, this kind of move may bring certain changes in the status of the Adivasis. Select the most appropriate option to fill in blank no.5. Answers",
+      "text": "Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Now, we have Mr. X as the President of India. It has come as a surprise (1)______ Scheduled Tribes who are (2)______ the most marginalised groups of the country. The Adivasis of India have been (3)______ socially, economically and culturally. Despite various efforts taken by the Government of India, they are still under (4)______ and suffering. Therefore, the (5)______ a leader from a marginalised community or group does not indicate that now the entire community will be uplifted. However, this kind of move may bring certain changes in the status of the Adivasis. Select the most appropriate option to fill in blank no.5. 4. 117 − 115 = 2. Thus, the answer is 2. 4.",
       "options": {
         "a": "rejection of",
         "b": "president of",
@@ -1855,7 +1843,7 @@
       "correct_answer": "d",
       "explanation": "The correct word is \"elevation,\" which means raising someone to a higher rank or position. The sentence should read: \"the elevation of a leader from a marginalised community.\" Hence, the correct answer is option 4.",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "<strong>Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Now, we have Mr. X as the President of India. It has come as a surprise (1)______ Scheduled Tribes who are (2)______ the most marginalised groups of the country. The Adivasis of India have been (3)______ socially, economically and culturally. Despite various efforts taken by the Government of India, they are still under (4)______ and suffering. Therefore, the (5)______ a leader from a marginalised community or group does not indicate that now the entire community will be uplifted. However, this kind of move may bring certain changes in the status of the Adivasis. Select the most appropriate option to fill in blank no.5. Answers</strong>"
+      "text_html": "<strong>Comprehension: In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Now, we have Mr. X as the President of India. It has come as a surprise (1)______ Scheduled Tribes who are (2)______ the most marginalised groups of the country. The Adivasis of India have been (3)______ socially, economically and culturally. Despite various efforts taken by the Government of India, they are still under (4)______ and suffering. Therefore, the (5)______ a leader from a marginalised community or group does not indicate that now the entire community will be uplifted. However, this kind of move may bring certain changes in the status of the Adivasis. Select the most appropriate option to fill in blank no.5. 4. 117 − 115 = 2. Thus, the answer is 2. 4.</strong>"
     }
   ],
   "pdf_path": "question_papers/2024/2024-09-11_shift-3_english.pdf"

@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. MN _ _ SM _ PO _ _ N _ OSM _ P _ S Strident",
+      "text": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. MN _ _ SM _ PO _ _ N _ OSM _ P _ S",
       "options": {
         "a": "PONSMPNO",
         "b": "PNOSMPNO",
@@ -56,12 +56,12 @@
       "correct_answer": "a",
       "explanation": "1. PONSMPNO → MN PO S / M N PO S / M N P OS / M N P O S 2. PNOSMPNO → MN PN S / M O PO S / M N P OS / M N P O S 3. PONMSPNO → MN PO S / M N PO M / S N P OS / M N P O S 4. PONSNOMP → MN PO S / M N PO S / N N O OS / M M P B S In option 1, MNPOS is repeated. Hence, ‘PONSMPNO’ is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. MN _ _ SM _ PO _ _ N _ OSM _ P _ S Strident"
+      "text_html": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. MN _ _ SM _ PO _ _ N _ OSM _ P _ S"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Select the option figure in which the given figure is embedded (rotation is NOT allowed).",
+      "text": "Select the option figure in which the given figure is embedded (rotation is NOT allowed). a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-14_shift-2_english/q2_opt_a.png",
         "b": "img/papers/2023_2023-07-14_shift-2_english/q2_opt_b.png",
@@ -74,19 +74,13 @@
       "correct_answer": "a",
       "explanation": "The image embedded in given figure is as shown below: Hence, 'option 1' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option figure in which the given figure is embedded (rotation is NOT allowed).",
-      "question_image": "img/papers/2023_2023-07-14_shift-2_english/q2_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-14_shift-2_english/q2_opt_a.png",
-        "b": "img/papers/2023_2023-07-14_shift-2_english/q2_opt_b.png",
-        "d": "img/papers/2023_2023-07-14_shift-2_english/q2_opt_d.png",
-        "c": "img/papers/2023_2023-07-14_shift-2_english/q2_opt_c.png"
-      }
+      "text_html": "Select the option figure in which the given figure is embedded (rotation is NOT allowed). a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-14_shift-2_english/q2_question.png"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Select the figure that will replace the question mark (?) in the following figure series.",
+      "text": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-14_shift-2_english/q3_opt_a.png",
         "b": "img/papers/2023_2023-07-14_shift-2_english/q3_opt_b.png",
@@ -99,14 +93,8 @@
       "correct_answer": "d",
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols are moved as shown below. From Figure (2) to (3): The symbols are moved as shown below. From Figure (3) to (4): The symbols are moved as shown below. From Figure (4) to Answer Figure (5): The symbols are moved as shown below. Hence, the correct answer is \"Option (4)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will replace the question mark (?) in the following figure series.",
-      "question_image": "img/papers/2023_2023-07-14_shift-2_english/q3_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-14_shift-2_english/q3_opt_a.png",
-        "b": "img/papers/2023_2023-07-14_shift-2_english/q3_opt_b.png",
-        "c": "img/papers/2023_2023-07-14_shift-2_english/q3_opt_c.png",
-        "d": "img/papers/2023_2023-07-14_shift-2_english/q3_opt_d.png"
-      }
+      "text_html": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-14_shift-2_english/q3_question.png"
     },
     {
       "id": 4,
@@ -130,7 +118,7 @@
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (8, 44, 3) (12, 60, 3) Spider",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (8, 44, 3) (12, 60, 3)",
       "options": {
         "a": "(17, 56, 9)",
         "b": "(12, 68, 5)",
@@ -143,17 +131,17 @@
       "correct_answer": "b",
       "explanation": "The logic followed here is: Logic: (First number + Third number) × 4 = Second number (8, 44, 3) → (8 + 3) × 4 = 11 × 4 = 44 (12, 60, 3) → (12 + 3) × 4 = 15 × 4 = 60 Similarly, (12, 68, 5) → → (12 + 5) × 4 = 17 × 4 = 68 Hence, '(12, 68, 5)' is the correct answer.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (8, 44, 3) (12, 60, 3) Spider"
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (8, 44, 3) (12, 60, 3)"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "Which of the following numbers will replace the question mark (?) in the given series? 33, 80, 108, ?, 183, 230, 258 Spawn General Awareness",
+      "text": "Which of the following numbers will replace the question mark (?) in the given series? 33, 80, 108, ?, 183, 230, 258",
       "options": {
-        "a": "3, 6, 5, 1, 2, 4",
-        "b": "3, 5, 6, 1, 2, 4",
-        "c": "3, 6, 5, 1, 4, 2",
-        "d": "3, 5, 6, 1, 4, 2"
+        "a": "160",
+        "b": "155",
+        "c": "143",
+        "d": "138"
       },
       "marks": 2,
       "negative": 0.5,
@@ -161,7 +149,7 @@
       "correct_answer": "b",
       "explanation": "The logic followed here is: Hence, '155' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which of the following numbers will replace the question mark (?) in the given series? 33, 80, 108, ?, 183, 230, 258 Spawn General Awareness"
+      "text_html": "Which of the following numbers will replace the question mark (?) in the given series? 33, 80, 108, ?, 183, 230, 258"
     },
     {
       "id": 7,
@@ -180,13 +168,7 @@
       "explanation": "The paper when unfolded will appear as shown below: Hence, 'option 2' is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "A paper is folded and cut as shown below. How will it appear when unfolded? a. b. c. d.",
-      "question_image": "img/papers/2023_2023-07-14_shift-2_english/q7_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-14_shift-2_english/q7_opt_a.png",
-        "b": "img/papers/2023_2023-07-14_shift-2_english/q7_opt_b.png",
-        "c": "img/papers/2023_2023-07-14_shift-2_english/q7_opt_c.png",
-        "d": "img/papers/2023_2023-07-14_shift-2_english/q7_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-14_shift-2_english/q7_question.png"
     },
     {
       "id": 8,
@@ -477,13 +459,7 @@
       "explanation": "The logic followed in the given figure series is: From Figure (1) to (2): The symbols are moved as shown below. From Figure (2) to (3): The symbols are moved as shown below. From Figure (3) to (4): The symbols are moved as shown below. From Figure (4) to Answer Figure (5): The symbols are moved as shown below. Hence, the correct answer is \"Option (2)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the figure from the options that can replace the question mark (?) and complete the given pattern. a. b. c. d.",
-      "question_image": "img/papers/2023_2023-07-14_shift-2_english/q23_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-14_shift-2_english/q23_opt_a.png",
-        "c": "img/papers/2023_2023-07-14_shift-2_english/q23_opt_c.png",
-        "d": "img/papers/2023_2023-07-14_shift-2_english/q23_opt_d.png",
-        "b": "img/papers/2023_2023-07-14_shift-2_english/q23_opt_b.png"
-      }
+      "question_image": "img/papers/2023_2023-07-14_shift-2_english/q23_question.png"
     },
     {
       "id": 24,
@@ -1876,7 +1852,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The Sun is the star at the center of (1) ______ Solar System. It is a nearly perfect ball of hot plasma. The Sun has inspired us since ancient times. It's central to mythology and religion in (2) ______ around the world. It keeps our planet warm enough for living things to grow. It gives us light so we can see. It is by far the most important (3) ______ of energy for life on Earth. It is about a hundred times as wide (4) ______ the Earth. If there were no sun, many things wouldn't occur like photosynthesis or the presence of oxygen, which would have caused no (5) ______ of life.\n\nSelect the most appropriate option to fill in blank number 5. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The Sun is the star at the center of (1) ______ Solar System. It is a nearly perfect ball of hot plasma. The Sun has inspired us since ancient times. It's central to mythology and religion in (2) ______ around the world. It keeps our planet warm enough for living things to grow. It gives us light so we can see. It is by far the most important (3) ______ of energy for life on Earth. It is about a hundred times as wide (4) ______ the Earth. If there were no sun, many things wouldn't occur like photosynthesis or the presence of oxygen, which would have caused no (5) ______ of life.\n\nSelect the most appropriate option to fill in blank number 5.",
       "options": {
         "a": "skill",
         "b": "end",
@@ -1889,7 +1865,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is \"existence\". Key Points The word \"existence\" means the state of being alive or present. It is the most appropriate option to fill in blank number 5. Therefore, the correct answer is \"Option 4\". Additional Information Skill, refers to a particular ability or expertise. End, means the point in time when something finishes or ceases to exist. Enhancement, means the act of improving or adding value to something.",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The Sun is the star at the center of (1) ______ Solar System. It is a nearly perfect ball of hot plasma. The Sun has inspired us since ancient times. It&#x27;s central to mythology and religion in (2) ______ around the world. It keeps our planet warm enough for living things to grow. It gives us light so we can see. It is by far the most important (3) ______ of energy for life on Earth. It is about a hundred times as wide (4) ______ the Earth. If there were no sun, many things wouldn&#x27;t occur like photosynthesis or the presence of oxygen, which would have caused no (5) ______ of life.<br><br><br>Select the most appropriate option to fill in blank number 5. Answers"
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The Sun is the star at the center of (1) ______ Solar System. It is a nearly perfect ball of hot plasma. The Sun has inspired us since ancient times. It&#x27;s central to mythology and religion in (2) ______ around the world. It keeps our planet warm enough for living things to grow. It gives us light so we can see. It is by far the most important (3) ______ of energy for life on Earth. It is about a hundred times as wide (4) ______ the Earth. If there were no sun, many things wouldn&#x27;t occur like photosynthesis or the presence of oxygen, which would have caused no (5) ______ of life.<br><br><br>Select the most appropriate option to fill in blank number 5."
     }
   ],
   "pdf_path": "question_papers/2023/2023-07-14_shift-2_english.pdf"

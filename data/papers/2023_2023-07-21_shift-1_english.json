@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Horse : Mare Calamity",
+      "text": "Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Horse : Mare",
       "options": {
         "a": "Bull : Cow",
         "b": "Duck : Chick",
@@ -56,12 +56,12 @@
       "correct_answer": "a",
       "explanation": "Logic : Male name of a s pecies : Female name of a s pecies Horse : Mare ⇒ Horse and mare are male and female counterparts of horse species respectively . So, Option (1) - Bull : Cow → Correct ⇒ Bull and cow are male and female counterparts of cattle species respectively. Option (2) - Duck : Chick → Incorrect ⇒ Duck and chick represents the relation of parent and offspring respectively. Drake and hen are male and female counterparts of duck species respectively Option (3) - Dog : Calf → Incorrec",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Horse : Mare Calamity"
+      "text_html": "Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Horse : Mare"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Select the option figure in which the given figure is embedded (rotation is NOT allowed).",
+      "text": "Select the option figure in which the given figure is embedded (rotation is NOT allowed). a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-21_shift-1_english/q2_opt_a.png",
         "b": "img/papers/2023_2023-07-21_shift-1_english/q2_opt_b.png",
@@ -74,19 +74,13 @@
       "correct_answer": "d",
       "explanation": "Given: The image must not to be rotated Hence, the correct answer is \"Option - (4)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option figure in which the given figure is embedded (rotation is NOT allowed).",
-      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q2_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-21_shift-1_english/q2_opt_a.png",
-        "b": "img/papers/2023_2023-07-21_shift-1_english/q2_opt_b.png",
-        "d": "img/papers/2023_2023-07-21_shift-1_english/q2_opt_d.png",
-        "c": "img/papers/2023_2023-07-21_shift-1_english/q2_opt_c.png"
-      }
+      "text_html": "Select the option figure in which the given figure is embedded (rotation is NOT allowed). a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q2_question.png"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair. Calculus",
+      "text": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair.",
       "options": {
         "a": "(8, 62)",
         "b": "(10, 100)",
@@ -99,7 +93,7 @@
       "correct_answer": "b",
       "explanation": "Logic : (Square of 1st number - 2) = 2nd number So, Option - (1) : (8, 62) - 2 = 62 64 - 2 = 62 62 = 62 (LHS = RHS) Option - (2) : (10, 100) - 2 = 100 100 - 2 = 100 98 ≠ 100 (LHS ≠ RHS) Option - (3) : (14, 194) - 2 = 194 196 - 2 = 194 194 = 194 (LHS = RHS) Option - (4) : (12, 142) - 2 = 142 144 - 2 = 142 142 = 142 (LHS = RHS) Hence, \"Option - (2)\" is the correct answer.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair. Calculus"
+      "text_html": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair."
     },
     {
       "id": 5,
@@ -155,13 +149,7 @@
       "explanation": "The correct mirror image of the given figure when mirror is placed at AB is as shown below: Hence, the correct answer is \"Option - (3)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Which of the answer figures is the exact mirror image of the given problem figure when the mirror is held at the right side? Problem figure: a. b. c. d.",
-      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q7_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-21_shift-1_english/q7_opt_a.png",
-        "b": "img/papers/2023_2023-07-21_shift-1_english/q7_opt_b.png",
-        "c": "img/papers/2023_2023-07-21_shift-1_english/q7_opt_c.png",
-        "d": "img/papers/2023_2023-07-21_shift-1_english/q7_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q7_question.png"
     },
     {
       "id": 8,
@@ -379,13 +367,7 @@
       "explanation": "Given: The image must not to be rotated Hence, the correct answer is \"Option - (1)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the option figure which is embedded in the given figure (rotation is NOT allowed). a. b. c. d.",
-      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q19_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-21_shift-1_english/q19_opt_a.png",
-        "b": "img/papers/2023_2023-07-21_shift-1_english/q19_opt_b.png",
-        "c": "img/papers/2023_2023-07-21_shift-1_english/q19_opt_c.png",
-        "d": "img/papers/2023_2023-07-21_shift-1_english/q19_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q19_question.png"
     },
     {
       "id": 20,
@@ -429,13 +411,7 @@
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For ' ' element → No change. 2) For ' ' element → Shaded area change to non-shaded area alternately. → Non-shaded area change to shaded area alternately. Final series is Hence, ‘option - (2)’ is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the figure that will replace the question mark (?) in the following figure series. a. b. c. d.",
-      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q21_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-21_shift-1_english/q21_opt_a.png",
-        "b": "img/papers/2023_2023-07-21_shift-1_english/q21_opt_b.png",
-        "d": "img/papers/2023_2023-07-21_shift-1_english/q21_opt_d.png",
-        "c": "img/papers/2023_2023-07-21_shift-1_english/q21_opt_c.png"
-      }
+      "question_image": "img/papers/2023_2023-07-21_shift-1_english/q21_question.png"
     },
     {
       "id": 22,

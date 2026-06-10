@@ -3,11 +3,20 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 
 from flask import Flask, jsonify, render_template, request
 
-from app.database import get_completed_papers, get_performance, init_db, save_attempt
+from app.database import (
+    get_all_candidates_summary,
+    get_completed_papers,
+    get_export_data,
+    get_performance,
+    init_db,
+    restore_from_backup_files,
+    save_attempt,
+)
 from app.evaluation import evaluate_exam
 from app.keepalive import ping_on_activity, start_keepalive
 
@@ -229,6 +238,35 @@ def api_performance(name: str):
 @app.route("/api/completed/<name>")
 def api_completed(name: str):
     return jsonify({"completed": list(get_completed_papers(name))})
+
+
+def _check_admin() -> bool:
+    key = request.headers.get("X-Admin-Key") or request.args.get("key", "")
+    secret = os.environ.get("ADMIN_SECRET", "ssc-pyq-admin-2024")
+    return key == secret
+
+
+@app.route("/api/admin/export")
+def api_admin_export():
+    """Export all performance records (for local backup sync)."""
+    if not _check_admin():
+        return jsonify({"error": "Unauthorized"}), 401
+    return jsonify(get_export_data())
+
+
+@app.route("/api/admin/candidates")
+def api_admin_candidates():
+    if not _check_admin():
+        return jsonify({"error": "Unauthorized"}), 401
+    return jsonify({"candidates": get_all_candidates_summary()})
+
+
+@app.route("/api/admin/restore", methods=["POST"])
+def api_admin_restore():
+    if not _check_admin():
+        return jsonify({"error": "Unauthorized"}), 401
+    n = restore_from_backup_files()
+    return jsonify({"restored": n})
 
 
 if __name__ == "__main__":

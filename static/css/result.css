@@ -196,19 +196,154 @@
 
 .perf-search-page {
     display: flex;
-    gap: 8px;
-    margin-bottom: 12px;
-    max-width: 400px;
+    gap: 10px;
+    max-width: 520px;
 }
 
 .perf-search-page input {
     flex: 1;
-    padding: 4px 8px;
+    padding: 8px 12px;
     border: 1px solid #999;
+    font-size: 13px;
+}
+
+.perf-page .result-main { max-width: 1000px; }
+
+.perf-search-card {
+    background: #fff;
+    border: 1px solid #999;
+    padding: 16px 18px;
+    margin-bottom: 14px;
+}
+
+.perf-page-title { font-size: 16px; margin-bottom: 4px; color: #1a3a5c; }
+.perf-page-desc { font-size: 12px; color: #555; margin-bottom: 12px; line-height: 1.5; }
+
+.perf-dashboard { font-size: 13px; }
+
+.perf-hero {
+    background: linear-gradient(135deg, #1a5276 0%, #2e86c1 100%);
+    color: #fff;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.perf-candidate-name { font-size: 20px; font-weight: 700; margin: 0; }
+.perf-member { font-size: 12px; opacity: 0.9; margin-top: 4px; }
+.perf-cutoff-badge { background: rgba(255,255,255,0.2); padding: 6px 12px; font-size: 12px; font-weight: 600; }
+.perf-pass-rate { font-size: 22px; font-weight: 700; text-align: right; }
+
+.perf-stats { grid-template-columns: repeat(6, 1fr); }
+.perf-stats .stat-box { padding: 12px 8px; }
+.perf-stats .stat-box .val { font-size: 22px; }
+.perf-stats .stat-box.highlight { border-color: #2e86c1; background: #f0f7fc; }
+
+.perf-daily { height: 100px; }
+
+.perf-attempt-card {
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    background: #fff;
+}
+
+.perf-attempt-card.passed { border-left: 4px solid #43a047; }
+.perf-attempt-card.failed { border-left: 4px solid #c62828; }
+
+.perf-attempt-head {
+    padding: 10px 14px;
+    background: #f8f9fa;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.perf-attempt-head:hover { background: #eef3f8; }
+.perf-attempt-head.open { background: #e3edf7; }
+
+.perf-attempt-title { font-weight: 600; font-size: 13px; flex: 1; min-width: 200px; }
+.perf-attempt-num { color: #2e86c1; font-weight: 700; }
+
+.perf-attempt-meta { display: flex; gap: 8px; align-items: center; }
+
+.score-pill, .result-pill {
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 3px;
+}
+
+.score-pill.pass, .result-pill.pass { background: #e8f5e9; color: #2e7d32; }
+.score-pill.fail, .result-pill.fail { background: #fdecea; color: #c62828; }
+
+.perf-attempt-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+    padding: 8px 14px;
     font-size: 12px;
+    border-top: 1px solid #eee;
+    align-items: center;
+}
+
+.btn-reattempt {
+    margin-left: auto;
+    padding: 4px 12px;
+    background: #2e86c1;
+    color: #fff;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.btn-reattempt:hover { background: #1a5276; }
+
+.perf-attempt-detail {
+    display: none;
+    padding: 12px 14px;
+    border-top: 1px solid #eee;
+    background: #fafbfc;
+}
+
+.perf-attempt-detail.open { display: block; }
+
+.perf-sec-title { font-size: 11px; font-weight: 700; color: #2e86c1; margin-bottom: 8px; text-transform: uppercase; }
+
+.perf-sec-row {
+    display: grid;
+    grid-template-columns: 140px 1fr 100px;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 6px;
+    font-size: 12px;
+}
+
+.perf-sec-bar { background: #e0e0e0; height: 8px; border-radius: 2px; overflow: hidden; }
+.perf-sec-fill { background: #2e86c1; height: 100%; }
+.perf-sec-score { text-align: right; font-weight: 600; color: #333; }
+
+.perf-tags-block { margin-top: 12px; }
+.tag { display: inline-block; padding: 3px 8px; margin: 2px 4px 2px 0; font-size: 11px; border-radius: 3px; }
+.tag-weak { background: #fdecea; color: #c62828; }
+
+.perf-not-found .hint { font-size: 11px; color: #888; margin-top: 8px; }
+
+@media (max-width: 768px) {
+    .perf-stats { grid-template-columns: repeat(3, 1fr); }
+    .perf-sec-row { grid-template-columns: 1fr; gap: 4px; }
+    .perf-attempt-summary { flex-direction: column; align-items: flex-start; }
+    .btn-reattempt { margin-left: 0; }
 }
 
 @media (max-width: 640px) {
     .stats-row { grid-template-columns: repeat(2, 1fr); }
     .sec-grid { grid-template-columns: 1fr; }
+    .perf-stats { grid-template-columns: repeat(2, 1fr); }
 }

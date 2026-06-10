@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "Pointing towards a woman, Reena said, “She is the only daughter of my father-in-law.” How is the woman related to Reena? Magnetic",
+      "text": "Pointing towards a woman, Reena said, “She is the only daughter of my father-in-law.” How is the woman related to Reena?",
       "options": {
         "a": "Sister-in-law",
         "b": "Sister",
@@ -56,12 +56,12 @@
       "correct_answer": "a",
       "explanation": "Preparing the family tree using the following symbol: Family Tree :- ∴ Here, Woman is sister-in-law of Reena. Hence, the correct answer is \"Sister-in-law\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Pointing towards a woman, Reena said, “She is the only daughter of my father-in-law.” How is the woman related to Reena? Magnetic"
+      "text_html": "Pointing towards a woman, Reena said, “She is the only daughter of my father-in-law.” How is the woman related to Reena?"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Select the option in which the given figure is embedded (rotation is NOT allowed).",
+      "text": "Select the option in which the given figure is embedded (rotation is NOT allowed). a. b. c. d.",
       "options": {
         "a": "img/papers/2021_2022-04-13_shift-1_english/q2_opt_a.png",
         "b": "img/papers/2021_2022-04-13_shift-1_english/q2_opt_b.png",
@@ -74,19 +74,13 @@
       "correct_answer": "d",
       "explanation": "The image embedded in given figure is as shown below : mbedded Hence, the correct answer is \"Option 4\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the option in which the given figure is embedded (rotation is NOT allowed).",
-      "question_image": "img/papers/2021_2022-04-13_shift-1_english/q2_question.png",
-      "option_images": {
-        "a": "img/papers/2021_2022-04-13_shift-1_english/q2_opt_a.png",
-        "b": "img/papers/2021_2022-04-13_shift-1_english/q2_opt_b.png",
-        "d": "img/papers/2021_2022-04-13_shift-1_english/q2_opt_d.png",
-        "c": "img/papers/2021_2022-04-13_shift-1_english/q2_opt_c.png"
-      }
+      "text_html": "Select the option in which the given figure is embedded (rotation is NOT allowed). a. b. c. d.",
+      "question_image": "img/papers/2021_2022-04-13_shift-1_english/q2_question.png"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "Which letter will replace the question mark (?) in the following letter series? E, J, N, Q, S, ? Magnet",
+      "text": "Which letter will replace the question mark (?) in the following letter series? E, J, N, Q, S, ?",
       "options": {
         "a": "V",
         "b": "S",
@@ -99,13 +93,13 @@
       "correct_answer": "c",
       "explanation": "The logic followed here is :- Hence, the correct answer is \"T\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which letter will replace the question mark (?) in the following letter series? E, J, N, Q, S, ? Magnet",
+      "text_html": "Which letter will replace the question mark (?) in the following letter series? E, J, N, Q, S, ?",
       "question_image": "img/papers/2021_2022-04-13_shift-1_english/q3_question.png"
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Select the correct mirror image of the given figure when the mirror is placed at 'AB' as shown.",
+      "text": "Select the correct mirror image of the given figure when the mirror is placed at 'AB' as shown. a. b. c. d.",
       "options": {
         "a": "img/papers/2021_2022-04-13_shift-1_english/q4_opt_a.png",
         "b": "img/papers/2021_2022-04-13_shift-1_english/q4_opt_b.png",
@@ -118,24 +112,18 @@
       "correct_answer": "c",
       "explanation": "The mirror image of the given figure is as shown below : Hence, the correct answer is \"Option 3\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at &#x27;AB&#x27; as shown.",
-      "question_image": "img/papers/2021_2022-04-13_shift-1_english/q4_question.png",
-      "option_images": {
-        "a": "img/papers/2021_2022-04-13_shift-1_english/q4_opt_a.png",
-        "c": "img/papers/2021_2022-04-13_shift-1_english/q4_opt_c.png",
-        "d": "img/papers/2021_2022-04-13_shift-1_english/q4_opt_d.png",
-        "b": "img/papers/2021_2022-04-13_shift-1_english/q4_opt_b.png"
-      }
+      "text_html": "Select the correct mirror image of the given figure when the mirror is placed at &#x27;AB&#x27; as shown. a. b. c. d.",
+      "question_image": "img/papers/2021_2022-04-13_shift-1_english/q4_question.png"
     },
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Study the given pattern carefully and select the number from among the given options that can replace the question mark (?) in it. 15 81 12 18 99 15 17 120 ? Majesty",
+      "text": "Study the given pattern carefully and select the number from among the given options that can replace the question mark (?) in it. 15 81 12 18 99 15 17 120 ?",
       "options": {
-        "a": "4, 1, 3, 2, 5",
-        "b": "4, 3, 2, 1, 5",
-        "c": "3, 1, 4, 2, 5",
-        "d": "4, 3, 1, 2, 5"
+        "a": "9",
+        "b": "13",
+        "c": "11",
+        "d": "16"
       },
       "marks": 2,
       "negative": 0.5,
@@ -143,7 +131,7 @@
       "correct_answer": "b",
       "explanation": "The logic followed here is :- Row-wise Operation: (First number + Third number) × ( First number - Third number ) = Second number Row 1 :- 15 81 12 ⇒ (15 + 12) × (15 - 12) ⇒ 27 × 3 ⇒ 81 Row 2 :- 18 99 15 ⇒ (18 + 15) × (18 - 15) ⇒ 33 × 3 ⇒ 99 Row 3 :- 17 120 ? Consider, ? = x ⇒ 120 = (17 + x) × (17 - x) ⇒ 120 = 17 2 - x 2 ⇒ x 2= 289 - 120 ⇒ x 2 = 169 ⇒ x = 13 Hence, the correct answer is \"13\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Study the given pattern carefully and select the number from among the given options that can replace the question mark (?) in it. 15 81 12 18 99 15 17 120 ? Majesty"
+      "text_html": "Study the given pattern carefully and select the number from among the given options that can replace the question mark (?) in it. 15 81 12 18 99 15 17 120 ?"
     },
     {
       "id": 6,
@@ -237,13 +225,7 @@
       "explanation": "After unfolding the given paper the figure formed is as shown below : Hence, the correct answer is \"Option 1\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "The sequence of folding a piece of paper (figure i) and the manner in which the folded paper has been cut (figures ii ) is shown in the following figures. Select the option that would most closely resemble the unfolded form of figure (ii). a. b. c. d.",
-      "question_image": "img/papers/2021_2022-04-13_shift-1_english/q10_question.png",
-      "option_images": {
-        "b": "img/papers/2021_2022-04-13_shift-1_english/q10_opt_b.png",
-        "c": "img/papers/2021_2022-04-13_shift-1_english/q10_opt_c.png",
-        "d": "img/papers/2021_2022-04-13_shift-1_english/q10_opt_d.png",
-        "a": "img/papers/2021_2022-04-13_shift-1_english/q10_opt_a.png"
-      }
+      "question_image": "img/papers/2021_2022-04-13_shift-1_english/q10_question.png"
     },
     {
       "id": 11,
@@ -262,13 +244,7 @@
       "explanation": "The logic followed here is: The opposite surface of the open dice can be found by the below method:- Alternate surfaces are opposite to each other. No two opposite surfaces are touched by side or by corners So, by using the above rule we can find the opposite surface of open dice. Option 1) : → Here Roman numbers shown in both cubes are adjacent to each other so, this dice can be obtained . Option 2) : → Here Roman numbers VI, III should be adjacent to each other from given cubes so, this dice c",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Two orientations of a dice are shown. This dice can be obtained by folding which of the option figures along the lines? a. b. c. d.",
-      "question_image": "img/papers/2021_2022-04-13_shift-1_english/q11_question.png",
-      "option_images": {
-        "a": "img/papers/2021_2022-04-13_shift-1_english/q11_opt_a.png",
-        "c": "img/papers/2021_2022-04-13_shift-1_english/q11_opt_c.png",
-        "d": "img/papers/2021_2022-04-13_shift-1_english/q11_opt_d.png",
-        "b": "img/papers/2021_2022-04-13_shift-1_english/q11_opt_b.png"
-      }
+      "question_image": "img/papers/2021_2022-04-13_shift-1_english/q11_question.png"
     },
     {
       "id": 12,
@@ -480,7 +456,7 @@
     {
       "id": 24,
       "section": "reasoning",
-      "text": "In a certain code language, 'POTATO' is coded as 32-30-40-2-40-30 and 'TURNIP' is coded as 40-42-36-28-18-32. How will 'RADISH' be coded in that language? Answer: c Hence, the correct answer is \"36-2-8-18-38-16\".",
+      "text": "In a certain code language, 'POTATO' is coded as 32-30-40-2-40-30 and 'TURNIP' is coded as 40-42-36-28-18-32. How will 'RADISH' be coded in that language?",
       "options": {
         "a": "18-2-4-19-19-18",
         "b": "36-1-4-20-19-16",
@@ -493,7 +469,7 @@
       "correct_answer": "c",
       "explanation": "The logic followed here is :- 'POTATO' is coded as 32-30-40-2-40-30. and 'TURNIP' is coded as 40-42-36-28-18-32. Similarly, 'RADISH' will be coded as : Hence, the correct answer is \"36-2-8-18-38-16\".",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "In a certain code language, &#x27;POTATO&#x27; is coded as 32-30-40-2-40-30 and &#x27;TURNIP&#x27; is coded as 40-42-36-28-18-32. How will &#x27;RADISH&#x27; be coded in that language? Answer: c Hence, the correct answer is &quot;36-2-8-18-38-16&quot;."
+      "text_html": "In a certain code language, &#x27;POTATO&#x27; is coded as 32-30-40-2-40-30 and &#x27;TURNIP&#x27; is coded as 40-42-36-28-18-32. How will &#x27;RADISH&#x27; be coded in that language?"
     },
     {
       "id": 25,

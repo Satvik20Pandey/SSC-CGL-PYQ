@@ -1,0 +1,36 @@
+# Backs up performance data from live Render into GitHub every 6 hours.
+# Required secrets: RENDER_APP_URL, ADMIN_SECRET (same as Render env)
+
+name: Backup Performance Data
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch performance export from Render
+        env:
+          RENDER_APP_URL: ${{ secrets.RENDER_APP_URL }}
+          ADMIN_SECRET: ${{ secrets.ADMIN_SECRET }}
+        run: |
+          if [ -z "$RENDER_APP_URL" ]; then
+            echo "RENDER_APP_URL secret not set — skip backup"
+            exit 0
+          fi
+          curl -sf -H "X-Admin-Key: ${ADMIN_SECRET}" \
+            "${RENDER_APP_URL%/}/api/admin/export" -o export.json
+          python scripts/import_performance_export.py export.json
+
+      - name: Commit backup files
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: backup performance records from live site"
+          file_pattern: "data/performance_records/*.json"

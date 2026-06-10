@@ -43,7 +43,7 @@
     {
       "id": 1,
       "section": "reasoning",
-      "text": "'A + B' means 'A is the sister of B'. 'A - B' means 'A is the brother of B'. 'A × B' means 'A is the father of B'. 'A ÷ B' means 'A is the wife of B'. If A + B - C ÷ D × E - F, then which of the following statements is NOT correct? Salesman",
+      "text": "'A + B' means 'A is the sister of B'. 'A - B' means 'A is the brother of B'. 'A × B' means 'A is the father of B'. 'A ÷ B' means 'A is the wife of B'. If A + B - C ÷ D × E - F, then which of the following statements is NOT correct?",
       "options": {
         "a": "C is the mother of F.",
         "b": "E is the brother of B.",
@@ -56,12 +56,12 @@
       "correct_answer": "b",
       "explanation": "A is Symbol + - × ÷ Meaning Sister Brother Father Wife to B A + B - C ÷ D × E - F → A is sister of B, B is brother of C, C is wife of D, D is father of E, E is brother of F. By using the symbols in the table given below, we can draw the following family tree: 1. C is the mother of F → True 2. E is the brother of B → False (E is son of D) 3. A is the sister of the wife of D → True 4. A is the sister of C → True Hence, ‘E is the brother of B’ is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "&#x27;A + B&#x27; means &#x27;A is the sister of B&#x27;. &#x27;A - B&#x27; means &#x27;A is the brother of B&#x27;. &#x27;A × B&#x27; means &#x27;A is the father of B&#x27;. &#x27;A ÷ B&#x27; means &#x27;A is the wife of B&#x27;. If A + B - C ÷ D × E - F, then which of the following statements is NOT correct? Salesman"
+      "text_html": "&#x27;A + B&#x27; means &#x27;A is the sister of B&#x27;. &#x27;A - B&#x27; means &#x27;A is the brother of B&#x27;. &#x27;A × B&#x27; means &#x27;A is the father of B&#x27;. &#x27;A ÷ B&#x27; means &#x27;A is the wife of B&#x27;. If A + B - C ÷ D × E - F, then which of the following statements is NOT correct?"
     },
     {
       "id": 2,
       "section": "reasoning",
-      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (85, 24, 133) (97, 36, 145) Salvage E is the brother of B → False (E is son of D)",
+      "text": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (85, 24, 133) (97, 36, 145)",
       "options": {
         "a": "(79, 18, 127)",
         "b": "(71, 15, 124)",
@@ -74,12 +74,12 @@
       "correct_answer": "a",
       "explanation": "The logic followed here is: Logic: First number - 61 = Second number and Second number + 109 = Third number (85, 24, 133) → 85 - 61 = 24 and 24 + 109 = 133 (97, 36, 145) → 97 - 61 = 36 and 36 + 109 = 145 Similarly, (79, 18, 127) → 79 - 61 = 18 and 18 + 109 = 127 Hence, '(79, 18, 127) ' is the correct answer.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (85, 24, 133) (97, 36, 145) Salvage E is the brother of B → False (E is son of D)"
+      "text_html": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (85, 24, 133) (97, 36, 145)"
     },
     {
       "id": 3,
       "section": "reasoning",
-      "text": "In a certain code language, if 'PDU' is written as '40' and 'HXO' is written as '34', how will 'BMW' be written in the same code language? Salinity A is the sister of the wife of D → True",
+      "text": "In a certain code language, if 'PDU' is written as '40' and 'HXO' is written as '34', how will 'BMW' be written in the same code language?",
       "options": {
         "a": "28",
         "b": "36",
@@ -92,7 +92,7 @@
       "correct_answer": "c",
       "explanation": "The logic followed here is: Similarly, Hence, '43' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "In a certain code language, if &#x27;PDU&#x27; is written as &#x27;40&#x27; and &#x27;HXO&#x27; is written as &#x27;34&#x27;, how will &#x27;BMW&#x27; be written in the same code language? Salinity A is the sister of the wife of D → True"
+      "text_html": "In a certain code language, if &#x27;PDU&#x27; is written as &#x27;40&#x27; and &#x27;HXO&#x27; is written as &#x27;34&#x27;, how will &#x27;BMW&#x27; be written in the same code language?"
     },
     {
       "id": 4,
@@ -115,7 +115,7 @@
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Which number should replace the question mark (?) in the following number series? 512, 508, 500, 496, ?, 484 Salmon",
+      "text": "Which number should replace the question mark (?) in the following number series? 512, 508, 500, 496, ?, 484",
       "options": {
         "a": "480",
         "b": "484",
@@ -128,13 +128,13 @@
       "correct_answer": "c",
       "explanation": "The logic followed here is: Hence, '488' is the correct answer.",
       "lucent_reference": "Series (Alpha/Numeric) — Lucent: Reasoning",
-      "text_html": "Which number should replace the question mark (?) in the following number series? 512, 508, 500, 496, ?, 484 Salmon",
+      "text_html": "Which number should replace the question mark (?) in the following number series? 512, 508, 500, 496, ?, 484",
       "question_image": "img/papers/2023_2023-07-17_shift-2_english/q5_question.png"
     },
     {
       "id": 6,
       "section": "reasoning",
-      "text": "Select the figure that will replace the question mark (?) in the following series.",
+      "text": "Select the figure that will replace the question mark (?) in the following series. a. b. c. d.",
       "options": {
         "a": "img/papers/2023_2023-07-17_shift-2_english/q6_opt_a.png",
         "b": "img/papers/2023_2023-07-17_shift-2_english/q6_opt_b.png",
@@ -147,14 +147,8 @@
       "correct_answer": "b",
       "explanation": "The figure that will replace the question mark (?) in the following figure series is shown below: 1) For ' ' element → Increasing in each box subsequently. 2) For ' ' element → No change. Final series is Hence, ‘option - (2)’ is the correct answer.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
-      "text_html": "Select the figure that will replace the question mark (?) in the following series.",
-      "question_image": "img/papers/2023_2023-07-17_shift-2_english/q6_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-17_shift-2_english/q6_opt_a.png",
-        "b": "img/papers/2023_2023-07-17_shift-2_english/q6_opt_b.png",
-        "c": "img/papers/2023_2023-07-17_shift-2_english/q6_opt_c.png",
-        "d": "img/papers/2023_2023-07-17_shift-2_english/q6_opt_d.png"
-      }
+      "text_html": "Select the figure that will replace the question mark (?) in the following series. a. b. c. d.",
+      "question_image": "img/papers/2023_2023-07-17_shift-2_english/q6_question.png"
     },
     {
       "id": 7,
@@ -322,13 +316,7 @@
       "explanation": "Given: The image must not to be rotated Hence, the correct answer is \"Option - (4)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the option figure in which the given figure is embedded. (Rotation is NOT allowed.) a. b. c. d.",
-      "question_image": "img/papers/2023_2023-07-17_shift-2_english/q16_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-17_shift-2_english/q16_opt_a.png",
-        "c": "img/papers/2023_2023-07-17_shift-2_english/q16_opt_c.png",
-        "d": "img/papers/2023_2023-07-17_shift-2_english/q16_opt_d.png",
-        "b": "img/papers/2023_2023-07-17_shift-2_english/q16_opt_b.png"
-      }
+      "question_image": "img/papers/2023_2023-07-17_shift-2_english/q16_question.png"
     },
     {
       "id": 17,
@@ -365,13 +353,7 @@
       "explanation": "The correct mirror image of the given combination when mirror is placed at PQ is as shown below: Detailed Explanation: The line PQ is the mirror The word \"RUVSYN\" the mirror image should be flipped horizontally instead of vertically ⇒ Option 1 is eliminated. The word \"RUVSYN\" the third letter is \"V\". So, the mirror image should be \" \" ⇒ Option 3 is eliminated.. The word \"RUVSYN\" the fifth letter is \"Y\". So, the mirror image should be \" \" ⇒ Option 4 is eliminated. Hence, the correct answer is \"Op",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the correct mirror image of the given figure when the mirror is placed at PQ as shown below. a. b. c. d.",
-      "question_image": "img/papers/2023_2023-07-17_shift-2_english/q18_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-17_shift-2_english/q18_opt_a.png",
-        "b": "img/papers/2023_2023-07-17_shift-2_english/q18_opt_b.png",
-        "c": "img/papers/2023_2023-07-17_shift-2_english/q18_opt_c.png",
-        "d": "img/papers/2023_2023-07-17_shift-2_english/q18_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-17_shift-2_english/q18_question.png"
     },
     {
       "id": 19,
@@ -390,13 +372,7 @@
       "explanation": "The correct mirror image of the given figure when mirror is placed at AB is as shown below: Hence, the correct answer is \"Option - (2)\".",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Select the correct mirror image of the given figure when the mirror is placed at AB. a. b. c. d.",
-      "question_image": "img/papers/2023_2023-07-17_shift-2_english/q19_question.png",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-17_shift-2_english/q19_opt_a.png",
-        "b": "img/papers/2023_2023-07-17_shift-2_english/q19_opt_b.png",
-        "c": "img/papers/2023_2023-07-17_shift-2_english/q19_opt_c.png",
-        "d": "img/papers/2023_2023-07-17_shift-2_english/q19_opt_d.png"
-      }
+      "question_image": "img/papers/2023_2023-07-17_shift-2_english/q19_question.png"
     },
     {
       "id": 20,
@@ -1411,12 +1387,6 @@
       "explanation": "Given: Sin θ = 4/5 Formula used: tan θ = P/B ; cot θ = B/P By Pythagorean theorem: ⇒ H2 = P2 + B2 Where, P = perpendicular ; B = base ; H = hypotenuse Calculation: Sin θ = 4/5 = P/H By Pythagorean theorem: ⇒ H2 = P2 + B2 ⇒ 52 = 42 + B2 ⇒ B2 = 52 - 42 ⇒ B = √(25 - 16) = √9 ⇒ B = 3 tan θ - Cot θ ⇒ (P/B) - (B/P) ⇒ (4/3) - (3/4) = (16 - 9)/12 ⇒ 7/12 ∴ The correct answer is 7/12.",
       "lucent_reference": "Trigonometry — Lucent Maths",
       "text_html": "If Sin θ = , find the value of tan θ - Cot θ.",
-      "option_images": {
-        "a": "img/papers/2023_2023-07-17_shift-2_english/q74_opt_a.png",
-        "b": "img/papers/2023_2023-07-17_shift-2_english/q74_opt_b.png",
-        "c": "img/papers/2023_2023-07-17_shift-2_english/q74_opt_c.png",
-        "d": "img/papers/2023_2023-07-17_shift-2_english/q74_opt_d.png"
-      },
       "question_image": "img/papers/2023_2023-07-17_shift-2_english/q74_question.png"
     },
     {
@@ -1873,7 +1843,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Ambition is a vital ingredient for success. Without ambition to push us, we will not be (1) _______ of great achievements. We all need that special something (2) _______ ourselves to give us the willpower to reach a higher goal (3) _______ we imagine ourselves capable (4) _______. Yet, ambition, (5) _______ money and fire, is a good servant, but a bad master.\n\nSelect the most appropriate option to fill in blank number 5. Answers Answer: b",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Ambition is a vital ingredient for success. Without ambition to push us, we will not be (1) _______ of great achievements. We all need that special something (2) _______ ourselves to give us the willpower to reach a higher goal (3) _______ we imagine ourselves capable (4) _______. Yet, ambition, (5) _______ money and fire, is a good servant, but a bad master.\n\nSelect the most appropriate option to fill in blank number 5.",
       "options": {
         "a": "as",
         "b": "like",
@@ -1886,7 +1856,7 @@
       "correct_answer": "b",
       "explanation": "The correct answer is \"like.\" Key Points \"Like\" is the appropriate word to use in this context to show a comparison between two things. \"As\" is used to show a cause-and-effect relationship or to introduce a clause with a verb. \"Such\" is used to introduce a clause that describes a specific characteristic or quality. \"Similarly\" is used to show a comparison between two things, but it is often used to connect entire sentences rather than just one word. Therefore, the correct answer is \"Option 2\". A",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Ambition is a vital ingredient for success. Without ambition to push us, we will not be (1) _______ of great achievements. We all need that special something (2) _______ ourselves to give us the willpower to reach a higher goal (3) _______ we imagine ourselves capable (4) _______. Yet, ambition, (5) _______ money and fire, is a good servant, but a bad master.<br><br><br>Select the most appropriate option to fill in blank number 5. Answers Answer: b"
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Ambition is a vital ingredient for success. Without ambition to push us, we will not be (1) _______ of great achievements. We all need that special something (2) _______ ourselves to give us the willpower to reach a higher goal (3) _______ we imagine ourselves capable (4) _______. Yet, ambition, (5) _______ money and fire, is a good servant, but a bad master.<br><br><br>Select the most appropriate option to fill in blank number 5."
     }
   ],
   "pdf_path": "question_papers/2023/2023-07-17_shift-2_english.pdf"

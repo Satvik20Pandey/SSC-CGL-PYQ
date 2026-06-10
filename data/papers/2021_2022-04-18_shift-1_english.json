@@ -103,7 +103,7 @@
     {
       "id": 5,
       "section": "reasoning",
-      "text": "Galaxy The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded?",
+      "text": "Galaxy 2. Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\n\nStatements:\nAll bats are birds.\nSome rats are bats.\n\nConclusions:\nI. Some rats are birds. b. c. d.",
       "options": {
         "a": "1, 4, 2, 3, 5",
         "b": "1, 4, 2, 5, 3",
@@ -116,7 +116,7 @@
       "correct_answer": "d",
       "explanation": "After unfolding the given paper the figure formed is as shown below : Hence, the correct answer is \"Option 4\".",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Galaxy The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded?",
+      "text_html": "Galaxy 2. Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.<br><br><br><strong>Statements:</strong><br>All bats are birds.<br>Some rats are bats.<br><br><br><strong>Conclusions:</strong><br>I. Some rats are birds. b. c. d.",
       "question_image": "img/papers/2021_2022-04-18_shift-1_english/q5_question.png"
     },
     {
@@ -1262,12 +1262,6 @@
       "explanation": "Given: sec 2 θ + tan 2 θ = Concept used: sec 2 θ - tan 2 θ = 1 Hypotenuse 2 = Perpendicular 2 + Base 2 sec θ = H/B cosθ = (B/H) sinθ = (P/H) Calculation: sec 2 θ + tan 2 θ = ----(i) sec 2 θ - tan 2 θ = 1 ----(ii) By adding eq (i) and eq (ii) we get, 2 sec 2 θ = 9/2 3 ​2 1 3 ​2 1 ⇒ sec 2 θ = 9/4 ⇒ sec θ = 3/2 = H/B So, H 2= P 2+ B 2 ⇒ 9 = P 2 + 4 ⇒ 9 - 4 = P 2 ⇒ 5 = P 2 ⇒ √5 = P Now, cosθ + sinθ = (B/H) + (P/H) ⇒ cosθ + sinθ = (2/3) + (√5/3) ⇒ cosθ + sinθ = ∴ (cosθ + sinθ) is equal to",
       "lucent_reference": "Trigonometry — Lucent Maths",
       "text_html": "If sec 2θ + tan 2θ = , 0° &lt; θ &lt; 90° then (cosθ + sinθ) is equal to",
-      "option_images": {
-        "a": "img/papers/2021_2022-04-18_shift-1_english/q67_opt_a.png",
-        "b": "img/papers/2021_2022-04-18_shift-1_english/q67_opt_b.png",
-        "c": "img/papers/2021_2022-04-18_shift-1_english/q67_opt_c.png",
-        "d": "img/papers/2021_2022-04-18_shift-1_english/q67_opt_d.png"
-      },
       "question_image": "img/papers/2021_2022-04-18_shift-1_english/q67_question.png"
     },
     {
@@ -1871,7 +1865,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The camel and the fox were very good friends and very good thieves. One day, the two friends (1) ______ to cross the river so that they could travel to a (2) ______ farm to steal food. The small fox (3) ______ swim, so the camel said to his friend, ‘Climb (4) ______ onto my back and I will swim across the (5)______.’ Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The camel and the fox were very good friends and very good thieves. One day, the two friends (1) ______ to cross the river so that they could travel to a (2) ______ farm to steal food. The small fox (3) ______ swim, so the camel said to his friend, ‘Climb (4) ______ onto my back and I will swim across the (5)______.’",
       "options": {
         "a": "sea",
         "b": "lake",
@@ -1884,7 +1878,7 @@
       "correct_answer": "d",
       "explanation": "The correct answer is ' river '. Key Points The title of the given passage is ' A tit for tat '. The most appropriate word for the given blank is ' river '. The whole passage ' river '. The word ' river ' is already mentioned in the given passage. Hence, the use of all the other words is incorrect. Thus, the correct answer is Option 4. Correct Passage: The camel and the fox were very good friends and very good thieves. One day, the two friends decided to cross the river so that they could travel",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The camel and the fox were very good friends and very good thieves. One day, the two friends (1) ______ to cross the river so that they could travel to a (2) ______ farm to steal food. The small fox (3) ______ swim, so the camel said to his friend, ‘Climb (4) ______ onto my back and I will swim across the (5)______.’ Answers"
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The camel and the fox were very good friends and very good thieves. One day, the two friends (1) ______ to cross the river so that they could travel to a (2) ______ farm to steal food. The small fox (3) ______ swim, so the camel said to his friend, ‘Climb (4) ______ onto my back and I will swim across the (5)______.’"
     }
   ],
   "pdf_path": "question_papers/2021/2022-04-18_shift-1_english.pdf"

@@ -17,13 +17,18 @@
             <a href="/" class="btn-outline">Home</a>
         </div>
     </header>
-    <main class="result-main">
-        <div class="perf-search-page">
-            <input type="text" id="perfNameInput" placeholder="Enter candidate name">
-            <button type="button" id="loadPerfBtn" class="btn-primary">View Report</button>
+    <main class="result-main perf-page">
+        <div class="perf-search-card">
+            <h2 class="perf-page-title">Candidate Performance Report</h2>
+            <p class="perf-page-desc">Enter the exact name used when starting the exam. Reports are available after full test submission.</p>
+            <div class="perf-search-page">
+                <input type="text" id="perfNameInput" placeholder="Candidate name (e.g. Tanuja Rawat)" autocomplete="name">
+                <button type="button" id="loadPerfBtn" class="btn-primary">View Report</button>
+            </div>
         </div>
         <div id="perfResults"></div>
     </main>
+    <script src="{{ url_for('static', filename='js/performance-render.js') }}"></script>
     <script src="{{ url_for('static', filename='js/performance.js') }}"></script>
 </body>
 </html>

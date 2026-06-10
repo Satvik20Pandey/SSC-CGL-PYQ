@@ -79,11 +79,11 @@
     {
       "id": 3,
       "section": "reasoning",
-      "text": "The clock in the top right corner will display the remaining time available for you to complete the examination. Navigating & Answering a Question The marking scheme will be displayed for each question on the top right corner of the test window. General Intelligence and Reasoning Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusion/s logically follow/s from the given statements.\n\nStatements:\nAll apples are mangoes.\nAll mangoes are lemons.\nAll lemons are kiwis.\n\nConclusions:\n(I) All apples are lemons. (II) All mangoes are kiwis. foreign exchange rationing Now, 48 – 3 + 13 = 58. Thus, the correct answer is 58.",
+      "text": "The clock in the top right corner will display the remaining time available for you to complete the examination. Navigating & Answering a Question 1. The answer will be saved automatically upon clicking on an option amongst the given choices of answer. 2. To deselect your chosen answer, click on the clear response button. The marking scheme will be displayed for each question on the top right corner of the test window.\n\nStatements:\nAll apples are mangoes.\nAll mangoes are lemons.\nAll lemons are kiwis.\n\nConclusions:\n(I) All apples are lemons. (II) All mangoes are kiwis.",
       "options": {
         "a": "Neither conclusion I nor II follow.",
         "b": "Only conclusion I follows.",
-        "c": "Deflation",
+        "c": "Only conclusion II follows.",
         "d": "Both conclusions I and II follow."
       },
       "marks": 2,
@@ -92,17 +92,17 @@
       "correct_answer": "d",
       "explanation": "From the statements: • All apples are mangoes, and all mangoes are lemons. Thus, all apples are lemons. • All mangoes are lemons, and all lemons are kiwis. Thus, all mangoes are kiwis. Therefore, both conclusions I and II follow.",
       "lucent_reference": "Syllogism — Lucent: Reasoning",
-      "text_html": "The clock in the top right corner will display the remaining time available for you to complete the examination. Navigating &amp; Answering a Question The marking scheme will be displayed for each question on the top right corner of the test window. General Intelligence and Reasoning Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusion/s logically follow/s from the given statements.<br><br><br><strong>Statements:</strong><br>All apples are mangoes.<br>All mangoes are lemons.<br>All lemons are kiwis.<br><br><br><strong>Conclusions:</strong><br>(I) All apples are lemons. (II) All mangoes are kiwis. foreign exchange rationing Now, 48 – 3 + 13 = 58. Thus, the correct answer is 58."
+      "text_html": "The clock in the top right corner will display the remaining time available for you to complete the examination. Navigating &amp; Answering a Question 1. The answer will be saved automatically upon clicking on an option amongst the given choices of answer. 2. To deselect your chosen answer, click on the clear response button. The marking scheme will be displayed for each question on the top right corner of the test window.<br><br><br><strong>Statements:</strong><br>All apples are mangoes.<br>All mangoes are lemons.<br>All lemons are kiwis.<br><br><br><strong>Conclusions:</strong><br>(I) All apples are lemons. (II) All mangoes are kiwis."
     },
     {
       "id": 4,
       "section": "reasoning",
-      "text": "Three of the following numbers are alike in a certain way and one is different. Pick the odd one out. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) contraction of imports",
+      "text": "Three of the following numbers are alike in a certain way and one is different. Pick the odd one out. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
       "options": {
         "a": "90 – 144",
         "b": "75 – 120",
         "c": "45 – 70",
-        "d": "Exchange"
+        "d": "65 – 104"
       },
       "marks": 2,
       "negative": 0.5,
@@ -110,7 +110,7 @@
       "correct_answer": "c",
       "explanation": "In all the options except Option 3, the second number is a multiple of the first number: • 90 × 1.6 = 144 • 75 × 1.6 = 120 • 65 × 1.6 = 104 In Option 3, 45 × 1.6 = 72, which does not match 70. Hence, Option 3 is the odd one out.",
       "lucent_reference": "General Intelligence — Lucent Reasoning section",
-      "text_html": "Three of the following numbers are alike in a certain way and one is different. Pick the odd one out. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) contraction of imports"
+      "text_html": "Three of the following numbers are alike in a certain way and one is different. Pick the odd one out. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)"
     },
     {
       "id": 5,
@@ -237,12 +237,6 @@
       "explanation": "The figures in the series follow a specific visual progression. By carefully analyzing the pattern, it is observed that the next figure logically matches with Option 1, which completes the series.",
       "lucent_reference": "Mirror/D water Image — Lucent: Reasoning",
       "text_html": "Which figure should replace the question mark (?) if the following series were to be continued? a. b. c. d.",
-      "option_images": {
-        "a": "img/papers/2024_2024-09-11_shift-2_english/q11_opt_a.png",
-        "c": "img/papers/2024_2024-09-11_shift-2_english/q11_opt_c.png",
-        "b": "img/papers/2024_2024-09-11_shift-2_english/q11_opt_b.png",
-        "d": "img/papers/2024_2024-09-11_shift-2_english/q11_opt_d.png"
-      },
       "question_image": "img/papers/2024_2024-09-11_shift-2_english/q11_question.png"
     },
     {
@@ -666,12 +660,12 @@
     {
       "id": 35,
       "section": "english",
-      "text": "Match the concepts in column A with their respective descriptions in column B. Column A Column B",
+      "text": "Match the concepts in column A with their respective descriptions in column B. Column A Column B 1. decline in the market rate of exchange 2. contraction of home currency 3. foreign exchange rationing control 4. contraction of imports 5. official reduction in external value of the currency",
       "options": {
-        "a": "Devaluation → 5",
-        "b": "Depreciation → 1",
-        "c": "Deflation → 2",
-        "d": "Exchange control → 3"
+        "a": "a-5, b-1, c-2, d-3",
+        "b": "a-2, b-3, c-4, d-1",
+        "c": "a-2, b-1, c-4, d-3",
+        "d": "a-5, b-3, c-2, d-1"
       },
       "marks": 2,
       "negative": 0.5,
@@ -679,7 +673,7 @@
       "correct_answer": "a",
       "explanation": "Matching the concepts in column A to their correct descriptions in column B results in the following pairing: a. Devaluation → 5 b. Depreciation → 1 c. Deflation → 2 d. Exchange control → 3 Thus, the correct answer is Option 1.",
       "lucent_reference": "English Comprehension — Lucent English section",
-      "text_html": "Match the concepts in column A with their respective descriptions in column B. Column A Column B"
+      "text_html": "Match the concepts in column A with their respective descriptions in column B. Column A Column B 1. decline in the market rate of exchange 2. contraction of home currency 3. foreign exchange rationing control 4. contraction of imports 5. official reduction in external value of the currency"
     },
     {
       "id": 36,
@@ -1837,7 +1831,7 @@
     {
       "id": 100,
       "section": "english",
-      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn't make (1) _________ about a man's character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ .\n\nSelect the most appropriate option to fill in blank number 5. Answers",
+      "text": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn't make (1) _________ about a man's character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ .\n\nSelect the most appropriate option to fill in blank number 5. 5.",
       "options": {
         "a": "within",
         "b": "personality",
@@ -1850,7 +1844,7 @@
       "correct_answer": "a",
       "explanation": "The correct word is **\"within\"**, which means having inner beauty or goodness that is not dependent on outward appearance. Thus, the correct answer is **Option 1**.",
       "lucent_reference": "Vocabulary & Synonyms — Lucent English",
-      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn&#x27;t make (1) _________ about a man&#x27;s character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ .<br><br><br>Select the most appropriate option to fill in blank number 5. Answers"
+      "text_html": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. Appearances may not reveal the man. So, you shouldn&#x27;t make (1) _________ about a man&#x27;s character based on how he (2) _________ . People smile and smile, yet prove to be (3) _________ . On the other hand, people with rough exteriors prove to be the (4) _________ and most considerate people on earth. They are the people who are beautiful from (5) _________ .<br><br><br>Select the most appropriate option to fill in blank number 5. 5."
     }
   ],
   "pdf_path": "question_papers/2024/2024-09-11_shift-2_english.pdf"
